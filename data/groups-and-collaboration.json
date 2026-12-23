@@ -106,7 +106,7 @@
     "The three marks on a card with their help text when the mouse is over them: \"Open Group\", \"Closed Group\", \"Hidden Group\""
    ],
    "rules": [
-    "When more groups cannot load, a message with Try again shows.",
+    "When more groups cannot load, the groups on the page stay and a message with Try again shows under them.",
     "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.",
     "Only the members of a hidden group can see it.",
     "Uses the shared look of the section Shared pieces."
@@ -131,7 +131,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, nothing shows today, so that message is not built yet."
+   "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet."
   },
   {
    "id": "ICE-01.57.30",

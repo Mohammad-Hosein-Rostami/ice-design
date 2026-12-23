@@ -8,7 +8,7 @@ A Collab Group is a group of ICE users who work together. These are the states o
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20loading%2C%20more%20groups%20and%20the%20marks%20on%20a%20card&part=ICE-01.57.29%20Groups%3A%20loading%2C%20more%20groups%20and%20the%20marks%20on%20a%20card)
 
-> Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card "Nanomedicine Lab" in the frame "My Groups, second frame". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, nothing shows today, so that message is not built yet.
+> Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card "Nanomedicine Lab" in the frame "My Groups, second frame". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet.
 
 ## Screens and states to draw
 
@@ -23,7 +23,7 @@ A Collab Group is a group of ICE users who work together. These are the states o
 
 ## Rules the design must follow
 
-- When more groups cannot load, a message with Try again shows.
+- When more groups cannot load, the groups on the page stay and a message with Try again shows under them.
 - The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.
 - Only the members of a hidden group can see it.
 - Uses the shared look of the section Shared pieces.
