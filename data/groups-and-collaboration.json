@@ -430,7 +430,8 @@
     "The owner tries to leave: \"The Group owner cannot leave the Group\"",
     "A contact card could not be sent to a member: \"Something went wrong\"",
     "The plan has no more room: \"You have reached your plan's limit for this. See Billing in your account.\"",
-    "The red box in a side panel, in a tab and on a phone"
+    "The red box in a side panel, in a tab and on a phone",
+    "A person with no contact card creates or joins a group: a text says that a card is needed first, with a link to My Card"
    ],
    "rules": [
     "\"Try Again\" shows only where trying again can help.",
@@ -449,7 +450,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All of this is our own design; we found no frame for it. \"Something went wrong\" says little; please suggest better words."
+   "note": "All of this is our own design; we found no frame for it. \"Something went wrong\" says little; please suggest better words.",
+   "also": [
+    "ICE-01.57.36"
+   ]
   },
   {
    "id": "ICE-01.57.06",

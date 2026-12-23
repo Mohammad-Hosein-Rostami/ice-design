@@ -24,6 +24,8 @@ In the Invitations step an admin puts people in groups and sets when each group 
 - Under the message: "[number] / [number] characters", also when it is too long
 - Message "Invitations Saved"
 - Phone layout, with the schedule window
+- For the Invitations and Add Staff pages: a small mark on a person, such as "Member" or "Group B"
+- For the same pages: a person who cannot be chosen, still readable, with the reason
 
 ## Rules the design must follow
 
@@ -32,6 +34,8 @@ In the Invitations step an admin puts people in groups and sets when each group 
 - A group goes out at Go Live, 7 or 14 days after it, or on a chosen date.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- A mark and "cannot be chosen" are two things: somebody can have a mark and still be chosen.
+- "Select all" skips people who cannot be chosen.
 
 ## In Figma
 
@@ -43,4 +47,4 @@ In the Invitations step an admin puts people in groups and sets when each group 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.25</sub>
+<sub>Our list number: ICE-01.09.25, ICE-01.09.02.05</sub>

@@ -593,14 +593,18 @@
     "Other time zone, grey: \"Saved in the [zone] time zone. Changing the date or time uses your browser's time zone.\"",
     "Under the message: \"[number] / [number] characters\", also when it is too long",
     "Message \"Invitations Saved\"",
-    "Phone layout, with the schedule window"
+    "Phone layout, with the schedule window",
+    "For the Invitations and Add Staff pages: a small mark on a person, such as \"Member\" or \"Group B\"",
+    "For the same pages: a person who cannot be chosen, still readable, with the reason"
    ],
    "rules": [
     "A locked group shows no edit and no delete.",
     "Up to 100 groups and 20,000 people; a message has up to 5,000 characters.",
     "A group goes out at Go Live, 7 or 14 days after it, or on a chosen date.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "A mark and \"cannot be chosen\" are two things: somebody can have a mark and still be chosen.",
+    "\"Select all\" skips people who cannot be chosen."
    ],
    "figma": [
     {
@@ -622,7 +626,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: today an admin sees only how many invitations failed. Should they also see for whom? Leave room for a list. No picture was found."
+   "note": "Open for the product owner: today an admin sees only how many invitations failed. Should they also see for whom? Leave room for a list. No picture was found.",
+   "also": [
+    "ICE-01.09.02.05"
+   ]
   },
   {
    "id": "ICE-01.22.01.02",
@@ -1041,12 +1048,10 @@
   },
   {
    "id": "ICE-01.60.03",
-   "also": [
-    "ICE-01.60.04"
-   ],
+   "also": [],
    "slug": "admin-pages-states",
    "title": "Admin pages you drew: loading, empty, failed, saved and phone",
-   "what": "Figma draws these admin pages when all is well: Organisation, one member, edit a member, add staff, add a sponsored member (an outside person the organisation brings in). Their other moments have no frame.",
+   "what": "Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
@@ -1054,16 +1059,13 @@
     "Organisation: loading, failed, saved, no second Admin Controller yet",
     "One member: loading, failed, no longer in the organisation, no roles yet, a suspended member",
     "Edit a member: wrong value under a field, saving, saved, failed, leaving without saving",
-    "Add staff, four steps: no roles to choose, nobody selected, wrong or known email, sending, sent, failed",
-    "Add a sponsored member, three steps: the same states",
     "Each page for a person who may only look",
     "Phone layout of each page"
    ],
    "rules": [
     "An admin sees staff data, never the text of messages or emails.",
-    "After Go Live the invitation email goes out at once; the person is Pending until they accept.",
     "One look for loading, failed and saved on all admin pages.",
-    "Roles & Permissions, Zones, Modules and Invitations have the same states; they are in their own parts.",
+    "Roles & Permissions, Zones, Modules, Invitations and Add Staff have the same states; they are in their own parts.",
     "Billing pages are in the sections \"Billing, support and system emails\" and \"ICE staff dashboard\".",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
@@ -1096,39 +1098,11 @@
     {
      "label": "Edit a sponsored member",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9573-314661"
-    },
-    {
-     "label": "Add staff, step 1",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204555"
-    },
-    {
-     "label": "Add staff, step 2",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204657"
-    },
-    {
-     "label": "Add staff, step 3",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204772"
-    },
-    {
-     "label": "Add staff, step 4",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204901"
-    },
-    {
-     "label": "Add a sponsored member, step 1",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205785"
-    },
-    {
-     "label": "Add a sponsored member, step 2",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205876"
-    },
-    {
-     "label": "Add a sponsored member, step 3",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205964"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet. When all seats are taken, a window of its own shows: it is in the section \"ICE staff dashboard\"."
+   "note": "The words are not written yet."
   },
   {
    "id": "ICE-01.22.01.06",
@@ -1208,33 +1182,147 @@
     "Your two windows say \"Deactivate\" and \"Activate\", and their grey text is marked \"(Change It)\". Which words are final: yours, or our \"Suspend\" and \"Reinstate\"? The same words then go in the menu, the messages and the notices."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the tabs Members and Invitations, the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab has its own part, \"Admin: invitations list and cancel\". No picture was found."
+   "note": "The product owner chose this on purpose: the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab will become a page of its own: see \"Admin: the Invitations page, with its groups\". A link takes its place here. No picture was found."
+  },
+  {
+   "id": "ICE-01.60.04",
+   "also": [
+    "ICE-01.60.04.05",
+    "ICE-01.60.04.06",
+    "ICE-01.60.04.07",
+    "ICE-01.60.04.08"
+   ],
+   "slug": "add-staff-and-sponsored",
+   "title": "Admin: Add Staff and Add Sponsored Member",
+   "what": "After Go Live, an Admin Controller (a person who runs the organisation in ICE) invites more people. They choose people from the setup's list or type in somebody new, give roles, write a message and send. Sponsored members are outside people the organisation brings in; they get the same page with their own roles.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Members page: the two buttons that open these pages",
+    "Choose people by role, with search and \"Select all\"; people who are members, suspended or invited already have a mark and cannot be chosen",
+    "The selected list: one row a person, with their roles and \"Remove\"",
+    "Nobody to choose: the setup's list is empty, or everybody on it is a member",
+    "A line with the number of people left out because their row has an open error",
+    "Form \"New person\": given name, family name, email, one or more roles; its errors under the fields",
+    "A typed person in the selected list, with \"Change\" and \"Remove\"",
+    "The typed email is selected already, or is on the setup's list",
+    "No roles yet, with a link to Roles & Permissions; the roles could not load, with \"Try again\"",
+    "More than 100 people, and a message that is too long: said before sending",
+    "Sending",
+    "The connection broke: some may be invited already, and sending again invites nobody twice",
+    "Result for each person: invited, already invited, already a member, suspended, wrong role, failed",
+    "Result when all failed for one reason: the reason once at the top",
+    "\"Try again\" for the failed ones, and the ways on: to Invitations, or add more people",
+    "Question before leaving with people chosen",
+    "Add Sponsored Member: the same screens with sponsored roles",
+    "Phone layout of each step"
+   ],
+   "rules": [
+    "Only Admin Controllers, and only after Go Live.",
+    "Up to 100 people at once, each with at least one role and at most 20.",
+    "A message has up to 5,000 characters.",
+    "The email goes out at once, and the person joins when they accept (not confirmed yet).",
+    "A typed person is only invited; they are not added to the setup's list.",
+    "Somebody who is planned in a group that is not sent yet can be chosen; a mark says that the group will then leave them out.",
+    "\"Already invited\" must not sound like an error.",
+    "Somebody who is Staff cannot also be Sponsored.",
+    "The four sponsored roles Affiliate, Associate, Consultant and Partner are always there.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Add staff, step 1",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204555"
+    },
+    {
+     "label": "Add staff, step 2",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204657"
+    },
+    {
+     "label": "Add staff, step 3",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204772"
+    },
+    {
+     "label": "Add staff, step 4",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204901"
+    },
+    {
+     "label": "Add a sponsored member, step 1",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205785"
+    },
+    {
+     "label": "Add a sponsored member, step 2",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205876"
+    },
+    {
+     "label": "Add a sponsored member, step 3",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-205964"
+    },
+    {
+     "label": "Sponsored list with a message",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-207880"
+    },
+    {
+     "label": "Question about the invitation email",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9385-256889"
+    }
+   ],
+   "questions": [
+    "Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?"
+   ],
+   "pictures": [],
+   "note": "Two points wait for the product owner: may an admin type in a new person here (we plan yes), and when does ICE ask for the password again before sending. The words are not final: better ones are welcome. If a frame of yours already draws one of these moments, yours wins. When all seats are taken, a window of its own shows: it is in the section \"ICE staff dashboard\"."
   },
   {
    "id": "ICE-01.09.02",
    "slug": "admin-invitations",
-   "title": "Admin: invitations list and cancel",
-   "what": "An admin sees the invitations that are still open, sends one again or cancels it. We built this as a tab of the Members page; Figma has a page of its own with number cards and groups.",
-   "state": "built",
-   "need": "choose",
+   "title": "Admin: the Invitations page, with its groups",
+   "what": "A page of its own in the menu, as you drew it. An Admin Controller (a person who runs the organisation in ICE) sees every invitation and how it stands, sends one again or cancels it, and makes groups of people who are invited together.",
+   "state": "not-built",
+   "need": "draw",
    "launch": true,
    "draw": [
-    "The list: columns \"Email\", \"Last sent\", \"Expires\", \"Actions\"; buttons \"Resend\" and \"Cancel invitation\"",
+    "The list: name, email, type, status and dates; \"Resend\" and \"Cancel invitation\" on pending and ended ones only",
+    "A cancelled invitation in the list, with its mark",
+    "An invitation to one zone, with the zone's name",
+    "No invitations at all, and nothing found: two different texts",
     "A row with no known date: \"Not recorded\"",
     "A row whose invitation has ended, with \"Resend\"",
-    "Empty: \"There are no open Invitations\"",
     "Loading, and failed with \"Try again\"",
     "Window \"Cancel the invitation to [email]?\": \"The link in the invitation email stops working.\", button \"Cancel invitation\"",
     "Message \"The invitation to [email] is sent again\"",
     "Message \"The invitation to [email] is cancelled\"",
     "Too soon: \"This invitation was just sent. You can resend it in [number] seconds.\"",
     "Changed meanwhile: \"This invitation is no longer open. The list is up to date now.\", \"This invitation no longer exists. The list is up to date now.\"",
-    "If your page is followed: its number cards at zero, no groups yet, and a group being created, deleted or getting new people",
-    "Phone layout"
+    "Number cards while loading and when they could not load (no zeros)",
+    "The list and the groups each fail alone: the other stays usable",
+    "A group card: draft, scheduled, sending, sent, with its time and numbers",
+    "An open group: its people with their state, and in plain words why somebody was skipped or failed",
+    "A card \"First invitation\", for the people invited before groups were used",
+    "No groups yet: one short text",
+    "A sent group: one line says it is locked",
+    "New group: choose people, time and message, in the same windows as the setup; the first time choice is \"Send now\"",
+    "Nobody left to choose, or nobody on the setup's list",
+    "Delete a group: the question names the group and how many people it has",
+    "Somebody else changed the groups meanwhile: a message in the open window, the choice stays",
+    "People who were taken meanwhile leave the choice: a message names them",
+    "\"New group\" has to wait until the first invitation is sent",
+    "A person whose data was deleted: a row without name and email",
+    "Members page: a link to Invitations, where the tab was",
+    "Phone layout of the page and its windows"
    ],
    "rules": [
     "An invitation ends after 7 days and can be sent again.",
-    "Figma's number cards: Total, Accepted, Pending, Expired.",
+    "Figma's number cards: Total, Accepted, Pending, Expired. They count the whole organisation, whatever the filter.",
+    "Each email address has one row, its newest invitation.",
+    "20 rows a page, with search by name and email and filters for status and type.",
+    "The page opens only for Admin Controllers, and only after Go Live.",
+    "A group's numbers are not added to the cards: a sent person is in both. A short text says so.",
+    "A group that is not sent can be changed or deleted. A sent one cannot (not confirmed yet).",
+    "Up to 100 groups.",
+    "A group can have \"Send now\" or its own date and time.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
@@ -1250,13 +1338,25 @@
     {
      "label": "Actions on a group",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305698"
+    },
+    {
+     "label": "Note beside the actions on a group",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305699"
+    },
+    {
+     "label": "Question about groups",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9659-23387"
     }
    ],
-   "questions": [
-    "Keep the invitations as a tab of the Members page, or make them a page of their own as in Figma, with number cards and groups?"
-   ],
+   "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the tabs Members and Invitations on one page, and \"Resend\" on an invitation that has ended. The plan is to move towards your page. No picture was found."
+   "note": "The plan follows your page in place of the tab we built. The tab is what people see until the page is built. The setup's parts for groups are in \"Invitations step: locked group, choosing people, date and time\". Showing admins who failed in a group is our plan and not confirmed yet. The new words are not final: better ones are welcome. We have not yet compared the page with your frames in detail.",
+   "also": [
+    "ICE-01.09.02.06",
+    "ICE-01.09.02.07",
+    "ICE-01.09.02.08",
+    "ICE-01.09.02.09"
+   ]
   },
   {
    "id": "ICE-01.22.01.07",

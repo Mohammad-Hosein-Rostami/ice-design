@@ -8,7 +8,7 @@ The page where an Admin Controller (a person who runs the organisation in ICE) s
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Admin%3A%20members%20list%20and%20its%20actions&part=ICE-01.22.01.06%20Admin%3A%20members%20list%20and%20its%20actions)
 
-> The product owner chose this on purpose: the tabs Members and Invitations, the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab has its own part, "Admin: invitations list and cancel". No picture was found.
+> The product owner chose this on purpose: the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab will become a page of its own: see "Admin: the Invitations page, with its groups". A link takes its place here. No picture was found.
 
 ## Screens and states to draw
 

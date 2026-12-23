@@ -23,6 +23,9 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - Empty state of each page
 - Each page while it loads, and could not load with "Try again"
 - The same pages on a phone
+- Filter bars with only a search field, on ICE Contacts, My Card Holder, New Card Request and Groups
+- The person's own row in a new group chat and a new group: name and job type in words, such as "Self-employed"; with no job type, the name only
+- My Card without the message about a Parent Card (an organisation's shared card), and without its empty heading
 
 ## Rules the design must follow
 
@@ -34,6 +37,7 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - A Nomad sees another Nomad's online status only when the two are connected.
 - A Nomad does not get Management Information, the reports an organisation sees.
 - Uses the shared look of the section Shared pieces.
+- For a person who is only a Nomad, nothing asks for or shows an organisation (our plan, not confirmed yet). A person who also belongs to an organisation or a School keeps those choices.
 
 ## In Figma
 
@@ -53,4 +57,4 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.12.03</sub>
+<sub>Our list number: ICE-01.12.03, ICE-01.12.03.13</sub>

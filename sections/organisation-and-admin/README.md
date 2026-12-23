@@ -26,7 +26,8 @@
 | [Admin side menu for each role](admin-side-menu.md) | Please draw | Not built yet | yes |  |
 | [Admin pages you drew: loading, empty, failed, saved and phone](admin-pages-states.md) | Please draw | Not built yet | yes |  |
 | [Admin: members list and its actions](members-table.md) | Please choose | Waits for a decision | yes |  |
-| [Admin: invitations list and cancel](admin-invitations.md) | Please choose | Built with our own simple design | yes |  |
+| [Admin: Add Staff and Add Sponsored Member](add-staff-and-sponsored.md) | Please draw | Not built yet | yes |  |
+| [Admin: the Invitations page, with its groups](admin-invitations.md) | Please draw | Not built yet | yes |  |
 | [Zone members and inviting to a zone](zone-members.md) | Please redesign | Built with our own simple design | yes |  |
 | [Take a person out of one zone, and give it back](remove-from-one-zone.md) | Please draw | Not built yet | yes |  |
 | [Zone Controller pages](zone-controller-pages.md) | Please draw | Not built yet | yes |  |

@@ -23,6 +23,7 @@ A Collab Group is a group of ICE users who work together. When a page or an acti
 - A contact card could not be sent to a member: "Something went wrong"
 - The plan has no more room: "You have reached your plan's limit for this. See Billing in your account."
 - The red box in a side panel, in a tab and on a phone
+- A person with no contact card creates or joins a group: a text says that a card is needed first, with a link to My Card
 
 ## Rules the design must follow
 
@@ -38,4 +39,4 @@ A Collab Group is a group of ICE users who work together. When a page or an acti
 *No picture yet.*
 
 ---
-<sub>Our list number: GROUP-NEW-02</sub>
+<sub>Our list number: GROUP-NEW-02, ICE-01.57.36</sub>
