@@ -404,7 +404,8 @@
   {
    "id": "ICE-01.09.13",
    "also": [
-    "ICE-01.09.23"
+    "ICE-01.09.23",
+    "ICE-01.09.13.02"
    ],
    "slug": "fix-errors-states",
    "title": "Fix Errors: empty, saving, done, and the same person twice",
@@ -422,12 +423,13 @@
     "Same person twice, banner: \"Duplication Issue\", \"These rows are the same Staff Member. Delete the extra rows.\"",
     "Same person twice, done: message \"Duplicate Member Fixed\"",
     "Two more types: \"Invalid First Name\" with \"Correct the First Name\", \"Invalid Last Name\" with \"Correct the Last Name\"",
+    "One email under two names with different roles, planned: \"Same Email, Different Names\", \"ICE keeps one person, with the name of the first row and all the Roles. Retain these rows, or change an Email Address.\"",
     "Phone layout"
    ],
    "rules": [
     "Figma has seven types of error: missing first name, missing last name, missing or invalid email, duplicated email, multiple roles, invalid role. The three above are added.",
     "\"Save & Next\" is pale while errors remain.",
-    "Planned: the same email with the same role counts as the same person. Other cases stay, with a warning.",
+    "Planned: two rows with the same email and the same role are the same person twice, and the extra row has to go. With different roles, ICE keeps one person with all the roles, after the admin presses \"Retain\".",
     "The Sponsored Members step has the same screens, with \"Sponsored Member\" in place of \"Staff Member\".",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
@@ -467,8 +469,7 @@
     }
    ],
    "questions": [
-    "Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.",
-    "Your note says that each duplicate case needs a decision. What should ICE do when the same email has two different roles, or two different names?"
+    "Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it."
    ],
    "pictures": [],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
@@ -717,7 +718,8 @@
   {
    "id": "ICE-01.22.01.03",
    "also": [
-    "ICE-01.09.15"
+    "ICE-01.09.15",
+    "ICE-01.09.15.03"
    ],
    "slug": "setup-in-progress",
    "title": "\"Setup is already in progress\" pop-up",
@@ -726,8 +728,9 @@
    "need": "draw",
    "launch": true,
    "draw": [
+    "The pop-up over every step of the setup, not only the first",
     "Phone layout of the drawn pop-up",
-    "What the second person sees when the first one has left: setup opens, or a button to try again",
+    "When the first person has left: the pop-up closes by itself and the setup opens (our plan)",
     "Only if you want it: a second button, to look at the setup or to take it over"
    ],
    "rules": [
@@ -735,7 +738,9 @@
     "The drawn words: \"[name] is already logged in as Admin Controller\", \"You can ask the other Admin Controller to log out if you want to use the system\".",
     "The drawn pop-up has one red button, \"Log Out\": the second person leaves.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "A turn ends about two minutes after the first person has gone (our plan, not confirmed yet).",
+    "Somebody who may only read the setup does not see the pop-up."
    ],
    "figma": [
     {
@@ -766,19 +771,26 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Summary with one card per step: organisation, staff, sponsored members, zones, modules, roles, invitations, security",
-    "A card for a step that is not finished",
+    "Summary with one card per step: organisation, staff, sponsored members, zones, modules, invitations, security",
+    "Each card: the step's name, \"Completed\" or \"Skipped\", a link to the step, and one line with what was chosen, such as the number of people or the names of the zones",
     "A card for a step that was skipped",
     "The button \"Go Live Now\", ready and while it works",
     "Loading",
     "Failed: the reason and \"Try again\"",
-    "Phone layout"
+    "Phone layout",
+    "A card whose details could not load: name and status stay",
+    "Long names in a card",
+    "The page for somebody who may only read: no \"Go Live Now\"",
+    "The success page after it: new words that say the organisation is live, and one button that opens ICE"
    ],
    "rules": [
     "It comes before the success page.",
     "The cards list the steps that the setup really has.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "\"Go Live Now\" on the summary makes the organisation live, and the success page comes after it (our plan, not confirmed yet).",
+    "An unfinished step cannot show here: the page leads back to that step.",
+    "Roles have no card of their own: they are part of the staff step."
    ],
    "figma": [
     {
@@ -792,7 +804,11 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has this page for Nomads only. Today the step goes straight to the success look, \"Ready to Go!\". The words of the cards are not written yet. The product owner chose this on purpose: the confetti on the success page is slower than in Figma."
+   "note": "Figma has this page for Nomads only. Today the step goes straight to the success look, \"Ready to Go!\". The words of the cards are not written yet. The product owner chose this on purpose: the confetti on the success page is slower than in Figma.",
+   "also": [
+    "ICE-01.09.08.01",
+    "ICE-01.09.08.02"
+   ]
   },
   {
    "id": "ICE-01.12.09",

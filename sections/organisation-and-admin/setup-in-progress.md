@@ -12,8 +12,9 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 
 ## Screens and states to draw
 
+- The pop-up over every step of the setup, not only the first
 - Phone layout of the drawn pop-up
-- What the second person sees when the first one has left: setup opens, or a button to try again
+- When the first person has left: the pop-up closes by itself and the setup opens (our plan)
 - Only if you want it: a second button, to look at the setup or to take it over
 
 ## Rules the design must follow
@@ -23,6 +24,8 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 - The drawn pop-up has one red button, "Log Out": the second person leaves.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- A turn ends about two minutes after the first person has gone (our plan, not confirmed yet).
+- Somebody who may only read the setup does not see the pop-up.
 
 ## Questions for you
 
@@ -37,4 +40,4 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.01.03, ICE-01.09.15</sub>
+<sub>Our list number: ICE-01.22.01.03, ICE-01.09.15, ICE-01.09.15.03</sub>

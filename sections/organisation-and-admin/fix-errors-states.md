@@ -21,13 +21,14 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 - Same person twice, banner: "Duplication Issue", "These rows are the same Staff Member. Delete the extra rows."
 - Same person twice, done: message "Duplicate Member Fixed"
 - Two more types: "Invalid First Name" with "Correct the First Name", "Invalid Last Name" with "Correct the Last Name"
+- One email under two names with different roles, planned: "Same Email, Different Names", "ICE keeps one person, with the name of the first row and all the Roles. Retain these rows, or change an Email Address."
 - Phone layout
 
 ## Rules the design must follow
 
 - Figma has seven types of error: missing first name, missing last name, missing or invalid email, duplicated email, multiple roles, invalid role. The three above are added.
 - "Save & Next" is pale while errors remain.
-- Planned: the same email with the same role counts as the same person. Other cases stay, with a warning.
+- Planned: two rows with the same email and the same role are the same person twice, and the extra row has to go. With different roles, ICE keeps one person with all the roles, after the admin presses "Retain".
 - The Sponsored Members step has the same screens, with "Sponsored Member" in place of "Staff Member".
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
@@ -35,7 +36,6 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 ## Questions for you
 
 - Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.
-- Your note says that each duplicate case needs a decision. What should ICE do when the same email has two different roles, or two different names?
 
 ## In Figma
 
@@ -51,4 +51,4 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.13, ICE-01.09.23</sub>
+<sub>Our list number: ICE-01.09.13, ICE-01.09.23, ICE-01.09.13.02</sub>
