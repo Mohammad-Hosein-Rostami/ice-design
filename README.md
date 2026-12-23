@@ -10,12 +10,13 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 <!-- table -->
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
-| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 9 | 9 | 8 | 9 |
+| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 11 | 11 | 8 | 9 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 35 | 35 | 32 | 26 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 24 | 24 | 24 | 4 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 47 | 17 |
-| [Messages and Email](sections/messages-and-email/README.md) | 19 | 19 | 17 | 5 |
+| [Messages and Email](sections/messages-and-email/README.md) | 18 | 18 | 16 | 5 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 6 | 6 | 6 | 0 |
-| **All** | **110** | **110** | **102** | **35** |
+| **All** | **146** | **146** | **133** | **61** |
 <!-- /table -->
 
 ## How it works

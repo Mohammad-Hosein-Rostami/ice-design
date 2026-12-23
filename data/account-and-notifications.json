@@ -1,0 +1,1694 @@
+{
+ "section": "Account settings, bell and mini sidebar",
+ "order": 2,
+ "parts": [
+  {
+   "id": "ICE-01.18.01",
+   "slug": "sidebar-extra-rows",
+   "title": "Extra rows in the account menu",
+   "what": "Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only ICE's own staff see the other two.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Menu for a normal person: with Support requests",
+    "Menu for ICE support staff: with Support desk too",
+    "Menu for ICE staff: with Enter an organisation",
+    "Enter an organisation page: the form",
+    "Enter an organisation page: \"only for ICE staff\" message"
+   ],
+   "rules": [
+    "Everyone sees Support requests.",
+    "Only ICE support staff see Support desk.",
+    "Only ICE staff see Enter an organisation.",
+    "Enter an organisation uses the door icon, not the general sign-in icon.",
+    "A person who is not ICE staff sees a calm \"only for ICE staff\" message and no form."
+   ],
+   "figma": [
+    {
+     "label": "Account menu, without these rows",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468"
+    },
+    {
+     "label": "Nearest frame only: pop-up menus of the top bar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-67629"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/sidebar-extra-rows-01-computer.png",
+     "caption": "Account menu of ICE support staff, with both support rows",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/sidebar-extra-rows-02-computer.png",
+     "caption": "Account menu of a normal person, with Support requests",
+     "device": "computer"
+    }
+   ],
+   "note": "The door icon and the \"only for ICE staff\" message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page."
+  },
+  {
+   "id": "ICE-01.18.02",
+   "slug": "header-refresh-buttons",
+   "title": "Refresh buttons in the page headers",
+   "what": "Security, Billings and Plans, Connections, Support requests and Support desk each have a Refresh button beside the page title. Figma has no such button.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "If it stays: page header with Refresh, on a computer",
+    "If it stays: page header with Refresh, on a phone"
+   ],
+   "rules": [
+    "The button reads the page again; it changes nothing."
+   ],
+   "figma": [
+    {
+     "label": "Security header, no Refresh",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526487"
+    },
+    {
+     "label": "Billings and Plans, no Refresh",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    },
+    {
+     "label": "Connections, no Refresh",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138"
+    }
+   ],
+   "questions": [
+    "Keep the Refresh button or remove it? Keeping it means one more button in five headers. Removing it means people reload the page themselves."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/header-refresh-buttons-01-computer.png",
+     "caption": "Connections with Refresh at the top right",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/header-refresh-buttons-02-computer.png",
+     "caption": "Support requests with Refresh",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/header-refresh-buttons-03-phone.png",
+     "caption": "On a phone Refresh takes the full width",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.03",
+   "also": [
+    "ICE-01.07.16"
+   ],
+   "slug": "phone-change-code",
+   "title": "Change your phone number: the code window",
+   "what": "When a person changes their phone number and saves, this window asks for a 6-digit code before the new number counts. The same window opens in the drawer where an Admin Controller (the person who runs an organisation) edits their own details.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Enter the code",
+    "Wrong code",
+    "Code expired",
+    "Too many tries",
+    "Waiting before Resend works again",
+    "The same window over the edit drawer"
+   ],
+   "rules": [
+    "The code goes to the person's own email address for now; text messages come later.",
+    "The email address is shown partly hidden.",
+    "The old number stays until the new one is confirmed.",
+    "The code works for a short time and for a limited number of tries.",
+    "Resend has a waiting time."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Account Settings",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    },
+    {
+     "label": "Nearest frame only: delete account window, for the window style",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/phone-change-code-01-computer.png",
+     "caption": "Code window over the edit drawer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/phone-change-code-02-computer.png",
+     "caption": "Code window in Arabic, mirrored",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/phone-change-code-03-computer.png",
+     "caption": "Phone field with a number in the wrong form",
+     "device": "computer"
+    }
+   ],
+   "note": "The hand-kept list has one line for both phone windows; the window that removes a number is its own part here."
+  },
+  {
+   "id": "ICE-01.18.04",
+   "slug": "phone-remove",
+   "title": "Remove your phone number",
+   "what": "When a person clears their phone number, this window asks for their current password before the number is removed.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Asks for the password",
+    "Wrong password"
+   ],
+   "rules": [
+    "Removing a number always needs the current password.",
+    "A wrong password is shown in the window, which stays open."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: delete account window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/phone-remove-01-computer.png",
+     "caption": "The window that removes the phone number",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.05",
+   "also": [
+    "ICE-01.07.18"
+   ],
+   "slug": "time-zone",
+   "title": "Time zone in Account Settings",
+   "what": "A person picks their time zone here. It is a list like Language, on its own row under Post code and Language.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Row closed",
+    "List open on a computer",
+    "List open on a phone"
+   ],
+   "rules": [
+    "It looks and works like the Language list.",
+    "It takes half the width on a computer and the full width on a phone.",
+    "The list is long, so it scrolls."
+   ],
+   "figma": [
+    {
+     "label": "Account Settings, which has no such row",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/time-zone-01-computer.png",
+     "caption": "The row in Account Settings",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/time-zone-02-computer.png",
+     "caption": "The list open",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/time-zone-03-phone.png",
+     "caption": "Account Settings on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/time-zone-04-phone.png",
+     "caption": "The list open on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "Some names appear more than once in the list today; that will be cleaned up."
+  },
+  {
+   "id": "ICE-01.18.06",
+   "also": [
+    "ICE-01.07.20.01",
+    "ICE-01.07.20"
+   ],
+   "slug": "download-my-data",
+   "title": "Download my data",
+   "what": "A person asks for a copy of everything ICE holds about them. ICE prepares one file, sends an email when it is ready, and the person downloads it from a page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Card near Delete Account: ask for a copy",
+    "Card: being prepared",
+    "Card: ready, with the date it ends",
+    "Card: ended, ask again",
+    "Card: could not be prepared, with Try again",
+    "Download page opened from the email",
+    "Download page: link ended",
+    "Email: your copy is ready"
+   ],
+   "rules": [
+    "One file holds the profile, contacts, calendar, chats, emails and files.",
+    "A person can have only one copy waiting at a time.",
+    "The link works for 7 days.",
+    "The link works only for that person, after they sign in.",
+    "Closing the account cancels the copy.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Delete Account card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40261-454782"
+    },
+    {
+     "label": "Nearest frame only: Account Settings",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No picture: the part does not exist yet. The \"could not be prepared\" state is our suggestion."
+  },
+  {
+   "id": "ICE-01.18.07",
+   "also": [
+    "ICE-01.07.15"
+   ],
+   "slug": "delete-account-password",
+   "title": "Delete your account: the password field",
+   "what": "The last window before an account is closed now also asks for the current password. Figma draws this window without it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Window with the password field",
+    "Wrong password",
+    "Too many tries",
+    "The date the account will be erased"
+   ],
+   "rules": [
+    "Closing an account always needs the current password.",
+    "A wrong password is shown in the window, which stays open.",
+    "The account is erased 30 days after closing, and the screen says that date.",
+    "Within the 30 days only ICE support can bring the account back."
+   ],
+   "figma": [
+    {
+     "label": "Delete account window, no password field",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    },
+    {
+     "label": "The reason step",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26590-433292"
+    },
+    {
+     "label": "The goodbye page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39649-459183"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/delete-account-password-01-computer.png",
+     "caption": "Wrong password in the delete window",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/delete-account-password-02-computer.png",
+     "caption": "Too many tries",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/delete-account-password-03-phone.png",
+     "caption": "The window on a phone; the button text is cut",
+     "device": "phone"
+    }
+   ],
+   "note": "The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision."
+  },
+  {
+   "id": "ICE-01.18.08",
+   "slug": "memberships-many-organisations",
+   "title": "My Memberships: several organisations side by side",
+   "what": "My Memberships shows where a person belongs, as a small tree. When they belong to several organisations in one ecosystem (Innovation, School and so on), we show the organisations next to each other. Figma draws one organisation per ecosystem.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Two organisations with different roles",
+    "Three organisations",
+    "The same on a phone, with long names"
+   ],
+   "rules": [
+    "Every organisation the person belongs to has its own branch.",
+    "The chosen branch is outlined in green.",
+    "An Admin Controller (the person who runs an organisation) has two cards: Admin Control and Staff Member."
+   ],
+   "figma": [
+    {
+     "label": "My Memberships",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    },
+    {
+     "label": "My Memberships, tree opened",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123"
+    }
+   ],
+   "questions": [
+    "How should long names look on a phone? Today they are cut or run over the edge of the card."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/memberships-many-organisations-01-computer.png",
+     "caption": "Several organisations with different roles",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-many-organisations-02-computer.png",
+     "caption": "Three organisations, all as Admin Controller",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-many-organisations-03-computer.png",
+     "caption": "One organisation, as Figma draws it",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-many-organisations-04-phone.png",
+     "caption": "On a phone; names run over the card",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-many-organisations-05-phone.png",
+     "caption": "Three organisations on a phone; names are cut",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.09",
+   "slug": "memberships-suspended-and-zone",
+   "title": "My Memberships: suspended card and Zone Control card",
+   "what": "Two cards Figma does not have. One shows that a membership is suspended. The other is for a Zone Controller, the person who runs one zone of an organisation.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Suspended membership card",
+    "Zone Control card"
+   ],
+   "rules": [
+    "A suspended membership stays visible and is clearly marked.",
+    "A Zone Controller sees a card named Zone Control."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: My Memberships, tree opened",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123"
+    }
+   ],
+   "questions": [
+    "Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one."
+   ],
+   "pictures": [],
+   "note": "No picture exists yet."
+  },
+  {
+   "id": "ICE-01.18.10",
+   "slug": "memberships-loading-empty-error",
+   "title": "My Memberships: loading, empty and could not load",
+   "what": "What My Memberships shows while it loads, when there is nothing to show, and when it could not load.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading",
+    "Nothing to show",
+    "Could not load, with Try again"
+   ],
+   "rules": [
+    "The message sits where the tree would be, not in a pop-up.",
+    "Try again reads the page again without leaving it."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: My Memberships",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/memberships-loading-empty-error-01-computer.png",
+     "caption": "Could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-loading-empty-error-02-phone.png",
+     "caption": "Could not load, on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png",
+     "caption": "After Try again, on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The message shown today says \"Support is not available\", which does not fit this page. The wording needs a check."
+  },
+  {
+   "id": "ICE-01.18.11",
+   "slug": "billing-plan-card",
+   "title": "Billings and Plans: the plan card",
+   "what": "The card shows the plan and how much of it is used. Figma has an early placeholder with parts we do not show at launch.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Card for an Admin Controller: plan and the organisation's use",
+    "Card for a member: only their own use",
+    "Notice that the free period will end",
+    "Card on a phone, one per organisation"
+   ],
+   "rules": [
+    "ICE is free at launch, and people are told from the start that the free period ends.",
+    "An Admin Controller (the person who runs an organisation) sees the plan and the organisation's use.",
+    "Members see only their own use.",
+    "Everything about paying stays hidden until payments start."
+   ],
+   "figma": [
+    {
+     "label": "Billings and Plans, placeholder",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/billing-plan-card-01-computer.png",
+     "caption": "Plan card with use; the red line is a loading error",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/billing-plan-card-02-computer.png",
+     "caption": "The whole page",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/billing-plan-card-03-phone.png",
+     "caption": "On a phone, one card per organisation",
+     "device": "phone"
+    }
+   ],
+   "note": "The notice about the free period is not built yet."
+  },
+  {
+   "id": "ICE-01.18.12",
+   "slug": "upgrade-plan",
+   "title": "Upgrade Plan window",
+   "what": "The window where an organisation picks a bigger plan. Figma has only the buttons that open it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Pick a plan",
+    "The chosen plan, before confirming",
+    "Done",
+    "Did not work"
+   ],
+   "rules": [
+    "The window stays hidden until payments start."
+   ],
+   "figma": [
+    {
+     "label": "Billings and Plans: only the buttons that open the window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists."
+  },
+  {
+   "id": "ICE-01.18.13",
+   "also": [
+    "ICE-01.61.06"
+   ],
+   "slug": "notifications-mute",
+   "title": "Notifications tab: the Mute row",
+   "what": "One switch that quiets everything. The text is \"Mute Notifications: No pop-ups, sounds or badges. You still see every notice in the bell.\"",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Mute off",
+    "Mute on",
+    "The row on a phone"
+   ],
+   "rules": [
+    "Mute stops pop-ups, sounds and badges; notices still arrive in the bell.",
+    "All notifications are on for a new person.",
+    "The settings for browser pop-ups and text messages are hidden at launch.",
+    "The Smart zone settings are hidden at launch."
+   ],
+   "figma": [
+    {
+     "label": "Notifications tab",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947"
+    },
+    {
+     "label": "Notifications: ways to be told",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703"
+    },
+    {
+     "label": "Notifications: zones and devices",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391"
+    },
+    {
+     "label": "Bell with Mute",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Bell, another version",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530"
+    }
+   ],
+   "questions": [
+    "Where does Mute sit: on this tab, in the bell's header next to Mark as read, or both? Today it is a row on this tab."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/notifications-mute-01-computer.png",
+     "caption": "Notifications tab with the Mute row",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-mute-02-phone.png",
+     "caption": "On a phone; button texts are cut",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.14",
+   "slug": "notifications-loading-error",
+   "title": "Notifications tab: loading and could not load",
+   "what": "What the Notifications tab shows while it loads and when it could not load.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading",
+    "Could not load, with Try again"
+   ],
+   "rules": [
+    "The message sits in the page, not in a pop-up."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Notifications tab",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/notifications-loading-error-01-computer.png",
+     "caption": "Could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-loading-error-02-phone.png",
+     "caption": "Could not load, on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.15",
+   "slug": "apps-with-access",
+   "title": "Connections: apps with access",
+   "what": "A list of the apps a person has allowed to use their ICE account. They can remove any of them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "List with apps",
+    "No apps yet",
+    "Removing an app",
+    "Could not load"
+   ],
+   "rules": [
+    "The person sees every app they allowed.",
+    "Removing an app ends its access."
+   ],
+   "figma": [
+    {
+     "label": "Connections, without this card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138"
+    },
+    {
+     "label": "Connections, another state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640"
+    }
+   ],
+   "questions": [
+    "The other cards on this tab are hidden at launch. Keep the tab with this one card, or hide the tab until the others are ready? Hiding it needs another place for this list."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-01-computer.png",
+     "caption": "Connections page",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-02-phone.png",
+     "caption": "Connections page on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.16",
+   "also": [
+    "ICE-01.07.59"
+   ],
+   "slug": "reset-password-signed-in",
+   "title": "Reset your password while signed in",
+   "what": "From the Security page a person who forgot their password can set a new one: ask for a code, type the code, choose a new password. Figma has no frame for the last step.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Ask for the code",
+    "Enter the code",
+    "Wrong code",
+    "Choose a new password, with the rule rows",
+    "Done",
+    "The rule rows: not met, met"
+   ],
+   "rules": [
+    "The code goes by email and has 6 digits.",
+    "Resend works again after 60 seconds.",
+    "The number of tries is limited.",
+    "A password has 12 to 128 characters, one capital letter, one number and one symbol; there is no rule about small letters.",
+    "Saving signs out all other devices."
+   ],
+   "figma": [
+    {
+     "label": "Reset password, code window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338"
+    },
+    {
+     "label": "Reset password, next step",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15216-524231"
+    },
+    {
+     "label": "Security page: its password rules are out of date",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/reset-password-signed-in-01-computer.png",
+     "caption": "Enter the code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/reset-password-signed-in-02-computer.png",
+     "caption": "Wrong code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/reset-password-signed-in-03-computer.png",
+     "caption": "Choose a new password (caught while opening, so slightly see-through)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/reset-password-signed-in-04-computer.png",
+     "caption": "After saving",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/reset-password-signed-in-05-computer.png",
+     "caption": "The password rules on the Security page",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.17",
+   "also": [
+    "ICE-01.20.10"
+   ],
+   "slug": "security-sign-in-card",
+   "title": "Security: the Sign-in card",
+   "what": "A card that tells a person how they sign in: their email and whether it is verified, when the password last changed, and how sign-in codes reach them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Codes by email",
+    "Codes from an authenticator app",
+    "Password never changed",
+    "On a phone"
+   ],
+   "rules": [
+    "The card only informs; nothing is changed here.",
+    "With an authenticator app on, it says \"Code from your authenticator app\".",
+    "The text-message line is hidden at launch.",
+    "Addresses where codes go are shown partly hidden."
+   ],
+   "figma": [
+    {
+     "label": "Security page, without this card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/security-sign-in-card-01-computer.png",
+     "caption": "Sign-in card with codes by email",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/security-sign-in-card-02-computer.png",
+     "caption": "Sign-in card with an authenticator app on",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/security-sign-in-card-03-phone.png",
+     "caption": "Security page on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The pictures may still show the text-message line; leave it out."
+  },
+  {
+   "id": "ICE-01.18.18",
+   "also": [
+    "ICE-01.20.01"
+   ],
+   "slug": "two-step-sign-in",
+   "title": "Two-step sign-in: set up and turn off",
+   "what": "A person adds an authenticator app (an app on their phone that makes sign-in codes), saves backup codes, and can turn it off again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Card: off",
+    "Asks for the password",
+    "Set up: QR code, key to type and the first code",
+    "Set up: wrong code",
+    "Backup codes to save",
+    "Card: on",
+    "Turn off: code from the app",
+    "Turn off: with a backup code",
+    "Turn off: code not accepted"
+   ],
+   "rules": [
+    "Setting it up starts with the current password.",
+    "Only an authenticator app is offered.",
+    "Turning it off needs a code from the app or a backup code.",
+    "Each backup code works once.",
+    "The person gets 10 backup codes, shown once, to save.",
+    "ICE sends an email when it is turned off or a backup code is used."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: two-step card on Security",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526365"
+    },
+    {
+     "label": "Nearest frame only: Security page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    },
+    {
+     "label": "Nearest frame only: code window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-01-computer.png",
+     "caption": "Two-step sign-in is off",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-02-computer.png",
+     "caption": "Two-step sign-in is on",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-03-computer.png",
+     "caption": "Turn it off",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-04-computer.png",
+     "caption": "Turn it off: the code was not accepted",
+     "device": "computer"
+    }
+   ],
+   "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned."
+  },
+  {
+   "id": "ICE-01.18.19",
+   "slug": "recent-devices-actions",
+   "title": "Recent Devices: sign out",
+   "what": "The Recent Devices table has a new last column where a person signs out one device. One button signs out all the others.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Table with the sign-out column",
+    "Asks before signing out all other devices",
+    "Table on a phone"
+   ],
+   "rules": [
+    "The device in use has a \"This device\" label and has no sign-out in the table.",
+    "Signing out all other devices asks first."
+   ],
+   "figma": [
+    {
+     "label": "Recent Devices, without this column",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526414"
+    }
+   ],
+   "questions": [
+    "How should the table look on a phone? Today it scrolls sideways."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-01-computer.png",
+     "caption": "Security page with Recent Devices",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-02-phone.png",
+     "caption": "On a phone the table scrolls sideways",
+     "device": "phone"
+    }
+   ],
+   "note": "The heading on our page is \"Where you are signed in\"."
+  },
+  {
+   "id": "ICE-01.18.20",
+   "slug": "sign-in-history",
+   "title": "Sign-in history",
+   "what": "A table on the Security page with the latest sign-ins to the account, so a person can spot one that was not theirs.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Table with sign-ins",
+    "No sign-ins yet",
+    "Table on a phone"
+   ],
+   "rules": [
+    "The list only informs; nothing is changed here."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Security page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    },
+    {
+     "label": "Nearest frame only: old Security placeholder",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-217976"
+    }
+   ],
+   "questions": [
+    "How should the table look on a phone? Today it scrolls sideways."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/sign-in-history-01-computer.png",
+     "caption": "Security page with the history",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/sign-in-history-02-phone.png",
+     "caption": "Security page on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.21",
+   "also": [
+    "ICE-01.61.04"
+   ],
+   "slug": "support-requests",
+   "title": "Help: support requests",
+   "what": "A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The Help page has a Contact support card that starts a new request.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Contact support card on Help",
+    "List of requests",
+    "No requests yet",
+    "New request",
+    "New request sent with an empty field",
+    "Conversation: open, with Reply and Close request",
+    "Conversation: closed",
+    "Could not load, with Try again",
+    "Too many requests: wait and try again"
+   ],
+   "rules": [
+    "Every person can send a request.",
+    "An empty field shows \"This field is required\" under it.",
+    "A closed request says so.",
+    "Try again reads the page again without leaving it.",
+    "A person may send 5 new requests an hour and 30 messages an hour.",
+    "The help button in a call opens the same form."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
+    },
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
+    },
+    {
+     "label": "Nearest frame only: common questions",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+    }
+   ],
+   "questions": [
+    "Do your designs show files attached to a support request? If yes, draw: add a file, uploading, file not accepted, and file blocked because it has a virus. If no, requests have no files at launch."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/support-requests-01-computer.png",
+     "caption": "List could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-02-computer.png",
+     "caption": "Conversation could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-03-computer.png",
+     "caption": "A closed conversation",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-04-phone.png",
+     "caption": "List on a phone; the status is cut",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-05-phone.png",
+     "caption": "Conversation on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "Attaching files is not built."
+  },
+  {
+   "id": "ICE-01.18.22",
+   "slug": "support-desk",
+   "title": "Support desk",
+   "what": "The page where ICE's own support staff see everyone's requests, open one and answer it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "List with the status filter",
+    "Empty list",
+    "Conversation, with the answer box",
+    "Could not load, with Try again",
+    "\"Only for ICE support staff\" message",
+    "List on a phone"
+   ],
+   "rules": [
+    "Only ICE support staff can use it; anyone else sees a message.",
+    "The list opens on requests that wait for support."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
+    },
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
+    },
+    {
+     "label": "Nearest frame only: common questions",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+    }
+   ],
+   "questions": [
+    "How should the list look on a phone? Today it scrolls sideways."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/support-desk-01-computer.png",
+     "caption": "List could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-02-computer.png",
+     "caption": "A conversation, seen by support staff",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-03-phone.png",
+     "caption": "List could not load, on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-04-phone.png",
+     "caption": "List on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-05-phone.png",
+     "caption": "A conversation on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.23",
+   "slug": "bell-states",
+   "title": "Bell: loading, empty, could not load and more",
+   "what": "The states of the notification list that opens from the bell. Figma draws only the full list.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading",
+    "No notifications",
+    "Could not load, with Try again",
+    "Load more at the end of the list",
+    "More could not load, with the rows still there",
+    "List without tabs"
+   ],
+   "rules": [
+    "Tabs are All plus only the ecosystems the person belongs to (Innovation, School and so on).",
+    "There is no Health tab.",
+    "If loading more fails, the rows already on the screen stay.",
+    "See all is always there, also when the list is empty or could not load."
+   ],
+   "figma": [
+    {
+     "label": "Bell, the version we follow",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Bell, another version",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Bell, another version",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530"
+    }
+   ],
+   "questions": [
+    "With only one ecosystem, should the tabs disappear? We plan to hide them.",
+    "Should a row name the organisation? We plan to show it only for people in several organisations."
+   ],
+   "pictures": [],
+   "note": "Try again and the always-there See all are planned, not built yet. No picture exists."
+  },
+  {
+   "id": "ICE-01.18.24",
+   "also": [
+    "ICE-01.08.01"
+   ],
+   "slug": "all-notifications-page",
+   "title": "All notifications page",
+   "what": "See all in the bell opens a full page with every notification.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Page with notifications",
+    "All and Unread",
+    "Loading",
+    "No notifications",
+    "No unread notifications",
+    "Could not load, with Try again",
+    "Load more",
+    "The page on a phone"
+   ],
+   "rules": [
+    "It has the same rows as the bell.",
+    "It has Mark all as read, Mute and Delete.",
+    "It has tabs for the person's own ecosystems (Innovation, School and so on).",
+    "It loads 20 notifications at a time.",
+    "There is no search and there are no drop-down filters."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: bell",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Nearest frame only: notifications in the phone app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-126053"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No picture: the page does not exist yet."
+  },
+  {
+   "id": "ICE-01.18.25",
+   "slug": "member-type-not-held",
+   "title": "Mini sidebar: a member type you do not have",
+   "what": "The Member button in the mini sidebar opens a small menu with the member types: Nomad (a person with no organisation), Staff and Sponsored. Types the person does not have are grey.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Menu with one type held and two grey",
+    "The short hint on a grey type"
+   ],
+   "rules": [
+    "All types stay visible.",
+    "A grey type cannot be chosen, and a hint says why."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Member menu",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2215-96573"
+    },
+    {
+     "label": "Nearest frame only: Member menu, another version",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10879-300113"
+    },
+    {
+     "label": "Nearest frame only: mini sidebar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2204-95891"
+    }
+   ],
+   "questions": [
+    "Figma has two versions of the Member menu. Which one is current?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/member-type-not-held-01-computer.png",
+     "caption": "Menu of a staff member",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/member-type-not-held-02-computer.png",
+     "caption": "Menu of a Nomad",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.18.26",
+   "slug": "my-sidebar-failed",
+   "title": "My Sidebar could not load",
+   "what": "My Sidebar is the menu a person arranges themselves. When it cannot load, they get the normal menu and no message.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Could not load, with Try again"
+   ],
+   "rules": [
+    "The person can always move around: the normal menu shows instead.",
+    "A short message says what happened and offers Try again."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: My Sidebar design and flow",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387"
+    },
+    {
+     "label": "Nearest frame only: My Sidebar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4039-101468"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/my-sidebar-failed-01-computer.png",
+     "caption": "Today: it could not load and nothing says so",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/my-sidebar-failed-02-computer.png",
+     "caption": "When it works",
+     "device": "computer"
+    }
+   ],
+   "note": "Only the fall back to the normal menu is built. The message with Try again is planned."
+  },
+  {
+   "id": "ICE-01.18.27",
+   "also": [
+    "ICE-01.07.21.01",
+    "ICE-01.07.21"
+   ],
+   "slug": "account-and-help-on-phone",
+   "title": "Account pages and Help on a phone",
+   "what": "All account pages and the Help page on a phone screen, in the browser. Figma has only the phone app, which is a different product.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "How Account opens and how to move between its pages",
+    "Account Settings",
+    "My Memberships",
+    "Billings and Plans",
+    "Notifications",
+    "Connections",
+    "Security, with its tables",
+    "Help",
+    "Support requests"
+   ],
+   "rules": [
+    "It works on screens as narrow as 360 pixels.",
+    "No text or button is cut off, and nothing scrolls sideways.",
+    "English comes first; Arabic, mirrored, comes later.",
+    "Dark mode is part of the launch."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: the account list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21141-119727"
+    },
+    {
+     "label": "Phone app: account pages",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42924-280001"
+    },
+    {
+     "label": "Phone app: Account Settings",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812"
+    },
+    {
+     "label": "Phone app: memberships",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-106973"
+    },
+    {
+     "label": "Phone app: memberships, another state",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42935-294298"
+    },
+    {
+     "label": "Phone app: one more account page",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23466-158804"
+    }
+   ],
+   "questions": [
+    "Does Account open a list of pages first, as in the phone app, or go straight to the profile?",
+    "Where does Help sit? The phone app's list has no Help."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-01-phone.png",
+     "caption": "Account Settings today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-02-phone.png",
+     "caption": "My Memberships today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-03-phone.png",
+     "caption": "Billings and Plans today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-04-phone.png",
+     "caption": "Notifications today; button texts are cut",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-05-phone.png",
+     "caption": "Connections today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-06-phone.png",
+     "caption": "Security today; the tables scroll sideways",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-07-phone.png",
+     "caption": "Help today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-08-phone.png",
+     "caption": "Support requests today; the status is cut",
+     "device": "phone"
+    }
+   ],
+   "note": "The pages open on a phone today, but nobody has designed them for it. All links are the phone app, so nearest frames only."
+  },
+  {
+   "id": "ICE-01.18.28",
+   "slug": "bell-on-phone",
+   "title": "Bell on a phone",
+   "what": "The notification list on a phone screen, in the browser.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "List open",
+    "No notifications",
+    "Could not load, with Try again"
+   ],
+   "rules": [
+    "See all must not cover a notification.",
+    "The tabs are the same as on a computer.",
+    "It works on screens as narrow as 360 pixels."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: phone app, an old first version",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-125379"
+    },
+    {
+     "label": "Nearest frame only: bell on a computer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The phone app frame has parts we no longer use, such as Go To and Clear. No picture exists."
+  },
+  {
+   "id": "ICE-01.45.05",
+   "slug": "memberships-without-school",
+   "title": "My Memberships without School",
+   "what": "Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Row with two cards: Innovation and Nomad",
+    "Each of the two cards chosen",
+    "The row on a phone"
+   ],
+   "rules": [
+    "School is hidden at launch and comes back later.",
+    "The chosen card moves to the middle."
+   ],
+   "figma": [
+    {
+     "label": "My Memberships with three cards",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    }
+   ],
+   "questions": [
+    "Show two cards, or keep School in grey? We plan two cards. With two there is no middle card, so where does the chosen one go?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/memberships-without-school-01-phone.png",
+     "caption": "Today, with School still there",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.08",
+   "slug": "bell-which-version",
+   "title": "Bell: which version is current",
+   "what": "Figma has more than one version of the notification list that opens from the bell. We need to know which one to follow.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Mark one version as current"
+   ],
+   "rules": [
+    "The bell and the All notifications page share the same rows, so the choice counts for both."
+   ],
+   "figma": [
+    {
+     "label": "Version 1: the one we follow now",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Version 2: Delete and Mute have moved",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Version 2, another state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530"
+    }
+   ],
+   "questions": [
+    "Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute."
+   ],
+   "pictures": [],
+   "note": "Our bell matches version 1. No picture exists."
+  },
+  {
+   "id": "ICE-01.07.46",
+   "slug": "country-code-list",
+   "title": "Phone number: the country code list",
+   "what": "The list of country codes in the phone field. Near the bottom of the screen it opens upward. Figma has only the closed field.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "List open downward",
+    "List open upward"
+   ],
+   "rules": [
+    "It opens to the side with more room.",
+    "It never covers the name of the field."
+   ],
+   "figma": [
+    {
+     "label": "Account Settings, field closed",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/country-code-list-01-computer.png",
+     "caption": "Opens downward",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/country-code-list-02-computer.png",
+     "caption": "Opens upward",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/country-code-list-03-computer.png",
+     "caption": "Opens upward, in Arabic",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.07.02",
+   "slug": "account-cards-not-ready",
+   "title": "Account cards that are not ready yet",
+   "what": "Some cards in Figma have nothing real behind them yet: payment cards, connected email and social accounts, and API keys (keys that let other software use ICE). They are hidden at launch.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Billings and Plans without the payment cards",
+    "Connections without email, connected and social accounts",
+    "Security without API keys",
+    "A calm \"coming soon\" card, in case one is needed"
+   ],
+   "rules": [
+    "No card shows made-up content.",
+    "A card that is not ready is hidden, not shown empty."
+   ],
+   "figma": [
+    {
+     "label": "Security page, for the card style",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    },
+    {
+     "label": "Connections",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138"
+    },
+    {
+     "label": "Billings and Plans",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/account-cards-not-ready-01-computer.png",
+     "caption": "Billings and Plans today",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-cards-not-ready-02-computer.png",
+     "caption": "Connections today",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-cards-not-ready-03-computer.png",
+     "caption": "Security today",
+     "device": "computer"
+    }
+   ],
+   "note": "Today some of these cards show an error message."
+  },
+  {
+   "id": "ICE-01.07.06",
+   "slug": "change-sign-in-email",
+   "title": "Change the email you sign in with",
+   "what": "A person changes the email address they sign in with. They ask in Account Settings, then confirm from an email sent to the new address.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Account Settings: email field with Change",
+    "Window: new address and current password",
+    "Window: wrong password",
+    "Window: not a valid address, or the same address",
+    "Window: too many tries, with the time to wait",
+    "Message: check your new address",
+    "Page from the email: \"Change your sign-in email to ...?\" with one button",
+    "Page: done, sign in again",
+    "Page: link already used or ended",
+    "Email to the new address",
+    "Email to the old address",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "The old address keeps working, and stays on the screen, until the new one is confirmed.",
+    "Opening the link changes nothing; only the button does.",
+    "After the change the person is signed out everywhere and signs in with the new address.",
+    "The person always gets the same \"check your new address\" message.",
+    "The email to one address never shows the other address in full."
+   ],
+   "figma": [
+    {
+     "label": "Account Settings, where the email field can be edited",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    },
+    {
+     "label": "Phone app: Account Settings",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812"
+    },
+    {
+     "label": "Nearest frame only: a sign-in window",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232559"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/change-sign-in-email-01-computer.png",
+     "caption": "Today the email field cannot be changed",
+     "device": "computer"
+    }
+   ],
+   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided."
+  },
+  {
+   "id": "ICE-01.07.08",
+   "slug": "api-keys",
+   "title": "API keys",
+   "what": "An API key lets other software use ICE for a person. On the Security page they make a key, copy it once and can end it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "List of keys",
+    "Make a key: name, access, end date",
+    "The new key, shown once with Copy",
+    "Asks before ending a key"
+   ],
+   "rules": [
+    "Access is Full or Read Only.",
+    "A key is shown in full only once.",
+    "Ending a key asks first.",
+    "The whole card is hidden at launch."
+   ],
+   "figma": [
+    {
+     "label": "Old placeholder of Security",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-217976"
+    },
+    {
+     "label": "Security page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    },
+    {
+     "label": "Nearest frame only: window style",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Not needed for launch, so it can wait."
+  },
+  {
+   "id": "ICE-01.07.48",
+   "slug": "security-alert-emails",
+   "title": "Security alert emails",
+   "what": "Three emails that warn a person about their own account: two-step sign-in was turned off, a backup code was used, and someone signed in from a new device.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Email: two-step sign-in was turned off",
+    "Email: a backup code was used",
+    "Email: new sign-in"
+   ],
+   "rules": [
+    "The text for turned off: \"Two-step sign-in was turned off. The authenticator app on your ICE account was turned off on <date>. If this was not you, reset your password now and contact ICE support.\"",
+    "The text for a new device: \"New sign-in to your ICE account. Your ICE account was signed in to on <date> from a device we have not seen before (<device>). If this was not you, reset your password now and contact ICE support.\"",
+    "The text for a backup code: \"A backup code was used. A backup code was used to sign in to your ICE account on <date>. <number> backup codes are left. If this was not you, reset your password now and contact ICE support.\"",
+    "Each email says what to do if it was not the person."
+   ],
+   "figma": [
+    {
+     "label": "Email template that ICE's designed emails share",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "They first go out as plain text; the designed look comes later."
+  }
+ ]
+}

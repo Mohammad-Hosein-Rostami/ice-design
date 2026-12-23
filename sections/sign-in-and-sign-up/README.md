@@ -13,3 +13,5 @@
 | ["You’re signed in" page and the Terms and Privacy page](signed-in-and-terms.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Pages for a nominated person](nominated-person.md) | Please redesign | Built with our own simple design | yes | 10 |
 | [Permission page for the phone apps](phone-app-permission.md) | Please redesign | Built with our own simple design | ? | 4 |
+| [Bring back a closed account yourself](restore-closed-account.md) | Please choose | Not built yet | later |  |
+| [Removed staff: the offer to become a Nomad](removed-staff-nomad-offer.md) | Please choose | Not built yet | ? |  |

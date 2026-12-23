@@ -1,0 +1,38 @@
+# My Sidebar could not load
+
+[All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+My Sidebar is the menu a person arranges themselves. When it cannot load, they get the normal menu and no message.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Sidebar%20could%20not%20load&part=ICE-01.18.26%20My%20Sidebar%20could%20not%20load)
+
+> Only the fall back to the normal menu is built. The message with Try again is planned.
+
+## Screens and states to draw
+
+- Could not load, with Try again
+
+## Rules the design must follow
+
+- The person can always move around: the normal menu shows instead.
+- A short message says what happened and offers Try again.
+
+## In Figma
+
+- [Nearest frame only: My Sidebar design and flow](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387)
+- [Nearest frame only: My Sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4039-101468)
+
+## What it looks like today
+
+**Today: it could not load and nothing says so** (computer)
+
+<img src="../../pictures/account-and-notifications/my-sidebar-failed-01-computer.png" alt="Today: it could not load and nothing says so">
+
+**When it works** (computer)
+
+<img src="../../pictures/account-and-notifications/my-sidebar-failed-02-computer.png" alt="When it works">
+
+---
+<sub>Our list number: ICE-01.18.26</sub>

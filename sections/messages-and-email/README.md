@@ -19,7 +19,6 @@
 | [Old chat that can only be read](read-only-chat.md) | Please draw | Not built yet | yes |  |
 | [Messages: video and voice in the chat list](chat-video-preview.md) | Please draw | Not built yet | yes |  |
 | [Messages: Saved Messages](saved-messages.md) | Please draw | Not built yet | yes |  |
-| [All notifications page](all-notifications-page.md) | Please draw | Not built yet | yes |  |
 | [Emails that ICE sends](system-and-activity-emails.md) | Please draw | Not built yet | yes |  |
 | [Messages: pinned chats](pinned-chats.md) | Please draw | Not built yet | later |  |
 | [Turn off marketing messages](marketing-opt-out.md) | Please draw | Waits for a decision | later |  |

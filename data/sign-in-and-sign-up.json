@@ -613,6 +613,74 @@
     }
    ],
    "note": "Please check first whether these are already drawn somewhere in Figma. If they are, just send the link."
+  },
+  {
+   "id": "ICE-01.63.04",
+   "slug": "restore-closed-account",
+   "title": "Bring back a closed account yourself",
+   "what": "An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that only ICE support brings an account back.",
+   "state": "not-built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Only if you want it: message on the sign-in page with Restore",
+    "Only if you want it: the restore page"
+   ],
+   "rules": [
+    "A closed account is erased after 30 days.",
+    "Within those 30 days only ICE support can bring it back."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: the goodbye page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39649-459183"
+    },
+    {
+     "label": "Nearest frame only: delete account window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    },
+    {
+     "label": "Written list of sign-in errors, no screens",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Most likely nothing to draw: a newer decision leaves this to ICE support."
+  },
+  {
+   "id": "ICE-01.12.07",
+   "slug": "removed-staff-nomad-offer",
+   "title": "Removed staff: the offer to become a Nomad",
+   "what": "Someone who was removed from their organisation signs in and is offered a Nomad account (an account for a person with no organisation). Figma has two copies of this flow.",
+   "state": "not-built",
+   "need": "choose",
+   "launch": null,
+   "draw": [
+    "Mark one copy of the flow as current"
+   ],
+   "rules": [
+    "The person can go on with ICE without an organisation."
+   ],
+   "figma": [
+    {
+     "label": "Copy 1: the one we follow now",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9194-123351"
+    },
+    {
+     "label": "Copy 2",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4138-176161"
+    },
+    {
+     "label": "My Hub pages with the texts for this",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056"
+    }
+   ],
+   "questions": [
+    "Which copy is current? Copy 1 means no change to our plan; copy 2 means we follow that one instead."
+   ],
+   "pictures": [],
+   "note": "Whether this is part of the launch is not written down."
   }
  ]
 }

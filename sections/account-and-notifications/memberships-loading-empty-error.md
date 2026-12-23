@@ -1,0 +1,43 @@
+# My Memberships: loading, empty and could not load
+
+[All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+What My Memberships shows while it loads, when there is nothing to show, and when it could not load.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20loading%2C%20empty%20and%20could%20not%20load&part=ICE-01.18.10%20My%20Memberships%3A%20loading%2C%20empty%20and%20could%20not%20load)
+
+> The message shown today says "Support is not available", which does not fit this page. The wording needs a check.
+
+## Screens and states to draw
+
+- Loading
+- Nothing to show
+- Could not load, with Try again
+
+## Rules the design must follow
+
+- The message sits where the tree would be, not in a pop-up.
+- Try again reads the page again without leaving it.
+
+## In Figma
+
+- [Nearest frame only: My Memberships](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
+
+## What it looks like today
+
+**Could not load** (computer)
+
+<img src="../../pictures/account-and-notifications/memberships-loading-empty-error-01-computer.png" alt="Could not load">
+
+**Could not load, on a phone** (phone)
+
+<img src="../../pictures/account-and-notifications/memberships-loading-empty-error-02-phone.png" alt="Could not load, on a phone" width="300">
+
+**After Try again, on a phone** (phone)
+
+<img src="../../pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png" alt="After Try again, on a phone" width="300">
+
+---
+<sub>Our list number: ICE-01.18.10</sub>

@@ -628,48 +628,6 @@
    "note": "Please wait with this one. Who can set it, and the final texts, are not decided."
   },
   {
-   "id": "ICE-01.08.01",
-   "slug": "all-notifications-page",
-   "title": "All notifications page",
-   "what": "The bell shows the latest notices. A \"See all\" link under it opens this full page with every notice.",
-   "state": "not-built",
-   "need": "draw",
-   "launch": true,
-   "draw": [
-    "Page with new and read notices",
-    "Only unread notices",
-    "Empty",
-    "Loading, and could not load with Try again",
-    "Bell with the \"See all\" link",
-    "Bell with no notices",
-    "The page on a phone"
-   ],
-   "rules": [
-    "The page uses the same rows and tabs as the bell.",
-    "Tabs show only the ecosystems (kinds of ICE space, such as Innovation or School) the person belongs to.",
-    "The page can show all notices or only unread ones, and has \"Mark all as read\".",
-    "Older notices come with Load more.",
-    "The \"See all\" link also shows when the bell is empty or could not load."
-   ],
-   "figma": [
-    {
-     "label": "Bell, nearest frame",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
-    },
-    {
-     "label": "Second bell frame",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
-    },
-    {
-     "label": "Notices in the phone app",
-     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-126053"
-    }
-   ],
-   "questions": [],
-   "pictures": [],
-   "note": "The same page is also in the section about account settings and the bell."
-  },
-  {
    "id": "ICE-01.08.07",
    "slug": "system-and-activity-emails",
    "title": "Emails that ICE sends",
