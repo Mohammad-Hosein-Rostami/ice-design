@@ -22,7 +22,8 @@ On the step where a person types the sign-in code they can tick a box. For 30 da
 
 - The box is never ticked by itself.
 - The 30 days count from the code, not from the last visit.
-- The trust ends early when the password, the email or the phone number for signing in changes, when the authenticator app is turned on or off, and with "sign out everywhere".
+- The trust ends early when the password, the email or the phone number for signing in changes, when the authenticator app is turned on or off, when new backup codes are made, and with "sign out everywhere".
+- The backup code step has no box: a backup code signs the person in but never trusts the device.
 - A normal sign-out keeps the trust.
 - ICE staff do not get the box: they always type a code.
 - It must work in a phone browser down to 360 px wide.
