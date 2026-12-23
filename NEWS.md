@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-23**: new for launch: the "Trust this device for 30 days" box at sign-in. "Password again" now also covers changes to roles and security settings.
 - **2026-12-23**: Phone apps checked: 41 parts for iPhone and Android, all for after the web launch.
 - **2026-12-23**: School checked: nine new parts, all for after launch. Also new for launch: the page for when nobody accepted to be the Admin Controller yet.
 - **2026-12-23**: every screen checked, down to the small windows and short messages. New sections: Shared pieces, Inside a call, ICE staff dashboard, Emails and notifications. Many new parts in all the others.

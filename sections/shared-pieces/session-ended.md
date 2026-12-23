@@ -26,6 +26,8 @@ What a person sees when their sign-in has ended while they were in ICE, or when 
 ## Rules the design must follow
 
 - The reason is in plain words: a quiet time, or the time limit of a sign-in.
+- For admins the quiet time is 15 minutes. The page counts it over all open tabs together: work in one tab keeps the others signed in.
+- During a call nobody is signed out for being quiet.
 - After signing in, the person returns to the page they were on.
 - It is a notice, not an error: the person did nothing wrong.
 - The sign-in page with the reason is also in the part "You were signed out" notice in the portal section: draw it once.
@@ -50,3 +52,5 @@ What a person sees when their sign-in has ended while they were in ICE, or when 
 
 <img src="../../pictures/shared-pieces/session-ended-02-phone.png" alt="The same on a phone" width="300">
 
+---
+<sub>Our list number: ICE-01.09.35</sub>

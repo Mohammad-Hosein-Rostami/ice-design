@@ -11,7 +11,7 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
 | [Shared pieces: one look for every small thing](sections/shared-pieces/README.md) | 14 | 14 | 14 | 11 |
-| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 20 | 20 | 16 | 11 |
+| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 21 | 17 | 11 |
 | [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 27 |
 | [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 27 | 27 | 23 | 15 |
 | [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 43 | 43 | 39 | 2 |
@@ -25,7 +25,7 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 0 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
-| **All** | **512** | **512** | **406** | **107** |
+| **All** | **513** | **513** | **407** | **107** |
 <!-- /table -->
 
 ## How it works

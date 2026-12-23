@@ -1,0 +1,38 @@
+# Sign-in code step: "Trust this device for 30 days"
+
+[All sections](../../README.md) › [Sign-in and sign-up](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+On the step where a person types the sign-in code they can tick a box. For 30 days ICE then asks only for the password in that browser, and no code.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%20code%20step%3A%20%22Trust%20this%20device%20for%2030%20days%22&part=ICE-01.105.74%20Sign-in%20code%20step%3A%20%22Trust%20this%20device%20for%2030%20days%22)
+
+> We found no frame for it. The product owner chose 30 days on purpose. Suggested words: "Trust this device for 30 days". When the trust ends early is our plan, not confirmed yet.
+
+## Screens and states to draw
+
+- The code step with the box, not ticked
+- The box ticked
+- The same box on the authenticator app step
+- A short line under the box: only on your own device
+- All of these on a phone
+
+## Rules the design must follow
+
+- The box is never ticked by itself.
+- The 30 days count from the code, not from the last visit.
+- The trust ends early when the password, the email or the phone number for signing in changes, when the authenticator app is turned on or off, and with "sign out everywhere".
+- A normal sign-out keeps the trust.
+- ICE staff do not get the box: they always type a code.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## Questions for you
+
+- Does the box stand above or under the button?
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.105.74</sub>
