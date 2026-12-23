@@ -1,12 +1,12 @@
-# My Hub cards: loading and error
+# My Hub cards: loading, empty, failed and the small moments
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
 **Please draw** · Not built yet · Needed for launch
 
-My Hub is the home page after sign-in. It will show a card for each zone (an area of ICE, such as Collaboration) and for recent activity. These states show while a card loads or when it fails.
+My Hub is the home page after sign-in. It shows a card for each zone (an area of ICE, such as Collaboration), and inside Collaboration a card for each kind of activity. These are the moments that Figma does not show.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%20cards%3A%20loading%20and%20error&part=ICE-01.58.02%20My%20Hub%20cards%3A%20loading%20and%20error)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%20cards%3A%20loading%2C%20empty%2C%20failed%20and%20the%20small%20moments&part=ICE-01.58.02%20My%20Hub%20cards%3A%20loading%2C%20empty%2C%20failed%20and%20the%20small%20moments)
 
 > The product owner chose this on purpose: all zones show, and Figma's words win. No other words are written yet. Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner.
 
@@ -18,15 +18,28 @@ My Hub is the home page after sign-in. It will show a card for each zone (an are
 - One card could not load, with "Try again"
 - Accept or Decline of a card request is working
 - Accept or Decline failed: the row stays, with a short message
+- No zones at all, and all zones could not load, with "Try again"
+- A zone row: one line of text for each module, in place of the same line everywhere
+- A zone row with a number, and one without: no badge for zero or for a number we do not know
+- Activity card with nothing in it
+- Activity card with a number but no rows, such as 8 unread messages: one line with the number and a link to the page
+- A row from another organisation, with that organisation's name
+- The full list of one card, ending with a link to the page when there is more
+- After an answer: the row leaves, the number goes down, and the next row is marked for keyboard users
+- Delete failed: the row comes back, with a message
 - All of these on a phone
 
 ## Rules the design must follow
 
-- All zones show. A zone that is not ready says "coming soon".
+- A person sees the zones they may open. A zone that is not built yet says "coming soon".
 - Where Figma has the text, Figma's words are used.
 - Planned: Delete only hides a row from My Hub.
 - Planned: Go to opens the exact item.
 - Planned: a card shows as many rows as fit.
+- Planned: everyone gets these cards after sign-in: staff, sponsored members (outside people an organisation brings in), admins, and Nomads (people with no organisation) who finished the setup.
+- Requests that wait for an answer come first and stay until answered. After them come the newest notices.
+- One card that fails leaves the others working.
+- A meeting invitation has no Accept or Decline here yet, only a link to the calendar.
 
 ## Questions for you
 
@@ -41,4 +54,4 @@ My Hub is the home page after sign-in. It will show a card for each zone (an are
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.58.02</sub>
+<sub>Our list number: ICE-01.58.02, ICE-01.58.02.01, ICE-01.58.02.02, ICE-01.58.02.03, ICE-01.58.02.04, ICE-01.58.02.05</sub>

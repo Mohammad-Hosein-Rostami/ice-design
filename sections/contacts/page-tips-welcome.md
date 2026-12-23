@@ -21,6 +21,7 @@ ICE has short tours that explain a page. They start from the T button in the hea
 - Words today: "Welcome to the <organisation> MICROSystem!", "Selecting T will provide Tips and Information on how to navigate each section on each page" and the button "Got it".
 - A MICROSystem is one organisation's own space in ICE.
 - "Got it" closes the pop-up. It does not come back by itself.
+- Planned: the boxes of the My Hub tour have the title "Welcome to My Hub".
 
 ## Questions for you
 
@@ -35,4 +36,4 @@ ICE has short tours that explain a page. They start from the T button in the hea
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.06, ICE-01.58.03</sub>
+<sub>Our list number: ICE-01.56.06, ICE-01.58.03, ICE-01.58.03.01</sub>

@@ -27,7 +27,7 @@
 | [Data Contacts: search finds nothing](data-contacts-no-results.md) | Please redesign | Built with our own simple design | yes |  |
 | [Data Contacts: delete a record, and undo](data-contacts-delete.md) | Please redesign | Built with our own simple design | yes |  |
 | [Data Contacts: Company field and new company](data-contacts-company.md) | Please redesign | Built with our own simple design | yes |  |
-| [My Hub cards: loading and error](my-hub-card-states.md) | Please draw | Not built yet | yes |  |
+| [My Hub cards: loading, empty, failed and the small moments](my-hub-card-states.md) | Please draw | Not built yet | yes |  |
 | [Personal setup could not load](personal-setup-not-loaded.md) | Please draw | Built with our own simple design | yes |  |
 | [Page tips: the first pop-up](page-tips-welcome.md) | Please redesign | Built with our own simple design | yes |  |
 | [Share a card: short messages](share-card-messages.md) | Please redesign | Built with our own simple design | yes |  |
