@@ -8,7 +8,7 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Welcome%20tours%3A%20small%20boxes%20that%20explain%20a%20page&part=ICE-01.62.19%20Welcome%20tours%3A%20small%20boxes%20that%20explain%20a%20page)
 
-> The product owner chose this on purpose: the tours are updated and added to more sections for launch. For the product owner: which sections get a tour first, and does a tour open by itself on the first visit or only from the Tips button? The words of the new tours are not written yet. No picture of today's look was found.
+> The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons "Video" and "Image", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email, ICE Cloud and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found.
 
 ## Screens and states to draw
 
