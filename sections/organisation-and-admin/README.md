@@ -33,8 +33,8 @@
 | [When a membership ends](membership-ends.md) | Please draw | Not built yet | yes |  |
 | [Where a membership notice leads](membership-notice-landing.md) | Please draw | Not built yet | yes |  |
 | [Remove an Admin Controller, and Contact us](remove-admin-and-contact-us.md) | Please draw | Waits for a decision | yes |  |
-| [Withdraw a waiting admin nomination](withdraw-admin-nomination.md) | Please draw | Not built yet | yes |  |
-| [My Hub: nobody accepted to be the Admin Controller](nominations-on-my-hub.md) | Please draw | Not built yet | yes |  |
+| [Withdraw a waiting admin nomination](withdraw-admin-nomination.md) | Please draw | Waits for a decision | yes |  |
+| [Waiting for the first Admin Controller: a page of its own](waiting-for-the-first-admin-controller.md) | Please draw | Not built yet | yes |  |
 | [Password again before giving admin rights](password-again-for-admin-rights.md) | Please draw | Not built yet | yes |  |
 | [Hand over Admin Control](transfer-admin-control.md) | Please draw | Not built yet | yes |  |
 | [Admin: roles, zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |

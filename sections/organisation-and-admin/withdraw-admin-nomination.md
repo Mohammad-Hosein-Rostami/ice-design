@@ -2,13 +2,13 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
-**Please draw** · Not built yet · Needed for launch
+**Please draw** · Waits for a decision · Needed for launch
 
 On the Organisation page a person who was named Admin Controller (to run the organisation in ICE) but has not accepted yet shows as "Pending". The admin can take the nomination back.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Withdraw%20a%20waiting%20admin%20nomination&part=ICE-01.60.09%20Withdraw%20a%20waiting%20admin%20nomination)
 
-> The words are not written yet. Open for the product owner: may an Admin Controller withdraw a nomination at launch? The plan is yes.
+> Please wait with this one. The rule today is that an invitation cannot be taken back; the person who sent it can correct it. The product owner decides whether that changes. The words are not written yet.
 
 ## Screens and states to draw
 

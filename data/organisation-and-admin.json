@@ -1679,7 +1679,7 @@
    "slug": "withdraw-admin-nomination",
    "title": "Withdraw a waiting admin nomination",
    "what": "On the Organisation page a person who was named Admin Controller (to run the organisation in ICE) but has not accepted yet shows as \"Pending\". The admin can take the nomination back.",
-   "state": "not-built",
+   "state": "needs-decision",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1709,30 +1709,36 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet. Open for the product owner: may an Admin Controller withdraw a nomination at launch? The plan is yes."
+   "note": "Please wait with this one. The rule today is that an invitation cannot be taken back; the person who sent it can correct it. The product owner decides whether that changes. The words are not written yet."
   },
   {
    "id": "ICE-01.09.34",
-   "slug": "nominations-on-my-hub",
-   "title": "My Hub: nobody accepted to be the Admin Controller",
-   "what": "An Admin Controller is the person who runs an organisation in ICE. The Authorised Person, who registered the organisation, names one. When nobody accepts in time, the Authorised Person sees it on My Hub and can repair it there.",
+   "slug": "waiting-for-the-first-admin-controller",
+   "title": "Waiting for the first Admin Controller: a page of its own",
+   "what": "An Admin Controller is the person who runs an organisation in ICE. The Authorised Person, who is legally responsible for the organisation, invites one. Until someone accepts, this page shows the invitation and lets them correct it, send it again, or invite someone. They reach it from a link in the emails.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "A card on My Hub with the person who was named, the date, and \"open\" or \"expired\"",
-    "Actions: send again, take back, and name someone else",
-    "Name someone else: a small form with name and email",
-    "Nobody is named at all",
-    "Short messages (toasts) after each action",
-    "It failed, with the reason",
+    "The open invitation: name, email, mobile number, date sent and date it ends",
+    "Correct the name, email or mobile number",
+    "Send it again, and too soon to send it again",
+    "The invitation has ended: why, with a button to invite someone, also the same person again",
+    "Invite someone: a form with first name, last name, mobile number and email",
+    "Nobody is invited at the moment",
+    "Someone accepted: the page is not needed any more",
+    "Short messages (toasts) after each action, and when it failed",
     "Loading, and could not load with \"Try again\"",
     "All of these on a phone"
    ],
    "rules": [
-    "Only the Authorised Person of an organisation that still has no Admin Controller sees it.",
-    "The emails about an expired nomination and about nobody named lead here.",
-    "Uses the shared look of the section Shared pieces."
+    "Only the Authorised Person of an organisation that has no Admin Controller yet sees it.",
+    "It is a page of its own, opened from the email; My Hub shows no notice about it.",
+    "Only the person who sent an invitation can correct it or send it again.",
+    "An ended invitation is never sent again; the person is invited anew.",
+    "After a correction the old link stops working. The new one goes out with \"send again\".",
+    "An invitation cannot be taken back.",
+    "English only at launch."
    ],
    "figma": [
     {
@@ -1742,7 +1748,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We found no frame for this card. The texts are not written yet; please suggest them."
+   "note": "We found no frame for this page. The texts are not written yet; please suggest them."
   },
   {
    "id": "ICE-01.09.32",
