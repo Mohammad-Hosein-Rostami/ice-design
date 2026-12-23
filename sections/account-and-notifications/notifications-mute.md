@@ -8,11 +8,13 @@ One switch that quiets everything. The text is "Mute Notifications: No pop-ups, 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20the%20Mute%20row&part=ICE-01.18.13%20Notifications%20tab%3A%20the%20Mute%20row)
 
+> The product owner chose this on purpose: Mute stops pop-ups, sound and the number, and notices stay in the list. Figma draws Mute without a rule.
+
 ## Screens and states to draw
 
-- Mute off
+- Mute off: "Mute Notifications", "No pop-ups, sounds or badges. You still see every notice in the bell."
 - Mute on
-- The row on a phone
+- The row on a phone, with full button texts
 
 ## Rules the design must follow
 
@@ -20,6 +22,8 @@ One switch that quiets everything. The text is "Mute Notifications: No pop-ups, 
 - All notifications are on for a new person.
 - The settings for browser pop-ups and text messages are hidden at launch.
 - The Smart zone settings are hidden at launch.
+- Mute also hides the number on the bell.
+- Mute never silences an incoming call.
 
 ## Questions for you
 

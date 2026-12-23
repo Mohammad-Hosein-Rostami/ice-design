@@ -8,10 +8,16 @@ A table on the Security page with the latest sign-ins to the account, so a perso
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%20history&part=ICE-01.18.20%20Sign-in%20history)
 
+> The product owner chose this on purpose: anything without its own name reads "Other account activity".
+
 ## Screens and states to draw
 
-- Table with sign-ins
-- No sign-ins yet
+- Table with sign-ins: "Sign-in history"
+- What a row can say: "Signed in", "Password sign-in failed", "Sign-in code not accepted", "Sign-in temporarily locked", "Password changed", "Signed out everywhere", "Other devices signed out", "Account deletion stopped by support", "Other account activity"
+- No sign-ins yet: "No sign-ins yet"
+- More rows: the button "Load more"
+- A device we do not know: "Unknown device"
+- Line under the table: "IP data by [name]", which names the service that finds the place
 - Table on a phone
 
 ## Rules the design must follow

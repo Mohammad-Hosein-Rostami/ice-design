@@ -1,0 +1,46 @@
+# Groups: empty lists and nothing found
+
+[All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A Collab Group is a group of ICE users who work together. When a list has nothing in it, the person should read why and what to do next. Today every group page shows the same general picture with "Empty" or "not found".
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20empty%20lists%20and%20nothing%20found&part=ICE-01.57.06%20Groups%3A%20empty%20lists%20and%20nothing%20found)
+
+> We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.
+
+## Screens and states to draw
+
+- A search or filter found nothing. This is not the same as an empty list
+- Announcements: no announcements yet
+- Shared Media: no files yet
+- "Choose members": nobody matches
+- Joined, Waiting and Declined: an empty list each
+- New Requests: no requests
+- The same on a phone
+
+## Rules the design must follow
+
+- Each list has its own sentence, as you drew it, with the button "See Examples".
+- A search with no result has different words from a list that is really empty.
+- Uses the shared look of the section Shared pieces.
+
+## In Figma
+
+- [Empty My Groups with See Examples](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-519533)
+- [Empty group page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-520018)
+- [Empty group page, third frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-520712)
+- [Empty group page, fourth frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39383-463780)
+- [Texts for the first time and for no invitations](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40634-478107)
+- [Texts for empty group pages, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40633-478067)
+- [Texts for empty group pages, third frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40634-478181)
+- [All empty pages in Collaboration](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
+- ["No Groups Available"](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-713397)
+- ["No Groups Joined"](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-720416)
+- [Phone app: an empty group page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.57.06</sub>

@@ -6,44 +6,60 @@
    "id": "ICE-01.52.01.01",
    "slug": "my-card-sharing-settings",
    "title": "My Card: what other people can see",
-   "what": "My Card is a person's own contact card in ICE. The Settings tab of the card form lets them choose which details other people get when the card is shared.",
+   "what": "My Card is a person's own contact card in ICE. The Settings tab of the card form lets them choose which details other people get when the card is shared. The tab itself is drawn; only the states below are not.",
    "state": "built",
-   "need": "redraw",
+   "need": "draw",
    "launch": true,
    "draw": [
-    "Settings tab with a switch for each detail",
-    "New card with the starting switches",
-    "\"Ask me before I send each card\" on, and off",
-    "Saving, and the save failed"
+    "A new card with its starting switches",
+    "The switch \"Ask me before I send each card\", on and off",
+    "Saving",
+    "Could not be saved: a message, with every switch back where it was"
    ],
    "rules": [
+    "The tab has these words: \"Please Edit Your own Permissions on how You want to be Contacted\", \"Set as Default Card\" (\"This Card to be Sent as My Default Card\"), \"Ask Permissions\" (\"Ask for My Permissions before sending each Card\") and \"Select all (below)\".",
+    "Under each switch, a line says if that detail will be displayed on the card or not.",
     "Planned: a new card shares name, role, company and work email. Everything else starts off.",
     "Planned: each card has one switch, \"Ask me before I send each card\".",
     "When that switch is on, a share panel opens before the card goes out. When it is off, only a short confirmation shows.",
     "A detail that is switched off is left out of the shared card. It is not shown as hidden or masked.",
     "People can edit every detail of their own cards."
    ],
-   "figma": [],
+   "figma": [
+    {
+     "label": "Settings tab, all switches off: follow this frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835"
+    },
+    {
+     "label": "Settings tab, second state: follow this frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474"
+    }
+   ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for this tab. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Built from the two frames linked here, so the tab needs no new drawing. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.52.02.01",
    "slug": "card-removed-notice",
-   "title": "Notice when someone removes your card",
-   "what": "A card holder is the place where a person keeps the cards other people shared with them. When someone removes a card from their holder, the card's owner gets a notice.",
+   "title": "Remove a card from your holder, and the notice to its owner",
+   "what": "A card holder is the place where a person keeps the cards other people shared with them. Removing one takes two windows in a row: first an information window, then a second question. After that, the card's owner gets a notice.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Question before removing a card, with the new text",
+    "First window: what will happen, with the new text",
+    "Second window: the last question, with the new text",
+    "Removing, and could not remove",
+    "Short message after: \"'<Name>' Deleted from Your Contact Card Holder\"",
     "The notice the card's owner gets"
    ],
    "rules": [
     "Planned: removing a card deletes only the remover's own copy. The text must say exactly that.",
     "Planned: the other person gets a notice only. There is no \"I Agree\" button.",
-    "The removal text on the screen today promises more than ICE does. It is being corrected."
+    "First window today: title \"Delete '<Name>'\", lines \"'<Name>' will be Deleted from Your Contact Card Holder\", \"'<Name>' will be notified\" and \"Your Contact Card will also be Removed from '<Name>' Contact Card Holder\", then a long paragraph about personal data, and the button \"Delete Contact Card\".",
+    "Second window today: \"Are you sure you want to Delete '<Name>' Contact Card from your Contact Card Holder?\"",
+    "Planned: in the new text, the line about the other person's holder and the paragraph about personal data go away."
    ],
    "figma": [
     {
@@ -57,13 +73,29 @@
     {
      "label": "Phone app version, nearest frame",
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40074-287608"
+    },
+    {
+     "label": "Information window, drawn with the old text",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3432-203456"
+    },
+    {
+     "label": "Second question, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-134058"
+    },
+    {
+     "label": "Question before removing your own card from someone, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790"
     }
    ],
    "questions": [
-    "Where should the notice show: in the bell, by email, or both? The bell reaches people who are in ICE. Email also reaches people who are away."
+    "Where should the notice show: in the bell, by email, or both? The bell reaches people who are in ICE. Email also reaches people who are away.",
+    "Are two windows in a row still needed? One window is quicker. Two make a mistake less likely."
    ],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Removing with the two windows is built, with the old text. The new text and the notice are not built. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.52.02"
+   ]
   },
   {
    "id": "ICE-01.52.03.03",
@@ -71,22 +103,22 @@
     "ICE-01.52.03"
    ],
    "slug": "qr-scan-messages",
-   "title": "QR code messages: your own code, or no card yet",
-   "what": "People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card.",
+   "title": "QR code messages, and \"saved your card\" in the bell",
+   "what": "People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card. When it works, the owner of the code gets a line in the bell.",
    "state": "built",
    "need": "draw",
    "launch": true,
    "draw": [
     "You scanned your own code",
     "You have no card yet, so make one first",
-    "You already have this card",
-    "The code is too old",
-    "The code was not found",
-    "All of these on a phone"
+    "Line in the bell of the person whose code was scanned: \"<Name> saved your card\"",
+    "All scan messages on a phone, with the drawn ones: already have it, too old, not found"
    ],
    "rules": [
     "A QR code works for 24 hours.",
     "Only the person who scans gets the card. The card's owner is told who scanned it.",
+    "The line in the bell names the person who scanned, also when no card came back.",
+    "Drawn words, keep them: \"This User is already in Your Card Holder\", \"The QR Code has Passed its Expiration Time\", \"The User Account could Not be Located\", \"The Scanned Code is not Active or Recognized\".",
     "Each problem has its own clear message, and only one message shows at a time.",
     "After a failed scan, the scanner works again without a page reload.",
     "Planned: after a scan, ICE asks whether to share your card back. With no card, the question is skipped. With several cards, the person picks one.",
@@ -112,11 +144,19 @@
     {
      "label": "User not found",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-456753"
+    },
+    {
+     "label": "Warning over the camera, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456146"
+    },
+    {
+     "label": "Code too old, the warning itself",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Only partly built: the \"your own code\" message exists, the \"make a card first\" message does not have its own screen yet. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages do not have their final screens yet. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.52.04.03",
@@ -129,7 +169,8 @@
    "draw": [
     "The scan page without the business card option",
     "Or: the option with a calm \"not available right now\" note",
-    "Photo could not be read"
+    "Photo could not be read: \"Could not read that image. Try another photo of the business card.\"",
+    "The same on a phone"
    ],
    "rules": [
     "Planned: the Scan button is hidden when scanning is not ready.",
@@ -149,13 +190,17 @@
     {
      "label": "Check the details after a scan",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25217-471816"
+    },
+    {
+     "label": "Upload a photo of a card, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25199-470855"
     }
    ],
    "questions": [
     "Hide the button, or show it with a note? Hiding is the plan and keeps the page clean. A note tells people the feature exists and will come back."
    ],
    "pictures": [],
-   "note": "Today people see a general error. The rules marked Planned still wait for a final yes from the product owner.",
+   "note": "The \"could not be read\" message is built. The \"not available\" state is not; today people see a general message. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.52.04"
    ]
@@ -167,15 +212,20 @@
    ],
    "slug": "contacts-list-loading-and-no-results",
    "title": "ICE Contacts lists: loading, error and nothing found",
-   "what": "ICE Contacts is where people find other ICE users and keep the cards they shared. These are the states of the people list and the card holder while they load, when they fail, and when a search finds nobody.",
+   "what": "ICE Contacts is where people find other ICE users and keep the cards they shared. These states take the place of the people list, the card holder and the card requests while they load, when they fail, and when a search finds nobody.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "People list loading",
-    "People list could not load, with Try again",
+    "Loading: grey card shapes",
+    "More rows loading: a small spinner under the list",
+    "Could not load: \"Unable to load contacts — try again\", with the button \"Try again\"",
+    "No access: \"You do not have access to ICE Contacts\"",
+    "Offline: \"You are offline — reconnect and try again\"",
+    "Too many requests: \"Too many requests — wait before trying again\"",
     "Search finds nobody in the people list",
-    "Search finds nobody in the card holder"
+    "Search finds nobody in the card holder",
+    "All of these on a phone"
    ],
    "rules": [
     "\"Nothing found\" after a search looks different from an empty list nobody has filled yet.",
@@ -185,7 +235,7 @@
    ],
    "figma": [
     {
-     "label": "Empty people list, nearest frame",
+     "label": "First-use people list, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14844-418549"
     },
     {
@@ -193,17 +243,33 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-474423"
     },
     {
-     "label": "Empty card holder",
+     "label": "First-use card holder, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-419419"
     },
     {
-     "label": "All empty pages",
+     "label": "All first-use empty pages, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "First-use card holder, second frame, already drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-474804"
+    },
+    {
+     "label": "First-use card requests, already drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073"
+    },
+    {
+     "label": "Card requests all handled, already drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520"
+    },
+    {
+     "label": "Card holder tabs switched off, already drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475443"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Loading and error are built. The separate \"nothing found\" view still uses one general empty box."
+   "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built."
   },
   {
    "id": "ICE-01.56.01.01",
@@ -219,7 +285,8 @@
    "draw": [
     "Role field closed and open, with the fixed list",
     "No role: a dash",
-    "Role missing, with the error text"
+    "Role missing: \"This field is required\"",
+    "The same on a phone"
    ],
    "rules": [
     "Planned: no custom roles at launch, so the window to add, edit or delete a role is not shown.",
@@ -252,7 +319,7 @@
     "Which roles belong in the fixed list? Figma has Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, and Affiliate, Associate, Consultant, Partner. The screen today has Manager, Developer, Designer and Product Owner. Your choice sets what people can pick and filter by."
    ],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.56.05.01",
@@ -267,10 +334,14 @@
     "Filter panel with choices made",
     "Location filter",
     "How the list shows that filters are on",
+    "No record has a location, so the location filter is not there",
     "The panel on a phone"
    ],
    "rules": [
-    "The location filter shows only when at least one record has a location.",
+    "The panel is called \"Filter\". Its fields are \"Company\", \"Role\", \"Source\", \"Data Contact\", \"Date From\" and \"Date To\".",
+    "The first four start on \"All\" (\"All Data Contacts\" for the last one).",
+    "The two buttons are \"Remove Filter\" and \"Apply\".",
+    "Planned: the location filter shows only when at least one record has a location.",
     "The role filter should list the roles really in use, not a fixed short list.",
     "A list with more than 10 choices gets a search box."
    ],
@@ -300,7 +371,7 @@
     "Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise."
    ],
    "pictures": [],
-   "note": "The panel is built. The location filter and the list of real roles are not built yet."
+   "note": "The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.56.05",
@@ -311,9 +382,11 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Export button: ready, working, failed",
+    "Export button \"Export CSV\": ready, working",
+    "Export failed: \"Unable to connect. Check your connection and try again\"",
     "Nothing to export",
-    "Sort control on the list, closed and open"
+    "Sort control on the list, closed and open",
+    "Both on a phone"
    ],
    "rules": [
     "The file holds only the records that match the filters in use.",
@@ -343,7 +416,7 @@
      "device": "computer"
     }
    ],
-   "note": "The export button is built. Sorting is not built, and today the export still ignores the filters."
+   "note": "The export button is built. Sorting, and an export that follows the filters, are not built yet."
   },
   {
    "id": "ICE-01.52.09.03",
@@ -354,28 +427,30 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Could not load, with Try again",
-    "No access",
-    "Too many requests, with a countdown",
-    "Offline",
+    "Loading",
+    "Could not load: \"Unable to load Data Contacts. Try again\", with the button \"Retry\"",
+    "No access, inside the page: \"You don’t have access to Data Contacts\" in a calm blue box",
+    "No access, as a full page: \"Access Denied\" and \"You don't have permission to access this page\"",
+    "Too many requests: \"Too many requests. Try again in <number> seconds\"",
+    "Offline: \"Unable to connect. Check your connection and try again\"",
     "All of these in dark colours and on a phone"
    ],
    "rules": [
     "The wait message counts down the seconds.",
     "No access is a calm notice, not an error.",
-    "Sponsored members (outside people an organisation brings in) have no Data Contacts at launch."
+    "Sponsored members (outside people an organisation brings in) have no Data Contacts at launch. The menu entry is gone for them too."
    ],
    "figma": [
     {
-     "label": "First-use empty list, nearest frame",
+     "label": "First-use empty list, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231"
     },
     {
-     "label": "Second empty frame",
+     "label": "First-use empty list, second frame, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785"
     },
     {
-     "label": "All empty pages",
+     "label": "All first-use empty pages, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
     }
    ],
@@ -390,16 +465,21 @@
     },
     {
      "src": "pictures/contacts/data-contacts-list-states-02-computer.png",
-     "caption": "No access, dark colours (the text is hard to read and needs new colours)",
+     "caption": "No access, dark colours (needs its own colours for the text)",
      "device": "computer"
     },
     {
      "src": "pictures/contacts/data-contacts-list-states-03-phone.png",
      "caption": "No access, on a narrow phone in Arabic",
      "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-list-states-04-computer.png",
+     "caption": "No access as a full page: a Sponsored member who opens the page by its address",
+     "device": "computer"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts. Please do not draw the first-use empty list again: it is in Figma. The button here says \"Retry\", while ICE Contacts says \"Try again\"; one word for both would be better."
   },
   {
    "id": "ICE-01.52.10.01",
@@ -413,8 +493,10 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "The sharing window with the error",
-    "The same window while it saves"
+    "The window \"Edit Your Permissions\" while it saves",
+    "The same window when nothing could be saved, with the reason",
+    "Saved: the short message \"Changes Saved\"",
+    "The same on a phone"
    ],
    "rules": [
     "A save changes everything or nothing.",
@@ -432,35 +514,44 @@
     {
      "label": "Shared look for messages, second state",
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-141968"
+    },
+    {
+     "label": "Edit Your Permissions, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31739-537378"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today a failed save shows nothing at all."
+   "note": "The window is built. The message for a failed save is not final."
   },
   {
    "id": "ICE-01.52.13.01",
    "slug": "contacts-windows-on-phones",
-   "title": "Contacts windows on a phone",
-   "what": "The ICE Contacts windows, such as the card details and the card form, opened in a phone browser.",
+   "title": "Contacts pages and windows on a phone",
+   "what": "The ICE Contacts and Data Contacts pages and their windows, such as the card details and the card form, opened in a phone browser or a narrow window.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Card details on a phone",
-    "Card form on a phone, each tab",
-    "Sharing window on a phone",
-    "Question before removing a card on a phone"
+    "People list and card holder: cards only, no list view",
+    "Card details",
+    "Card form, each tab, as wide as the screen",
+    "Sharing window, with its two halves under each other",
+    "Question before removing a card",
+    "Data Contacts table: scrolls sideways, or becomes cards"
    ],
    "rules": [
     "Everything must work down to 360 pixels wide.",
+    "Below 1520 pixels, the lists show cards only.",
+    "Side panels take the full width.",
+    "Below 960 pixels, the two halves of the sharing window stack.",
     "Every button that is only an icon needs a text label for screen readers.",
     "All windows can be used with a keyboard.",
     "Text and colours follow the WCAG 2.2 AA accessibility standard."
    ],
    "figma": [
     {
-     "label": "Phone app, nearest frame",
+     "label": "Phone app: contacts, nearest frame",
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906"
     },
     {
@@ -470,37 +561,56 @@
     {
      "label": "Card form on a computer",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-94505"
+    },
+    {
+     "label": "Phone app: card holder, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18758-96179"
+    },
+    {
+     "label": "Phone app: My Card, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18333-11120"
+    },
+    {
+     "label": "Phone app: Data Contacts, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49587-372445"
     }
    ],
    "questions": [
-    "Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind."
+    "Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind.",
+    "On a phone, should the Data Contacts table scroll sideways, as today, or turn into cards? Cards are easier to read. A table shows more people at once."
    ],
    "pictures": [],
-   "note": "The windows exist, but with fixed sizes made for a computer."
+   "note": "The pages and windows exist and partly fit a small screen. Some windows still have fixed sizes made for a computer."
   },
   {
    "id": "ICE-01.52.35",
    "slug": "contacts-notifications",
    "title": "Contacts notifications panel",
-   "what": "A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one.",
+   "what": "A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one. It opens from the Notifications button on the card requests page.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Panel with new and seen items",
-    "Tabs All, Unread and Seen",
-    "Empty",
+    "Button \"Notifications\" with the unread number, and without one",
+    "Panel \"Contact Notifications\" with new and seen lines",
+    "Tabs \"All\", \"Unread\" and \"Seen\"",
+    "One line of each kind: \"New Card Request\", \"Card Request Accepted\", \"Card Request Declined\", \"Reciprocal Card Sharing Declined\", a request sent again, a shared card taken back",
+    "Button \"Mark as Seen\" on a line, and could not be marked",
+    "Empty: \"No contact notifications\"",
     "Loading, and could not load",
-    "After accepting a request"
+    "\"Previous\" and \"Next\" under a long list",
+    "After accepting a request",
+    "The panel on a phone"
    ],
    "rules": [
     "Opening a request marks it as seen.",
-    "After a request is accepted, the button says \"Go to Card Holder\" (the cards other people shared with you)."
+    "After a request is accepted, the button says \"Go to Card Holder\" (the cards other people shared with you).",
+    "\"Reciprocal Card Sharing Declined\" means: the other person took your card but did not send theirs. Plainer words are welcome."
    ],
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for this panel."
+   "note": "Figma has no frame for this panel. The bell in the page header is another part."
   },
   {
    "id": "ICE-01.52.36",
@@ -511,26 +621,32 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Filters closed",
+    "Filters closed: \"ECOSystem\" and \"MICROSystem\", both on \"All\"",
     "Ecosystem and organisation chosen",
     "Organisation list with a search box",
+    "Filters above an empty list",
     "Filters on a phone"
    ],
    "rules": [
     "The chosen ecosystem decides which organisations are listed.",
     "Only the person's own organisations are listed.",
     "A list with more than 10 organisations gets a search box.",
-    "Planned: the old filter by type of contact stays removed."
+    "The filters stay usable when the list is empty.",
+    "The filter by type of contact or role is not shown."
    ],
    "figma": [
     {
      "label": "Filter row, nearest frame",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2633-201820"
+    },
+    {
+     "label": "Filter row with the old type filter, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=741-109725"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem."
   },
   {
    "id": "ICE-01.52.37",
@@ -541,39 +657,55 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Field missing or too long",
-    "The card could not be saved",
-    "Error on a tab that is not open"
+    "Field missing or too long, with the text under the field",
+    "Phone number hint: \"International format: choose the country code, then type the number\"",
+    "Phone number wrong: \"Enter the number in international format, for example +44 7700 900123\"",
+    "The card could not be saved: a red box above the buttons, with the reason",
+    "Error on a tab that is not open",
+    "The same on a phone"
    ],
    "rules": [
     "First name and last name are required, up to 255 characters.",
     "Role is up to 120 characters, company up to 200, and the description up to 2,000.",
     "A card holds up to 10 each of phones, emails, websites and social links.",
     "Landline numbers are allowed.",
-    "After an error, everything the person typed stays."
+    "After an error, everything the person typed stays.",
+    "Phone numbers have one format everywhere in ICE.",
+    "A new card starts with only the mobile number from sign-up filled in."
    ],
-   "figma": [],
+   "figma": [
+    {
+     "label": "Card form, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26018-481937"
+    }
+   ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for these errors."
+   "note": "Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card."
   },
   {
    "id": "ICE-01.52.38",
    "slug": "card-picture",
-   "title": "Card picture: upload instead of the avatar gallery",
-   "what": "People add a picture to their card. Figma has a gallery of ready-made avatars for this. Our version has only \"Upload New Image\".",
+   "title": "Card picture: upload, crop and remove",
+   "what": "People add a picture to their card. Figma has a gallery of ready-made avatars for this. Our version has a small menu to upload or remove a picture, and a window to crop it.",
    "state": "built",
    "need": "choose",
    "launch": true,
    "draw": [
     "Card form with a picture, and with initials only",
+    "Menu \"Change Image\": \"Upload New Image\" and \"Remove Image\"",
+    "Crop window \"Upload new photo\", with \"Zoom\", zoom in and zoom out",
     "Picture is too big or the wrong type",
-    "If the gallery returns: the gallery panel"
+    "Picture is loading up, and could not be saved",
+    "Question on a Primary Card: \"Any changes you make here will affect your account picture and your other Primary Cards\", with \"Cancel\" and \"Continue\"",
+    "The crop window on a phone"
    ],
    "rules": [
-    "Planned: the avatar gallery stays out at launch.",
+    "The avatar gallery is left out at launch.",
     "Without a picture, the card shows the person's initials.",
-    "1000 x 1000 pixels is a recommended size, not a limit."
+    "1000 x 1000 pixels is a recommended size, not a limit. The size limit is 2 MB.",
+    "The crop window says: \"For best results, upload images of at least 1000×1000 pixels. 2MB size limit\".",
+    "The picture of the Primary Card (the person's main card) and the account picture are one picture. Changing or removing one changes the other, so a question comes first."
    ],
    "figma": [
     {
@@ -591,6 +723,14 @@
     {
      "label": "Note with both buttons",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15705-373962"
+    },
+    {
+     "label": "Primary Card question, drawn for the account settings page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16432-384131"
+    },
+    {
+     "label": "Rule about the picture size",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14294-396867"
     }
    ],
    "questions": [
@@ -603,7 +743,11 @@
      "device": "computer"
     }
    ],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: no avatar gallery at launch, and one picture for the account and the Primary Card, with a question first. The menu says \"Image\" in one place and \"Photo\" in another; please pick one word.",
+   "also": [
+    "ICE-01.52.15",
+    "ICE-01.52.05"
+   ]
   },
   {
    "id": "ICE-01.52.39",
@@ -614,14 +758,22 @@
    "need": "approve",
    "launch": true,
    "draw": [
-    "Both sides while they load",
-    "Could not load, with Try again"
+    "Loading: three grey cards on the left, grey lines on the right",
+    "Could not load: a red box in place of the whole page, \"Unable to load contacts — try again\", with \"Try again\"",
+    "Both on a phone"
    ],
    "rules": [
     "My Card has no empty page."
    ],
-   "figma": [],
-   "questions": [],
+   "figma": [
+    {
+     "label": "My Card, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289"
+    }
+   ],
+   "questions": [
+    "The error text says \"contacts\", but this page shows the person's own cards. Which words fit better?"
+   ],
    "pictures": [],
    "note": "Figma has no frame for this state."
   },
@@ -634,14 +786,22 @@
    "need": "approve",
    "launch": true,
    "draw": [
-    "The question",
-    "Deleting, and the delete failed"
+    "The question: \"Are you sure you want to Delete this Card?\" with \"Delete\" and \"Cancel\"",
+    "Deleting: the button works and cannot be pressed again",
+    "Could not be deleted",
+    "Short message after: \"Contact Card Deleted\""
    ],
-   "rules": [],
+   "rules": [
+    "The question opens from the Delete button in the card form."
+   ],
    "figma": [
     {
      "label": "Delete card question, nearest frame",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716"
+    },
+    {
+     "label": "Card form with the Delete button",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-244409"
     }
    ],
    "questions": [],
@@ -652,14 +812,16 @@
    "id": "ICE-01.52.41",
    "slug": "add-card-by-hand",
    "title": "Add a card by hand",
-   "what": "People can type the details of a contact instead of scanning them. Today there are three forms for this: one on the scan page, one behind the QR page and one in the card form.",
+   "what": "People can type the details of a contact instead of scanning them. Today there are two forms for this: one on the scan page and one in the card form.",
    "state": "needs-decision",
    "need": "choose",
    "launch": true,
    "draw": [
     "The one form that stays",
     "How people reach it from the scan page",
-    "Saved, and could not be saved"
+    "Saved: \"The Business Card Details Saved to Your Data Contacts\" and \"Business card added to data contacts\" are both used today; one is enough",
+    "Could not be saved, with everything the person typed still there",
+    "The same on a phone"
    ],
    "rules": [
     "First name and last name are required.",
@@ -667,22 +829,26 @@
    ],
    "figma": [
     {
-     "label": "Form on the scan page, the only one with a frame",
+     "label": "Form on the scan page",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26494-470363"
+    },
+    {
+     "label": "Form on the scan page, newer frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34132-440685"
     }
    ],
    "questions": [
-    "Which form stays? One form is simpler to learn. Several forms keep people on the page they are on.",
+    "Which form stays? One form is simpler to learn. Two forms keep people on the page they are on.",
     "What does the form save: a private record in Data Contacts (people who may not use ICE), or a card? A record belongs only to the person. A card can be shared."
    ],
    "pictures": [
     {
      "src": "pictures/contacts/add-card-by-hand-01-computer.png",
-     "caption": "One of the three: the card form",
+     "caption": "One of the two: the card form",
      "device": "computer"
     }
    ],
-   "note": "The forms are built. Which ones stay is not decided."
+   "note": "Both forms are built, and the page for the scan form is drawn. Which one stays, and what it saves, is also a choice for the product owner."
   },
   {
    "id": "ICE-01.52.42",
@@ -693,12 +859,15 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "List of sent requests",
+    "List of sent requests, one row for each state: \"Pending\", \"Accepted\", \"Declined\", \"Cancelled\"",
+    "A waiting request, with the buttons \"Resend\" and \"Cancel Request\"",
     "Resend not possible yet, with the date",
-    "Resent once already",
-    "Cancel a request",
-    "Empty",
-    "Loading, and could not load"
+    "Resent once already: \"You have reached the resend limit for this Card Request\"",
+    "Short messages: \"Card Request Resent\" and \"Card Request Cancelled\"",
+    "Could not resend, and could not cancel",
+    "Loading, more rows loading, and could not load",
+    "\"Previous\" and \"Next\" under a long list",
+    "The same on a phone"
    ],
    "rules": [
     "A request can be sent again once, after 14 days.",
@@ -715,17 +884,20 @@
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27237-190615"
     },
     {
-     "label": "Empty requests, nearest frame",
+     "label": "Empty requests, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073"
     },
     {
-     "label": "Empty requests, second text",
+     "label": "Empty requests, second text, already drawn",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for the window itself. The rows are plain text today, without pictures. The 14-day wait is not built yet."
+   "note": "The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures.",
+   "also": [
+    "ICE-01.52.18"
+   ]
   },
   {
    "id": "ICE-01.56.03.03",
@@ -736,14 +908,14 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "All rows",
-    "Only rows of people with an ICE account",
-    "Only rows with errors",
-    "Editing a row, and the row is right now",
-    "Filter panel",
-    "The same person twice"
+    "Filter panel: the same fields as the Data Contacts filter",
+    "Delete one row: \"Are you sure you want to Delete this Data Contact?\"",
+    "Row deleted, and row kept",
+    "Loading, and could not load",
+    "The table on a phone"
    ],
    "rules": [
+    "The window is called \"Preview CSV\". Its texts are \"Data Contacts should have First Name / Last Name / Company / Role\", \"Retain or Delete as Required\" and \"This Data Contact may be a Duplicate\".",
     "The check always comes before the upload.",
     "Only CSV files, up to 5,000 rows.",
     "The check stays open for 24 hours.",
@@ -777,11 +949,31 @@
     {
      "label": "Colour of a field being edited",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47552-516131"
+    },
+    {
+     "label": "Table with errors, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47060-528930"
+    },
+    {
+     "label": "Table with errors, second state, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-518896"
+    },
+    {
+     "label": "\"Do you want to Retain this Data Contact?\", drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=44904-636254"
+    },
+    {
+     "label": "Delete the whole file, nearest frame for deleting a row",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505412"
+    },
+    {
+     "label": "Unsaved changes, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505414"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "The table and its filter panel are our own design. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.56.12",
@@ -792,10 +984,12 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Search finds nothing",
-    "Filters match nothing, with a way to clear them"
+    "Search finds nothing: \"No results for \"<search>\"\"",
+    "Filters match nothing: \"No results found\", with a way to clear them",
+    "Both on a phone"
    ],
    "rules": [
+    "Both have the second line \"Try different Names, Spelling, or Check Filters\".",
     "It must look different from the first-use page, which invites people to add their first contact.",
     "A search can be up to 200 characters."
    ],
@@ -807,26 +1001,34 @@
     {
      "label": "First-use page, for the difference",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231"
+    },
+    {
+     "label": "First-use page, second frame, for the difference",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "The first-use page is drawn already, so it needs no work here."
   },
   {
    "id": "ICE-01.56.13",
    "slug": "data-contacts-delete",
-   "title": "Data Contacts: delete a record",
-   "what": "Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted.",
+   "title": "Data Contacts: delete a record, and undo",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted, and the messages after it.",
    "state": "built",
-   "need": "approve",
+   "need": "redraw",
    "launch": true,
    "draw": [
-    "The question for one record",
-    "The short message after, with Undo"
+    "The question: \"Are You sure You want to delete This Contact?\" with \"Delete\" and \"Cancel\"",
+    "Could not be deleted",
+    "Undo did not work: the reason in the same message, with \"Retry\"",
+    "Undo has to wait: \"Too many requests. Try again in <number> seconds\""
    ],
    "rules": [
-    "A delete can be undone from the message that shows right after it."
+    "A delete can be undone from the message that shows right after it: \"Contact Deleted\" with \"Undo\", then \"Contact Restored\".",
+    "The question comes from three places: the list, the view panel and the edit panel.",
+    "The record can be brought back as long as the message shows, so a failed Undo keeps the message open."
    ],
    "figma": [
     {
@@ -840,7 +1042,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has the message with Undo. The question itself is ours."
+   "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours."
   },
   {
    "id": "ICE-01.56.14",
@@ -853,8 +1055,11 @@
    "draw": [
     "Company list open",
     "Company list with a search box and Add new",
-    "Window for a new company",
-    "That company is already in the list"
+    "Window for a new company: \"Add New Company Name\", with the field \"Enter Name\" and the buttons \"Add\" and \"Cancel\"",
+    "That company is already in the list: a red box in the window",
+    "Could not be added",
+    "Short message after: \"Company Created\"",
+    "The same on a phone"
    ],
    "rules": [
     "A company is required.",
@@ -875,7 +1080,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The field and the window are built. The search box and Add new inside the list are not."
+   "note": "The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. The search box and Add new inside the list are not.",
+   "also": [
+    "ICE-01.56.15"
+   ]
   },
   {
    "id": "ICE-01.58.02",
@@ -887,9 +1095,12 @@
    "launch": true,
    "draw": [
     "Zone card loading",
+    "Zone card of a zone that is not ready: \"coming soon\"",
     "Activity card loading",
-    "One card could not load, with Try again",
-    "Accept or Decline failed in a row"
+    "One card could not load, with \"Try again\"",
+    "Accept or Decline of a card request is working",
+    "Accept or Decline failed: the row stays, with a short message",
+    "All of these on a phone"
    ],
    "rules": [
     "All zones show. A zone that is not ready says \"coming soon\".",
@@ -916,7 +1127,681 @@
     "The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space."
    ],
    "pictures": [],
-   "note": "Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: all zones show, and Figma's words win. No other words are written yet. Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "",
+   "slug": "personal-setup-not-loaded",
+   "title": "Personal setup could not load",
+   "what": "On the first sign-in, My Hub (the home page) leads a person through setting up their account and card. This is what they see when that setup cannot be read, or when a finished step cannot be saved.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Loading: the page is blank today and needs a loading look",
+    "Could not load: a notice in place of the page, with \"Try again\"",
+    "A step could not be saved: a red short message with the reason",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Other areas of ICE stay closed until the setup is finished, so \"Try again\" is the way on."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for these. The message for a failed step has no fixed words yet."
+  },
+  {
+   "id": "ICE-01.56.06",
+   "also": [
+    "ICE-01.58.03"
+   ],
+   "slug": "page-tips-welcome",
+   "title": "Page tips: the first pop-up",
+   "what": "ICE has short tours that explain a page. They start from the T button in the header. This first pop-up shows once, on the first visit to Data Contacts or My Hub.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "First pop-up on Data Contacts and on My Hub: check it against the frame",
+    "The next steps of each tour, with their final words",
+    "The pop-up on a phone"
+   ],
+   "rules": [
+    "Words today: \"Welcome to the <organisation> MICROSystem!\", \"Selecting T will provide Tips and Information on how to navigate each section on each page\" and the button \"Got it\".",
+    "A MICROSystem is one organisation's own space in ICE.",
+    "\"Got it\" closes the pop-up. It does not come back by itself."
+   ],
+   "figma": [
+    {
+     "label": "The tour, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4224-107158"
+    },
+    {
+     "label": "The tour, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4972-140377"
+    }
+   ],
+   "questions": [
+    "What are the final words of each step, and which part of the page does each step point at?",
+    "What should the first line say to a Nomad (a person with no organisation)? It names an organisation today."
+   ],
+   "pictures": [],
+   "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones."
+  },
+  {
+   "id": "ICE-01.52.22",
+   "slug": "share-card-messages",
+   "title": "Share a card: short messages",
+   "what": "When a person shares their card or accepts one, a short message says what happened. Sent, Not sent and Added are drawn. The ones below are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Could not be shared: \"Your Contact Card was not shared\"",
+    "Something else failed: \"Something went wrong. Please try again later.\"",
+    "Share pressed with no card chosen: \"You must select at least 1 item(s)\"",
+    "Two cards chosen, one still to check: \"Now you need to Edit Permissions on Your other Card\"",
+    "You did not take the other person's card: \"'<Name>' will be Notified that you Declined to Accept\""
+   ],
+   "rules": [
+    "With more than one card, each card has its own tab in the sharing panel. The second tab opens after the first one is checked.",
+    "The message about the other card is a hint, not an error, so it needs a calm look.",
+    "Use the person's name, never \"he\" or \"his\"."
+   ],
+   "figma": [
+    {
+     "label": "Message for a sent card, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887"
+    },
+    {
+     "label": "Message, second kind, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3357-382847"
+    },
+    {
+     "label": "Question before sharing, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked."
+  },
+  {
+   "id": "ICE-01.52.48",
+   "also": [
+    "ICE-01.52.46"
+   ],
+   "slug": "contacts-failure-messages",
+   "title": "ICE Contacts: when an action fails",
+   "what": "A short message shows when something a person did in ICE Contacts could not be done. Each action needs its own words, so people know what did not happen.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Could not save",
+    "Could not delete",
+    "Could not send again",
+    "Could not mark as seen",
+    "A field is wrong: \"Check the highlighted fields\"",
+    "Offline: \"You are offline — reconnect and try again\"",
+    "Too many tries: \"Too many requests — wait before trying again\"",
+    "The person has left: \"This person is no longer available on ICE\"",
+    "Plan limit reached: \"You have reached your plan's limit for this. See Billing in your account.\""
+   ],
+   "rules": [
+    "Each message names the action that failed.",
+    "The plan limit message sends only the person who pays to Billing. Everyone else is told to ask their admin."
+   ],
+   "figma": [
+    {
+     "label": "Message for a sent card, for the look only",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section."
+  },
+  {
+   "id": "ICE-01.52.08",
+   "slug": "contact-count-left-out",
+   "title": "Card details without the number of contacts",
+   "what": "Figma shows a line such as \"53 Contacts\" in a person's card details. ICE does not have this number, so the line shows only a dash today.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Card details without the line, with the space closed up",
+    "The same on My Card, which has the line too"
+   ],
+   "rules": [
+    "Planned: the line is left out at launch.",
+    "No made-up number and no dash."
+   ],
+   "figma": [
+    {
+     "label": "Card details with the number",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14940-421653"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.34",
+   "also": [
+    "ICE-01.52.23"
+   ],
+   "slug": "received-card-requests",
+   "title": "Card requests I got: switch, loading and answered",
+   "what": "A card request asks another ICE user for their card. This page lists the requests a person got. Two buttons at the top switch between the requests they got and the ones they sent.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Switch \"Received Requests\" and \"Sent Requests\", each one chosen",
+    "Loading: three grey cards",
+    "More rows loading: a dimmed page with a spinner",
+    "Could not load, with \"Try again\"",
+    "Could not be marked as seen: a short message",
+    "A request already answered: \"Accepted\" or \"Declined\"",
+    "A declined request that can still be accepted: the button \"Accept Card\"",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "Opening the list marks the requests as seen.",
+    "\"Accept Card\" shows on a declined request only while the choice can still change."
+   ],
+   "figma": [
+    {
+     "label": "Received requests, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=824-117554"
+    },
+    {
+     "label": "Received requests, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=835-117827"
+    },
+    {
+     "label": "One request, nearest frame for the answered states",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=850-127244"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws only the received list, without the switch. All of this is built. The list of sent requests, and the empty pages, are in other parts."
+  },
+  {
+   "id": "ICE-01.52.24",
+   "slug": "remove-shared-cards",
+   "title": "Take back a card you shared",
+   "what": "After somebody accepted your card, you can take it back out of their card holder (the cards other people shared with them). The button is on the accepted request, in the list of sent requests.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Button \"Remove Shared Cards\" on an accepted request",
+    "The question before it",
+    "Working, and could not be removed",
+    "Short message after: \"Shared Cards Removed\""
+   ],
+   "rules": [
+    "The button shows only when the cards can still be taken back.",
+    "Our question: \"Remove these shared cards from the recipient’s holder?\" with \"Delete\" and \"Cancel\".",
+    "Figma's question: \"Are you sure you want to Remove your Contact Card from 'James Baker' Contact Card Holder?\" with \"No\" and \"Yes\"."
+   ],
+   "figma": [
+    {
+     "label": "The question in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790"
+    }
+   ],
+   "questions": [
+    "Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once."
+   ],
+   "pictures": [],
+   "note": "Built with our own words."
+  },
+  {
+   "id": "ICE-01.52.30",
+   "also": [
+    "ICE-01.52.43"
+   ],
+   "slug": "my-card-success-messages",
+   "title": "My Card: short success messages",
+   "what": "Short messages that show after a person changes, adds or chooses one of their own cards.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "After an edit: \"Changes Saved\"",
+    "After a new card: \"New Card Added\"",
+    "After choosing the default card: \"New Card Set as Your First Default Card\" (or Second, and so on)"
+   ],
+   "rules": [
+    "Use one look for all of them."
+   ],
+   "figma": [
+    {
+     "label": "Message sheet of the phone app, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All are built. They may already be on the message sheet of the phone app; that is being checked."
+  },
+  {
+   "id": "ICE-01.52.17",
+   "slug": "leave-with-unsaved-edits",
+   "title": "Leave a form with unsaved edits",
+   "what": "A question that comes up when a person closes a card or a record before saving. There is also a softer reminder for when only the Notes were not saved.",
+   "state": "built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Close the card form: \"If you Close this now, before Saving, your Edits will be Lost. Are you sure you want to Close?\"",
+    "Leave any other form in Contacts or Data Contacts",
+    "Reminder: only the Notes are not saved",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The question comes only when something was changed.",
+    "Planned: the same question and the same buttons on every form.",
+    "The scan form has it already: \"Do You want to Save Changes?\" with \"Save Changes\" and \"Discard Changes\"."
+   ],
+   "figma": [
+    {
+     "label": "\"Do You want to Save Changes?\", drawn for the scan form",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935"
+    },
+    {
+     "label": "The same kind of question for the default card, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26022-482389"
+    },
+    {
+     "label": "Phone app: unsaved Notes, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22384-140101"
+    },
+    {
+     "label": "Phone app: unsaved Notes, second frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23371-154734"
+    },
+    {
+     "label": "Older draft",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43448-772071"
+    }
+   ],
+   "questions": [
+    "Which buttons should every form use: \"Save Changes\" and \"Discard Changes\", or \"Continue editing\" and \"Delete Selection\"? Figma has both. The first pair lets people save on the way out."
+   ],
+   "pictures": [],
+   "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.01.04",
+   "slug": "duplicate-warning-while-typing",
+   "title": "\"This may be a duplicate\" while typing",
+   "what": "When a person types a card or a Data Contact (a private record about somebody who may not use ICE) that looks like one they already have, a notice tells them.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The notice in the card form",
+    "The notice in the form after a scan",
+    "The notice in the form for a new Data Contact",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The notice only warns. The person can always save.",
+    "Company and role are required. A dash is allowed when there is no role.",
+    "The file check already says \"This Data Contact may be a Duplicate\". The same words can be used here."
+   ],
+   "figma": [
+    {
+     "label": "Duplicate window in the file check, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149"
+    },
+    {
+     "label": "Duplicate note in the file check, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786"
+    }
+   ],
+   "questions": [
+    "Should the notice link to the record that is already there? It helps people compare, but it takes them away from the form."
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: company and role are required, and a duplicate gives a warning only."
+  },
+  {
+   "id": "ICE-01.52.33",
+   "slug": "holder-card-loading",
+   "title": "Card holder: one person's cards are loading",
+   "what": "In the card holder (the cards other people shared with you), a click on a person opens a narrow window with their cards. This is that window before the cards are there.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading",
+    "Could not load: \"Unable to load contacts — try again\", with \"Try again\"",
+    "The person has left: \"This person is no longer available on ICE\"",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The window is 410 pixels wide on a computer."
+   ],
+   "figma": [
+    {
+     "label": "The window with cards, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here."
+  },
+  {
+   "id": "ICE-01.52.03.04",
+   "also": [
+    "ICE-01.52.03.02"
+   ],
+   "slug": "scan-camera-messages",
+   "title": "Scanning: camera blocked, no picture, and hints",
+   "what": "Messages over the camera while a person scans a QR code or a paper business card.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Camera blocked, QR code: \"Camera access is required to scan a QR code. Allow camera permission in your browser settings.\"",
+    "Camera blocked, business card: \"Camera access is required to scan your business card. Allow camera permission in your browser settings.\"",
+    "No picture: \"Could not capture an image. Make sure the camera is ready and try again.\"",
+    "Hint, not sharp: \"The camera couldn’t focus properly. Hold steady or adjust the distance.\"",
+    "Hint, held at an angle: \"Hold the camera directly in front of the QR code for a better scan\"",
+    "Hint, part of the code is hidden: \"Part of the QR code is covered or damaged. Uncover it or use an intact code.\"",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "Only one message shows at a time.",
+    "The browser decides about the camera. ICE can only explain what to do.",
+    "People can always add the details by hand instead.",
+    "Low light, too far, too close, not valid and too old are drawn already."
+   ],
+   "figma": [
+    {
+     "label": "Warning over the camera, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456146"
+    },
+    {
+     "label": "Another warning over the camera, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-458916"
+    },
+    {
+     "label": "List of scan errors, a note",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31085-443510"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found."
+  },
+  {
+   "id": "ICE-01.52.04.02",
+   "slug": "scan-short-messages",
+   "title": "Scanning: short messages",
+   "what": "Short messages that come and go while a person scans or uploads a card.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Business card uploaded\"",
+    "\"QR code detected on the captured image\"",
+    "\"Unable to share your Contact Card. Please try again.\""
+   ],
+   "rules": [
+    "Two related messages are drawn already: \"'<Name>' Added to Your Card Holder\" and \"Your Contact Card Sent to '<Name>'\". Use the same look."
+   ],
+   "figma": [
+    {
+     "label": "Added message, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443551"
+    },
+    {
+     "label": "Sent message, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443574"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked."
+  },
+  {
+   "id": "ICE-01.52.03.05",
+   "slug": "my-qr-code-states",
+   "title": "My QR code: loading, failed and too old",
+   "what": "The panel \"Share My QR Code\" on the scan page shows a person's own code, so others can scan it and get their card.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading: a grey square",
+    "Could not load, with \"Try again\"",
+    "The code got too old while the page was open",
+    "The same on a phone"
+   ],
+   "rules": [
+    "A code works for 24 hours."
+   ],
+   "figma": [
+    {
+     "label": "Scan page with the panel, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/my-qr-code-states-01-computer.png",
+     "caption": "The panel on the left while the code loads",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: a code ends after 24 hours. Loading and could not load are built; the too old state is not. Still open for the product owner: is there also a button to make a new code at any time, or does the code only change after 24 hours?"
+  },
+  {
+   "id": "ICE-01.56.18",
+   "also": [
+    "ICE-01.56.07"
+   ],
+   "slug": "scan-page-sponsored-members",
+   "title": "Scan page for Sponsored members",
+   "what": "Sponsored members (outside people an organisation brings in) see a shorter scan page: only the two QR code panels. The business card panel is not there.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Scan page with two panels, on a computer",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The two panels are \"Share My QR Code\" and \"Scan QR Code\".",
+    "A scanned business card is saved in Data Contacts (private records about people who may not use ICE). Sponsored members do not have Data Contacts, so the panel is left out."
+   ],
+   "figma": [
+    {
+     "label": "Scan page with three panels, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/scan-page-sponsored-members-01-computer.png",
+     "caption": "Two panels only; the QR code is still loading",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts at launch. Built, but not released yet."
+  },
+  {
+   "id": "ICE-01.56.03",
+   "slug": "csv-file-refused",
+   "title": "Data Contacts: the file cannot be used",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). These messages show under the file field when the file cannot be used.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Too big: \"The CSV file is too large\"",
+    "Wrong kind of file: \"Upload a valid CSV file using the template\"",
+    "Offline: \"Unable to connect. Check your connection and try again\"",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Only CSV files, up to 5,000 rows."
+   ],
+   "figma": [
+    {
+     "label": "A file going up, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878"
+    },
+    {
+     "label": "Upload panel, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504734"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number."
+  },
+  {
+   "id": "",
+   "slug": "csv-template-download-message",
+   "title": "Data Contacts: template download message",
+   "what": "People can download an empty example file before they add many Data Contacts (private records about people who may not use ICE) at once. A small card at the bottom right shows the download.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Download running: file name, size, a progress line and a close button",
+    "Download finished",
+    "Download failed (no look for this was found)",
+    "Several downloads at once, up to five"
+   ],
+   "rules": [
+    "The card closes by itself after 3 seconds.",
+    "It has no sentence, only the file name and the size."
+   ],
+   "figma": [
+    {
+     "label": "The button for the template, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked."
+  },
+  {
+   "id": "ICE-01.56.03.02",
+   "slug": "fix-person-before-upload",
+   "title": "Data Contacts: fix or delete a person before upload",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. With \"Individual Upload\", people type several persons one after another and upload them together. Before that, they can change or delete each one.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Side panel \"Edit Data Contact\" with the button \"Save Changes\"",
+    "Save pressed with everything empty: \"Fill out at least one field\"",
+    "The question: \"Are You sure You want to delete This Contact?\" with \"Delete\" and \"Cancel\"",
+    "The list after a change and after a delete",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Nothing is saved in ICE until the person presses Upload.",
+    "A delete here only takes the person off this list."
+   ],
+   "figma": [
+    {
+     "label": "Edit panel of a saved record, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590"
+    },
+    {
+     "label": "Form for typing a person, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505459"
+    },
+    {
+     "label": "Added message, drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505482"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All are built. The form and the \"added\" message are drawn; the ones above are not."
+  },
+  {
+   "id": "ICE-01.56.11",
+   "slug": "data-contact-record-states",
+   "title": "Data Contacts: loading and errors in one record",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. A record opens in a side panel to view or edit it. These are the states of that panel when it is not ready or a save does not work.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading, in the view and in the edit panel",
+    "The record is gone: \"This contact is no longer available\"",
+    "Somebody changed it in the meantime: \"This action conflicts with a recent change. Refresh and try again\"",
+    "Wrong fields: \"Check the highlighted fields and try again\"",
+    "Text under a field: \"This field is required\", \"Enter a valid email address\", \"This value is already in use\", \"Check this value\"",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Each problem has its own message."
+   ],
+   "figma": [
+    {
+     "label": "View panel, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2376-158378"
+    },
+    {
+     "label": "Edit panel, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590"
+    }
+   ],
+   "questions": [
+    "One text says \"Refresh and try again\", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control."
+   ],
+   "pictures": [],
+   "note": "All are built."
+  },
+  {
+   "id": "ICE-01.56.16",
+   "slug": "enquiry-status-empty",
+   "title": "Data Contacts: Enquiry Status without a value",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. Figma shows a line \"Enquiry Status\" with a value in each record. At launch, ICE has no value for it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The line \"Enquiry Status\" without a value, in the view panel",
+    "The same line in the edit panel, where it cannot be changed"
+   ],
+   "rules": [
+    "Planned: at launch the line shows, is empty, and can only be read."
+   ],
+   "figma": [
+    {
+     "label": "Enquiry Status in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30831-440336"
+    },
+    {
+     "label": "Enquiry Status in Figma, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437879"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
   }
  ]
 }

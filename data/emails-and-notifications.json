@@ -1,0 +1,868 @@
+{
+ "section": "Emails and notifications",
+ "order": 13,
+ "parts": [
+  {
+   "id": "MSG-NEW-01",
+   "slug": "shared-email-card",
+   "title": "Email card: one look for every email",
+   "what": "Every email that ICE sends should look like one family. Figma has a card with a picture, a greeting, a title, a text and a button. Some of our emails use it today; many more need it, some with parts the card does not have yet.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Card with one button, on a computer and a phone",
+    "Card with two buttons side by side, and how they stack on a phone",
+    "Card with a code to type and no button",
+    "Card with a short text only: no code and no button",
+    "Card with a long text of several paragraphs",
+    "Card for a warning about the account, with a line that says what to do if it was not you",
+    "Greeting when we do not know the name: \"Hi there 👋🏻☺️\"",
+    "A very long organisation name in the title"
+   ],
+   "rules": [
+    "The greeting is \"Hi [name] 👋🏻☺️\".",
+    "The card in Figma is 1196 wide and 547 high; on a phone the picture stands above the text.",
+    "The picture is the plane, or the robot when something is done.",
+    "The button text says what happens, for example \"Verify\" or \"Accept Nomination\".",
+    "Words in [brackets] in this section are filled in by ICE.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "On a phone: new password",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=38309-437162"
+    },
+    {
+     "label": "On a phone: organisation verified",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45249-302560"
+    }
+   ],
+   "questions": [
+    "Which picture goes with which kind of email? Today there are two: the plane and the robot. A warning may need a calmer one, or none.",
+    "Should a code be large and stand alone, or stay inside the sentence? Large is easier to read and copy."
+   ],
+   "pictures": [],
+   "note": "Some emails are part of a bigger piece and stay in their own section, but they use this card too: your data is ready (Download my data), both emails about a new sign-in address (Change the email you sign in with), your membership has ended (When a membership ends), and the two warnings before data is deleted (Failed payment and blocked organisation)."
+  },
+  {
+   "id": "MSG-NEW-02",
+   "slug": "verify-and-invitation-emails",
+   "title": "Verify and invitation emails: the forms Figma does not show",
+   "what": "Two emails are drawn in Figma: \"verify your email address\" and \"you are invited\". Both also go out in other forms, with another title, text or button. They reach a person who signs up, or who is invited to an organisation.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Verify, for a Nomad (a person with no organisation): title \"Welcome to the NOMAD ECOSystem\", text \"Please Verify\", button \"Verify\"",
+    "Invitation, for all people: title \"This is an invitation to Join [organisation] within the ICE Platform as a [role]\"",
+    "Invitation, new person: text \"Please Create your Account and Log In\", button \"Create Account\"",
+    "Invitation, person with an account: text \"Confirm your Details and Enter\", button \"Confirm\"",
+    "Invitation, when we do not know if the person has an account: text \"Please Accept your Invitation\", button \"Accept Invitation\"",
+    "Invitation without a role: the title ends after \"within the ICE Platform\""
+   ],
+   "rules": [
+    "The role is for example Staff Member, Sponsored Member (an outside person an organisation brings in) or Nomad.",
+    "Figma's card says \"This is an invitation from GIEC MICROSystem to Join ICE Platform\". Ours names the organisation and the role.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Invitation card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428"
+    },
+    {
+     "label": "Verify email for a Nomad, in the flow for removed staff",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9194-123581"
+    }
+   ],
+   "questions": [
+    "Which invitation title do you want: Figma's, or ours with the role? Ours tells the person what they will be."
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "MSG-NEW-03",
+   "slug": "nomination-and-setup-invitation-emails",
+   "title": "Nomination and set-up invitation emails",
+   "what": "When an organisation joins ICE, some people are named for a job. The Authorised Person is legally responsible for the organisation; an Admin Controller runs it in ICE. Each gets an email with one button. While setting up, an admin also invites the first staff by email.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Authorised Person: subject \"You were nominated for [organisation]\"; title \"Welcome to the ICE Platform\"; text \"You were nominated as the Authorised Person for [organisation].\"; button \"Accept Nomination\"",
+    "Admin Controller: subject \"You were nominated as Admin Controller for [organisation]\"; the same title; text \"You were nominated as an Admin Controller for [organisation].\"; button \"Accept Nomination\"",
+    "Set-up invitation, our text: subject \"You're invited to join [organisation] on ICE\"; title \"This is an invitation to Join [organisation] within the ICE Platform\"; text \"ICE brings our chat, email, calls and shared files into one place. Use the button below to accept the invitation and set up your account.\"; button \"Accept Invitation\"",
+    "Set-up invitation, the admin's own subject and text, with the same button; a long text of several paragraphs"
+   ],
+   "rules": [
+    "The button of a nomination opens the page \"Pages for a nominated person\" (section Sign-in and sign-up).",
+    "The admin may write the text of the set-up invitation, so the card must grow with it.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Nearest frame: the drawn invitation card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "MSG-NEW-04",
+   "slug": "code-emails",
+   "title": "Emails with a code",
+   "what": "A person asks for something that needs a check, and ICE sends a 6-digit code. They read the code in the email and type it in ICE. Today these three emails are plain text with no design.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Sign-in code: subject \"Your ICE login code\"; text \"Your ICE login code is [code]. It expires in 10 minutes. If you did not try to sign in, change your password.\"",
+    "New password code: subject \"Your ICE password reset code\"; text \"Your code to reset your ICE password is [code]. It expires in 10 minutes. If you did not ask for it, ignore this email: your password stays as it is.\"",
+    "Phone number code: subject \"Your ICE code to confirm your phone number\"; text \"Your code to confirm [phone number] as the phone number on your ICE account is [code]. It expires in 10 minutes. If you did not ask for it, ignore this email: your phone number stays as it is.\"",
+    "Each on a phone"
+   ],
+   "rules": [
+    "The code has 6 digits.",
+    "The code works for 10 minutes.",
+    "There is no button: the person types the code in ICE.",
+    "Each email says what to do if the person did not ask for it.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Nearest frame: new password email",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224023"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "MSG-NEW-05",
+   "slug": "account-change-emails",
+   "title": "Emails: password changed and account closed",
+   "what": "Two emails tell a person that something important happened to their own account. Today they are plain text with no design.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Password changed: subject \"Your ICE password was changed\"; text \"Your ICE password was changed on [date]. If this was not you, reset your password now.\"",
+    "Password changed, planned addition: Planned: button \"Set a New Password\"",
+    "Account closed: subject \"Your ICE account is closed\"; text \"Your ICE account was deleted and is now closed. All its data will be permanently erased on [date]. If you did not ask for this, contact ICE support before that date: only support can stop the erasure.\"",
+    "Each on a phone"
+   ],
+   "rules": [
+    "Each email gives the date.",
+    "Each email says what to do if it was not the person.",
+    "They should look like the security alert emails in this section.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "MSG-NEW-06",
+   "slug": "organisation-setup-emails",
+   "title": "Emails while an organisation is set up",
+   "what": "Setting up an organisation needs a computer or a tablet, so a person can send themselves a link and go on there. Three more emails tell the organisation how the nomination of its Admin Controller (the person who runs it in ICE) went. All five are plain text today.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Registration link: subject \"Register your organisation on ICE\"; text \"Open this link on a computer or tablet to register your organisation: [link] If you did not ask for it, ignore this email.\"; Planned: the link becomes a button \"Register your Organisation\"",
+    "Continue the set-up: subject \"Continue setting up [organisation] on a computer or tablet\"; text \"Hello [name], open this link on a computer or tablet to continue setting up [organisation]: [link] The link works once and expires in 10 minutes. If you did not ask for it, ignore this email.\"; Planned: the link becomes a button \"Continue Setup\"",
+    "Admin Controller is active: subject \"Admin Controller is active for [organisation]\"; text \"Hello [name], [person] ([email]) is now an Admin Controller for [organisation].\"",
+    "Nomination expired: subject \"Admin Controller nomination expired for [organisation]\"; text \"Hello [name], the Admin Controller nomination for [person] ([email]) on [organisation] expired.\"; Planned: two buttons, \"Resend\" and \"Revoke\"",
+    "Nobody nominated: subject \"No pending Admin Controller nominations for [organisation]\"; text \"Hello [name], [organisation] has no pending Admin Controller nominations and still no live Admin Controller.\"; Planned: button \"Issue a new nomination\""
+   ],
+   "rules": [
+    "The two links must be opened on a computer or a tablet; most people read the email on a phone, so say it clearly.",
+    "The last three emails go to the people who are responsible for the organisation.",
+    "On the card, \"Hello [name]\" is replaced by the card's own greeting.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.08.07",
+   "slug": "missed-activity-emails",
+   "title": "Emails about what you missed",
+   "what": "Four new emails tell people what happened in ICE while they were away: a message, a call, a card request or a group invitation. They go to the person's normal mailbox.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "New message: Planned: subject \"New message from [name]\"; text \"[name] sent you a message on ICE. It is still unread.\"; button \"Open Messages\"",
+    "Missed call: Planned: subject \"You missed an ICE Call from [name]\"; text \"[name] called you on [date and time].\"; button \"Open ICE Calls\"",
+    "Card request (someone wants to share their contact card): Planned: subject \"[name] wants to share their card with you\"; text \"Open ICE to accept or decline the request.\"; button \"See the Request\"",
+    "Group invitation: Planned: subject \"Invitation to join [group]\"; text \"[name] invited you to the group [group].\"; button \"See the Invitation\"",
+    "Each on a phone"
+   ],
+   "rules": [
+    "A new-message email goes out only when the message is still unread after 30 minutes.",
+    "At most one such email goes out for each chat until the person reads it.",
+    "A person can turn emails off in their notification settings.",
+    "They use the shared email card, the first part of this section.",
+    "The emails are in English at launch."
+   ],
+   "figma": [
+    {
+     "label": "The designed email card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [
+    "Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private."
+   ],
+   "pictures": [],
+   "note": "The words are our stand-ins; change them freely. The product owner has not confirmed these four emails yet. The plain emails that were in this part now have their own parts in this section: emails with a code, password changed and account closed, and emails while an organisation is set up."
+  },
+  {
+   "id": "ICE-01.07.48",
+   "slug": "security-alert-emails",
+   "title": "Security alert emails",
+   "what": "Three emails that warn a person about their own account: two-step sign-in was turned off, a backup code was used, and someone signed in from a new device.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Email: two-step sign-in was turned off",
+    "Email: a backup code was used",
+    "Email: new sign-in",
+    "Each on a phone"
+   ],
+   "rules": [
+    "The text for turned off: \"Two-step sign-in was turned off. The authenticator app on your ICE account was turned off on [date]. If this was not you, reset your password now and contact ICE support.\"",
+    "The text for a new device: \"New sign-in to your ICE account. Your ICE account was signed in to on [date] from a device we have not seen before ([device]). If this was not you, reset your password now and contact ICE support.\"",
+    "The text for a backup code: \"A backup code was used. A backup code was used to sign in to your ICE account on [date]. [number] backup codes are left. If this was not you, reset your password now and contact ICE support.\"",
+    "Each email says what to do if it was not the person.",
+    "They use the shared email card, the first part of this section."
+   ],
+   "figma": [
+    {
+     "label": "Email template that ICE's designed emails share",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "They first go out as plain text; the designed look comes later."
+  },
+  {
+   "id": "ICE-01.23.06",
+   "slug": "billing-emails",
+   "title": "Billing emails",
+   "what": "Emails that ICE sends about money: receipts, trial reminders, plan changes and payment problems. They reach the people who handle billing.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "One shared look for all billing emails, on a computer and a phone",
+    "Receipt",
+    "Renewal reminder",
+    "Trial: started, ending soon, ended",
+    "Payment failed, and organisation blocked",
+    "Plan or number of seats changed",
+    "Cancellation planned, and cancellation done",
+    "Warning that data will be deleted",
+    "Refund sent",
+    "Card is about to expire",
+    "Usage limit reached",
+    "Prices will change"
+   ],
+   "rules": [
+    "Emails go to the Admin Controllers (the people who run the organisation in ICE) and the billing contacts.",
+    "A Nomad (a person who uses ICE without an organisation) gets their own billing emails.",
+    "Trial reminders go out 7 days and 1 day before the end.",
+    "Card reminders go out 30 days and 7 days before the card expires.",
+    "The emails are in English first.",
+    "There are no emails about credits, because ICE has no credits.",
+    "Our team writes the first version of the texts.",
+    "They use the shared email card, the first part of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: general email template",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Subscription page with the list of people who receive billing emails",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Needed when payments start, not at launch. Use placeholder amounts, because prices are not final.",
+   "also": [
+    "ICE-01.11.12"
+   ]
+  },
+  {
+   "id": "ICE-01.22.02.35",
+   "slug": "invitation-email",
+   "title": "Email: invitation with a calendar file",
+   "what": "People who are invited to a planned call get an email. A file in it adds the meeting to their own calendar.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "New invitation: Planned: subject \"Invitation: [meeting name], [date and time]\"; text \"[name] has invited you to a meeting.\"; button \"Open in ICE\"",
+    "The meeting changed: Planned: subject \"Changed: [meeting name], [date and time]\"; text \"[name] changed the details of the meeting.\"",
+    "The meeting was cancelled: Planned: subject \"Cancelled: [meeting name], [date and time]\"; text \"[name] cancelled the meeting.\"",
+    "Each on a phone"
+   ],
+   "rules": [
+    "Every invited person gets the email (planned, not confirmed).",
+    "The calendar file is attached to each of the three emails.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The answer yes or no inside ICE has its own part, in the section ICE Calls and calendar. The words are our stand-ins."
+  },
+  {
+   "id": "MSG-NEW-07",
+   "slug": "support-emails",
+   "title": "Emails from ICE support",
+   "what": "ICE support helps a person in two ways that may need an email. It answers their support request, and it can help someone who can no longer sign in. For a Nomad (a person with no organisation) that second kind of help always ends with an email.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Support changed how you sign in: Planned: subject \"ICE support changed how you sign in\"; text \"On [date] ICE support changed [the second sign-in step or the sign-in email] of your ICE account, after a check that it was you. If this was not you, contact ICE support now.\"",
+    "Support answered your request: Planned: subject \"ICE support replied to your request\"; text \"There is a new reply to your support request [number]. Open ICE to read it and answer.\"; button \"Open my Request\""
+   ],
+   "rules": [
+    "For a Nomad, ICE sends an email about every such change.",
+    "Today a reply from support shows only in the bell.",
+    "They use the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Please draw the first email. The second one waits for the product owner: should a reply from support also go out by email? An email reaches people who are not in ICE; without it they may miss the answer. The screens where ICE answers are in the section ICE staff dashboard."
+  },
+  {
+   "id": "ICE-01.08.09",
+   "slug": "new-ice-email-outside-notice",
+   "title": "Email: you have a new ICE email",
+   "what": "ICE has its own email inside. This would be a short email to the person's normal mailbox outside ICE, which says that something new waits in their ICE mailbox.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Planned: subject \"You have a new email in ICE\"; text \"[name] sent you an email in ICE.\"; button \"Open ICE Email\"",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Today a new ICE email shows only in the bell.",
+    "It uses the shared email card, the first part of this section.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Please wait with this one. The product owner decides first if ICE sends it at all: yes means people away from ICE hear of it; no means only the bell tells them."
+  },
+  {
+   "id": "ICE-01.08.04",
+   "slug": "text-messages",
+   "title": "Text messages (SMS)",
+   "what": "Two short text messages with a code can go to a phone: one to sign in, and one to confirm a new phone number. The phone draws them, so only the words can be checked.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "Sign-in code: \"Your ICE login code is [code]. It expires in 10 minutes. If you did not try to sign in, change your password.\"",
+    "Confirm a phone number: \"Your ICE code to confirm this phone number is [code]. It expires in 10 minutes. If you did not ask for it, ignore this message.\""
+   ],
+   "rules": [
+    "At launch codes go out by email only.",
+    "The choice \"Phone\" at sign-in stays hidden until text messages can be sent.",
+    "A text message has no picture, no button and no colours."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The words are ready; sending real text messages comes after launch. No frame is needed, only a yes to the words."
+  },
+  {
+   "id": "ICE-01.62.01",
+   "slug": "shared-bell-row",
+   "title": "Bell row: one look for every notice",
+   "what": "Every notice in the bell and on the All notifications page is one row. Figma draws a few rows; ICE has 27 kinds of notice. This part sets the look; the other bell parts of this section only give the words of each kind.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Unread row: tinted, with a blue dot",
+    "Read row",
+    "Row about a person: their photo, or a stand-in when there is no photo",
+    "Row about an organisation: a building in a circle",
+    "Row with no person: a new email, a shared file, a reply from support",
+    "Row with a button, for example \"View Invitation\"",
+    "Row with a long text that wraps, for example with a reason",
+    "Row with \"Delete Notification\" and the age, for example \"33m\"",
+    "Planned: row with the organisation's name, also a very long name",
+    "Each on a phone"
+   ],
+   "rules": [
+    "A click on a row marks it as read and opens the page it is about.",
+    "A row with nothing to open only becomes read.",
+    "Planned: the organisation's name shows only for people who belong to more than one organisation.",
+    "A long organisation name wraps to the next line.",
+    "When we do not know a name, the text is written without it.",
+    "Words in [brackets] are filled in by ICE."
+   ],
+   "figma": [
+    {
+     "label": "Bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Older bell rows: meeting invitation, card requests, new message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776"
+    }
+   ],
+   "questions": [
+    "Which picture or icon does each kind get when there is no person? Today a new email, a shared file and a reply from support all show the same grey figure.",
+    "Some drawn titles end with an emoji (🤝 🎉 👋🏻), most of ours do not. Should every kind have one, or only the drawn ones?"
+   ],
+   "pictures": [],
+   "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner."
+  },
+  {
+   "id": "MSG-NEW-08",
+   "slug": "bell-membership",
+   "title": "Bell: your membership",
+   "what": "The bell tells a person when something changes between them and an organisation: an invitation, a request to join, a nomination, or a membership that is stopped, given back or ended.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Membership Invitation\": \"[organisation] has invited you to Join as Staff Member\", the same with \"Nomad\" (a person with no organisation), and the form with no role; with no name \"Invitation to join an organisation\"; button \"View Invitation\"",
+    "\"New Join Request\": \"Someone asked to join [organisation]\"",
+    "\"Join Request Accepted\": \"Your request to join [organisation] was accepted\"",
+    "\"Admin Controller Nomination\" (an Admin Controller runs the organisation in ICE): \"You were nominated as Admin Controller of [organisation]\"",
+    "\"Membership Suspended\": \"Your membership of [organisation] was suspended. Reason: [reason]\"",
+    "\"Membership Reinstated\": \"Your membership of [organisation] was reinstated. Reason: [reason]\"",
+    "\"Membership Removed\": \"You were removed from [organisation]. Reason: [reason]\"",
+    "The message after \"View Invitation\": \"Check your email to view and accept the invitation.\""
+   ],
+   "rules": [
+    "The reason shows only when one was given.",
+    "An invitation is accepted from the email, not from the bell.",
+    "A person who was removed may have no page left to open.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "The drawn row: invitation as Sponsored Member",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Where a click leads is its own part, \"Where a membership notice leads\", in the section Organisation setup and Admin Control. Today these rows open no page."
+  },
+  {
+   "id": "ICE-01.60.06.10",
+   "slug": "bell-removed-from-zone",
+   "title": "Bell: you were removed from one zone",
+   "what": "A zone is one area of ICE inside an organisation. An admin can take a person out of one zone while they stay in the organisation. The bell tells that person.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "With a reason: Planned: \"Zone Access Removed\": \"You no longer have access to [zone] in [organisation]. Reason: [reason]\"",
+    "Without a reason: Planned: \"Zone Access Removed\": \"You no longer have access to [zone] in [organisation].\""
+   ],
+   "rules": [
+    "The notice names the zone and the organisation.",
+    "It gives the reason when there is one.",
+    "It must not read as if the person left the whole organisation.",
+    "Giving the zone back sends no notice.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The words are our stand-ins."
+  },
+  {
+   "id": "ICE-01.09.03.01",
+   "slug": "answers-to-a-request-to-join",
+   "title": "Answers to a request to join an organisation",
+   "what": "A person asked to join an organisation, or a Nomad (a person with no organisation) applied to one. When the organisation answers, ICE tells them.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Bell, request declined: Planned: \"Join Request Declined\": \"Your request to join [organisation] was declined\"",
+    "Bell, a Nomad's application accepted: Planned: \"Application Accepted\": \"[organisation] accepted your application\"",
+    "Bell, a Nomad's application rejected: Planned: \"Application Not Accepted\": \"[organisation] did not accept your application\"",
+    "Email, application accepted: Planned: subject \"[organisation] accepted your application\"; button \"Open ICE\"",
+    "Email, application rejected: Planned: subject \"Your application to [organisation]\"; text \"[organisation] did not accept your application this time.\""
+   ],
+   "rules": [
+    "At launch people join by invitation only, so these come after launch.",
+    "The answer to a Nomad's application comes in the bell and by email.",
+    "The emails use the shared email card and the rows the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Nearest frame: the designed email card, four examples",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Open for the product owner: is a person told that their request was declined, and with a reason? \"Join Request Accepted\" exists already, in the part \"Bell: your membership\". The pages for the application are in the section ICE Cloud, Nomad, School and Time Table."
+  },
+  {
+   "id": "MSG-NEW-09",
+   "slug": "bell-messages-files-support",
+   "title": "Bell: messages, emails, shared files and support",
+   "what": "The bell tells a person that something new arrived: a chat message, an email inside ICE, a shared file or folder, or a reply from ICE support. A click opens it.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"New message received 👋🏻\", one message: \"You have a new message from [name]\"",
+    "The same, several messages in one row: \"[number] new messages, the latest from [name]\"",
+    "The same, with no name: \"New messages: [number]\"",
+    "\"New Email\": \"You received a new email\"",
+    "\"Shared With You\": \"A file or folder was shared with you in ICE Cloud\"",
+    "\"ICE Support Replied\": \"New replies to your support request: [number]\""
+   ],
+   "rules": [
+    "Several messages from one chat make one row, not many.",
+    "A click opens the chat, the email, the shared files or the support request.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Older row: New message received, one message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776"
+    },
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [
+    "Should the rows for an email and a shared file say who sent it? Today they do not."
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "MSG-NEW-10",
+   "slug": "bell-contact-cards",
+   "title": "Bell: contact cards",
+   "what": "People in ICE share contact cards. The bell tells a person about new requests and about what others did with their card.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Card Request Sent Again\": \"[name] sent you their card request again\"",
+    "\"Card saved 🎉\": \"[name] saved your card\"",
+    "\"Reciprocal Card Sharing Declined\": \"Someone scanned your QR code and chose not to share their card\"",
+    "\"Request declined 🙁\": \"[name] declined your request\"",
+    "With no name: \"Someone sent you their card request again\", \"Someone saved your card\", \"Your request was declined\""
+   ],
+   "rules": [
+    "The bell names the person who scanned and saved your card, even when they share no card back.",
+    "When someone chooses not to share back, the notice gives no name.",
+    "A click opens New Card Requests or My Card Holder (the cards other people shared with you).",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Older rows: new card request, request accepted, request declined",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776"
+    }
+   ],
+   "questions": [
+    "Figma draws \"Request declined 😐\" with another face, and \"Emma had decline your request\". We corrected the grammar and used 🙁. Which face do you want?",
+    "\"Reciprocal Card Sharing Declined\" is long and stiff. Is there a friendlier title?"
+   ],
+   "pictures": [],
+   "note": "The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts."
+  },
+  {
+   "id": "ICE-01.57.09",
+   "also": [
+    "ICE-01.105.28",
+    "ICE-01.105.39"
+   ],
+   "slug": "bell-groups",
+   "title": "Bell: groups",
+   "what": "A Collab Group is a group of ICE users who work together. The bell tells people about invitations, requests, news and the end of a group.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Group Invitation\": \"Invitation to join [group]\"",
+    "\"New Group Join Request\": \"Someone asked to join [group]\"",
+    "\"Group Request Accepted\": \"Your request to join [group] was accepted\"",
+    "\"Group Request Declined\": \"Your request to join [group] was declined\"",
+    "\"Removed from Group\": \"You were removed from [group]\"",
+    "\"New Group Announcement\": \"New announcement in [group]\"",
+    "\"Group Deleted\": \"A group you were in was deleted\"",
+    "Group closed because its owner deleted their account: Planned: the same \"Group Deleted\" row, also for people with a waiting invitation or request",
+    "Group handed over because its owner deleted their account: Planned: \"You Now Run a Group\": \"You are the new owner of [group]\""
+   ],
+   "rules": [
+    "A click opens New Group Invitations or the group.",
+    "After \"Removed from Group\" and \"Group Deleted\" there is no group left to open; the click opens the list of groups.",
+    "Planned: the group's admins hear of a request to join, not only its owner.",
+    "A notice never names a person who deleted their account.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Written rules for group activity",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552"
+    }
+   ],
+   "questions": [
+    "Should \"Group Deleted\" say the name of the group? Today it does not."
+   ],
+   "pictures": [],
+   "note": "The seven notices without the word Planned are built. The two about a deleted account are not."
+  },
+  {
+   "id": "MSG-NEW-11",
+   "slug": "bell-missed-and-refused-calls",
+   "title": "Bell: missed and refused calls",
+   "what": "An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and tells a caller that nobody took their call and why. A click opens the call in ICE Calls.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Missed ICE Call\": \"You missed an ICE Call from [name]\"",
+    "\"ICE Call Declined\": \"[name] declined your ICE Call\"",
+    "\"ICE Call Not Taken: Busy\": \"[name] was busy and could not take your ICE Call\"",
+    "\"ICE Call Not Taken: Do Not Disturb\": \"[name] has Do Not Disturb on and did not take your ICE Call\"",
+    "Several in one row: \"Declined [number] times, the latest by [name]\" and \"Not taken [number] times, the latest by [name]\"",
+    "With no name: \"You missed an ICE Call\" and \"Times your call was turned down: [number]\""
+   ],
+   "rules": [
+    "Several refused calls make one row with a number.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The notes that show on the call screen itself are in the section ICE Calls and calendar."
+  },
+  {
+   "id": "ICE-01.53.24",
+   "slug": "bell-calendar-and-scheduled-calls",
+   "title": "Bell: scheduled calls and calendar reminders",
+   "what": "The bell tells a person about a planned ICE Call: an invitation, a change, a reminder and the start. Later it does the same for the other things in the calendar: a Reminder, a Task and an In-person meeting.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Meeting invitation\": \"[name] has invited you to a meeting\"; with no name \"You were invited to a meeting\"",
+    "\"Scheduled ICE Call Changed\": \"[name] changed the details of a scheduled ICE Call\"",
+    "\"Scheduled ICE Call Cancelled\": \"[name] cancelled a scheduled ICE Call you were invited to\"",
+    "\"ICE Call Reminder\": \"Reminder sent [number] minutes before your scheduled ICE Call\"",
+    "\"ICE Call Start Time\": \"Your scheduled ICE Call reached its start time\"",
+    "Reminder: Planned: \"Reminder\": \"[title of the reminder]\"",
+    "Task: Planned: \"Task Due\": \"[title of the task]\"",
+    "In-person meeting, at its time: Planned: \"In-person Meeting Now\": \"[title], [place]\"",
+    "Invited to an In-person meeting: Planned: \"In-person Meeting Invitation\": \"[name] has invited you to [title]\""
+   ],
+   "rules": [
+    "The reminder of a call comes 10 minutes before it.",
+    "A changed or cancelled call opens the calendar; a reminder and the start open ICE Calls.",
+    "Planned: every kind of calendar item tells its people at its time, and tells everyone who is invited.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Older bell rows: meeting invitation, card requests, new message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776"
+    }
+   ],
+   "questions": [
+    "Figma writes \"Marry had invited you to a meeting\"; we corrected it to \"has invited you\". Is that right for you?",
+    "Should the rows show the name and the time of the call? Today they do not, so a person must open them to know which call it is."
+   ],
+   "pictures": [],
+   "note": "The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet."
+  },
+  {
+   "id": "MSG-NEW-12",
+   "slug": "storage-nearly-full",
+   "title": "Notice: storage is nearly full",
+   "what": "ICE Cloud holds the files of an organisation up to a limit. This notice would warn the Admin Controller (the person who runs the organisation in ICE) before uploads stop.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Bell row for the admin: Planned: \"Storage Nearly Full\": \"[organisation] has used [number]% of its storage\"",
+    "A line on the Storage page with the same message"
+   ],
+   "rules": [
+    "Only an admin would see it; an ordinary member does not see the organisation's limit.",
+    "The rows use the shared bell row of this section."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Storage page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Please wait with this one. The product owner decides first if ICE gives this warning, and at which level. Yes: admins can act before uploads stop. No: they learn it only when storage is full. \"Storage is full\" has its own part, in the section ICE Cloud, Nomad, School and Time Table."
+  },
+  {
+   "id": "MSG-NEW-13",
+   "slug": "computer-alerts",
+   "title": "Alerts on the computer while ICE is in the background",
+   "what": "The person works in another program or browser tab. Windows or macOS then shows a small box in the corner: something new arrived, or someone is calling. A click brings ICE to the front and opens it.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "New item: the title and text of its bell row, with the sender's photo as the picture",
+    "New item from no person: which picture shows",
+    "Someone is calling: title \"[name] is calling you\", or \"Incoming call\" with no name; text \"Accept here joins with audio. Open ICE to join with video.\"; buttons \"Accept\" and \"Decline\"",
+    "The name of the browser tab while it rings: \"📞 [name] · Incoming\""
+   ],
+   "rules": [
+    "The computer draws the box, so only the words and the picture can be designed.",
+    "Alerts show only after the person allowed them in the browser.",
+    "The alert for a call stays until it is answered.",
+    "\"Accept\" joins with sound only.",
+    "Missed calls and planned calls give no alert of the first kind.",
+    "Alerts follow the person's notification settings."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell with two rows: Membership Invitation and Meeting invitation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    }
+   ],
+   "questions": [
+    "Which picture should an alert show when there is no photo: the ICE logo, or an icon for each kind?"
+   ],
+   "pictures": [],
+   "note": "The question that asks for permission is in the section Billing, support and system emails. The ring window inside ICE and the banner that turns call alerts on are in ICE Calls and calendar."
+  },
+  {
+   "id": "ICE-01.08.05",
+   "also": [
+    "ICE-01.08.02"
+   ],
+   "slug": "phone-alerts",
+   "title": "Alerts on a locked phone",
+   "what": "After launch, the ICE phone apps can show an alert on a locked phone: a new message, a missed call or an incoming call.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "New message: Planned: \"[name]\": \"Sent you a message\"",
+    "Missed call: Planned: \"Missed ICE Call\": \"You missed an ICE Call from [name]\"",
+    "Incoming call: Planned: \"[name] is calling you\", with Accept and Decline",
+    "Several alerts from ICE at once"
+   ],
+   "rules": [
+    "The phone draws the box, so only the words, the picture and the buttons can be designed.",
+    "The settings for phone alerts are hidden at launch."
+   ],
+   "figma": [],
+   "questions": [
+    "How much of a message should show on a locked phone: the text, only the name, or only \"New message\"? The text is quicker to read; less is more private."
+   ],
+   "pictures": [],
+   "note": "Nothing of this is built, and no frame was found."
+  }
+ ]
+}

@@ -12,8 +12,20 @@ When someone signs in to the ICE phone app, this page asks whether the app may u
 
 ## Screens and states to draw
 
-- Asks for permission
-- The request is too old
+- Sign-in page opened by an app, blue line: "An app asked you to sign in with your ICE account."
+- Sign-in needed first: "Please log in to continue."
+- Asks for permission: "Allow [app] to use your ICE account?", "The app will be able to:", buttons "Allow" and "Deny", "After you choose, you return to [address of the app]"
+- What the app can do: "Confirm who you are", "See your name and profile", "See your email address", "See your phone number", "Stay signed in when you are not using it", "Use ICE on your behalf"
+- Something the app asks for the first time, with the mark "New"
+- The request is too old: "Sign-in request expired", "Return to the app and try again."
+
+## Rules the design must follow
+
+- The list shows only what this app asks for.
+
+## In Figma
+
+- [The sign-in page, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 
 ## What it looks like today
 

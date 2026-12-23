@@ -1,0 +1,41 @@
+# Email: short messages after an action
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please check and approve** · Built with our own simple design · Needed for launch
+
+A short message (toast) in ICE Email that says an action worked.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20short%20messages%20after%20an%20action&part=ICE-01.54.14%20Email%3A%20short%20messages%20after%20an%20action)
+
+> The product owner chose this on purpose: flagging a mail shows no short message.
+
+## Screens and states to draw
+
+- "Email sent"
+- "Draft saved"
+- "Draft discarded"
+- "Marked as read" and "Marked as unread"
+- "Moved to trash", which becomes the Deleted folder
+- "Moved to junk", which becomes the Spam folder
+- "Moved to inbox"
+- "Permanently deleted"
+
+## Rules the design must follow
+
+- Flagging a mail shows no short message.
+- Today the text is the same for one mail and for several.
+- The texts must use the folder names Deleted and Spam.
+
+## Questions for you
+
+- Should the text change when several mails are moved or deleted, for example with a number?
+
+## In Figma
+
+- [Short message in Email, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.54.14</sub>

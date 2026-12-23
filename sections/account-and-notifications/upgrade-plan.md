@@ -12,14 +12,17 @@ The window where an organisation picks a bigger plan. Figma has only the buttons
 
 ## Screens and states to draw
 
-- Pick a plan
+- Pick a plan: "Upgrade Plan", "Choose the plan for [organisation]. It changes now.", list "Plan" with "(current plan)" beside the plan in use, buttons "Cancel" and "Upgrade"
 - The chosen plan, before confirming
-- Done
-- Did not work
+- No other plan: "No other plan is available"
+- Toast: "[organisation] is now on [plan]"
+- Did not work: "This plan is not available for this organisation"
+- Not allowed: "You can't change this organisation's plan"
 
 ## Rules the design must follow
 
 - The window stays hidden until payments start.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

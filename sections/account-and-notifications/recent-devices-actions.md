@@ -12,14 +12,22 @@ The Recent Devices table has a new last column where a person signs out one devi
 
 ## Screens and states to draw
 
-- Table with the sign-out column
-- Asks before signing out all other devices
+- Table with the sign-out column: "This device" on the device in use, "Sign out" on the others, and the button "Sign out all other devices"
+- Confirm: "Sign out this device?"
+- Confirm: "Sign out all other devices? You stay signed in here."
+- Toast: "Device signed out"
+- Toast: "Other sign-ins ended: [n]"
+- Error: "This is the device you are using now. To sign out here, use Logout in your profile menu."
+- Error: "This sign-in was not found. Refresh the list."
+- A device we do not know: "Unknown device"
 - Table on a phone
 
 ## Rules the design must follow
 
 - The device in use has a "This device" label and has no sign-out in the table.
 - Signing out all other devices asks first.
+- Signing out one device asks first too.
+- Uses the shared look of the section Shared pieces.
 
 ## Questions for you
 
@@ -28,6 +36,7 @@ The Recent Devices table has a new last column where a person signs out one devi
 ## In Figma
 
 - [Recent Devices, without this column](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526414)
+- [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
 ## What it looks like today
 

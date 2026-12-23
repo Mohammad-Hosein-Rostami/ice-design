@@ -12,14 +12,16 @@ What My Memberships shows while it loads, when there is nothing to show, and whe
 
 ## Screens and states to draw
 
-- Loading
+- Loading: grey cards in the shape of the tree
 - Nothing to show
-- Could not load, with Try again
+- Could not load: "Something went wrong. Please try again later." with the button "Try again"
+- Could not load, on a phone
 
 ## Rules the design must follow
 
 - The message sits where the tree would be, not in a pop-up.
 - Try again reads the page again without leaving it.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

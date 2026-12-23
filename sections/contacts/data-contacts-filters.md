@@ -8,7 +8,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20filter%20panel&part=ICE-01.56.05.01%20Data%20Contacts%3A%20filter%20panel)
 
-> The panel is built. The location filter and the list of real roles are not built yet.
+> The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
@@ -16,11 +16,15 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Filter panel with choices made
 - Location filter
 - How the list shows that filters are on
+- No record has a location, so the location filter is not there
 - The panel on a phone
 
 ## Rules the design must follow
 
-- The location filter shows only when at least one record has a location.
+- The panel is called "Filter". Its fields are "Company", "Role", "Source", "Data Contact", "Date From" and "Date To".
+- The first four start on "All" ("All Data Contacts" for the last one).
+- The two buttons are "Remove Filter" and "Apply".
+- Planned: the location filter shows only when at least one record has a location.
 - The role filter should list the roles really in use, not a fixed short list.
 - A list with more than 10 choices gets a search box.
 

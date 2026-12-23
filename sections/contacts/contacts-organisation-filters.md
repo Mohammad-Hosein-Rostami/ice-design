@@ -8,13 +8,14 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=ICE%20Contacts%3A%20organisation%20filters&part=ICE-01.52.36%20ICE%20Contacts%3A%20organisation%20filters)
 
-> The rules marked Planned still wait for a final yes from the product owner.
+> The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem.
 
 ## Screens and states to draw
 
-- Filters closed
+- Filters closed: "ECOSystem" and "MICROSystem", both on "All"
 - Ecosystem and organisation chosen
 - Organisation list with a search box
+- Filters above an empty list
 - Filters on a phone
 
 ## Rules the design must follow
@@ -22,11 +23,13 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 - The chosen ecosystem decides which organisations are listed.
 - Only the person's own organisations are listed.
 - A list with more than 10 organisations gets a search box.
-- Planned: the old filter by type of contact stays removed.
+- The filters stay usable when the list is empty.
+- The filter by type of contact or role is not shown.
 
 ## In Figma
 
 - [Filter row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2633-201820)
+- [Filter row with the old type filter, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=741-109725)
 
 *No picture yet.*
 

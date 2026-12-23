@@ -4,24 +4,30 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one.
+A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one. It opens from the Notifications button on the card requests page.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contacts%20notifications%20panel&part=ICE-01.52.35%20Contacts%20notifications%20panel)
 
-> Figma has no frame for this panel.
+> Figma has no frame for this panel. The bell in the page header is another part.
 
 ## Screens and states to draw
 
-- Panel with new and seen items
-- Tabs All, Unread and Seen
-- Empty
+- Button "Notifications" with the unread number, and without one
+- Panel "Contact Notifications" with new and seen lines
+- Tabs "All", "Unread" and "Seen"
+- One line of each kind: "New Card Request", "Card Request Accepted", "Card Request Declined", "Reciprocal Card Sharing Declined", a request sent again, a shared card taken back
+- Button "Mark as Seen" on a line, and could not be marked
+- Empty: "No contact notifications"
 - Loading, and could not load
+- "Previous" and "Next" under a long list
 - After accepting a request
+- The panel on a phone
 
 ## Rules the design must follow
 
 - Opening a request marks it as seen.
 - After a request is accepted, the button says "Go to Card Holder" (the cards other people shared with you).
+- "Reciprocal Card Sharing Declined" means: the other person took your card but did not send theirs. Plainer words are welcome.
 
 *No picture yet.*
 

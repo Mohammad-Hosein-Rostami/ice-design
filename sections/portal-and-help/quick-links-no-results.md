@@ -8,6 +8,8 @@ Quick Links are a person's own shortcuts. In the window that adds them, a search
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Add%20Quick%20Links%3A%20nothing%20found&part=ICE-01.99.08.01%20Add%20Quick%20Links%3A%20nothing%20found)
 
+> The product owner chose this on purpose: the words are "No results found".
+
 ## Screens and states to draw
 
 - Search with no match
@@ -16,6 +18,7 @@ Quick Links are a person's own shortcuts. In the window that adds them, a search
 
 - The words are "No results found".
 - A tab with nothing in it is hidden.
+- The look comes from "No search result" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

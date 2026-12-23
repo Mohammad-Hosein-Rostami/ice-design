@@ -1,0 +1,1370 @@
+{
+ "section": "ICE staff dashboard",
+ "order": 12,
+ "parts": [
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-dashboard-frame",
+   "title": "Staff dashboard: frame, menus and phone layout",
+   "what": "The space where ICE's own staff work. There is one staff role, the ICE operator (a member of ICE's own staff), who does everything: organisations, requests for help, billing and the health of ICE.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Frame: side menu, top bar and page area. A line under the logo says \"Staff\"",
+    "Top bar: the staff member's name with the mark \"ICE operator\", the bell, the language and \"Log out\"",
+    "Menu: Home, Support desk, Organisations, People, Access requests, My access, Plans, Payments, ICE health, Notices, Change log",
+    "Built today: the mark \"ICE operator\" under the person's own name in the normal user menu",
+    "Phone: the menu becomes a drawer",
+    "Phone: a wide table scrolls inside its card and its first column stays readable"
+   ],
+   "rules": [
+    "There is one staff role: the ICE operator.",
+    "ICE staff work in a space of their own, apart from the customers' pages.",
+    "The layout follows the Collaboration Zone.",
+    "Planned: the staff side looks clearly different from the customer side, for example by the colour of the top bar.",
+    "No customer menus, no mini sidebar and no Quick Links here.",
+    "Only staff see the staff mark, and only on themselves. Customers never see it.",
+    "Planned: reading, the support desk and small changes all work on a phone, 375 px wide.",
+    "Planned: the menu words and their order, as listed above.",
+    "English only at launch."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The layout follows the Collaboration Zone's own frame. Only the mark under the name is built."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-dashboard-sign-in",
+   "title": "Staff dashboard: arriving, and when the role has ended",
+   "what": "A staff member signs in and lands on their own dashboard. If the authenticator app is missing, or the role has ended, a page says so and shows the next step.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "After sign-in: loading, then the person's own dashboard",
+    "Only if one account may be both staff and customer: \"Where do you want to go?\" with \"Staff dashboard\" and the person's organisations",
+    "Authenticator app missing: title \"Set up an authenticator app\", text \"Staff pages open only with an authenticator app. It takes about two minutes.\", buttons \"Set up now\" and \"Log out\"",
+    "The role ended while a page was open: \"Your staff role has ended. You can still use ICE as a normal member.\" with \"Go to ICE\"",
+    "Signed out: \"Please sign in again\""
+   ],
+   "rules": [
+    "Staff go straight to their dashboard. They never see the profile picker or an organisation first.",
+    "Planned: a staff account is separate from a customer account, so the \"Where do you want to go?\" page is not needed.",
+    "Planned: the set-up steps are the same windows as in Account Settings, Security. There is no \"later\" button.",
+    "Planned: when a role ends, everything on the screen goes away at once.",
+    "Nobody can give themselves a staff role."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: account side menu. The set-up windows belong to its Security page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Two points wait for the product owner: whether the authenticator app is a must for all staff, and whether one account may be both staff and customer. The \"Where do you want to go?\" page may not be needed."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-home-pages",
+   "title": "Staff dashboard: home page",
+   "what": "The first page after sign-in for the ICE operator (a member of ICE's own staff). It shows cards with the work that waits, from requests for help to organisations.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Home\", cards about requests for help: \"Requests waiting for support\", \"Your open access\" with the time left, \"Waiting for the customer\"",
+    "\"Home\", cards about ICE: \"Suspended organisations\", \"Admin Controller invitations that ended\", \"ICE health\"",
+    "\"Home\", list \"Latest changes\" with \"See all\"",
+    "Empty: \"Nothing is waiting for you\"",
+    "One card could not load, with \"Try again\"",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Planned: the cards show counts only, and each card leads to its list.",
+    "Planned: no money figures on these pages.",
+    "Planned: while a staff member has open access to a customer's content, that card is always first.",
+    "An Admin Controller is the person who runs an organisation in ICE."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: business overview. Use the card layout only",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, this page also gets a card for what waits for them."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-shared-states",
+   "title": "Staff dashboard: list states and result messages",
+   "what": "The states that every table and every form of the staff dashboard share.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Table: loading, with grey placeholder rows",
+    "Table: empty. Each page has its own text",
+    "Table: \"Nothing matches your filters\" with \"Clear filters\"",
+    "Table: \"We couldn't load this\" with \"Try again\"",
+    "Table: more rows, with \"Load more\"",
+    "Table: \"Updated [time]\" and \"Refresh\"",
+    "Toast: \"Saved\"",
+    "Toast: \"Nothing changed\"",
+    "Error: \"You need to confirm it is you\"",
+    "Error: \"This is for ICE operators\"",
+    "Error: \"Someone else changed this a moment ago. The page is up to date now, check it and try again.\"",
+    "Error: \"This organisation was not found\"",
+    "Error: \"ICE could not save this. Nothing was changed. Try again.\""
+   ],
+   "rules": [
+    "Planned: 20 rows a page.",
+    "Planned: when a later read fails, the rows stay on the screen and a toast tells it.",
+    "Planned: an error about one field stays under that field. An error about a rule stays in the form. Only results use a toast.",
+    "Planned: a change that alters nothing leaves no line in the change log."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, for the table: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-confirm-a-change",
+   "title": "Staff dashboard: steps before a change is saved",
+   "what": "Every change that staff make follows the same steps: fill in the form with a ticket reference, confirm who you are, and for the biggest changes type the organisation's id.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Window \"Confirm it is you\": \"Enter your password and the code from your authenticator app.\", fields \"Password\" and \"Code\", buttons \"Cancel\" and \"Confirm\"",
+    "The same window, wrong entry: \"The password or code is not right\"",
+    "The same window, too many tries: \"Too many tries. Try again in [minutes] minutes\"",
+    "Field \"Ticket reference\", hint \"The support request or ticket this belongs to, for example SUP-1024\"",
+    "Ticket reference, empty: \"Enter a ticket reference\"",
+    "Ticket reference, wrong form: \"Use letters, a dash and numbers, like SUP-1024\"",
+    "Field \"Reason\" with a counter to 500",
+    "Line under both fields: \"Do not write names or private details here.\"",
+    "Type to confirm: \"To go on, type the organisation's id: [id]\", with the button off until it matches",
+    "Type to confirm, wrong text: \"This does not match\""
+   ],
+   "rules": [
+    "Every staff change is recorded.",
+    "Planned: a ticket reference is a must for every change.",
+    "Planned: one confirmation is good for 5 minutes. Within that time the window does not come back.",
+    "Planned: the window opens over the form, and the form keeps what was typed. It also comes back when the 5 minutes end while a form is open.",
+    "Planned: typing the id is asked only for suspend, reinstate and delete. Pasting is allowed.",
+    "Planned: the organisation's name and status show above the field, so staff can check it is the right one."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The nearest screens are the two-step sign-in windows in Account Settings, Security. The product owner has not confirmed these steps yet."
+  },
+  {
+   "id": "ICE-01.18.22",
+   "slug": "support-desk",
+   "title": "Support desk",
+   "what": "The page where ICE's own staff see everyone's requests for help, open one, answer it and close it. Today it sits in the account menu; it moves into the staff dashboard.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "List \"Support desk\": filter \"Status\" with \"Waiting for support\", \"Answered\" and \"Closed\"; buttons \"Refresh\" and \"Load more\"",
+    "List columns: \"Number\", \"Subject\", \"Person\", \"Organisation\", \"Category\" (\"Account\", \"Billing\", \"Technical problem\", \"Other\"), \"Last update\". A missing value shows a dash",
+    "List, empty: \"Nothing here\"",
+    "List, new for the dashboard: search by number or person, a filter for Category, and a column \"Waiting since\"",
+    "One request: title \"[number]: [subject]\" and \"Refresh\"",
+    "One request, card about the person: \"Person\", \"Sign-in email\", \"Organisation\", \"Language\"",
+    "One request, new for the dashboard: three links beside the person, \"Open person\", \"Open organisation\" and \"Ask for access\"",
+    "Conversation with the box \"Message\" and the buttons \"Reply\" and \"Close request\". Each message shows its writer; a staff member who left shows as \"Former staff member\"",
+    "Confirm: \"Close this request? You can't reply to it afterwards.\"",
+    "Closed: \"This request is closed and takes no more replies\"",
+    "Toast: \"Reply sent\"",
+    "Toast: \"Request closed\"",
+    "Error: \"This request was not found. Refresh the list.\"",
+    "Error: \"This request has reached its message limit and takes no more replies\"",
+    "Error: \"Support is not available right now. Try again later.\"",
+    "List and conversation could not load: the reason, with \"Try again\"",
+    "Loading: list and conversation",
+    "For anyone who is not ICE staff: \"This page is for ICE staff\"",
+    "Files in a request, only if they are allowed: \"Attach a file\", \"Uploading\", \"Remove\", \"Download\"",
+    "Files, refused: \"This file type is not allowed\", \"This file is too large\", \"This file was blocked because it may be harmful\"",
+    "List and conversation on a phone"
+   ],
+   "rules": [
+    "Only the ICE operator (a member of ICE's own staff) can use it; anyone else sees a message.",
+    "The list opens on requests that wait for support. New requests appear by themselves.",
+    "Staff see each other's names.",
+    "Planned: people still send support requests, and they still read \"ICE Support\" as the sender of a reply.",
+    "Planned: the list scrolls sideways on a phone, as today.",
+    "A reply that could not be sent keeps its text.",
+    "If the person closes the request in the meantime, the confirm window closes by itself and the closed message shows.",
+    "Planned: the three links carry the request's number along as the ticket reference.",
+    "If files are allowed, every file is checked for viruses before staff can open it.",
+    "Planned: a file that a person adds to a request needs no extra permission to open."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
+    },
+    {
+     "label": "Nearest frame only: Help",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
+    },
+    {
+     "label": "Nearest frame only: common questions",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/support-desk-01-computer.png",
+     "caption": "List could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-02-computer.png",
+     "caption": "A conversation, seen by ICE staff",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-03-phone.png",
+     "caption": "List could not load, on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-04-phone.png",
+     "caption": "List on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-desk-05-phone.png",
+     "caption": "A conversation on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The desk is built with our own simple look. Files, search, the Category filter, \"Waiting since\" and the three links are not built. The message for people who are not ICE staff still has an older text today."
+  },
+  {
+   "id": "ICE-01.61.07",
+   "slug": "enter-an-organisation",
+   "title": "Enter an organisation (until the staff dashboard is ready)",
+   "what": "Today ICE staff pick an organisation here and open it to help with its setup. This page is temporary: the Organisations list of the staff dashboard takes its place.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Page \"Enter an organisation\": field \"ECOSystem\", field \"Organisation name\" with the hint \"Pick an ECOSystem first\"",
+    "Result rows: name, ECOSystem and status. The statuses are \"Draft\", \"In setup\", \"Ready\", \"Live\", \"Suspended\", \"Cancelled\"",
+    "No result: \"No organisation matches\"",
+    "Too many results: \"More organisations match. Type more of the name.\"",
+    "Loading, and could not load. Both are missing today",
+    "Not built yet, for other people: \"This page is for ICE staff\"",
+    "Toast: \"Your own membership in this organisation is suspended, so you can't enter it as staff\"",
+    "Toast: \"This organisation is entered with another sign-in of yours. Use that sign-in to enter it.\"",
+    "The row \"Enter an organisation\" in the account side menu and in the user menu, with a door icon",
+    "The button \"Enter an organisation\" in the setup header beside the ICE logo, and in the profile picker after sign-in"
+   ],
+   "rules": [
+    "Only ICE staff see the page and the ways to it.",
+    "The list shows 20 results at most.",
+    "When an organisation cannot be opened, staff stay on this page and see a toast.",
+    "ECOSystems are the main areas of ICE, such as Innovation and Nomad.",
+    "In the user menu this row stays usable during a setup, because it is the way out.",
+    "The page and all four ways to it go away when the staff dashboard is ready."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the profile picker next to it",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. It is temporary. Waits for the product owner: whether ICE staff keep helping organisations to finish their setup, and where. There is no picture yet."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-organisations-list",
+   "title": "Staff: list of organisations",
+   "what": "The ICE operator (a member of ICE's own staff) searches for an organisation here and opens it.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Table with the columns \"Organisation\", \"ECOSystem\", \"Status\", \"Members\", \"Plan\", \"Created\"",
+    "The status as a label: Draft, In setup, Ready, Live, Suspended, Cancelled",
+    "Search by name or id, and filters \"ECOSystem\" and \"Status\"",
+    "Later filters: \"Plan\" and \"Payment\"",
+    "Empty: \"No organisations yet\"",
+    "Nothing matches, loading, and could not load",
+    "The list on a phone"
+   ],
+   "rules": [
+    "Staff see only basic facts, such as names, counts and status.",
+    "ECOSystems are the main areas of ICE, such as Innovation and Nomad.",
+    "Planned: these columns.",
+    "Planned: the list cannot be downloaded."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, for the table: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-one-organisation",
+   "title": "Staff: one organisation, overview and people",
+   "what": "The page of one organisation. The first tab shows its main facts and the actions; the second tab lists its people, so staff can find the member who needs help.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Header: name, ECOSystem, status and \"Copy id\"",
+    "Tabs: Overview, People, Plan and limits, Closed functions, Admin Controllers, Billing, Change log",
+    "Overview, facts: \"Created\", \"Went live\", \"Members\", \"Admin Controllers\", \"Plan\", \"Storage used\", \"Call minutes this month\"",
+    "Overview: menu \"Actions\" with \"Suspend\", \"Reinstate\", \"Delete\"",
+    "Suspended organisation, red band: \"Suspended since [date] by [operator]\"",
+    "People, columns: \"Name\", \"Email\", \"Role\", \"Member type\" (Staff, Sponsored, Nomad), \"Status\", \"Last sign-in\"",
+    "People: search, and filters for type and status",
+    "People, second list \"Invitations\": \"Email\", \"Sent\", \"Ends\", \"Status\"",
+    "Both tabs: loading, empty and could not load",
+    "Both tabs on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this page.",
+    "Staff see names, counts and status here, never the content of chats, emails, files or recordings.",
+    "Planned: the People tab is read only. The organisation itself changes the roles of its people.",
+    "A row in People opens that person's page.",
+    "Admin Controllers are the people who run the organisation. A Sponsored member is an outside person it brings in. A Nomad has no organisation of their own.",
+    "Planned: the facts and columns as listed above.",
+    "Planned: no message counts per person, and no names of files or groups."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a person's email and last sign-in count as basic facts that staff may see. We plan to show both."
+  },
+  {
+   "id": "ICE-01.11.06",
+   "slug": "staff-plan-and-limits",
+   "title": "Staff: plan and limits of one organisation",
+   "what": "A tab on the page of one organisation. It shows the plan and every limit with its use. An ICE operator (a member of ICE's own staff) can change the plan, give this organisation another limit, or repair a wrong count.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Page: \"Plan\" and \"Version\", then a table with \"Limit\", \"From the plan\", \"For this organisation\", \"Used\", \"When it is reached\" (Stop or Warn), \"Ends on\"",
+    "Label on a limit set by hand: \"Changed for this organisation\"",
+    "Buttons: \"Change plan\", \"Change a limit\", \"Compare the counts\"",
+    "Window \"Change plan\": \"New plan\", the table \"What changes\" with now and after, \"Reason\", \"Ticket reference\", \"Save\"",
+    "Change plan, warning: \"[organisation] already uses more than this plan allows. Nothing is deleted; new items are stopped.\"",
+    "Toast: \"[organisation] is now on [plan]\"",
+    "Window \"Change a limit\": \"Limit\", the switch \"No limit\", \"Amount\", \"When it is reached\" with \"Stop new items\" or \"Only warn\", \"Ends on\" (optional), \"Reason\", \"Ticket reference\"",
+    "Change a limit: warning when the amount is under what is used now, and error when the end date is in the past",
+    "Toast: \"Limit saved\"",
+    "Confirm: \"Use the plan's limit again\"",
+    "Toast: \"The plan's limit is used again\"",
+    "Window \"Compare the counts\": \"Who\" (the organisation or a member), \"Limit\", \"Period\", \"Shown now\", \"Really used\"",
+    "Compare, nothing wrong: \"All counts are right\"",
+    "Compare, something wrong: the button \"Repair [number] counts\"",
+    "Toast: \"[number] counts repaired\"",
+    "Error: \"Only some were repaired. Run it again.\"",
+    "Saved, and could not save",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this page.",
+    "ICE staff work in a space of their own, apart from the customers' pages.",
+    "Staff see names, numbers and status, not the content of chats, emails or files.",
+    "Staff write a reason for a change, and every change is recorded.",
+    "Planned: a plan change starts at once.",
+    "Planned: only plans of the same ECOSystem (main area of ICE, such as Innovation or Nomad) can be chosen.",
+    "Planned: limits set by hand stay on top of a new plan, and the window lists them.",
+    "Limits have the same names as for customers: \"File storage\", \"Data contacts\", \"Card requests\", \"Call minutes\", and later \"Seats\".",
+    "Planned: unlimited is shown as a word, not as a number.",
+    "Planned: an amount under what is used now shows a warning and can still be saved.",
+    "Planned: one save can change 100 limits at most.",
+    "Planned: the differences always show before a repair. Each repaired count is one line in the change log.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: rules and plans",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799"
+    },
+    {
+     "label": "Nearest frame for tables: activity log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No current frame exists. This page used to be one part together with stopping an organisation and naming an Admin Controller; those now have their own parts in this section."
+  },
+  {
+   "id": "ICE-01.11.23",
+   "slug": "staff-closed-functions",
+   "title": "Staff: close a function for one organisation",
+   "what": "A tab on the page of one organisation. An ICE operator (a member of ICE's own staff) closes one zone or function for this organisation only, for a repair or a fault, and opens it again.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Table: \"What is closed\", \"How\" (Read only, Closed), \"Why\" (Maintenance, Fault), \"Message to people\", \"From\", \"Until\", \"State\" (Planned, Closed now)",
+    "Empty: \"Nothing is closed for this organisation\"",
+    "Note on the page: \"Closures for all of ICE are on the Notices page.\"",
+    "Window \"Close a function\": \"Zone or function\", \"Read only\" or \"Closed\", \"Maintenance\" or \"Fault\", \"Message to people\", \"From\", \"Until\", \"Ticket reference\"",
+    "In the window: a preview of what the customer sees in place of the function",
+    "Too many: \"There are already 10. End one first.\"",
+    "Toast: \"[function] is closed for [organisation]\"",
+    "Confirm: \"Open [function] again for [organisation]?\"",
+    "Toast: \"[function] is open again\"",
+    "Error: \"This was already ended\"",
+    "Take back a planned one before it starts",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this page.",
+    "The customer sees the message in place of the closed function.",
+    "The message has 200 characters at most.",
+    "At most 10 can be open at once.",
+    "Planned: people see the change after about 12 seconds.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. Our defaults; the product owner has not confirmed them yet."
+  },
+  {
+   "id": "ICE-01.90.01",
+   "slug": "staff-suspend-organisation",
+   "title": "Staff: suspend an organisation and bring it back",
+   "what": "An ICE operator (a member of ICE's own staff) stops a whole organisation, or opens it again. Its Admin Controllers (the people who run it) hear about it.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Confirm \"Suspend [organisation]?\": \"Its people can't use it until you reinstate it. Members, roles and data stay.\"",
+    "In that window, the list \"What goes on\": \"Running calls go on until people leave\", \"Open message screens close within about 5 minutes\", \"Reminders are still sent\"",
+    "In that window, a hint: \"To close one function only, use Closed functions.\" Then the ticket, the typed id and the button \"Suspend\"",
+    "Toast: \"[organisation] is suspended\"",
+    "Error: \"It is already suspended\"",
+    "Error: \"This organisation is cancelled\"",
+    "Error: \"This is the shared space of Nomads and can't be suspended\"",
+    "Confirm \"Reinstate [organisation]?\": \"It goes back to: [status before].\" Then the ticket, the typed id and the button \"Reinstate\"",
+    "Toast: \"[organisation] is open again\"",
+    "Error: \"It is not suspended\"",
+    "Blocked for an unpaid bill: \"It is blocked because a bill is unpaid. It opens when the bill is paid.\"",
+    "Email and bell to the Admin Controllers: \"ICE has suspended [organisation]\" with \"Contact ICE Support\"",
+    "Email and bell to the Admin Controllers: \"[organisation] is open again\"",
+    "Both windows on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can suspend and reinstate.",
+    "Members, roles and data stay.",
+    "People who also belong to other organisations keep working there.",
+    "The organisation goes back to the status it had before, for example In setup.",
+    "Planned: an organisation blocked for an unpaid bill is not opened here. It opens when the bill is paid.",
+    "A Nomad is a person with no organisation. Their shared space cannot be suspended.",
+    "Planned: the Admin Controllers are told, without the reason and without the staff member's name.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. What the people of a stopped organisation see is in the section about billing, in the part about a blocked organisation. Waits for the product owner: whether ICE tells the Admin Controllers, and whether it gives the reason."
+  },
+  {
+   "id": "ICE-01.60.13",
+   "slug": "staff-name-admin-controller",
+   "title": "Staff: name an Admin Controller for an organisation",
+   "what": "An Admin Controller is a person who runs an organisation in ICE. When an organisation has none left, it asks ICE in writing, and an ICE operator (a member of ICE's own staff) invites a new one here.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Tab \"Admin Controllers\", list: \"Name\", \"Email\", \"Status\", \"Since\"",
+    "Second list \"Invitations\": \"Name\", \"Email\", \"Status\" (Waiting, Ended), \"Ends\", with the actions \"Send again\" and \"Take back\"",
+    "Band when nobody is left: \"This organisation has no active Admin Controller\"",
+    "Button \"Name an Admin Controller\", on, and off with \"It already has an Admin Controller. They can add another one.\"",
+    "Window: \"Email\", \"Given name\", \"Family name\", \"Mobile\", \"Country\", \"Ticket reference\", the check box \"The request came from the registered email of the Authorised Person\" and \"Send invitation\"",
+    "Toast: \"Invitation sent to [email]\"",
+    "Error: \"It already has an Admin Controller\"",
+    "Error: \"Its first set-up of an Admin Controller is not finished\"",
+    "Error: \"The organisation is not open\"",
+    "Error: \"This email belongs to someone who can't be named\"",
+    "Error: \"This person is already invited\"",
+    "Send again, toast: \"Sent again. It now ends on [date].\"",
+    "Send again, error: \"Wait [seconds] seconds before sending again\"",
+    "Take back, confirm: \"Take back the invitation to [name]? The link stops working.\"",
+    "Take back, toast: \"Invitation taken back\"",
+    "Error: \"This invitation is no longer waiting\"",
+    "Error: \"The organisation already has an Admin Controller\"",
+    "Email to the invited person: \"ICE invites you to run [organisation]\", \"The organisation asked ICE to name you as its Admin Controller.\", buttons \"Accept\" and \"Not me\"",
+    "Page behind the email: accepted, ended, taken back, already answered",
+    "How many are allowed: \"Admin Controllers: [number] of [limit]\" and \"Raise the limit\"",
+    "Window for the limit: \"New limit\" and the ticket, then the toast \"Limit saved\"",
+    "The tab, the email and the page on a phone"
+   ],
+   "rules": [
+    "The person must accept before anything changes.",
+    "An organisation may have two Admin Controllers. ICE can raise this number.",
+    "Planned: lowering the number removes nobody.",
+    "Planned: a new link replaces the old one.",
+    "Planned: the list also shows invitations that the organisation sent itself.",
+    "Planned: the button works only while the organisation has no active Admin Controller.",
+    "Planned: the email and the page are today's Admin Controller invitation with another first line.",
+    "Planned: when the person says no, operators see it in this tab. They get no email.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether ICE may also name someone while an Admin Controller is active, whether the person must already be a member of the organisation, and where ICE raises the number.",
+   "also": [
+    "ICE-01.83.04"
+   ]
+  },
+  {
+   "id": "ICE-01.60.27",
+   "slug": "staff-end-admin-controller",
+   "title": "Staff: end the role of an Admin Controller who left",
+   "what": "An Admin Controller is a person who runs an organisation in ICE. When one has left the company, someone above them ends the role, so that a new one can be named.",
+   "state": "needs-decision",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Row action in the \"Admin Controllers\" tab",
+    "Confirm \"End [name]'s role as Admin Controller?\": \"They stay a member. If they are the last one, name a new one right after.\" Then the ticket and the button \"End role\"",
+    "Toast: \"[name] is no longer an Admin Controller\"",
+    "Bell notice to the person whose role ended",
+    "The window on a phone"
+   ],
+   "rules": [
+    "Admin Controllers cannot remove each other. Only a higher account can.",
+    "Planned: the person stays a member of the organisation.",
+    "Planned: the higher account is an ICE operator (a member of ICE's own staff).",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which higher account ends the role. If it is not an ICE operator, this window moves to another place, so it is built late."
+  },
+  {
+   "id": "",
+   "slug": "staff-delete-organisation",
+   "title": "Staff: delete an organisation",
+   "what": "An ICE operator (a member of ICE's own staff) deletes an organisation. The customer hears about it before anything is deleted.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": null,
+   "draw": [
+    "Window \"Delete [organisation]?\": what is lost in counts (members, storage, groups), the ticket, the typed id and the button \"Delete\"",
+    "Toast: \"[organisation] will be deleted on [date]\"",
+    "Email to the Admin Controllers: \"[organisation] will be deleted on [date]\", \"Download its data before then\", \"This was not me: contact ICE Support\"",
+    "Page when a member signs in later: \"This organisation was closed\"",
+    "The window and the email on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can delete an organisation.",
+    "Planned: all Admin Controllers (the people who run the organisation) are told, and the data stays for 90 days, the same as for an unpaid organisation.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: what \"deleted\" means, for how many days it can be undone, whether the customer must have asked for it, and whether this is needed at launch."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-find-person",
+   "title": "Staff: find a person and see their page",
+   "what": "Staff look up one person who needs help, by email, name or request number. The person's page shows basic facts about the account and the actions that help them.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Page \"Find a person\" with the field \"Email, name or request number\"",
+    "Before a search: \"Search to find a person\"",
+    "Results: \"Name\", \"Sign-in email\", \"Organisations\", \"Account\" (Open, Deleted, Locked for now)",
+    "No result: \"Nobody matches\"",
+    "One person, facts: \"Name\", \"Sign-in email\", \"Language\", \"Last sign-in\", \"Two-step sign-in: on or off\", \"Account: open\"",
+    "One person, list \"Organisations\" with role and status, and list \"Invitations\"",
+    "One person, actions: \"Send the invitation again\", \"Send a password-reset email\", \"Unlock sign-in\", \"Help with lost sign-in\"",
+    "Loading, and could not load",
+    "Both pages on a phone"
+   ],
+   "rules": [
+    "Only ICE operators (ICE's own staff) can open this page and use its actions.",
+    "No messages, files, contacts or calendar here, not even their names.",
+    "Staff cannot open ICE as if they were the person.",
+    "Planned: there is no list of all people and no download. Staff must search first.",
+    "Planned: a phone number shows only its last digits."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which facts staff may see, for example the last sign-in and the phone number."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-help-actions",
+   "title": "Staff: small help actions for a person",
+   "what": "Four actions on a person's page for the ICE operator (a member of ICE's own staff): send an invitation again, send a password-reset email, let someone try to sign in again, and restore a deleted account.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Confirm: \"Send the invitation to [email] again?\"",
+    "Toast: \"Invitation sent again\"",
+    "Error: \"It was already accepted\"",
+    "Error: \"It was taken back by the organisation\"",
+    "Error: \"Wait [seconds] seconds before sending again\"",
+    "Confirm \"Send a password-reset email to [email]?\": \"Only the person sees the link. You never see or choose a password.\"",
+    "Toast: \"Password-reset email sent\"",
+    "Error: \"This person signs in through another service, so ICE has no password for them\"",
+    "Label on the person's page: \"Sign-in paused until [time]\"",
+    "Confirm: \"Let [name] try again now?\"",
+    "Toast: \"[name] can sign in again\"",
+    "Label on the person's page: \"Deleted. Erased for good on [date]\"",
+    "Confirm \"Restore [name]'s account?\" with the ticket",
+    "Toast: \"The account is open again\"",
+    "Error: \"It was already erased\"",
+    "The windows on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can use these actions.",
+    "Planned: staff cannot change the email or the role in an invitation.",
+    "Staff never see or set a password.",
+    "Unlocking changes neither the password nor the two-step sign-in.",
+    "The password-reset email is the one that exists today.",
+    "Customers are told today that ICE can restore a deleted account within 30 days.",
+    "Planned: the restore action is here. The person asks from their sign-in email and gets an email when the account is back."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether restoring an account belongs on this page. The unlock button may not be needed, because the pause ends by itself after a while."
+  },
+  {
+   "id": "ICE-01.61.09.01",
+   "slug": "support-reset-tool",
+   "title": "Staff: help someone who cannot sign in",
+   "what": "The ICE operator (a member of ICE's own staff) uses this when a person has lost the phone with their sign-in codes or can no longer open their email. After an identity check, the operator resets the second sign-in step or changes the sign-in email.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Open it from the person's page: \"Help with lost sign-in\"",
+    "Find the person",
+    "Identity check, with each step done or waiting",
+    "Waiting for the organisation to confirm",
+    "Waiting time for a Nomad, with the date it ends",
+    "Reset the second sign-in step: reason and confirm",
+    "Change the sign-in email: reason and confirm",
+    "Done, and refused",
+    "History of what staff did",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this tool.",
+    "Nothing changes before the identity check is finished.",
+    "For a member of an organisation, their Admin Controller (the person who runs an organisation in ICE) confirms first.",
+    "For a Nomad (a person with no organisation), there are extra checks and a waiting time: 72 hours for a lost phone, 7 days for a lost mailbox. ICE sends them an email about the change.",
+    "Planned: the page shows which step waits and until when, and nothing else.",
+    "Staff must write a reason for every action.",
+    "Every action is recorded.",
+    "Planned: the tool is in the staff dashboard, on the person's page."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Help page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
+    },
+    {
+     "label": "Nearest frame: Help page, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
+    },
+    {
+     "label": "Nearest frame: questions and answers page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/billing-and-support/support-reset-tool-01-computer.png",
+     "caption": "The support desk today, when it cannot load. The reset tool is not in it yet",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/billing-and-support/support-reset-tool-02-phone.png",
+     "caption": "The support desk today with a list of requests from made-up test people",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/billing-and-support/support-reset-tool-03-phone.png",
+     "caption": "One support request today, from a made-up test person",
+     "device": "phone"
+    }
+   ],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not."
+  },
+  {
+   "id": "ICE-01.61.09",
+   "slug": "sign-in-reset-customer-side",
+   "title": "Lost sign-in: what the customer sees",
+   "what": "When ICE helps someone who lost their sign-in, the Admin Controller (the person who runs an organisation in ICE) is asked whether the request is real. The person gets an email at each step and can stop it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Bell and email to the Admin Controllers: \"ICE asks you to confirm [name]\"",
+    "Page to answer: \"[name] lost access to their account. Is this request really from them?\", \"Speak to them first, by phone or in person.\", buttons \"Yes, it is them\" and \"No\"",
+    "After yes: \"Thank you. ICE goes on.\"",
+    "After no: \"Nothing was changed.\"",
+    "Too late: \"This question has ended\"",
+    "Already answered: who answered",
+    "Email to the person: \"Someone asked ICE to reset your sign-in\", \"It happens on [date]. If this was not you, stop it here.\"",
+    "Email to the person: \"Your two-step sign-in was reset\"",
+    "Email to the person: \"Your sign-in email was changed\"",
+    "Page after stopping: \"The request is stopped\"",
+    "The pages and emails on a phone"
+   ],
+   "rules": [
+    "For a member of an organisation, an Admin Controller must confirm before anything changes.",
+    "A Nomad (a person with no organisation) gets a waiting time and an email, also to the old address.",
+    "Planned: the answer of one Admin Controller is enough. The others see who answered.",
+    "Planned: members of an organisation get these emails too.",
+    "Planned: the link to stop works without signing in, until the waiting time ends.",
+    "English only at launch."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "This is a screen for customers, so it needs your design. No frame exists. Waits for the product owner: what happens when the person who lost the sign-in is the only Admin Controller."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-ask-for-access",
+   "title": "Staff: ask to see a customer's content",
+   "what": "Staff cannot read a customer's chats, emails, files or recordings on their own. When a request for help needs it, they ask for one named thing, for a short time, and say why.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Window \"Ask for access\": \"Whose\" (organisation or person)",
+    "\"What exactly\": \"One conversation\", \"One email thread\", \"One file or folder\", \"One recording\", and a field to describe it",
+    "\"Why\" (the customer reads this) and \"Ticket reference\"",
+    "\"How long\": \"1 hour\", \"2 hours\", \"4 hours\"",
+    "Preview: \"This is what the customer sees\", then the button \"Send\"",
+    "Toast: \"Request sent. The customer is asked now.\"",
+    "Error: \"Say what you need to see\"",
+    "Error: \"You already have a request for this\"",
+    "The window on a phone"
+   ],
+   "rules": [
+    "Every ICE operator (a member of ICE's own staff) follows this path.",
+    "Nothing opens before the customer has said yes.",
+    "The order is: staff ask, the customer agrees, staff look, the time ends.",
+    "Access always has an end time and is recorded.",
+    "Planned: one named thing at a time, 4 hours at most.",
+    "Planned: staff can only read. They cannot write, delete or download.",
+    "The window opens from a support request, a person or an organisation."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether staff may ever write, and what to do when the customer cannot name the thing."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-access-requests",
+   "title": "Staff: list of access requests",
+   "what": "A list of all requests to see a customer's content, and the page of one request with its steps. Staff see here whether the customer has answered.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "List, columns: \"Asked\", \"By\", \"Organisation or person\", \"What\", \"How long\", \"State\", \"Ends\"",
+    "The six states as labels: \"Waiting for the customer\", \"Open now\", \"Ended\", \"Refused by the customer\", \"Not answered in time\", \"Taken back\"",
+    "Filters: state, staff member, organisation",
+    "Empty: \"No requests\"",
+    "One request: a line of steps \"Asked\", \"Customer\", \"Open\", \"Ended\", each with who and when. One page for all six states",
+    "One request, details: what, why, how long and the ticket. The one who asked also sees \"Take back\"",
+    "Loading, and could not load",
+    "The list and the request on a phone"
+   ],
+   "rules": [
+    "Only ICE operators (ICE's own staff) can open this page.",
+    "The order is: staff ask, the customer agrees, staff look, the time ends.",
+    "Access always has an end time and is recorded."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, for the table: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, a request gets one more step before the customer is asked."
+  },
+  {
+   "id": "ICE-01.09.14",
+   "slug": "staff-access-consent",
+   "title": "Let ICE staff look inside",
+   "what": "ICE staff cannot read a customer's chats, emails, files or recordings on their own. When they need to, the customer sees a request, says yes or no, and can later see it again on the same page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Bell: \"ICE asks to see something in [organisation]\"",
+    "Email \"ICE asks for your permission\": what, why, how long, the request number, \"Nothing is opened unless you agree.\", \"It ends by itself on [date] if nobody answers.\" and the button \"See the request\"",
+    "Page \"ICE staff access\" in Admin, Security: \"ICE asks to see\", \"What\", \"Why\", \"For how long\", \"Request number\", \"Asked on\"",
+    "On that page: \"Staff can only look. They can't change, send or download anything.\" and \"You can end it at any time.\"",
+    "Buttons: \"Allow for [length]\" and \"Don't allow\"",
+    "After yes: \"Allowed until [time]\"",
+    "After no: \"Not allowed. ICE is told.\"",
+    "Someone else was first: \"[name] already answered this\"",
+    "Too late: \"This request has ended\"",
+    "Access is on: the card \"Open now: [what], until [time]\" with \"End now\"",
+    "Confirm: \"End ICE's access now?\"",
+    "Toast: \"Access ended\"",
+    "List \"Earlier requests\": \"What\", \"Asked\", \"Answer\", \"Answered by\", \"Ended\"",
+    "No request yet: \"ICE has never asked for access\"",
+    "The same page for a Nomad, in Account, Security: \"your account\" in place of the organisation, and the line \"Others in this conversation may be visible too\"",
+    "Bell to a member whose chat, email or file is opened: \"[admin] let ICE look at [what] until [time]\"",
+    "Loading, and could not load",
+    "Phone layout"
+   ],
+   "rules": [
+    "Any Admin Controller (a person who runs the organisation) can say yes. A Nomad (a person with no organisation) says yes for themselves.",
+    "The access ends by itself after a set time, and it is recorded.",
+    "Without a yes, ICE staff see only basic facts: names, counts and status.",
+    "Customers do not see visits of ICE staff in their own Activity Log. This page lists only the requests the customer was asked about, not what staff did.",
+    "Planned: the two buttons look equal. Neither one is made to stand out.",
+    "Planned: the choices are 1, 2 or 4 hours, and the customer can end the access early.",
+    "Planned: the customer has 12 hours to answer and gets one reminder.",
+    "Planned: the email has no button to agree. The answer is given after signing in.",
+    "Planned: before \"Allow\", the customer enters the password and code again.",
+    "Planned: the member whose content is opened gets a bell notice, without the staff member's name.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: admin Security page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "This is a screen for customers, so it needs your design. The page \"ICE staff access\" is one page with all these states. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether the customer can end the access early, and whether the member is told. Waits for the lawyer: what the other people in a shared conversation must be told."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-open-access",
+   "title": "Staff: while access is open, and when it ends",
+   "what": "After the customer has agreed, the staff member can read the one named thing until the time is over. A bar on every page shows what is open and the time left.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Page \"My access\" with the open access, and empty",
+    "Bar on every page: \"You can see [what] of [organisation] until [time] ([left] left)\", with \"Open it\" and \"End now\"",
+    "Bar near the end: \"10 minutes left\"",
+    "Plain reader for the opened thing, with the mark \"Read only. Every view is recorded.\"",
+    "The time is over: \"Your access has ended\" with \"Ask again\"",
+    "The customer ended it: \"The customer ended the access\" with \"Ask again\"",
+    "Nobody can agree: \"[organisation] has no active Admin Controller, so nobody can agree. Name one first.\"",
+    "The bar and the reader on a phone"
+   ],
+   "rules": [
+    "Access is limited in time and recorded.",
+    "Planned: when access ends, the content leaves the screen at once.",
+    "Planned: only the named thing opens. The reader has no reply, download or forward, and nothing in it links to anything else.",
+    "Planned: the bar and \"End now\".",
+    "An Admin Controller is the person who runs an organisation in ICE. When there is none, one must be named first.",
+    "Planned: no access without the customer's yes at launch, also not in an emergency."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner and the lawyer: whether there is ever access without the customer's yes, for example in danger or on a legal order."
+  },
+  {
+   "id": "ICE-01.11.22",
+   "slug": "staff-change-log",
+   "title": "Staff: change log",
+   "what": "Every change that an ICE operator (a member of ICE's own staff) makes is one line here: who, what, when, and the values before and after. The same list, for one organisation, is a tab on that organisation's page.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Table: \"When\", \"What\", \"Operator\", \"Organisation\", \"Person\", \"Before\", \"After\", \"Ticket\"",
+    "Filter \"Organisation\", and \"Load more\"",
+    "The kinds of change in words: \"Plan published\", \"Plan changed\", \"Limit changed\", \"Function closed\", \"Function opened\", \"Counts repaired\", \"Suspended\", \"Reinstated\", \"Admin Controller invited\", \"Invitation sent again\", \"Invitation taken back\"",
+    "Someone who left: \"Former staff member\"",
+    "Empty: \"No changes yet\"",
+    "Side panel for one line: every column in full, \"Before\" and \"After\" side by side, \"Open organisation\" and \"Copy\"",
+    "Loading, and could not load",
+    "The list and the panel on a phone"
+   ],
+   "rules": [
+    "This log is only in the staff dashboard. Customers do not see it.",
+    "The newest line is on top.",
+    "Nobody can change or delete a line.",
+    "Planned: only ICE operators open this page.",
+    "Planned: ids show small under the names.",
+    "An Admin Controller is the person who runs an organisation in ICE."
+   ],
+   "figma": [
+    {
+     "label": "Early idea for audit and activity logs",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053"
+    },
+    {
+     "label": "Nearest frame, for the table: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+  },
+  {
+   "id": "ICE-01.03.15",
+   "slug": "ice-staff-log",
+   "title": "ICE staff: log of visits and sign-ins",
+   "what": "Two more tabs beside the change log, only for ICE staff. \"Visits\" lists what staff opened at a customer and which request allowed it. \"Sign-ins\" lists sign-ins and can be exported.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Tab \"Visits\": \"When\", \"Staff member\", \"Organisation or person\", \"What was opened\", \"Request\", \"How long\"",
+    "Tab \"Sign-ins\": \"When\", \"Person\", \"Result\", \"Place\", \"Device\"",
+    "Filters for both lists",
+    "Empty, loading, failed",
+    "Details of one line",
+    "\"Export\" with a range of dates",
+    "Confirm: \"This file holds personal data. Keep it only as long as you need it.\"",
+    "Toast: \"The file is ready\"",
+    "Both tabs on a phone"
+   ],
+   "rules": [
+    "It lives in the ICE staff dashboard, a space of its own, apart from the customers' pages.",
+    "The staff dashboard is laid out like the Collaboration Zone.",
+    "Customers do not see this log.",
+    "The page shows names of staff and organisations, not numbers.",
+    "Every line in \"Visits\" leads to the access request that allowed it.",
+    "Planned: only ICE operators (ICE's own staff) open these tabs.",
+    "Planned: sign-ins are kept for 365 days.",
+    "Planned: an export is itself a line in the log."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    },
+    {
+     "label": "Early idea for audit and activity logs",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a page is needed at launch or an export is enough."
+  },
+  {
+   "id": "ICE-01.11.06",
+   "slug": "staff-plans",
+   "title": "Staff: plans of ICE and a new version of a plan",
+   "what": "The list of all plans that ICE offers. An ICE operator (a member of ICE's own staff) opens one, changes its limits or names, and publishes it as a new version.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "List with one tab per ECOSystem: \"Innovation\" and \"Nomad\"",
+    "Columns: \"Plan\", \"Version\", \"Published\", \"Organisations on it\"",
+    "Empty: \"No plans yet\"",
+    "One plan: its limits, and the button \"New version\"",
+    "Form for a new version: the plan's names, the table of limits, \"What changes\", \"Reason\" and the ticket",
+    "Confirm: \"Publish version [number] of [plan]? Organisations on the plan get the new limits.\"",
+    "Toast: \"Version published\"",
+    "Error: \"Someone published a version a moment ago. Check it and try again.\"",
+    "Loading, and could not load",
+    "The list on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this page.",
+    "ECOSystems are the main areas of ICE. Innovation and Nomad (people with no organisation) each have their own plans. School comes later.",
+    "At launch every plan is unlimited, so staff mostly read this page.",
+    "After a price change, a customer keeps the old price until the next renewal and hears about it 30 days before.",
+    "A published version is never edited. A change is always a new version.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: rules and plans",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799"
+    },
+    {
+     "label": "Nearest frame, for the table: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether organisations get new limits at once or at their next renewal. The words of the confirm window depend on it."
+  },
+  {
+   "id": "",
+   "slug": "staff-ice-health",
+   "title": "Staff: ICE health",
+   "what": "One page that tells an ICE operator (a member of ICE's own staff) whether each part of ICE works right now.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "One line per part: \"Website\", \"Chat\", \"Calls\", \"Email\", \"Files\", \"Payments\"",
+    "State of a part: \"Works\", \"Slow\" or \"Down\", with \"Checked [time]\"",
+    "All good: \"Everything works\"",
+    "Loading, and could not load",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Only ICE operators open this page.",
+    "Planned: these six parts.",
+    "Plain words only: no technical words and no technical error texts."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+  },
+  {
+   "id": "ICE-01.13.12",
+   "slug": "staff-notices",
+   "title": "Staff: plan a notice or maintenance",
+   "what": "An ICE operator (a member of ICE's own staff) plans a message for everybody or for one main area of ICE, and ends it. For big repairs the operator can close all of ICE for a while.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Table: \"Message\", \"Where\" (all of ICE, one ECOSystem), \"From\", \"Until\", \"State\"",
+    "Form \"New notice\" with a preview of the banner and of the full page",
+    "Confirm before a full closure: \"Close ICE for everybody?\"",
+    "Toast: \"Notice planned\"",
+    "Toast: \"Notice ended\"",
+    "Error: \"There are already 10\"",
+    "Empty, loading, and could not load",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Planned: only ICE operators open this page.",
+    "A notice has 200 characters at most, and 10 can be open at once.",
+    "ECOSystems are the main areas of ICE, such as Innovation and Nomad.",
+    "Planned: this page is for planned work. For a real emergency there is another way.",
+    "English only at launch.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The banner and the full page that customers see are the part \"Maintenance notice\" in the section about billing, support and system emails."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-later-pages",
+   "title": "Staff: pages that may come later",
+   "what": "Three possible pages for ICE staff. Nobody has decided that they are needed, so they are only listed here.",
+   "state": "needs-decision",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "Permission defaults and rules for all of ICE: which role may do what at the start, with a preview of who is affected",
+    "Function switches for all of ICE",
+    "Help articles: change the questions and answers of the Help page"
+   ],
+   "rules": [
+    "Planned: all three come after launch, if at all.",
+    "A change to the permission defaults touches every organisation, so staff must see who is affected first.",
+    "Closing something for everybody is done with a notice, so the page with function switches is probably not needed.",
+    "The Help page that customers see does not change."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: rules and plans",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. All three wait for the product owner. There are no texts yet."
+  },
+  {
+   "id": "ICE-01.106",
+   "slug": "staff-organisation-billing",
+   "title": "Staff: billing of one organisation",
+   "what": "A tab on the page of one organisation. An ICE operator (a member of ICE's own staff) sees the payments and invoices, makes a trial longer, gives a discount or refunds an invoice.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": null,
+   "draw": [
+    "Page: \"State\" (Free period, Trial until, Paid, Payment failed, Blocked, Ends on), \"Renews on\", \"Monthly or yearly\", \"Seats used\", \"Card ends in [last 4]\", \"Billing contacts\"",
+    "Invoices: \"Number\", \"Date\", \"State\", \"Open\"",
+    "Actions: \"Make the trial longer\", \"Give a discount\", \"Refund\", \"Open in Stripe\"",
+    "Trial window: \"Trial ends on [date]\", \"New end date\", \"Reason\" and the ticket",
+    "Toast: \"The trial now ends on [date]\"",
+    "Error: \"The trial has already ended\"",
+    "Refund window \"Refund invoice [number]\": \"All of it\" or \"A part\" with an amount, \"Reason\", the ticket and the button \"Refund\". It repeats the organisation and the invoice",
+    "Toast: \"Refund sent. The bank needs a few days.\"",
+    "Error: \"More than was paid\"",
+    "Error: \"Already refunded\"",
+    "Error: \"Stripe could not do this\"",
+    "Discount window: \"Discount\", \"For how long\", \"Reason\" and the ticket",
+    "Toast: \"Discount saved\"",
+    "List \"Discounts\" with \"End\"",
+    "No invoices, loading, and could not load",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Only ICE operators can open this page.",
+    "Staff do billing work from operator accounts in this dashboard.",
+    "Payments run through Stripe, an outside payment service.",
+    "Only ICE staff can give a refund. A refund cannot be undone, and it always needs a reason.",
+    "The customer gets the \"refund sent\" email, or the banner that the trial was made longer.",
+    "There are no credits and no free plan.",
+    "Planned: only the last four digits of a card show, never more.",
+    "Planned: a discount is its own line on the customer's invoice.",
+    "Planned: the tab stays hidden until payments start on 15 February 2027.",
+    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: business overview. Use the card layout only",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether ICE gives discounts at all, whether an operator may make a trial longer and by how long at most, and whether this tab must be ready at launch or when payments start. The refund page of the School area is something else."
+  },
+  {
+   "id": "ICE-01.11.07",
+   "slug": "staff-business-overview",
+   "title": "Staff: failed payments and business overview",
+   "what": "The page \"Payments\", only for ICE operators (ICE's own staff). It shows the main figures of the business, such as customers and income, and a list of failed payments.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "Overview with the main figures",
+    "List of failed payments: \"Organisation\", \"Since\", \"Tries\", \"Blocked on\", \"Last email\"",
+    "One failed payment",
+    "No failed payments",
+    "Loading, and could not load with Try again"
+   ],
+   "rules": [
+    "Only ICE staff can open this page. The ICE operator also does the finance work.",
+    "Until this page exists, staff use the reports of Stripe, the outside payment service.",
+    "Planned: money figures of the whole business show only on this page."
+   ],
+   "figma": [
+    {
+     "label": "Early concept: business overview",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854"
+    },
+    {
+     "label": "Early concept: payment problem",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138066"
+    },
+    {
+     "label": "Nearest frame for the layout: Management Information for an admin",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-189747"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. This comes after launch. Which figures the page shows is not decided yet, so it can wait."
+  },
+  {
+   "id": "ICE-01.11.21",
+   "slug": "customer-billing-today",
+   "title": "Customer billing page: every text and state of today",
+   "what": "The page Billings and Plans in Account Settings, as it is built now. This part lists each text and state, so nothing is lost. The new designs are the parts about billing in the section \"Billing, support and system emails\".",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Page \"Billings & Plans\" with \"Refresh\": one card \"Current Plan\" per organisation, \"Your Current Plan is [plan]\", labels \"Standard plan\" and \"Active organisation\"",
+    "On the card: \"My usage\" and, for an admin, \"Organisation usage\"; \"[used] of [limit]\", \"Unlimited\" or \"No usage limits apply\"; rows \"File storage\", \"Data contacts\", \"Card requests\", \"Call minutes\"",
+    "No organisation: \"You are not in any organisation yet\"",
+    "Loading, each card on its own",
+    "One card could not load: \"This part of your account is not available right now. Try again later.\" with \"Try again\"",
+    "Empty: \"No saved payment methods yet\"",
+    "Empty: \"No invoices found\"",
+    "Window \"Upgrade Plan\": \"Choose the plan for [organisation]. It changes now.\", or \"No other plan is available\"",
+    "Toast: \"[organisation] is now on [plan]\"",
+    "Confirm \"Cancel the subscription?\": \"[organisation] keeps its plan until the end of this period, then moves to its standard plan.\", button \"Keep plan\". The second half of this text must change",
+    "Toast: \"The plan ends on [date]\"",
+    "\"Payment Methods\": \"Credit/Debit/ATM Card\", \"Paypal account\", \"Card Number\", \"Expiry Date\", \"CVV Code\", \"Save card for future billing?\"",
+    "\"My Cards\": \"Primary\", \"Card expires at [date]\", \"Edit Card\", \"Set as primary card\"",
+    "Confirm \"Delete this payment method?\": \"[name]'s payment method is removed from your account.\" The word \"your account\" must become the organisation",
+    "Card errors: \"Enter a valid card number\", \"Enter a date as MM/YY that has not passed\", \"Enter the 3 or 4 digit code\"",
+    "Toasts: \"Payment method saved\", \"Card updated\", \"Payment method deleted\"",
+    "Billing address: \"Billing Email Address\", \"TAX ID\", \"VAT Number\", \"Zip Code\" (must become \"Postcode\")",
+    "Toast: \"Billing address saved\"",
+    "\"Invoices\": \"Search invoices\", filter \"All statuses\" with \"Paid\", \"Sent\", \"Draft\", \"Partial payment\", \"Past due\"",
+    "Invoice columns: number, status, \"Client\", \"Total\", \"Issued Date\", \"Balance\", \"Action\" with \"Download invoice [number]\""
+   ],
+   "rules": [
+    "ICE is free at launch. The plan and usage cards are real; cards, address and invoices use sample data and are hidden until payments start.",
+    "One card that could not load never hides the others.",
+    "Only an admin of the organisation sees the buttons to upgrade and to cancel.",
+    "The card, the billing address and the invoices belong to the organisation, not to one person.",
+    "There is no free or standard plan to fall back to once payments start.",
+    "An upgrade charges the difference at once, so the amount must show first.",
+    "Planned: the page of Stripe, the outside payment service, takes the card, so most of the card form goes. There is no PayPal.",
+    "Planned: the invoice list loses \"Client\", \"Draft\" and \"Partial payment\" and gets \"Failed\" and \"Refunded\".",
+    "British words: Postcode, not Zip Code."
+   ],
+   "figma": [
+    {
+     "label": "Billings and Plans, copied from a template and marked as pending",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630"
+    },
+    {
+     "label": "Billings and Plans with payments",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    },
+    {
+     "label": "Early concept: upgrade",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138945"
+    },
+    {
+     "label": "Nearest frame: list of invoices",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12407-456697"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/billing-and-support/billing-page-at-launch-01-computer.png",
+     "caption": "Billing page today, for someone in several organisations. The payment parts could not load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/billing-and-support/billing-page-at-launch-02-phone.png",
+     "caption": "The same page on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/billing-and-support/billing-page-at-launch-03-computer.png",
+     "caption": "Plan card for an admin, with their own usage and the organisation's usage",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/billing-and-support/payment-and-plan-windows-01-computer.png",
+     "caption": "Billing address form today, with test data",
+     "device": "computer"
+    }
+   ],
+   "note": "This is a screen for customers, so it needs your design. The new designs of these screens belong to the parts in the section \"Billing, support and system emails\".",
+   "also": [
+    "ICE-01.99.15.03"
+   ]
+  },
+  {
+   "id": "ICE-01.11.17",
+   "slug": "admin-subscription-billing",
+   "title": "Admin: subscription and billing page",
+   "what": "The page where an Admin Controller (the person who runs an organisation in ICE) sees the plan, the seats, the card and the invoices of the organisation. Billing contacts, people who only look after the bills, can look and download.",
+   "state": "not-built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Page for an Admin Controller: plan, seats, zones the organisation pays for, card on file, billing contacts, invoices",
+    "Page for a billing contact, view only: \"Only an Admin Controller can change this\"",
+    "\"Billing contacts\": \"They get the billing emails and can download invoices.\", with \"Add\"",
+    "Window to add a billing contact",
+    "Confirm: \"Remove [name] from the billing contacts?\"",
+    "Toast: \"Added\"",
+    "Toast: \"Removed\"",
+    "No card yet, no invoices yet, loading, and could not load",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Admin Controllers pay for the organisation.",
+    "When all seats are used, new people are stopped until more seats are bought. There are no automatic extra charges, so this part of the frame must change.",
+    "The page needs a separate VAT line and a list of the zones the organisation pays for.",
+    "Times are shown in UTC.",
+    "Planned: a billing contact must be a member of the organisation.",
+    "Planned: billing contacts can only view and download.",
+    "Planned: the page stays hidden until payments start on 15 February 2027."
+   ],
+   "figma": [
+    {
+     "label": "Subscription and billing page of an organisation. It differs from the newer rules below",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "This is a screen for customers, so it needs your design. The frame exists but needs the changes named in the rules. The windows for billing contacts have no frame. Waits for the product owner: whether admins also keep the billing page in Account Settings.",
+   "also": [
+    "ICE-01.11.20"
+   ]
+  },
+  {
+   "id": "ICE-01.11",
+   "slug": "no-free-seat",
+   "title": "All seats are used",
+   "what": "A paid plan has a number of seats, one for each staff member. When all are taken, the person who invites is stopped and sees what to do; an invited person who comes too late gets a friendly page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Window \"All [total] seats are used\", for an Admin Controller: \"Buy more seats\"",
+    "The same window for others: \"Ask an Admin Controller to buy more seats\"",
+    "It opens in four places: invite a staff member, send an ended invitation again, reinstate a member, name an Admin Controller",
+    "In the setup: \"[number] people were not invited: no free seat\"",
+    "Page for an invited person: \"[organisation] has no free place right now\", \"Your invitation stays open. Ask the person who invited you, then use the same link.\"",
+    "All of them on a phone"
+   ],
+   "rules": [
+    "When all seats are used, a new invite is stopped and ICE offers more seats.",
+    "An invitation that waits for an answer already takes a seat.",
+    "Sponsored members (outside people an organisation brings in) and Nomads (people with no organisation) take no seat.",
+    "Sending a waiting invitation again always works.",
+    "Only an Admin Controller (the person who runs an organisation in ICE) can buy seats.",
+    "Planned: the invited person sees no numbers."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "This is a screen for customers, so it needs your design. Needed when payments start on 15 February 2027. The buying of seats itself is in the part about payment and plan windows, in the section \"Billing, support and system emails\"."
+  }
+ ]
+}

@@ -8,15 +8,18 @@ A person is removed from an organisation or leaves it. They get an email and a b
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=When%20a%20membership%20ends&part=ICE-01.22.01.08%20When%20a%20membership%20ends)
 
-> The texts are stand-ins. It is not certain that a screen for the last days of the files is wanted.
+> The bell texts are the ones in ICE today; the other texts are not written yet. The look of a bell row and the old chat also have their own parts, in the sections "Emails and notifications" and "Messages and Email": draw each once. It is not certain that a screen for the last days of the files is wanted.
 
 ## Screens and states to draw
 
 - The email: your membership has ended
-- The bell notice
-- An old chat that can only be read
+- Bell: "You were removed from [organisation]", and the same with "Reason: [reason]"
+- Bell: "Your membership of [organisation] was suspended", and the same with "Reason: [reason]"
+- Bell: "Your membership of [organisation] was reinstated"
+- An old chat that can only be read, with one line that says why
 - The last days of the personal files
 - The notice to guests that a call is cancelled
+- The email and the notices on a phone
 
 ## Rules the design must follow
 

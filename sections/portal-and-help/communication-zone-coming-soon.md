@@ -8,7 +8,7 @@ A zone is one of the big areas of ICE, opened from the top bar. The Communicatio
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Communication%20Zone%20page%20%28coming%20soon%29&part=ICE-01.50.03%20Communication%20Zone%20page%20%28coming%20soon%29)
 
-> If the full zone turns out to be needed at launch, this page is replaced by it.
+> If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet.
 
 ## Screens and states to draw
 
@@ -19,6 +19,7 @@ A zone is one of the big areas of ICE, opened from the top bar. The Communicatio
 
 - The top bar shows every zone the person may use; one that is not made yet says "coming soon".
 - The tile must never open a "not found" page.
+- The look comes from "Coming soon" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

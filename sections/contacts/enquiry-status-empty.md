@@ -1,0 +1,30 @@
+# Data Contacts: Enquiry Status without a value
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+Data Contacts are private records a person keeps about people who may not use ICE. Figma shows a line "Enquiry Status" with a value in each record. At launch, ICE has no value for it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20Enquiry%20Status%20without%20a%20value&part=ICE-01.56.16%20Data%20Contacts%3A%20Enquiry%20Status%20without%20a%20value)
+
+> The rules marked Planned still wait for a final yes from the product owner.
+
+## Screens and states to draw
+
+- The line "Enquiry Status" without a value, in the view panel
+- The same line in the edit panel, where it cannot be changed
+
+## Rules the design must follow
+
+- Planned: at launch the line shows, is empty, and can only be read.
+
+## In Figma
+
+- [Enquiry Status in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30831-440336)
+- [Enquiry Status in Figma, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437879)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.16</sub>

@@ -11,12 +11,15 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 ## Screens and states to draw
 
 - Chat list on a phone
-- Open chat on a phone, with the keyboard up
+- Open chat on a phone, with the back arrow ("Show chats")
+- Open chat with the keyboard up
+- The list of zones (areas of ICE) open and closed: "Show zones" and "Hide zones"
 - Chat details on a phone
 
 ## Rules the design must follow
 
 - Everything must work down to 360 pixels wide.
+- The list shows first. An open chat takes the full width.
 
 ## In Figma
 

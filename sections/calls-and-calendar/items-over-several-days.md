@@ -23,6 +23,7 @@ An item from Friday to Tuesday shows on each of its five days in the month view,
 - Our plan: the first day shows the start hour, the last day the end hour, and the days between read "All day".
 - On a full day the item counts in "more", as others do.
 - Pressing it on any day opens the same item.
+- All-day items never count as a clash with another item.
 
 ## Questions for you
 

@@ -8,9 +8,12 @@ When someone leaves an organisation, some of their old chats stay readable but t
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Old%20chat%20that%20can%20only%20be%20read&part=ICE-01.60.11.01%20Old%20chat%20that%20can%20only%20be%20read)
 
+> The text of the line is not written yet. Please suggest one.
+
 ## Screens and states to draw
 
 - Open chat with the line in place of the writing field
+- The three-dot menu and the message menu when only reading is possible
 - The chat in the chat list
 - The same on a phone
 

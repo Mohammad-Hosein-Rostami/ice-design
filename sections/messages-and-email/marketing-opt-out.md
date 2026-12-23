@@ -13,7 +13,7 @@ A setting where a person says they do not want marketing messages. People who ch
 ## Screens and states to draw
 
 - The setting in Account Settings, off and on
-- The alert at the top of a chat
+- The alert at the top of a chat, at computer width: "This user has requested not to receive any Marketing Information." The phone app has it already
 
 ## Rules the design must follow
 

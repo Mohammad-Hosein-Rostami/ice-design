@@ -8,11 +8,15 @@ The bell tells a person that something changed in their membership. A click on i
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Where%20a%20membership%20notice%20leads&part=ICE-01.22.01.12%20Where%20a%20membership%20notice%20leads)
 
+> The two pages after sign-in exist in a plain look; what a click in the bell opens is not built. The product owner chose this on purpose: a suspended or removed person gets a page of their own, and the organisation stays in My Memberships, marked Suspended.
+
 ## Screens and states to draw
 
-- You were suspended: page with the reason
-- You were brought back
-- You were removed
+- Page after sign-in, suspended: "Your membership of [organisation] is suspended", "Reason: [reason]"
+- Page after sign-in, removed: "You were removed from [organisation]", "Reason: [reason]"
+- The same two pages with no reason
+- What opens from the bell when you were brought back
+- What opens from the bell when you were suspended or removed
 - My Memberships with an organisation marked Suspended
 - Phone layout
 

@@ -8,17 +8,18 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20%22Flagged%20only%22%20box&part=ICE-01.54.16%20Email%3A%20%22Flagged%20only%22%20box)
 
-> The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner.
+> The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a "Read status" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message.
 
 ## Screens and states to draw
 
-- The box off and on, if it stays
+- The box "Flagged only", off and on, if it stays
 - The folder entry for flagged mails
 - No flagged mails
+- The box next to the sort icon and its menu (All, Unread, Read)
 
 ## Rules the design must follow
 
-- Planned: no pop-up message shows after a mail is flagged.
+- No short message (toast) shows after a mail is flagged.
 
 ## Questions for you
 
@@ -29,6 +30,7 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 - [Flagged mails in Figma, called Starred](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198)
 - [Flag label in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24722-450717)
+- [Sort icon with All, Unread and Read](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19822-406618)
 
 ## What it looks like today
 

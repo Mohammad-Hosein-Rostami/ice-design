@@ -8,7 +8,7 @@ The owner changes the time of a series that began in the past. The new time coun
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Repeating%20event%3A%20a%20new%20time%20from%20today%20on&part=ICE-01.40%20Repeating%20event%3A%20a%20new%20time%20from%20today%20on)
 
-> These calendar pictures were taken with a stand-in font; the real site uses Poppins.
+> The product owner chose this on purpose: a new time counts from today on. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
 ## Screens and states to draw
 

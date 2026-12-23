@@ -12,14 +12,18 @@ ICE Email is the mail page inside ICE. A search field above the mail list finds 
 
 ## Screens and states to draw
 
-- Search field empty, and with text
+- Search field empty, with "Search mail" in it
+- Search field with text, and a way to clear it
 - Search results
-- Search finds nothing
+- Search finds nothing: "No conversations match these filters"
+- Search used together with read status or flagged mails
 - The field on a phone
 
 ## Rules the design must follow
 
 - The search looks in the subject and in the text.
+- The search works in every folder, together with the other filters.
+- "Nothing found" and "this folder is empty" are two situations and need two texts.
 
 ## Questions for you
 

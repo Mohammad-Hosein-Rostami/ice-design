@@ -12,10 +12,13 @@ Shows the files a person opened or changed last, so they can get back to them qu
 
 ## Screens and states to draw
 
-- Row of recent files on the home page, with See all
-- Full Recent page with a switch between My Files and Organisation
-- The row could not load, with Try again
-- Full page: loading, empty and could not load
+- Row of recent files on the home page, with "See all"
+- Full page "Recent" with a switch between My Files and Organisation
+- The row could not load, with "Try again"
+- Full page while it loads
+- Full page with nothing in it: "No files yet"
+- Full page that could not load, with "Try again"
+- The row and the page on a phone
 
 ## Rules the design must follow
 
@@ -23,6 +26,7 @@ Shows the files a person opened or changed last, so they can get back to them qu
 - Planned: Recent then leaves the side menu.
 - When there are no recent files, the row is hidden.
 - When the row fails to load, the file list below it still works.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

@@ -1,0 +1,32 @@
+# Messages after a host's action
+
+[All sections](../../README.md) › [Inside a call](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+The host presses a button in the people list or the waiting room. A short message confirms it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%20after%20a%20host%27s%20action&part=Messages%20after%20a%20host%27s%20action)
+
+> No frame found for these messages. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- Waiting room: "Guest Admitted", "Guest Denied", "All Guests Admitted"
+- Invitations: "Invited to Call", "Re-invited to Call", "Invite Link Copied"
+- Microphones: "Mute Request Sent", "Unmute Request Sent", "Unmute Allowed", "Unmute Blocked"
+- Roles: "Co-Host Added", "Co-Host Removed"
+- People: "... Removed", "User Blocked", "User Unblocked"
+- Meeting: "Meeting Locked", "Meeting Unlocked"
+- Any of them did not work: "Action failed. Please try again."
+
+## Rules the design must follow
+
+- All of them have one look.
+
+## In Figma
+
+- [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
+
+*No picture yet.*
+

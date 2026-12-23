@@ -8,12 +8,17 @@ A small page for someone already signed in, and the public page with the legal t
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22You%E2%80%99re%20signed%20in%22%20page%20and%20the%20Terms%20and%20Privacy%20page&part=ICE-01.63.31%20%22You%E2%80%99re%20signed%20in%22%20page%20and%20the%20Terms%20and%20Privacy%20page)
 
-> The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version.
+> The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version. The product owner chose this on purpose: the pop-up from Figma at sign-up, plus one public page in the same style.
 
 ## Screens and states to draw
 
-- Already signed in
-- Terms and Privacy
+- Already signed in: "You’re signed in", "This sign-in lasts until [time]", button "Log Out"
+- Terms and Privacy: "ICE Terms of Service and Privacy Policy"
+- Terms pop-up on a phone
+
+## Rules the design must follow
+
+- The public page uses the same style as the Terms pop-up.
 
 ## In Figma
 
@@ -38,4 +43,4 @@ A small page for someone already signed in, and the public page with the legal t
 <img src="../../pictures/sign-in-and-sign-up/signed-in-and-terms-04-phone.png" alt="Terms and Privacy" width="300">
 
 ---
-<sub>Our list number: ICE-01.63.31</sub>
+<sub>Our list number: ICE-01.63.31, ICE-01.26</sub>

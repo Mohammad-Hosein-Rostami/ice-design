@@ -1,22 +1,36 @@
-# Message: In-person Meeting Updated
+# Messages after you save or delete a calendar item
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-A short green message at the top after you save a change to an in-person meeting.
+A short green message at the top after you make, change or delete something in the calendar. A red one shows when it did not work. Figma draws only the one for a new in-person meeting.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Message%3A%20In-person%20Meeting%20Updated&part=ICE-01.22.02.34%20Message%3A%20In-person%20Meeting%20Updated)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%20after%20you%20save%20or%20delete%20a%20calendar%20item&part=ICE-01.22.02.34%20Messages%20after%20you%20save%20or%20delete%20a%20calendar%20item)
 
-> Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
+> The product owner chose this on purpose: the message for a new in-person meeting is word for word as in Figma, a changed one says "Updated", the others are short, and all sit 118 pixels from the top. Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
 ## Screens and states to draw
 
-- The message
+- In-person meeting: "New In Person Meeting has been Set Successfully" (drawn), "In-person Meeting Updated"
+- ICE call: "Event Created", "Event Updated", "Event Deleted"
+- Task: "New Task Created", "Task Updated", "Task Deleted"
+- Reminder: "New Reminder Created", "Reminder Updated", "Reminder Deleted"
+- It did not work: "Action failed. Please try again."
+- The messages on a phone
 
 ## Rules the design must follow
 
-- It looks like the message after creating a meeting.
+- They all look like the message after creating a meeting.
+- They sit 118 pixels from the top of the page.
+- The message for a new in-person meeting keeps the exact words from Figma.
+- All other success messages are short: no "has been", no "Successfully".
+- A text of one sentence has no full stop at the end.
+
+## Questions for you
+
+- The site uses "In Person Meeting" and "In-person Meeting". Which one should we use everywhere?
+- For an ICE call the message says "Event Created", but the form says "Meeting". Which word should we use?
 
 ## In Figma
 

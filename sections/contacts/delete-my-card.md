@@ -12,12 +12,19 @@ The question that comes up before a person deletes one of their own cards.
 
 ## Screens and states to draw
 
-- The question
-- Deleting, and the delete failed
+- The question: "Are you sure you want to Delete this Card?" with "Delete" and "Cancel"
+- Deleting: the button works and cannot be pressed again
+- Could not be deleted
+- Short message after: "Contact Card Deleted"
+
+## Rules the design must follow
+
+- The question opens from the Delete button in the card form.
 
 ## In Figma
 
 - [Delete card question, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716)
+- [Card form with the Delete button](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-244409)
 
 *No picture yet.*
 

@@ -24,6 +24,8 @@ AYA is the helper robot in the header. A person types or speaks a question and A
 - Voice: "Check your question" before sending
 - Voice: the quiet sound line
 - All of it below 1028 px and on a phone
+- Texts, microphone: "Microphone blocked"; "AYA cannot hear you. Allow the microphone for this site in your browser settings and try again, or type your question."; "Voice input stopped"; "Your browser could not turn your speech into text. Try again, or type your question."; "Check your question"; "Try again"
+- Texts, copy under an answer: "Answer copied"; "Could not copy. Select the text and copy it yourself"
 
 ## Rules the design must follow
 
@@ -35,6 +37,7 @@ AYA is the helper robot in the header. A person types or speaks a question and A
 - The AYA button sits after the Apps button in the header.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- The copied message follows "Copied to clipboard" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

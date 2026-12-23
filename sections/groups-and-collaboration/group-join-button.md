@@ -1,0 +1,45 @@
+# Groups: the button to join a group
+
+[All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A Collab Group is a group of ICE users who work together. On the card of a group, and in the panel that opens from it, a person joins or asks to join. The button shows where they stand.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20the%20button%20to%20join%20a%20group&part=ICE-01.57.02%20Groups%3A%20the%20button%20to%20join%20a%20group)
+
+> Built today: "Join Group", "Request to Join" and "Joined". "Request Sent" and "Group Locked" are in Figma but do not show yet. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?
+
+## Screens and states to draw
+
+- Open group: "Join Group"
+- Closed group: "Request to Join"
+- After asking: a grey "Request Sent"
+- Already in the group: "Joined"
+- Closed group that takes no requests: a grey "Group Locked" with a red lock
+- The person was invited and has not answered yet
+- The person's own group: no join button
+- The button is grey because the person may not join
+- The same buttons in the panel and on a phone
+
+## Rules the design must follow
+
+- There is no join button on a group the person already belongs to.
+- Only members see a hidden group, so it has no join button.
+
+## Questions for you
+
+- Two of your frames disagree about a closed group: one shows "Group Locked", the other "Request to Join". Which one is current? "Group Locked" means nobody can ask to join. "Request to Join" lets them ask.
+
+## In Figma
+
+- [Cards with Request Sent, Group Locked and Join Group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23160-426291)
+- [Card states: locked, unlocked and hidden](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387)
+- [A closed group with Group Locked](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-417788)
+- [The panel that opens from a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
+- [Your rule for closed groups](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23923-449059)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.57.02, ICE-01.57.22</sub>

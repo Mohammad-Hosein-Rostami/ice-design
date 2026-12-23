@@ -1,0 +1,31 @@
+# Card holder: one person's cards are loading
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+In the card holder (the cards other people shared with you), a click on a person opens a narrow window with their cards. This is that window before the cards are there.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20holder%3A%20one%20person%27s%20cards%20are%20loading&part=ICE-01.52.33%20Card%20holder%3A%20one%20person%27s%20cards%20are%20loading)
+
+> Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.
+
+## Screens and states to draw
+
+- Loading
+- Could not load: "Unable to load contacts — try again", with "Try again"
+- The person has left: "This person is no longer available on ICE"
+- The same on a phone
+
+## Rules the design must follow
+
+- The window is 410 pixels wide on a computer.
+
+## In Figma
+
+- [The window with cards, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.52.33</sub>

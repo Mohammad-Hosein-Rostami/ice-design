@@ -8,7 +8,7 @@ Someone invited to a meeting answers yes or no. The organiser sees each person's
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Answer%20an%20invitation%3A%20yes%20or%20no&part=ICE-01.53.40%20Answer%20an%20invitation%3A%20yes%20or%20no)
 
-> Figma has no design for this. We searched all three files.
+> The product owner chose this on purpose: people answer yes or no, and this comes before launch. Figma has no design for this. We searched all three files.
 
 ## Screens and states to draw
 

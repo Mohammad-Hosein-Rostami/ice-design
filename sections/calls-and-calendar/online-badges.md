@@ -8,7 +8,7 @@ A small dot on a person's picture shows if they can be reached. It is used in co
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Badge%20on%20a%20picture%3A%20online%2C%20in%20a%20call%2C%20offline&part=ICE-01.22.02.21%20Badge%20on%20a%20picture%3A%20online%2C%20in%20a%20call%2C%20offline)
 
-> Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: green for online, red for in a call, gray for offline, no orange, and no dot when it is not known. We found no frame for the red and the gray dot. Ships as built; the new design can come after launch.
 
 ## Screens and states to draw
 
@@ -21,8 +21,16 @@ A small dot on a person's picture shows if they can be reached. It is used in co
 
 ## Rules the design must follow
 
+- Red wins: a person who is online and in a call shows red.
+- When we do not know, there is no dot at all.
+- There is no orange dot.
 - Your own picture shows only connected (green) or not connected (gray).
 - The dots are 21, 12 and 10 pixels wide, by the size of the picture.
+- In the call history the dot shows how the call went, not if the person is online.
+
+## In Figma
+
+- [Nearest frame, not this part itself: the drawer where you call one person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15917-408131)
 
 ## What it looks like today
 

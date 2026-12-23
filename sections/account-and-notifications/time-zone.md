@@ -12,8 +12,9 @@ A person picks their time zone here. It is a list like Language, on its own row 
 
 ## Screens and states to draw
 
-- Row closed
+- Row "Time Zone" closed
 - List open on a computer
+- List open with a search
 - List open on a phone
 
 ## Rules the design must follow

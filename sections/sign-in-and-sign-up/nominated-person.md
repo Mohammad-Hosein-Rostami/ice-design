@@ -12,11 +12,16 @@ An organisation can nominate its authorised person or an admin controller. They 
 
 ## Screens and states to draw
 
-- Authorised person
-- Admin controller
-- Confirmation not ticked
-- Details already in use
-- Link no longer works
+- Authorised person: "Complete your ICE Account", "You have been nominated as the Authorised Person. Confirm your details and choose a password.", tick box "I confirm that I am authorised to represent this Organisation.", button "Confirm Account"
+- Admin controller: "You have been nominated as an Admin Controller. Confirm your details and choose a password.", tick box "I confirm that I am authorised to act as an Admin Controller."
+- Confirmation not ticked: "Please complete your details and confirm that you are authorised."
+- Details already in use: "These account details are already in use. Review the details or log in to your existing account."
+- Password changed in another window: "Your password was just changed elsewhere. Enter a password again."
+- Link no longer works: "Nomination link unavailable", "Ask the person who nominated you to review your details and send a new email."
+
+## Rules the design must follow
+
+- The Authorised Person is legally responsible for the organisation. An Admin Controller runs it in ICE.
 
 ## What it looks like today
 

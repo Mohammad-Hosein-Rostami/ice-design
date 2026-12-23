@@ -1,0 +1,35 @@
+# Messages: undo send, the missing states
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+For 2 minutes after sending, a person can take an ICE chat message back. The undo itself is drawn. Two states are not.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20undo%20send%2C%20the%20missing%20states&part=ICE-01.55.09.02%20Messages%3A%20undo%20send%2C%20the%20missing%20states)
+
+> The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them.
+
+## Screens and states to draw
+
+- Undo pressed too late: the 2 minutes are over and the message stays
+- A reply whose original message was taken back: the quote is empty
+
+## Rules the design must follow
+
+- Only the sender can undo.
+- The 2 minutes start when the message is sent. An edit does not restart them.
+- After an undo nothing stays: no line, no unread number.
+- A copy that someone already forwarded stays.
+- This is for chats, not for emails.
+
+## In Figma
+
+- [Undo send](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31136-452571)
+- [Undo send, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31136-455713)
+- [Rule for undo send](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31302-572267)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.55.09.02, ICE-01.55.09</sub>

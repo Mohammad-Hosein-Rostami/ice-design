@@ -12,9 +12,12 @@ A card that tells a person how they sign in: their email and whether it is verif
 
 ## Screens and states to draw
 
-- Codes by email
-- Codes from an authenticator app
-- Password never changed
+- Codes by email: "Sign-in", "Verified", "Password last changed on [date]", "Sign-in codes", "Email code to [email]"
+- Not verified: "Not verified"
+- Codes from an authenticator app: "Code from your authenticator app"
+- Password never changed: "Password not changed yet"
+- A way that does not work now: "Not available"
+- Codes by text message, for later: "Text message code to [number]"
 - On a phone
 
 ## Rules the design must follow

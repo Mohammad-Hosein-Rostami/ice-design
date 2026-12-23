@@ -12,10 +12,12 @@ A shared place in ICE Cloud for the files of the whole organisation. It sits nex
 
 ## Screens and states to draw
 
-- Organisation space with files and folders, as an ordinary staff member
+- Organisation space with files and folders, as an ordinary staff member. The title is "Organisation", with "Organisation: [size] of [size] used"
 - The same page for someone who may delete and share
+- The menu of a file for someone who may not delete: no "Move to trash", "Restore" or "Delete permanently"
 - Empty organisation space
 - Side menu with its own Organisation entry
+- The page on a phone
 
 ## Rules the design must follow
 
@@ -24,6 +26,7 @@ A shared place in ICE Cloud for the files of the whole organisation. It sits nex
 - People who may not delete do not see delete buttons.
 - Planned: Organisation gets its own entry in the side menu, separate from the person's own files.
 - Planned: the shared space is for staff only. Sponsored members (outside people an organisation brings in) keep only their own files.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

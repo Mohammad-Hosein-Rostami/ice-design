@@ -14,11 +14,13 @@ A page that will list the outside services an account can connect to. For now it
 
 - The coming-soon page
 - Later: the list of services, each marked "coming soon" until it works
+- Texts today: "Integrations is coming soon"; "We're working on it. You'll find it here when it's ready."
 
 ## Rules the design must follow
 
 - The Integrations tile is hidden at launch.
 - Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections.
+- The look comes from "Coming soon" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 
@@ -30,4 +32,4 @@ A page that will list the outside services an account can connect to. For now it
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.05</sub>
+<sub>Our list number: ICE-01.22.05, ICE-01.47</sub>

@@ -1,0 +1,42 @@
+# A call opened from a notice in the bell
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+You press "Go To" on a notice about a call. The calls page opens with the details of that call already open.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20call%20opened%20from%20a%20notice%20in%20the%20bell&part=ICE-01.99.11%20A%20call%20opened%20from%20a%20notice%20in%20the%20bell)
+
+> Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- The calls page with the call details open
+- The call could not load: "Could not load your calls. Check your connection and try again." with "Retry"
+- The call is gone or is not yours: the plain calls page
+
+## Rules the design must follow
+
+- The notice opens the exact call, not just the page.
+
+## Questions for you
+
+- When the call no longer exists, the page now says nothing. Should it show one line, for example "This call is no longer available"?
+
+## In Figma
+
+- [Nearest frame, not this part itself: call details with the attendance list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415)
+
+## What it looks like today
+
+**The call's details, opened from the bell. The "Room" line will go** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-opened-from-the-bell-01-computer.png" alt="The call's details, opened from the bell. The 'Room' line will go">
+
+**The call no longer exists: the plain calls page, with no message** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-opened-from-the-bell-02-computer.png" alt="The call no longer exists: the plain calls page, with no message">
+
+---
+<sub>Our list number: ICE-01.99.11</sub>

@@ -8,13 +8,15 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20export%20button%20and%20sorting&part=ICE-01.56.05%20Data%20Contacts%3A%20export%20button%20and%20sorting)
 
-> The export button is built. Sorting is not built, and today the export still ignores the filters.
+> The export button is built. Sorting, and an export that follows the filters, are not built yet.
 
 ## Screens and states to draw
 
-- Export button: ready, working, failed
+- Export button "Export CSV": ready, working
+- Export failed: "Unable to connect. Check your connection and try again"
 - Nothing to export
 - Sort control on the list, closed and open
+- Both on a phone
 
 ## Rules the design must follow
 

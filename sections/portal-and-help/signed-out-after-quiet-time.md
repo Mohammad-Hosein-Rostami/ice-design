@@ -8,6 +8,8 @@ When a person has done nothing for a while, ICE signs them out. Back on the sign
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22You%20were%20signed%20out%22%20notice&part=ICE-01.03.32%20%22You%20were%20signed%20out%22%20notice)
 
+> The words of this notice are not written yet.
+
 ## Screens and states to draw
 
 - Sign-in page with the notice: signed out after a quiet time
@@ -20,6 +22,7 @@ When a person has done nothing for a while, ICE signs them out. Back on the sign
 - Admins are signed out after 15 quiet minutes.
 - The notice says the reason in plain words.
 - After signing in, the person returns to the page they were on.
+- The look comes from "Session ended: sign in again" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

@@ -8,14 +8,18 @@ What the Notifications tab shows while it loads and when it could not load.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20loading%20and%20could%20not%20load&part=ICE-01.18.14%20Notifications%20tab%3A%20loading%20and%20could%20not%20load)
 
+> The message shown today says "Support is not available", which does not fit this page.
+
 ## Screens and states to draw
 
-- Loading
-- Could not load, with Try again
+- Loading: grey bars in the shape of the list
+- Could not load: "Something went wrong. Please try again later." with the button "Try again"
+- Could not load, on a phone
 
 ## Rules the design must follow
 
 - The message sits in the page, not in a pop-up.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

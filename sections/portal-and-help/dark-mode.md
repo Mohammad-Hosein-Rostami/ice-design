@@ -8,6 +8,8 @@ All of ICE in dark colours, and the switch that turns it on.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Dark%20mode&part=ICE-01.21.02%20Dark%20mode)
 
+> The product owner chose this on purpose: dark mode is there at launch with our own colours first.
+
 ## Screens and states to draw
 
 - The set of dark colours
@@ -16,6 +18,7 @@ All of ICE in dark colours, and the switch that turns it on.
 - Messages: success, warning, error and notice boxes in dark
 - The light and dark switch, and where it sits
 - The same on a phone
+- The shared pieces in dark: question window, toast, empty page, loading and field error
 
 ## Rules the design must follow
 

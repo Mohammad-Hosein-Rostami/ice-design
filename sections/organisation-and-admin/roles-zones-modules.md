@@ -15,13 +15,17 @@ After setup, an admin can change what each role may do, and turn zones and modul
 - Turn off a zone: what members lose
 - Turn off a zone: confirm
 - The zone is off, with a way to turn it on again
+- Turn a zone on again: confirm, and the message that everything is back
+- Roles & Permissions: a change of a role shows what people win or lose
 - Roles & Permissions: loading, failed, saved
+- Zones: loading, failed, saved
 - Modules: loading, failed, saved
 - Phone layouts
 
 ## Rules the design must follow
 
 - Turning a zone off hides it; its data is kept.
+- Turning a zone on again brings everything back.
 - The warning lists what members lose.
 - Only the Admin Controller (the person who runs the organisation) uses these pages.
 - Module Controllers (people who run one module) are part of the launch.
@@ -43,8 +47,9 @@ After setup, an admin can change what each role may do, and turn zones and modul
 - [Assign a Module Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9491-279530)
 - [Empty rules strip for Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209335)
 - [Empty rules strip for Modules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-190659)
+- [Add a Zone Controller, first window; it is not a turn-off question](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-270703)
 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.05</sub>
+<sub>Our list number: ICE-01.09.05, ICE-01.09.05.02</sub>

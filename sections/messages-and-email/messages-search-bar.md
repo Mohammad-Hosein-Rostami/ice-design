@@ -10,23 +10,27 @@ Messages is the chat page of ICE. One search field sits above the chat list. It 
 
 ## Screens and states to draw
 
-- Search bar empty, and with text
-- Search finds chats
-- Search finds nothing
+- Search bar empty, with "Search" in it
+- Search bar with text
+- Results: people, groups and messages
+- Search finds nothing: "No results for “holiday”" (with the searched word), or only "No results found"
+- A long list of results that scrolls
 - Search bar on a phone
 
 ## Rules the design must follow
 
 - A search can be up to 200 characters.
 - A long list of results has a maximum height and scrolls.
+- The search finds people, groups and messages.
+- On a phone the bar is hidden while a chat is open.
 
 ## Questions for you
 
-- Is one search field right, or should the three dropdowns return (ecosystem, organisation, type of contact)? One field is simpler. We did not find the frame the dropdowns came from. If you know it, please send it.
+- Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.
 
 ## In Figma
 
-- [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980)
+- [Messages with the filter bar as drawn: three dropdowns and a search](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980)
 - [Rule for the search results](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)
 
 ## What it looks like today

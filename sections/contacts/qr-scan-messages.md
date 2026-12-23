@@ -1,28 +1,28 @@
-# QR code messages: your own code, or no card yet
+# QR code messages, and "saved your card" in the bell
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
 **Please draw** · Built with our own simple design · Needed for launch
 
-People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card.
+People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card. When it works, the owner of the code gets a line in the bell.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=QR%20code%20messages%3A%20your%20own%20code%2C%20or%20no%20card%20yet&part=ICE-01.52.03.03%20QR%20code%20messages%3A%20your%20own%20code%2C%20or%20no%20card%20yet)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=QR%20code%20messages%2C%20and%20%22saved%20your%20card%22%20in%20the%20bell&part=ICE-01.52.03.03%20QR%20code%20messages%2C%20and%20%22saved%20your%20card%22%20in%20the%20bell)
 
-> Only partly built: the "your own code" message exists, the "make a card first" message does not have its own screen yet. The rules marked Planned still wait for a final yes from the product owner.
+> The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The "your own code" and "make a card first" messages do not have their final screens yet. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
 - You scanned your own code
 - You have no card yet, so make one first
-- You already have this card
-- The code is too old
-- The code was not found
-- All of these on a phone
+- Line in the bell of the person whose code was scanned: "<Name> saved your card"
+- All scan messages on a phone, with the drawn ones: already have it, too old, not found
 
 ## Rules the design must follow
 
 - A QR code works for 24 hours.
 - Only the person who scans gets the card. The card's owner is told who scanned it.
+- The line in the bell names the person who scanned, also when no card came back.
+- Drawn words, keep them: "This User is already in Your Card Holder", "The QR Code has Passed its Expiration Time", "The User Account could Not be Located", "The Scanned Code is not Active or Recognized".
 - Each problem has its own clear message, and only one message shows at a time.
 - After a failed scan, the scanner works again without a page reload.
 - Planned: after a scan, ICE asks whether to share your card back. With no card, the question is skipped. With several cards, the person picks one.
@@ -35,6 +35,8 @@ People can scan each other's QR code to add a card to their card holder (the car
 - [Retry](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-455029)
 - [Code too old](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456172)
 - [User not found](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-456753)
+- [Warning over the camera, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456146)
+- [Code too old, the warning itself](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961)
 
 *No picture yet.*
 

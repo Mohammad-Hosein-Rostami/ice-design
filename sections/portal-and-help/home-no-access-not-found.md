@@ -8,7 +8,7 @@ The plain pages a person meets when a link is wrong, when they may not open a pa
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Home%2C%20no%20access%20and%20page%20not%20found&part=ICE-01.22.08%20Home%2C%20no%20access%20and%20page%20not%20found)
 
-> What is built is plain and will be remade. No picture of the home page or of page not found was found.
+> What is built is plain and will be remade. No picture of the home page or of page not found was found. The product owner chose this on purpose: a page a person may not open has a page of its own.
 
 ## Screens and states to draw
 
@@ -17,6 +17,8 @@ The plain pages a person meets when a link is wrong, when they may not open a pa
 - Page not found
 - Home page
 - Each one on a phone
+- Texts, no access, corrected: "Access denied" with "You don't have permission to open this page"
+- Texts, page not found: "Page not found"
 
 ## Rules the design must follow
 
@@ -26,6 +28,7 @@ The plain pages a person meets when a link is wrong, when they may not open a pa
 - These pages and the crash page share one layout.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- The look comes from "No access" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

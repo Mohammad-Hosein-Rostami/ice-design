@@ -5,22 +5,44 @@
 | Part | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|
 | [Organisation setup: loading, failed and other states](setup-step-states.md) | Please redesign | Built with our own simple design | yes | 4 |
+| [Organisation setup: messages when a save fails or must wait](setup-save-messages.md) | Please redesign | Built with our own simple design | yes |  |
+| [Naming the first Admin Controller: resend the email, and the page on a phone](nomination-resend-and-phone.md) | Please draw | Not built yet | yes |  |
+| [Staff step: delete a role that people hold](delete-role-with-members.md) | Please redesign | Built with our own simple design | yes |  |
+| [Staff step: when a role cannot be added, changed or removed](role-messages.md) | Please redesign | Built with our own simple design | yes |  |
+| [Uploading people: the file is not right](csv-file-refused.md) | Please redesign | Built with our own simple design | yes |  |
+| [Preview CSV: empty, nothing found, and "Discard your changes?"](csv-preview-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Adding people one by one, Add Roles and Review: messages](add-people-one-by-one.md) | Please redesign | Built with our own simple design | yes |  |
+| [Fix Errors: empty, saving, done, and the same person twice](fix-errors-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Zones step: finding a controller, and nobody found](find-a-controller.md) | Please redesign | Built with our own simple design | yes |  |
+| [Modules step in the setup](setup-modules-step.md) | Please draw | Not built yet | yes |  |
+| [Invitations step: locked group, choosing people, date and time](setup-invitations-states.md) | Please redesign | Built with our own simple design | yes |  |
 | [Organisation setup: Security step](setup-security-step.md) | Please redesign | Built with our own simple design | yes | 6 |
 | ["Setup is already in progress" pop-up](setup-in-progress.md) | Please draw | Not built yet | yes |  |
 | [Go Live: summary before the start](go-live-summary.md) | Please draw | Not built yet | yes |  |
-| [Admin dashboard: organisation card](dashboard-organisation-card.md) | Please redesign | Built with our own simple design | yes |  |
+| [Nomad setup: loading, failed and refused](nomad-setup-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Nomad setup: the steps Subscription Details and Security](nomad-setup-empty-steps.md) | Please choose | Waits for a decision | yes |  |
+| [Admin dashboard: number cards and progress](admin-dashboard-states.md) | Please draw | Not built yet | yes |  |
+| [Admin dashboard: organisation card and logo](dashboard-organisation-card.md) | Please redesign | Built with our own simple design | yes |  |
+| [Admin side menu for each role](admin-side-menu.md) | Please draw | Not built yet | yes |  |
+| [Admin pages you drew: loading, empty, failed, saved and phone](admin-pages-states.md) | Please draw | Not built yet | yes |  |
 | [Admin: members list and its actions](members-table.md) | Please choose | Waits for a decision | yes |  |
+| [Admin: invitations list and cancel](admin-invitations.md) | Please choose | Built with our own simple design | yes |  |
 | [Zone members and inviting to a zone](zone-members.md) | Please redesign | Built with our own simple design | yes |  |
+| [Take a person out of one zone, and give it back](remove-from-one-zone.md) | Please draw | Not built yet | yes |  |
 | [Zone Controller pages](zone-controller-pages.md) | Please draw | Not built yet | yes |  |
 | [When a membership ends](membership-ends.md) | Please draw | Not built yet | yes |  |
 | [Where a membership notice leads](membership-notice-landing.md) | Please draw | Not built yet | yes |  |
-| [Remove an Admin Controller, and Contact us](remove-admin-and-contact-us.md) | Please choose | Waits for a decision | yes |  |
+| [Remove an Admin Controller, and Contact us](remove-admin-and-contact-us.md) | Please draw | Waits for a decision | yes |  |
+| [Withdraw a waiting admin nomination](withdraw-admin-nomination.md) | Please draw | Not built yet | yes |  |
+| [Password again before giving admin rights](password-again-for-admin-rights.md) | Please draw | Not built yet | yes |  |
 | [Hand over Admin Control](transfer-admin-control.md) | Please draw | Not built yet | yes |  |
 | [Admin: roles, zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |
+| [A module's own page, ICE Cloud first](module-page.md) | Please draw | Not built yet | yes |  |
 | [Admin: Security page and Activity Log](admin-security-and-activity.md) | Please draw | Not built yet | yes |  |
-| [Let ICE staff look inside](staff-access-consent.md) | Please draw | Not built yet | yes |  |
-| [ICE staff: log of visits and sign-ins](ice-staff-log.md) | Please draw | Not built yet | yes |  |
 | [Admin: the organisation's own look](customisation.md) | Please draw | Not built yet | yes |  |
 | [New versions of the Terms, and asking people to agree again](terms-versions.md) | Please draw | Not built yet | yes |  |
+| [My Hub: empty zone card, and contact card saved](my-hub-small-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Nomad with an organisation of their own: setup after the first step](nomad-own-organisation-setup.md) | Please draw | Waits for a decision | ? |  |
+| [Access of one person in one zone: Operator, Observer, No access](zone-access-levels.md) | Please draw | Not built yet | ? |  |
 | [Requests to join an organisation](join-requests.md) | Please draw | Not built yet | later |  |
 | [Admin: privacy page](privacy-portal.md) | Please draw | Not built yet | later |  |

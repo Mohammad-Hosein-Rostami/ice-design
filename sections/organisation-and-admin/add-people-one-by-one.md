@@ -1,0 +1,38 @@
+# Adding people one by one, Add Roles and Review: messages
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Besides a file, an admin can type people in one by one, then give them roles and review the list. These are the messages on the way.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages&part=ICE-01.09.22%20Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages)
+
+> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+
+## Screens and states to draw
+
+- Message "Staff Member Added"
+- Red message: "Staff Member could not be Added. Try again."
+- Message "Edit has been Saved Successfully"
+- Message "Member has been Deleted Successfully"
+- Add Roles and Review: a role with nobody in it, "Empty!"
+- Phone layout of the form, Add Roles and Review
+
+## Rules the design must follow
+
+- The Sponsored Members step has the same screens, with "Sponsored Member" in place of "Staff Member".
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## In Figma
+
+- [Review](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2190-85933)
+- [Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10514-307841)
+- [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
+- [Newer Fix Errors pages: Review Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.09.22</sub>

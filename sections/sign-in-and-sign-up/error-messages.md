@@ -8,20 +8,26 @@ What people see when something goes wrong. Figma has these only as a written lis
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Error%20messages%3A%20sign-in%2C%20sign-up%2C%20new%20password%2C%20invitations&part=ICE-01.63.25%20Error%20messages%3A%20sign-in%2C%20sign-up%2C%20new%20password%2C%20invitations)
 
-> Please draw one frame for each case.
+> Please draw one frame for each case. The product owner chose this on purpose: the wait of 5 minutes.
 
 ## Screens and states to draw
 
-- Wrong email or password
-- Too many tries, wait
-- Wrong code
-- Too many wrong codes, or timed out
-- Email not verified yet
-- New-password link expired
-- Invitation no longer works
-- Invitation was for another email
-- Page was open too long
-- General error
+- Wrong email or password: "The details you entered are not correct."
+- Too many tries, wait: "Too many attempts. Please try again in [time]."
+- Wrong code: "That code is not correct. Check the latest message and try again."
+- Too many wrong codes, or timed out: "That sign-in has ended (too many wrong codes or it timed out). Please log in again."
+- Email not verified yet: "Please verify your email first. We sent a link to [email].", with "Resend verification email"
+- New-password link expired: "Link expired or invalid", "Ask for a new link on the Set a New Password page."
+- Invitation no longer works: "Invitation unavailable", "This invitation expired, was revoked or was already accepted. Ask the person who invited you to send a new one."
+- Invitation was for another email: "Invitation for another email", "This invitation was sent to a different email address. Log in with the account for the invited email to accept it."
+- Page was open too long: "Page expired", "Please go back, reload the page and try again."
+- General error: "Something went wrong", "We could not complete that. Please try again in a moment."
+
+## Rules the design must follow
+
+- After too many wrong tries a person waits 5 minutes.
+- The time reads "1 minute" and "2 minutes", "1 second" and "2 seconds".
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

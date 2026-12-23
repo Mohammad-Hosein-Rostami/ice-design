@@ -13,7 +13,9 @@ ICE can show a notification on the computer even when its page is not in front. 
 ## Screens and states to draw
 
 - ICE's own question before the question of the browser
+- The browser needs a yes: "We need Permission from your Browser to Show Notifications"
 - The browser blocks notifications: how to allow them again
+- The browser cannot do it: "This browser cannot show notifications"
 - The switch in the settings when notifications are on, off and blocked
 
 ## Rules the design must follow

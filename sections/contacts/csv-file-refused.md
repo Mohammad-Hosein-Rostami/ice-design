@@ -1,0 +1,32 @@
+# Data Contacts: the file cannot be used
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Data Contacts are private records a person keeps about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). These messages show under the file field when the file cannot be used.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20the%20file%20cannot%20be%20used&part=ICE-01.56.03%20Data%20Contacts%3A%20the%20file%20cannot%20be%20used)
+
+> All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number.
+
+## Screens and states to draw
+
+- Too big: "The CSV file is too large"
+- Wrong kind of file: "Upload a valid CSV file using the template"
+- Offline: "Unable to connect. Check your connection and try again"
+- The same on a phone
+
+## Rules the design must follow
+
+- Only CSV files, up to 5,000 rows.
+
+## In Figma
+
+- [A file going up, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878)
+- [Upload panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504734)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.03</sub>

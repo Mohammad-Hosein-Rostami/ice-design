@@ -1,0 +1,50 @@
+# Uploading people: the file is not right
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+An admin uploads a list of people as a CSV file (a simple table file). When ICE cannot use the file, it says why and what to do.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Uploading%20people%3A%20the%20file%20is%20not%20right&part=ICE-01.09.31%20Uploading%20people%3A%20the%20file%20is%20not%20right)
+
+> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found.
+
+## Screens and states to draw
+
+- Wrong kind of file: "Choose a .csv file", "This is not a CSV file. Export your sheet as CSV and try again"
+- Empty: "This file is empty. Choose a CSV with Members in it", "This file has a header but no Members. Add rows and upload it again"
+- Letters cannot be read: "This file is not UTF-8. Save it as CSV UTF-8 and upload it again"
+- Too big: "This file is too large. The limit is [size]", "This file has too many rows. The limit is [number] rows per file"
+- Too many files: "You can upload up to [number] files. Remove one and try again"
+- A column: "Unknown column "[column]". Use only the columns of the CSV Template", "Column "[column]" is missing. Add it to the first row", "Column "[column]" appears more than once. Keep one"
+- A row: "Row [number] could not be read. Check its quotes and columns", "Row [number] has a cell longer than [number] characters"
+- Roles in a row: "Row [number] lists more than [number] Roles in one cell", "Row [number] has a Role name longer than [number] characters", "Row [number] has a Role name with characters that are not allowed"
+- Too many roles: "This file would add more than [number] different Roles. Reduce the number of Role names (see row [number])"
+- A role that does not fit: "Row [number] names a different Role than this file is for", "Your CSV has a Role that is not in your Role List. Add the Role first, or correct the CSV."
+- Not now: "This list cannot be changed right now. Refresh and try again.", "This upload no longer exists. Refresh and try again.", "Member uploads are unavailable right now. Try again later."
+- The upload card with the longest message, on a computer and a phone
+
+## Rules the design must follow
+
+- The whole file is refused; nothing from it is saved.
+- A wrong name or email in a row is no reason to refuse the file: it goes to Fix Errors.
+- Limits: 10,000 rows a file, 100 files, 20,000 rows in all, 1,000 characters a cell.
+- The largest file size is not final; 5 MB is planned.
+- The Sponsored Members step has the same screens, with "Sponsored Member" in place of "Staff Member".
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## Questions for you
+
+- Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
+
+## In Figma
+
+- [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
+- [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.09.31</sub>

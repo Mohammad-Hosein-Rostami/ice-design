@@ -8,7 +8,7 @@ The owner adds someone to just one date of a repeating event, for example a gues
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Repeating%20event%3A%20other%20people%20on%20one%20date&part=ICE-01.36%20Repeating%20event%3A%20other%20people%20on%20one%20date)
 
-> These calendar pictures were taken with a stand-in font; the real site uses Poppins.
+> The product owner chose this on purpose: people can be added to just one date. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
 ## Screens and states to draw
 

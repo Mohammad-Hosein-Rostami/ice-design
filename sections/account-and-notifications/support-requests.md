@@ -4,23 +4,31 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The Help page has a Contact support card that starts a new request.
+A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The page Support requests has a card that starts a new request.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Help%3A%20support%20requests&part=ICE-01.18.21%20Help%3A%20support%20requests)
 
-> Attaching files is not built.
+> Attaching files is not built. The product owner chose this on purpose: requests moved from Help to their own page, and requests get files only if your designs show them.
 
 ## Screens and states to draw
 
-- Contact support card on Help
-- List of requests
-- No requests yet
-- New request
-- New request sent with an empty field
-- Conversation: open, with Reply and Close request
-- Conversation: closed
-- Could not load, with Try again
+- Contact support card: "Can't find an answer? Send us a request.", button "New request"
+- List: "My requests", with "Number", "Status" and "Last update"
+- Status marks: "Waiting for support", "Answered", "Closed"
+- No requests yet: "You have no requests yet"
+- New request: "Category" ("Account", "Billing", "Technical problem", "Other"), "Subject", "Message", button "Send"
+- New request sent with an empty field: "This field is required"
+- Toast: "Request [number] sent"
+- Conversation, open: messages from "You" and "ICE Support", with "Reply" and "Close request"
+- Toast: "Reply sent"
+- Confirm: "Close this request? You can't reply to it afterwards."
+- Toast: "Request closed"
+- Conversation, closed: "This request is closed; start a new request if you need more help"
+- Conversation, full: "This request has reached its message limit and takes no more replies"
+- Request not found: "This request was not found. Refresh the list."
+- Could not load: "Support is not available right now. Try again later." with the button "Try again"
 - Too many requests: wait and try again
+- The list and a conversation on a phone
 
 ## Rules the design must follow
 
@@ -30,6 +38,9 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 - Try again reads the page again without leaving it.
 - A person may send 5 new requests an hour and 30 messages an hour.
 - The help button in a call opens the same form.
+- A reply from ICE always shows the name "ICE Support".
+- A closed request takes no more replies.
+- Uses the shared look of the section Shared pieces.
 
 ## Questions for you
 
@@ -40,6 +51,7 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976)
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
 - [Nearest frame only: common questions](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237)
+- [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
 ## What it looks like today
 

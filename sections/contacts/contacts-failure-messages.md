@@ -1,0 +1,37 @@
+# ICE Contacts: when an action fails
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please draw** · Built with our own simple design · Needed for launch
+
+A short message shows when something a person did in ICE Contacts could not be done. Each action needs its own words, so people know what did not happen.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=ICE%20Contacts%3A%20when%20an%20action%20fails&part=ICE-01.52.48%20ICE%20Contacts%3A%20when%20an%20action%20fails)
+
+> The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section.
+
+## Screens and states to draw
+
+- Could not save
+- Could not delete
+- Could not send again
+- Could not mark as seen
+- A field is wrong: "Check the highlighted fields"
+- Offline: "You are offline — reconnect and try again"
+- Too many tries: "Too many requests — wait before trying again"
+- The person has left: "This person is no longer available on ICE"
+- Plan limit reached: "You have reached your plan's limit for this. See Billing in your account."
+
+## Rules the design must follow
+
+- Each message names the action that failed.
+- The plan limit message sends only the person who pays to Billing. Everyone else is told to ask their admin.
+
+## In Figma
+
+- [Message for a sent card, for the look only](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.52.48, ICE-01.52.46</sub>

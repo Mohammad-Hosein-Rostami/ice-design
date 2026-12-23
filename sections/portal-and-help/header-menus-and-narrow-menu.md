@@ -8,7 +8,7 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Header%2C%20zone%20menu%20and%20the%20menu%20on%20small%20screens&part=ICE-01.22.11%20Header%2C%20zone%20menu%20and%20the%20menu%20on%20small%20screens)
 
-> The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins.
+> The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins. The product owner chose this on purpose: this header instead of the older one, zone tiles of 128 px, no dimmed zone on My Hub, the logo hidden when the side menu is folded, and nothing yet behind the organisation's own tile. A new thin scrollbar of 4 px, from Figma, is used in all of ICE.
 
 ## Screens and states to draw
 
@@ -21,6 +21,7 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 - The profile menu, small screen
 - Quick Links and Add Quick Links, small screen
 - Icons for the tiles in the apps menu
+- Names of the round buttons, shown on hover: "Notifications"; "Tips"; "Apps"; "Ask AYA" (AYA is the ICE helper)
 
 ## Rules the design must follow
 
@@ -31,10 +32,12 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 - The organisation's own zone carries the organisation's name.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- The Tips button hides on pages without tips.
 
 ## Questions for you
 
 - A click on the organisation's own zone tile does nothing yet. What should it open?
+- Where should the button that folds the side menu sit? Today it is in the header, above the side menu, until you give it a place.
 
 ## In Figma
 
@@ -51,6 +54,7 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 - [Phone app My Sidebar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42885-333788)
 - [Phone app Quick Links](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42802-338589)
 - [Phone app profile menu](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47453-313469)
+- [The chosen header: three zones, then Zone Selection](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591094)
 
 ## What it looks like today
 
@@ -87,4 +91,4 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 <img src="../../pictures/portal-and-help/header-menus-and-narrow-menu-08-computer.png" alt="Member menu">
 
 ---
-<sub>Our list number: ICE-01.22.11, ICE-01.21.01</sub>
+<sub>Our list number: ICE-01.22.11, ICE-01.21.01, ICE-01.62.06</sub>

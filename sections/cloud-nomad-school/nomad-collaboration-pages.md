@@ -8,7 +8,7 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Collaboration%20pages%20for%20a%20Nomad&part=ICE-01.12.03%20Collaboration%20pages%20for%20a%20Nomad)
 
-> Today these pages say "coming soon" for a Nomad. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section.
+> Today these pages say "This page is coming soon" for a Nomad. The product owner chose that on purpose until they are ready. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section.
 
 ## Screens and states to draw
 
@@ -21,6 +21,7 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - ICE Calls
 - Groups
 - Empty state of each page
+- Each page while it loads, and could not load with "Try again"
 - The same pages on a phone
 
 ## Rules the design must follow
@@ -32,6 +33,7 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - Nomads and people in organisations can reach each other.
 - A Nomad sees another Nomad's online status only when the two are connected.
 - A Nomad does not get Management Information, the reports an organisation sees.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 
@@ -40,6 +42,13 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - [My Hub for a Nomad](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 - [My Hub for a Nomad, another frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145)
 - [Nearest frame for empty pages: Collaboration for staff](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
+- [ICE Contacts for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9482-123153)
+- [My Card and My Card Holder for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9482-125194)
+- [New card request for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9486-128266)
+- [Messages for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9498-129277)
+- [Emails for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9498-130203)
+- [ICE Calls for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-131660)
+- [Groups for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-132550)
 
 *No picture yet.*
 

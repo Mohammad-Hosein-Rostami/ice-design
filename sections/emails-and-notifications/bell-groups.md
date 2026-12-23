@@ -1,0 +1,45 @@
+# Bell: groups
+
+[All sections](../../README.md) › [Emails and notifications](README.md)
+
+**Please check and approve** · Built with our own simple design · Needed for launch
+
+A Collab Group is a group of ICE users who work together. The bell tells people about invitations, requests, news and the end of a group.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20groups&part=ICE-01.57.09%20Bell%3A%20groups)
+
+> The seven notices without the word Planned are built. The two about a deleted account are not.
+
+## Screens and states to draw
+
+- "Group Invitation": "Invitation to join [group]"
+- "New Group Join Request": "Someone asked to join [group]"
+- "Group Request Accepted": "Your request to join [group] was accepted"
+- "Group Request Declined": "Your request to join [group] was declined"
+- "Removed from Group": "You were removed from [group]"
+- "New Group Announcement": "New announcement in [group]"
+- "Group Deleted": "A group you were in was deleted"
+- Group closed because its owner deleted their account: Planned: the same "Group Deleted" row, also for people with a waiting invitation or request
+- Group handed over because its owner deleted their account: Planned: "You Now Run a Group": "You are the new owner of [group]"
+
+## Rules the design must follow
+
+- A click opens New Group Invitations or the group.
+- After "Removed from Group" and "Group Deleted" there is no group left to open; the click opens the list of groups.
+- Planned: the group's admins hear of a request to join, not only its owner.
+- A notice never names a person who deleted their account.
+- The rows use the shared bell row of this section.
+
+## Questions for you
+
+- Should "Group Deleted" say the name of the group? Today it does not.
+
+## In Figma
+
+- [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
+- [Written rules for group activity](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39</sub>

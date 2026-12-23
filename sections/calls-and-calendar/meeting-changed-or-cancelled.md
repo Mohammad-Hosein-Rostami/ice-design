@@ -1,0 +1,31 @@
+# Messages: a meeting you are invited to changed or was cancelled
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+The organiser changes or cancels a meeting while you use ICE. A short message tells you, on whatever Collaboration page you are.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled&part=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled)
+
+> The spelling "Canceled" or "Cancelled" is asked in the part about call results. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- "[meeting name] Was Updated"
+- "[meeting name] Was Canceled"
+- With no name: "A Scheduled Meeting Was Updated"
+- With no name: "A Scheduled Meeting Was Canceled"
+- A very long meeting name
+
+## Rules the design must follow
+
+- The same change shows only once.
+- It looks like the other short messages.
+
+## In Figma
+
+- [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
+
+*No picture yet.*
+

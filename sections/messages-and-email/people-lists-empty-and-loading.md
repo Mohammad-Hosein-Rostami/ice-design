@@ -1,0 +1,36 @@
+# Messages: lists of people, empty and loading
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+The list where a person picks people in the ICE chat: New Message, Add Member, Forward to and Share File.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading&part=CHAT-NEW-04%20Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading)
+
+## Screens and states to draw
+
+- The person has no contacts yet. Today: "There isn't any data to show"
+- The search finds nobody: "No results for “Anna”" (with the searched word)
+- Grey rows while the list loads
+- More people load at the end of the list
+- People picked, with their number: "3 Selected"
+
+## Rules the design must follow
+
+- Having no contacts and finding nobody are two situations and need two texts.
+
+## Questions for you
+
+- For a person without contacts, should the empty list have a button that leads to finding contacts?
+
+## In Figma
+
+- [New Message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20704-435691)
+- [Add Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819)
+- [Forward to](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160)
+
+*No picture yet.*
+
+---
+<sub>Our list number: CHAT-NEW-04</sub>

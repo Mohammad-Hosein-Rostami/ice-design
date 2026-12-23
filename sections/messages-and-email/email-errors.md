@@ -4,20 +4,26 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent.
+What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent. Most errors show as a bar above the list, the open mail or the writing form.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)
 
-> Some field errors still show a technical name today. That is being fixed.
+> The texts are the ones people see today. You may suggest better ones.
 
 ## Screens and states to draw
 
-- Folders or list could not load, with Try again
-- No access
-- A field is wrong, such as the receiver or the subject
-- Too many mails, with a countdown
-- Offline
+- The error bar above the mail list, above an open mail, and above the writing form
+- Mail not sent: "Email could not be sent. Check your draft and try again." with the button "Retry"
+- Not signed in any more: "Sign in to continue"
+- No access: "You do not have access to this content"
+- A field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
+- Too many mails: "Too many requests — try again after the waiting period", with the countdown "Try again in 30 seconds"
+- No connection: "Unable to connect — try again"
+- The mail is gone: "This item is no longer available"
+- The mail changed somewhere else: "This item changed — refresh and try again"
+- Any other error: "Something went wrong — try again"
 - Email is not available right now
+- The error bar on a phone
 
 ## Rules the design must follow
 
@@ -25,6 +31,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - What the person typed stays after an error.
 - A person can send up to 60 mails in an hour.
 - A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters.
+- The button to try again works only after the countdown ends.
 
 ## In Figma
 

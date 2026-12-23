@@ -15,6 +15,7 @@ A Nomad is a person who uses ICE without an organisation. The bell at the top te
 - Open bell panel with entries for a Nomad
 - Each kind of Collaboration entry, read and unread
 - Empty bell panel
+- The panel while it loads, and could not load with "Try again"
 - The same panel on a phone
 
 ## Rules the design must follow
@@ -22,6 +23,7 @@ A Nomad is a person who uses ICE without an organisation. The bell at the top te
 - A Nomad gets news about Collaboration only.
 - A Nomad gets no news about Management Information, the reports an organisation sees.
 - Every entry opens the page it is about.
+- Uses the shared look of the section Shared pieces for the empty bell.
 
 ## In Figma
 

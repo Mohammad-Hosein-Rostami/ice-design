@@ -1,23 +1,27 @@
-# Data Contacts: delete a record
+# Data Contacts: delete a record, and undo
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
-**Please check and approve** · Built with our own simple design · Needed for launch
+**Please redesign** · Built with our own simple design · Needed for launch
 
-Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted.
+Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted, and the messages after it.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20delete%20a%20record&part=ICE-01.56.13%20Data%20Contacts%3A%20delete%20a%20record)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo&part=ICE-01.56.13%20Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo)
 
-> Figma has the message with Undo. The question itself is ours.
+> Figma has the messages "Contact Deleted" and "Contact Restored", so they need no new drawing. The question, and an Undo that fails, are ours.
 
 ## Screens and states to draw
 
-- The question for one record
-- The short message after, with Undo
+- The question: "Are You sure You want to delete This Contact?" with "Delete" and "Cancel"
+- Could not be deleted
+- Undo did not work: the reason in the same message, with "Retry"
+- Undo has to wait: "Too many requests. Try again in <number> seconds"
 
 ## Rules the design must follow
 
-- A delete can be undone from the message that shows right after it.
+- A delete can be undone from the message that shows right after it: "Contact Deleted" with "Undo", then "Contact Restored".
+- The question comes from three places: the list, the view panel and the edit panel.
+- The record can be brought back as long as the message shows, so a failed Undo keeps the message open.
 
 ## In Figma
 

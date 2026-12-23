@@ -4,11 +4,11 @@
 
 **Please choose** · Not built yet · After launch
 
-An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that only ICE support brings an account back.
+An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bring%20back%20a%20closed%20account%20yourself&part=ICE-01.63.04%20Bring%20back%20a%20closed%20account%20yourself)
 
-> Most likely nothing to draw: a newer decision leaves this to ICE support.
+> Most likely nothing to draw: a newer decision leaves this to ICE.
 
 ## Screens and states to draw
 
@@ -18,7 +18,7 @@ An idea: a person who closed their account signs in within 30 days and brings it
 ## Rules the design must follow
 
 - A closed account is erased after 30 days.
-- Within those 30 days only ICE support can bring it back.
+- Within those 30 days ICE can bring it back when the person asks support.
 
 ## In Figma
 

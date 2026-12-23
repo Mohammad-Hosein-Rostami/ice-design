@@ -1,0 +1,34 @@
+# My Hub: empty zone card, and contact card saved
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Two small moments on My Hub, the first page after sign-in: a zone card with nothing in it, and the end of the first set-up of the person's contact card.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved&part=SETUP-NEW-05%20My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved)
+
+> Loading and failed cards of My Hub are in the section "ICE Contacts and Data Contacts". The picture panel and the view that sets who may edit the card are in the section "Portal shell, My Hub and Help". No picture was found.
+
+## Screens and states to draw
+
+- Zone card with nothing in it: "Empty!"
+- Message "Your Contact Card Set up Successfully"
+- The contact card could not be saved: a red message with the reason
+- In the card window, fields that are off: "Only Admin Control can edit disabled fields"
+- Phone layout
+
+## Rules the design must follow
+
+- A card with nothing in it keeps its size.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## In Figma
+
+- [My Hub](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
+
+*No picture yet.*
+
+---
+<sub>Our list number: SETUP-NEW-05</sub>

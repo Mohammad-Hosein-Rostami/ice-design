@@ -1,0 +1,43 @@
+# Modules step in the setup
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller). At launch this is for ICE Cloud only.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Modules%20step%20in%20the%20setup&part=ICE-01.09.05.03.01%20Modules%20step%20in%20the%20setup)
+
+> The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.
+
+## Screens and states to draw
+
+- The row of steps with nine names
+- Step "Not available": ICE Cloud is off for this organisation
+- Step "Not started" and "In progress"
+- Step "Skipped"
+- Step "Completed": ICE Cloud has a Module Controller, also one who has not accepted yet
+- ICE Cloud card: with no controller, with a controller, with one who still has to accept
+- Cards for Payments, Events and Room booking: "coming soon"
+- Loading, failed, saved
+- Phone layout
+
+## Rules the design must follow
+
+- The step can be skipped.
+- Go Live does not wait for this step.
+- When ICE Cloud is off, the step does not count in the progress.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## In Figma
+
+- [Modules step, first frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282212)
+- [Modules step, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282336)
+- [Modules step, third frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282412)
+- [Modules step, fourth frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282627)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.09.05.03.01, ICE-01.09.05.03, ICE-01.09.05.03.02</sub>

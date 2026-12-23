@@ -12,11 +12,14 @@ The fields for a repeating event: how often, in which time zone and until when. 
 
 ## Screens and states to draw
 
-- The fields, filled in and empty
-- Skip one date
-- Move one date: new date, start and end
-- The list of changed dates, with "Undo"
-- Mistakes: unknown time zone, an end before the first meeting, a new end before the new start
+- The fields, empty and filled in: "Repeat Settings", "Time Zone", "Repeat until (optional)"
+- The help lines: "Repeats keep the same local time in this zone, also across daylight saving changes" and "The last day is included. Leave empty to repeat without an end."
+- "Skip or Move One Occurrence", with nothing changed: "No changed occurrences"
+- Skip one date: "Occurrence", "Change" set to "Skip", and "Add"
+- Move one date: "Change" set to "Move", with "New date", "New start", "New end", and "Add"
+- The list of changed dates: "[date] is skipped", "[date] moves to [new date]", "[date] has its own changes", each with "Undo"
+- Mistakes in a move: "Pick the new date and start time", "The new end must be after the new start"
+- Mistakes in the series: "Unknown time zone. Pick one from the list.", "The end date cannot be before the first meeting", "One of the changed occurrences is not valid"
 
 ## Rules the design must follow
 

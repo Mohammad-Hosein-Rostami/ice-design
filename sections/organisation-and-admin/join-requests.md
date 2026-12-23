@@ -8,15 +8,15 @@ A person asks to join an organisation. The people who run it see the waiting req
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Requests%20to%20join%20an%20organisation&part=ICE-01.22.01.04%20Requests%20to%20join%20an%20organisation)
 
-> After launch: at launch people join by invitation only.
+> After launch: at launch people join by invitation only. The words of this page are not written yet. The bell row "New Join Request" and the answers to the person are in the section "Emails and notifications". Open for the product owner: is a person told that their request was declined, and is there a field for a reason?
 
 ## Screens and states to draw
 
 - The list of requests
 - Empty, loading, failed
-- Accept: confirm
-- Decline: confirm
-- The bell notice that opens the list
+- Accept: confirm, and the message after it
+- Decline: confirm, and the message after it
+- A request that someone else answered meanwhile
 - Phone layout
 
 ## Rules the design must follow
@@ -26,11 +26,6 @@ A person asks to join an organisation. The people who run it see the waiting req
 - The bell notice opens this list.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
-
-## Questions for you
-
-- When a request is declined, is the person told?
-- Is there a field for a reason?
 
 ## In Figma
 

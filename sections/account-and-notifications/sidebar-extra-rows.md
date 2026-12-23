@@ -4,27 +4,25 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only ICE's own staff see the other two.
+Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only an ICE operator (the account of ICE's own staff) sees the other two.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Extra%20rows%20in%20the%20account%20menu&part=ICE-01.18.01%20Extra%20rows%20in%20the%20account%20menu)
 
-> The door icon and the "only for ICE staff" message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page.
+> The door icon and the calm message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page. There is one kind of ICE staff account, so one menu shows both staff rows. The product owner chose this on purpose: support requests moved from the Help page to their own row and page. Figma has no such page.
 
 ## Screens and states to draw
 
-- Menu for a normal person: with Support requests
-- Menu for ICE support staff: with Support desk too
-- Menu for ICE staff: with Enter an organisation
+- Menu for a normal person: with "Support requests"
+- Menu for an ICE operator: with "Support desk" and "Enter an organisation" too
 - Enter an organisation page: the form
-- Enter an organisation page: "only for ICE staff" message
+- Enter an organisation page: the calm message for anyone who is not an ICE operator
 
 ## Rules the design must follow
 
 - Everyone sees Support requests.
-- Only ICE support staff see Support desk.
-- Only ICE staff see Enter an organisation.
+- Only an ICE operator sees Support desk and Enter an organisation.
 - Enter an organisation uses the door icon, not the general sign-in icon.
-- A person who is not ICE staff sees a calm "only for ICE staff" message and no form.
+- Anyone else who opens Enter an organisation sees a calm message and no form.
 
 ## In Figma
 
@@ -33,9 +31,9 @@ Three rows we added to the account menu: Support requests, Support desk and Ente
 
 ## What it looks like today
 
-**Account menu of ICE support staff, with both support rows** (computer)
+**Account menu of an ICE operator, with both support rows** (computer)
 
-<img src="../../pictures/account-and-notifications/sidebar-extra-rows-01-computer.png" alt="Account menu of ICE support staff, with both support rows">
+<img src="../../pictures/account-and-notifications/sidebar-extra-rows-01-computer.png" alt="Account menu of an ICE operator, with both support rows">
 
 **Account menu of a normal person, with Support requests** (computer)
 

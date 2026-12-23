@@ -1,0 +1,31 @@
+# After making a group: "New Group Meeting" opens by itself
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please check and approve** · Built with our own simple design · Needed for launch
+
+You press "Create" for a new group. The drawer "New Group Meeting" opens at once, with the group's name and people already filled in.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself&part=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself)
+
+> The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and "Meeting Type" has no star. The drawer itself is drawn; that it opens by itself is ours.
+
+## Screens and states to draw
+
+- The message "New Group Created"
+- The drawer "New Group Meeting", filled in
+- The group could not be made: "Action failed. Please try again."
+
+## Rules the design must follow
+
+- The drawer looks like the one that plans a meeting.
+- The group's name, its people and the next full hour are filled in.
+- The field "Meeting Type" has no star (*).
+
+## In Figma
+
+- [New Group Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1903-153517)
+- [The same drawer, a second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447244)
+
+*No picture yet.*
+

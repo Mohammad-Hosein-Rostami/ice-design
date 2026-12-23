@@ -8,7 +8,7 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zone%20Controller%20pages&part=ICE-01.60.05%20Zone%20Controller%20pages)
 
-> The members page of this set is also the part "Zone members and inviting to a zone".
+> The members page of this set is also the part "Zone members and inviting to a zone". Open for the product owner: may a Zone Controller see the Activity page that this set draws? For now the answer is no: the Activity Log is for the Admin Controller only. Draw it last.
 
 ## Screens and states to draw
 
@@ -17,7 +17,8 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 - Roles and permissions
 - Zones
 - Modules
-- Activity
+- Each page loading, empty and failed
+- Activity: only if the product owner says yes, see the note
 - Phone layouts
 
 ## Rules the design must follow
@@ -28,10 +29,6 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 - They see names only, never other people's email addresses.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
-
-## Questions for you
-
-- May a Zone Controller see the Activity page? The admin's own Activity Log is for the Admin Controller only.
 
 ## In Figma
 

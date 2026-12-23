@@ -12,12 +12,21 @@ My Card shows the person's own cards on the left and the chosen card on the righ
 
 ## Screens and states to draw
 
-- Both sides while they load
-- Could not load, with Try again
+- Loading: three grey cards on the left, grey lines on the right
+- Could not load: a red box in place of the whole page, "Unable to load contacts — try again", with "Try again"
+- Both on a phone
 
 ## Rules the design must follow
 
 - My Card has no empty page.
+
+## Questions for you
+
+- The error text says "contacts", but this page shows the person's own cards. Which words fit better?
+
+## In Figma
+
+- [My Card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289)
 
 *No picture yet.*
 

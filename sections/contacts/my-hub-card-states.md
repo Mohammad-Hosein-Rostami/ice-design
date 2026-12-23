@@ -8,14 +8,17 @@ My Hub is the home page after sign-in. It will show a card for each zone (an are
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%20cards%3A%20loading%20and%20error&part=ICE-01.58.02%20My%20Hub%20cards%3A%20loading%20and%20error)
 
-> Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner.
+> The product owner chose this on purpose: all zones show, and Figma's words win. No other words are written yet. Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
 - Zone card loading
+- Zone card of a zone that is not ready: "coming soon"
 - Activity card loading
-- One card could not load, with Try again
-- Accept or Decline failed in a row
+- One card could not load, with "Try again"
+- Accept or Decline of a card request is working
+- Accept or Decline failed: the row stays, with a short message
+- All of these on a phone
 
 ## Rules the design must follow
 

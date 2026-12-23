@@ -17,6 +17,7 @@ When a person leaves the organisation, the calls they planned are cancelled. The
 
 - The calls the person planned are cancelled.
 - Everyone who was invited is told.
+- The words are not written yet.
 
 ## Questions for you
 

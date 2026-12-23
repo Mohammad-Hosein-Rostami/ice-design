@@ -8,13 +8,17 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20search%20finds%20nothing&part=ICE-01.56.12%20Data%20Contacts%3A%20search%20finds%20nothing)
 
+> The first-use page is drawn already, so it needs no work here.
+
 ## Screens and states to draw
 
-- Search finds nothing
-- Filters match nothing, with a way to clear them
+- Search finds nothing: "No results for "<search>""
+- Filters match nothing: "No results found", with a way to clear them
+- Both on a phone
 
 ## Rules the design must follow
 
+- Both have the second line "Try different Names, Spelling, or Check Filters".
 - It must look different from the first-use page, which invites people to add their first contact.
 - A search can be up to 200 characters.
 
@@ -22,6 +26,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 - [Nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14246-390081)
 - [First-use page, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
+- [First-use page, second frame, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)
 
 *No picture yet.*
 

@@ -8,13 +8,14 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20the%20Role%20field&part=ICE-01.56.01.01%20Data%20Contacts%3A%20the%20Role%20field)
 
-> The rules marked Planned still wait for a final yes from the product owner.
+> The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
 - Role field closed and open, with the fixed list
 - No role: a dash
-- Role missing, with the error text
+- Role missing: "This field is required"
+- The same on a phone
 
 ## Rules the design must follow
 

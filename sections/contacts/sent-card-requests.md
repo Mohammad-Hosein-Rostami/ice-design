@@ -8,16 +8,19 @@ A card request asks another ICE user for their card. This window lists the reque
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20requests%20I%20sent&part=ICE-01.52.42%20Card%20requests%20I%20sent)
 
-> Figma has no frame for the window itself. The rows are plain text today, without pictures. The 14-day wait is not built yet.
+> The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures.
 
 ## Screens and states to draw
 
-- List of sent requests
+- List of sent requests, one row for each state: "Pending", "Accepted", "Declined", "Cancelled"
+- A waiting request, with the buttons "Resend" and "Cancel Request"
 - Resend not possible yet, with the date
-- Resent once already
-- Cancel a request
-- Empty
-- Loading, and could not load
+- Resent once already: "You have reached the resend limit for this Card Request"
+- Short messages: "Card Request Resent" and "Card Request Cancelled"
+- Could not resend, and could not cancel
+- Loading, more rows loading, and could not load
+- "Previous" and "Next" under a long list
+- The same on a phone
 
 ## Rules the design must follow
 
@@ -29,10 +32,10 @@ A card request asks another ICE user for their card. This window lists the reque
 
 - [Rule notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775)
 - [Rule notes in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27237-190615)
-- [Empty requests, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073)
-- [Empty requests, second text](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
+- [Empty requests, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073)
+- [Empty requests, second text, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.42</sub>
+<sub>Our list number: ICE-01.52.42, ICE-01.52.18</sub>

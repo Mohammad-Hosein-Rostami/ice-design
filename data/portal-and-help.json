@@ -12,11 +12,13 @@
    "launch": false,
    "draw": [
     "The coming-soon page",
-    "Later: the list of services, each marked \"coming soon\" until it works"
+    "Later: the list of services, each marked \"coming soon\" until it works",
+    "Texts today: \"Integrations is coming soon\"; \"We're working on it. You'll find it here when it's ready.\""
    ],
    "rules": [
     "The Integrations tile is hidden at launch.",
-    "Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections."
+    "Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections.",
+    "The look comes from \"Coming soon\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -38,7 +40,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "After launch. No picture of this page was found."
+   "note": "After launch. No picture of this page was found.",
+   "also": [
+    "ICE-01.47"
+   ]
   },
   {
    "id": "ICE-01.22.06",
@@ -49,11 +54,13 @@
    "need": "approve",
    "launch": false,
    "draw": [
-    "The coming-soon page"
+    "The coming-soon page",
+    "Texts today: \"AI Network is coming soon\"; \"We're working on it. You'll find it here when it's ready.\""
    ],
    "rules": [
     "The AI Network tile is hidden at launch.",
-    "Nothing more is built until someone decides what AI Network is."
+    "Nothing more is built until someone decides what AI Network is.",
+    "The look comes from \"Coming soon\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -69,7 +76,10 @@
     "What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond \"coming soon\" until this is known."
    ],
    "pictures": [],
-   "note": "After launch. No picture of this page was found."
+   "note": "After launch. No picture of this page was found.",
+   "also": [
+    "ICE-01.48"
+   ]
   },
   {
    "id": "ICE-01.50.03",
@@ -85,7 +95,8 @@
    ],
    "rules": [
     "The top bar shows every zone the person may use; one that is not made yet says \"coming soon\".",
-    "The tile must never open a \"not found\" page."
+    "The tile must never open a \"not found\" page.",
+    "The look comes from \"Coming soon\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -95,7 +106,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "If the full zone turns out to be needed at launch, this page is replaced by it."
+   "note": "If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet."
   },
   {
    "id": "ICE-01.22.07",
@@ -118,7 +129,8 @@
     "Thanks after a thumbs up or down",
     "The thumbs up or down could not be saved",
     "An open article",
-    "Phone layout of the list and of the answer"
+    "Phone layout of the list and of the answer",
+    "Texts today: \"No help article matches your question\"; \"Help articles that may answer it\"; \"Contact support\"; \"Thanks for your feedback\"; \"This answer is no longer available. Ask your question again.\""
    ],
    "rules": [
     "The answers are the same ones AYA, the ICE helper, gives.",
@@ -126,7 +138,8 @@
     "Contacting ICE and past requests live on the separate Support requests page.",
     "There is always a way on: Try again or Contact support.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Loading, empty and \"could not load\" follow the parts with those names in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -215,7 +228,9 @@
     "No access, on a bare page",
     "Page not found",
     "Home page",
-    "Each one on a phone"
+    "Each one on a phone",
+    "Texts, no access, corrected: \"Access denied\" with \"You don't have permission to open this page\"",
+    "Texts, page not found: \"Page not found\""
    ],
    "rules": [
     "One look for \"no access\" everywhere.",
@@ -223,7 +238,8 @@
     "Back goes to the previous page, or to home when there is none.",
     "These pages and the crash page share one layout.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "The look comes from \"No access\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -252,7 +268,7 @@
      "device": "computer"
     }
    ],
-   "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found."
+   "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found. The product owner chose this on purpose: a page a person may not open has a page of its own."
   },
   {
    "id": "ICE-01.22.18",
@@ -287,6 +303,39 @@
    "note": "The words still wait for a final yes. The maintenance banner and page are a part of the billing and support section; this page shares its look."
   },
   {
+   "id": "ICE-01.62.11",
+   "slug": "part-did-not-load",
+   "title": "A part of ICE did not load",
+   "what": "What a person sees when they open a page and it does not arrive, for example on a bad connection. One button loads the page again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The message inside the header and the side menu",
+    "The message on a bare page",
+    "Both on a phone",
+    "Texts today: \"Failed to load [part]\"; \"Please try reloading the page\"; button \"Reload Page\""
+   ],
+   "rules": [
+    "Today it is a red box in the middle of the page.",
+    "It is not the crash page: there, a page was open and broke. Both should share one layout.",
+    "The look comes from the part about \"could not load\" in the section \"Shared pieces: one look for every small thing\".",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [
+    "Should this look the same as the crash page, with other words, or calmer, because only the connection failed?"
+   ],
+   "pictures": [],
+   "note": "No picture was found."
+  },
+  {
    "id": "ICE-01.22.09",
    "also": [
     "ICE-01.63.03"
@@ -305,12 +354,14 @@
     "Already signed out",
     "The loading screen while ICE opens",
     "ICE could not check the sign-in, with Try again",
-    "Each one on a phone"
+    "Each one on a phone",
+    "Texts today: \"Loading, please wait...\"; \"Logout Failed\", as a toast (a short message at the top)"
    ],
    "rules": [
     "Everyone sees these screens, every time.",
     "They follow the look of the sign-in page.",
-    "English only at launch. German and Arabic texts come later."
+    "English only at launch. German and Arabic texts come later.",
+    "The loading screen follows \"Loading: rows, page and button\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -391,7 +442,8 @@
     "A sign-in lasts 12 hours at most, or less if the organisation sets it.",
     "Admins are signed out after 15 quiet minutes.",
     "The notice says the reason in plain words.",
-    "After signing in, the person returns to the page they were on."
+    "After signing in, the person returns to the page they were on.",
+    "The look comes from \"Session ended: sign in again\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -405,12 +457,14 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "The words of this notice are not written yet."
   },
   {
    "id": "ICE-01.22.10",
    "also": [
-    "ICE-07.01"
+    "ICE-07.01",
+    "ICE-01.62.06",
+    "ICE-01.22.03"
    ],
    "slug": "profile-language-organisation",
    "title": "Profile picker, language and Enter organisation",
@@ -424,14 +478,22 @@
     "Change language, later with 25 languages",
     "Enter organisation, ICE staff only",
     "The profile menu that opens the first two",
-    "Each one on a phone"
+    "Each one on a phone",
+    "Profile picker with no active profile",
+    "The profile menu of ICE staff inside a customer's organisation, with a line under the name",
+    "Changing the profile or the language failed",
+    "Texts, profile picker: \"Choose a profile\"; \"There are no active profiles for this account\"",
+    "Texts, the line under the name, ICE staff only: \"ICE operator\"",
+    "Texts, toast when the profile could not change (planned): \"Couldn't switch profile. Please try again.\"",
+    "Texts, toast when the language could not change: \"Something went wrong. Please try again later.\""
    ],
    "rules": [
     "The picker shows only the person's own profiles.",
     "English is the only language at launch.",
     "Later the list grows to 25 languages, some with their own scripts and some read from right to left.",
     "Enter organisation is for ICE staff only, and every visit is recorded.",
-    "ICE staff see basic facts by default, never the content of chats, mail or files."
+    "ICE staff see basic facts by default, never the content of chats, mail or files.",
+    "Searching an organisation to enter, its states and its refusals are in the section \"ICE staff dashboard\"."
    ],
    "figma": [
     {
@@ -467,12 +529,55 @@
      "device": "computer"
     }
    ],
-   "note": "No clean picture of the profile picker, the language window or Enter organisation was found."
+   "note": "No clean picture of the profile picker, the language window or Enter organisation was found. The product owner chose this on purpose: the member menu in the left bar becomes the way to change organisation, and it asks which one when a person has several."
+  },
+  {
+   "id": "",
+   "slug": "membership-ended-picker",
+   "title": "Profile picker: your membership ended",
+   "what": "A message above the profile picker. It comes when an organisation suspended or removed a person while they were signed in, or when they sign in after it.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Suspended, with the reason",
+    "Suspended, with no reason",
+    "Removed, with and without the reason",
+    "The person still has other profiles to choose",
+    "The person has no other profile",
+    "All of them on a phone",
+    "Texts today: \"Your membership of [organisation] is suspended\"; \"You were removed from [organisation]\"; \"Reason: [reason]\"; \"Choose one of your organisation profiles to continue\"",
+    "Texts, opening something of that organisation: \"You don't have access to this organisation. Switch to one of your organisations and try again.\""
+   ],
+   "rules": [
+    "The reason shows only when the admin wrote one.",
+    "The message says what the person can do next.",
+    "It is calm: the person may not know about it yet.",
+    "The admin's side and the page after a notice are in the section \"Organisation setup and Admin Control\".",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: My Memberships",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    },
+    {
+     "label": "Nearest frame: the profile menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833"
+    }
+   ],
+   "questions": [
+    "When the person has no other profile, what should be the main button: write to support, or sign out?"
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a suspended or removed person gets a page of their own, and a suspended organisation stays in My Memberships. No picture was found."
   },
   {
    "id": "ICE-01.22.11",
    "also": [
-    "ICE-01.21.01"
+    "ICE-01.21.01",
+    "ICE-01.62.06"
    ],
    "slug": "header-menus-and-narrow-menu",
    "title": "Header, zone menu and the menu on small screens",
@@ -489,7 +594,8 @@
     "The member menu, small screen",
     "The profile menu, small screen",
     "Quick Links and Add Quick Links, small screen",
-    "Icons for the tiles in the apps menu"
+    "Icons for the tiles in the apps menu",
+    "Names of the round buttons, shown on hover: \"Notifications\"; \"Tips\"; \"Apps\"; \"Ask AYA\" (AYA is the ICE helper)"
    ],
    "rules": [
     "The top bar shows every zone the person may use; one not made yet says \"coming soon\".",
@@ -498,7 +604,8 @@
     "No zone is dimmed on My Hub.",
     "The organisation's own zone carries the organisation's name.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "The Tips button hides on pages without tips."
    ],
    "figma": [
     {
@@ -552,10 +659,15 @@
     {
      "label": "Phone app profile menu",
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47453-313469"
+    },
+    {
+     "label": "The chosen header: three zones, then Zone Selection",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591094"
     }
    ],
    "questions": [
-    "A click on the organisation's own zone tile does nothing yet. What should it open?"
+    "A click on the organisation's own zone tile does nothing yet. What should it open?",
+    "Where should the button that folds the side menu sit? Today it is in the header, above the side menu, until you give it a place."
    ],
    "pictures": [
     {
@@ -599,7 +711,56 @@
      "device": "computer"
     }
    ],
-   "note": "The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins."
+   "note": "The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins. The product owner chose this on purpose: this header instead of the older one, zone tiles of 128 px, no dimmed zone on My Hub, the logo hidden when the side menu is folded, and nothing yet behind the organisation's own tile. A new thin scrollbar of 4 px, from Figma, is used in all of ICE."
+  },
+  {
+   "id": "ICE-01.99.45",
+   "slug": "left-bar-locked",
+   "title": "Narrow left bar: locked during setup, and no organisations",
+   "what": "The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Until setup and the first steps on My Hub are done, the last three are faded and do nothing.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The bar with three locked links",
+    "A locked link under the mouse and with the keyboard",
+    "The bar when setup is done: all links on",
+    "The organisation menu with nothing in it",
+    "The same in the drawer on a phone",
+    "Texts today: \"No organisations to show\""
+   ],
+   "rules": [
+    "The links open by themselves when setup is done.",
+    "My Hub always works.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "My Hub with the bar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967"
+    },
+    {
+     "label": "The bar with all links on",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746"
+    }
+   ],
+   "questions": [
+    "Should a locked link say why, for example \"Opens when setup is done\"? Today it says nothing."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/left-bar-locked-01-computer.png",
+     "caption": "During setup: three links are faded",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/left-bar-locked-02-phone.png",
+     "caption": "The bar in the drawer on a phone, all links on",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: My Sidebar, Quick Links and Calendar stay locked until setup and the My Hub steps end."
   },
   {
    "id": "ICE-01.62.03",
@@ -679,14 +840,18 @@
    "draw": [
     "Card grid with the status labels",
     "A zone or module that is coming soon",
-    "Phone layout"
+    "Phone layout",
+    "Loading, and no zones or modules",
+    "Texts today: \"Every zone your ecosystem offers and its state for your organisation\"; \"Loading zones\"; \"Your ecosystem offers no zones yet\"; \"This zone has no modules yet\"",
+    "Labels today: \"Active\"; \"Suspended\"; \"Not subscribed\""
    ],
    "rules": [
     "Every zone shows by the person's access; one not made yet says \"coming soon\".",
     "A sponsored member (an outside guest of the organisation) does not see Data Contacts.",
     "A Nomad (a person with no organisation) needs no own version of this page.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Loading, empty and \"coming soon\" follow the parts with those names in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -704,7 +869,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture of this page was found."
+   "note": "No picture of this page was found.",
+   "also": [
+    "ICE-01.62.06"
+   ]
   },
   {
    "id": "ICE-01.22.14",
@@ -730,7 +898,9 @@
     "Voice: listening failed",
     "Voice: \"Check your question\" before sending",
     "Voice: the quiet sound line",
-    "All of it below 1028 px and on a phone"
+    "All of it below 1028 px and on a phone",
+    "Texts, microphone: \"Microphone blocked\"; \"AYA cannot hear you. Allow the microphone for this site in your browser settings and try again, or type your question.\"; \"Voice input stopped\"; \"Your browser could not turn your speech into text. Try again, or type your question.\"; \"Check your question\"; \"Try again\"",
+    "Texts, copy under an answer: \"Answer copied\"; \"Could not copy. Select the text and copy it yourself\""
    ],
    "rules": [
     "AYA answers only from ICE help articles; it does not make up answers.",
@@ -740,7 +910,8 @@
     "The microphone is hidden in browsers that cannot turn speech into text.",
     "The AYA button sits after the Apps button in the header.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "The copied message follows \"Copied to clipboard\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -836,14 +1007,15 @@
    ],
    "rules": [
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "The card while it loads follows \"Loading: rows, page and button\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [],
    "questions": [
     "Should the choose-a-picture panel stay? If not, it needs no frame."
    ],
    "pictures": [],
-   "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it."
+   "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section \"ICE Contacts and Data Contacts\"."
   },
   {
    "id": "ICE-01.22.16",
@@ -912,12 +1084,69 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "also": [
+    "ICE-01.62.06"
+   ]
+  },
+  {
+   "id": "ICE-01.62.19",
+   "slug": "welcome-tours",
+   "title": "Welcome tours: small boxes that explain a page",
+   "what": "A tour is a row of small boxes. Each one points at a part of the page and says what it is for. Today only My Hub and Data Contacts have a tour; more sections get one.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The first box, with a start button",
+    "A box that points at a button, a menu and a table",
+    "The last box",
+    "A box when the thing it points at is not on the screen",
+    "The page behind the box: darker, with the explained part lit",
+    "A box on a phone",
+    "Sections without a tour today: Messages, Calls, Calendar, Email, ICE Cloud, admin pages, organisation setup, setup of a Nomad (a person with no organisation) and Account",
+    "Buttons today: \"Skip\"; \"Previous\"; \"Next\"; \"Done\"; \"Video\"; \"Image\"",
+    "Texts, first box today: \"Selecting T will provide Tips and Information on how to navigate each section on each page\""
+   ],
+   "rules": [
+    "The Tips button in the header, with the letter T, starts the tour of the page again.",
+    "The Tips button shows only on pages that have a tour.",
+    "A person can always leave a tour.",
+    "A short tour is better: the My Hub one has 4 boxes.",
+    "The first pop-up of Data Contacts has its own part, \"Page tips: the first pop-up\", in the contacts section.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Tip boxes, start of the row",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-35087"
+    },
+    {
+     "label": "Tip boxes, end of the row",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-35309"
+    },
+    {
+     "label": "Tips",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931"
+    },
+    {
+     "label": "Tour of My Hub",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-19765"
+    }
+   ],
+   "questions": [
+    "Should a box show a picture or a video? The \"Video\" and \"Image\" buttons are in your boxes. Without them a box is smaller and quicker to read.",
+    "Which parts of each new section are worth a box? Please mark them on the page frames, five or fewer a page."
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the tours are updated and added to more sections for launch. For the product owner: which sections get a tour first, and does a tour open by itself on the first visit or only from the Tips button? The words of the new tours are not written yet. No picture of today's look was found."
   },
   {
    "id": "ICE-01.22.17",
    "also": [
-    "ICE-01.20.02"
+    "ICE-01.20.02",
+    "ICE-01.26"
    ],
    "slug": "legal-page",
    "title": "Terms and Privacy page",
@@ -972,7 +1201,8 @@
    ],
    "rules": [
     "The words are \"No results found\".",
-    "A tab with nothing in it is hidden."
+    "A tab with nothing in it is hidden.",
+    "The look comes from \"No search result\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -1011,7 +1241,64 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: the words are \"No results found\"."
+  },
+  {
+   "id": "ICE-01.99.29",
+   "also": [
+    "ICE-01.99.47"
+   ],
+   "slug": "quick-links-delete-and-failed",
+   "title": "Quick Links: delete question, saved and failed",
+   "what": "Quick Links are a person's own shortcuts. Before one is deleted, ICE asks. If something fails, the window stays open and says so.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Delete question",
+    "Delete failed: the same window with a red box inside",
+    "Adding failed: the Add window with a red box above its buttons",
+    "Toast (a short message at the top) after adding and after changing",
+    "All of them on a phone",
+    "Texts, question, corrected: \"Are you sure you want to Delete '[page]' from your Quick Links?\" with \"Cancel\" and \"Delete\"",
+    "Texts, failed: \"Action failed. Please try again.\"",
+    "Texts, toasts in Figma: \"New Quick Link Added Successfully\"; \"Changes Saved Successfully\""
+   ],
+   "rules": [
+    "The look comes from \"Question window: confirm or cancel\" in the section \"Shared pieces: one look for every small thing\".",
+    "The toasts follow \"Toast: the short message at the top\" in the section \"Shared pieces: one look for every small thing\".",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The drawn toasts",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37359"
+    },
+    {
+     "label": "Add Quick Links window",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/quick-links-delete-and-failed-01-computer.png",
+     "caption": "Delete question",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-delete-and-failed-02-computer.png",
+     "caption": "Delete failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-delete-and-failed-03-computer.png",
+     "caption": "Adding failed",
+     "device": "computer"
+    }
+   ],
+   "note": "Our choice so far: the delete question, and the error inside the window."
   },
   {
    "id": "ICE-01.62.04",
@@ -1029,7 +1316,9 @@
     "Quick Links could not load, with Try again",
     "My Sidebar could not load, with Try again",
     "A change could not be saved, with the reason",
-    "Empty Content tab and Workflow tab in Add Quick Links"
+    "Empty Content tab and Workflow tab in Add Quick Links",
+    "Texts, Quick Links empty: \"No Quick Links Yet\"; \"Add Links you Use Most from Different Zones for Faster Access\"; button \"Add from the List\"",
+    "Texts, My Sidebar empty: \"Your sidebar is Empty\""
    ],
    "rules": [
     "Loading must not look like \"No Quick Links yet\".",
@@ -1037,7 +1326,8 @@
     "A saved link whose page is gone is hidden but stays saved.",
     "The Tips button shows only on pages that have tips.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Loading, empty and \"could not load\" follow the parts with those names in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -1059,6 +1349,14 @@
     {
      "label": "Tips",
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931"
+    },
+    {
+     "label": "Quick Links, empty",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4049-104869"
+    },
+    {
+     "label": "My Sidebar, empty",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4044-102865"
     }
    ],
    "questions": [
@@ -1076,7 +1374,7 @@
      "device": "computer"
     }
    ],
-   "note": "The limits and the hidden-link rule still wait for a final yes."
+   "note": "The limits and the hidden-link rule still wait for a final yes. The words for loading and for \"could not load\" are not written yet."
   },
   {
    "id": "ICE-01.21.02",
@@ -1092,7 +1390,8 @@
     "A list, a form, a pop-up and a side panel in dark",
     "Messages: success, warning, error and notice boxes in dark",
     "The light and dark switch, and where it sits",
-    "The same on a phone"
+    "The same on a phone",
+    "The shared pieces in dark: question window, toast, empty page, loading and field error"
    ],
    "rules": [
     "Dark mode is there at launch. We choose the first colours; the designer's exact colours replace them later.",
@@ -1127,7 +1426,7 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: dark mode is there at launch with our own colours first."
   },
   {
    "id": "ICE-01.52.13",
@@ -1147,15 +1446,17 @@
     "Contacts: lists, pop-ups and side panels",
     "Calls and calendar",
     "Email and chat",
-    "ICE Cloud: every page from 320 to 1024 px",
+    "ICE Cloud: every page from 360 to 1024 px",
     "Organisation setup: every step",
-    "Admin pages: tables, side panels and forms"
+    "Admin pages: tables, side panels and forms",
+    "The shared pieces on a phone: question window, toast, empty page, loading and field error"
    ],
    "rules": [
     "Everything works in a phone browser down to 360 px wide.",
     "Pop-ups and side panels that have a fixed size today must fit the screen.",
     "Accessibility level WCAG 2.2 AA.",
-    "English only at launch."
+    "English only at launch.",
+    "Account settings on a phone have their own part in the account section."
    ],
    "figma": [
     {
@@ -1211,7 +1512,8 @@
     "Collaboration Zone and ICE Cloud, mirrored",
     "Sign-in pages, mirrored",
     "ICE emails, mirrored",
-    "Fonts for Arabic, Hebrew and Persian"
+    "Fonts for Arabic, Hebrew and Persian",
+    "The shared pieces, mirrored: question window, toast, empty page and field error"
    ],
    "rules": [
     "After launch: ICE starts in English only.",
@@ -1269,11 +1571,14 @@
    "draw": [
     "The message as a short notice",
     "The message inside a pop-up or form",
-    "Both on a phone"
+    "Both on a phone",
+    "Texts today: \"Too many attempts. Try again later.\"",
+    "Texts, planned, with the time to wait: \"Too many attempts. Try again in 42 minutes.\""
    ],
    "rules": [
     "One look everywhere: card scans, sending mail, card and contact requests, group invitations, Cloud uploads and links, and help answers.",
-    "The message says to wait and try again."
+    "The message says to wait and try again.",
+    "As a short notice it follows \"Toast: the short message at the top\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
     {
@@ -1283,7 +1588,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Not certain if this is needed at launch: the limits are not settled yet."
+   "note": "Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned."
   }
  ]
 }

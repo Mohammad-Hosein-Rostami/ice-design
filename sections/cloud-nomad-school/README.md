@@ -17,7 +17,20 @@
 | [First page and menus for a Nomad](nomad-first-page-and-menus.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Notifications for a Nomad](nomad-notifications.md) | Please draw | Not built yet | yes |  |
 | [Collaboration pages for a Nomad](nomad-collaboration-pages.md) | Please draw | Not built yet | yes |  |
+| [Side menu of ICE Cloud, with the storage meter](cloud-side-menu.md) | Please redesign | Built with our own simple design | yes |  |
+| [My Files: the first page of ICE Cloud, and its filters](cloud-my-files.md) | Please redesign | Built with our own simple design | yes |  |
+| [A file was not uploaded, and why](cloud-upload-refused.md) | Please redesign | Built with our own simple design | yes |  |
+| [New folder and Rename](cloud-new-folder-and-rename.md) | Please redesign | Built with our own simple design | yes |  |
+| [Choose a folder: move and copy](cloud-move-and-copy.md) | Please redesign | Built with our own simple design | yes |  |
+| [Short messages after an action on files](cloud-short-messages.md) | Please check and approve | Built with our own simple design | yes |  |
+| [Why an action on a file did not work](cloud-action-refused.md) | Please redesign | Built with our own simple design | yes |  |
+| [Shared with me and Shared by me](cloud-shared-pages.md) | Please redesign | Built with our own simple design | yes |  |
+| [Details of a file, and its activity](cloud-details-and-activity.md) | Please redesign | Built with our own simple design | yes |  |
+| [A damaged file](cloud-damaged-file.md) | Please redesign | Built with our own simple design | yes |  |
+| [Share with everyone, and access from the folders above](cloud-share-everyone-and-folders-above.md) | Please redesign | Built with our own simple design | yes |  |
+| [Links to a file](cloud-share-links.md) | Please redesign | Built with our own simple design | yes |  |
 | [School and Time Table](school-and-time-table.md) | Please draw | Not built yet | later |  |
 | [A Nomad applies to join an organisation](nomad-applies-to-organisation.md) | Please draw | Not built yet | later |  |
 | [Explore: find an organisation](explore-organisations.md) | Please draw | Not built yet | later |  |
 | [Communication zone](communication-zone.md) | Please draw | Not built yet | later |  |
+| [Become a Nomad too](become-a-nomad-too.md) | Please draw | Not built yet | later |  |

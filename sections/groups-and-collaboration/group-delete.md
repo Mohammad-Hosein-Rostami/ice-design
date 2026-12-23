@@ -8,24 +8,30 @@ A Collab Group is a group of ICE users who work together. This is the question b
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20delete%20a%20group&part=ICE-01.57.32%20Groups%3A%20delete%20a%20group)
 
-> Today group admins also see the Delete button. The rules marked Planned still wait for a final yes from the product owner.
+> The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours.
 
 ## Screens and states to draw
 
-- The question
-- Deleting, and the delete failed
+- The question: "Are you sure you want to Delete this Group?" with the buttons "Cancel" and "Delete"
+- Deleting: the button waits
+- The delete failed
+- Short message (toast) after it: "The '[group name]' Deleted"
+- The same on a phone
 
 ## Rules the design must follow
 
 - The group is deleted for all members, and this cannot be undone.
-- Planned: only the owner can delete a group.
+- Only the owner can delete a group.
 - Buttons for a negative action have a red outline.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 
 - [Rule for negative buttons](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=28245-444254)
 - [Groups section, without this question](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23097-417720)
 - [The same question in Messages, nearest text](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448051)
+- [Phone app: the short message "The 'MMI Group' has been Deleted Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149835)
+- [Nearest frame: the question before leaving a group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240)
 
 *No picture yet.*
 

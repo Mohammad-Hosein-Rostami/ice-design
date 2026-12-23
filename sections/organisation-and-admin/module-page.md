@@ -1,0 +1,56 @@
+# A module's own page, ICE Cloud first
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+The people who run the organisation, a zone or a module (Admin, Zone and Module Controllers) open one module and see if it is on, who runs it, who can use it and what happened in it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20module%27s%20own%20page%2C%20ICE%20Cloud%20first&part=ICE-01.60.10%20A%20module%27s%20own%20page%2C%20ICE%20Cloud%20first)
+
+> The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?
+
+## Screens and states to draw
+
+- The page: name, on or off, its controllers, and only the buttons this person may use
+- The module is off: people and controllers can be read, activity cannot
+- A controller who has not accepted yet: marked as waiting
+- People: list with pages and search by name; a person with no name; nobody; nothing found
+- Take a person out of the module: confirm with "Reason (optional)", then the message
+- People taken out: list with date and reason, and "give back"
+- Refused: yourself, an Admin Controller, or a person who runs a zone or a module
+- Refused: the module cannot be given back while the whole zone is taken away
+- Activity: newest first, filter by time and by action; empty; nothing found
+- Download the activity as a CSV file (a simple table file): running, ready, too many rows so choose a shorter time
+- A person who runs no module
+- Loading and failed for each block
+- Phone layout
+
+## Rules the design must follow
+
+- At launch only ICE Cloud has this page.
+- Admin Controllers see every module, Zone Controllers those of their zones, Module Controllers their own.
+- Names only, never email addresses.
+- Taking a person out of a module leaves the zone, the other modules and the roles.
+- Their own files stay, and come back when the module is given back.
+- The reason has up to 500 characters, on one line.
+- The activity never shows a person's own files, not even their number.
+- A download has up to 50,000 rows; with no activity it holds only the header.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## In Figma
+
+- [Modules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-198764)
+- [Modules, first window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9491-279056)
+- [Assign a Module Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9491-279530)
+- [Zone Controller: modules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-76547)
+- [Zone Controller: modules, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-76788)
+- [Zone Controller: modules, third frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-76905)
+- [Zone Controller: modules, fourth frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-77110)
+- [Map of Module Control](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10271-561993)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.60.10, ICE-01.60.10.01, ICE-01.60.10.02, ICE-01.60.10.03, ICE-01.60.10.04, ICE-01.60.10.05, ICE-01.60.10.06</sub>

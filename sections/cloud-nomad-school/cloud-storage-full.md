@@ -4,7 +4,7 @@
 
 **Please draw** · Not built yet · Needed for launch
 
-When there is no space left, new files cannot be uploaded. A notice at the top of the file pages tells the person what happened and what they can do.
+ICE Cloud is where people keep and share files. When there is no space left, new files cannot be uploaded. A notice at the top of the file pages tells the person what happened and what they can do.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Storage%20is%20full&part=ICE-01.19.01.10%20Storage%20is%20full)
 
@@ -14,7 +14,10 @@ When there is no space left, new files cannot be uploaded. A notice at the top o
 
 - Notice for an admin
 - Notice for an ordinary member
-- Upload card with the files that were not uploaded
+- Upload card with the files that were not uploaded, and a line on each that says why
+- The same notice after a new version or a copy did not fit
+- The notice goes away when there is room again
+- The notice on a phone
 - Later version with an upgrade button
 
 ## Rules the design must follow
@@ -25,6 +28,7 @@ When there is no space left, new files cannot be uploaded. A notice at the top o
 - An ordinary member does not see the organisation's limit.
 - There is no upgrade button at launch; it comes once people can buy a plan.
 - Planned text: "Your files are safe. Free up space or ask your admin for more".
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

@@ -41,7 +41,8 @@ def bullets(title: str, lines: list) -> list:
 
 
 def page(section: dict, part: dict, folder: str) -> str:
-    answer = f"{REPO}/issues/new?template=answer.yml&title={quote(part['title'])}&part={quote(part['id'] + ' ' + part['title'])}"
+    name = quote(f"{part.get('id', '')} {part['title']}".strip())
+    answer = f"{REPO}/issues/new?template=answer.yml&title={quote(part['title'])}&part={name}"
     launch = {True: "Needed for launch", False: "After launch", None: "Launch or later: not decided"}[part.get("launch")]
     out = [f"# {part['title']}", "", f"[All sections](../../README.md) › [{section['section']}](README.md)", "",
            f"**{need(part)}** · {STATE[part['state']]} · {launch}", "", part["what"], "",
@@ -62,8 +63,8 @@ def page(section: dict, part: dict, folder: str) -> str:
             out += [f"**{shot['caption']}** ({shot['device']})", "", f'<img src="{path}" alt="{shot["caption"].replace(chr(34), chr(39))}"{size}>', ""]
     else:
         out += ["*No picture yet.*", ""]
-    ids = ", ".join([part["id"], *part.get("also", [])])
-    return "\n".join([*out, "---", f"<sub>Our list number: {ids}</sub>", ""])
+    ids = ", ".join(i for i in [part.get("id"), *part.get("also", [])] if i)
+    return "\n".join([*out, *(["---", f"<sub>Our list number: {ids}</sub>"] if ids else []), ""])
 
 
 def main() -> None:

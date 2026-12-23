@@ -1,0 +1,38 @@
+# Page tips: the first pop-up
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+ICE has short tours that explain a page. They start from the T button in the header. This first pop-up shows once, on the first visit to Data Contacts or My Hub.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Page%20tips%3A%20the%20first%20pop-up&part=ICE-01.56.06%20Page%20tips%3A%20the%20first%20pop-up)
+
+> The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones.
+
+## Screens and states to draw
+
+- First pop-up on Data Contacts and on My Hub: check it against the frame
+- The next steps of each tour, with their final words
+- The pop-up on a phone
+
+## Rules the design must follow
+
+- Words today: "Welcome to the <organisation> MICROSystem!", "Selecting T will provide Tips and Information on how to navigate each section on each page" and the button "Got it".
+- A MICROSystem is one organisation's own space in ICE.
+- "Got it" closes the pop-up. It does not come back by itself.
+
+## Questions for you
+
+- What are the final words of each step, and which part of the page does each step point at?
+- What should the first line say to a Nomad (a person with no organisation)? It names an organisation today.
+
+## In Figma
+
+- [The tour, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4224-107158)
+- [The tour, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4972-140377)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.06, ICE-01.58.03</sub>

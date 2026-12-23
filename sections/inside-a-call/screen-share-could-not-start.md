@@ -1,0 +1,31 @@
+# Screen share could not start
+
+[All sections](../../README.md) › [Inside a call](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+You press "Share Screen" and it does not start. A short message says why.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Screen%20share%20could%20not%20start&part=Screen%20share%20could%20not%20start)
+
+> No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- "Someone else is already sharing their screen. Ask them to stop first."
+- "Someone Else is Already Sharing": two people started at the same moment, and yours stopped
+- "Screen Sharing Access Denied": the browser or the computer does not allow it
+- "Screen Share Failed"
+- You are not allowed to share in this call
+
+## Rules the design must follow
+
+- Only one person shares at a time.
+- The first message goes away when people can ask to take over the share.
+
+## In Figma
+
+- [Nearest frame, not this part itself: the call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
+
+*No picture yet.*
+

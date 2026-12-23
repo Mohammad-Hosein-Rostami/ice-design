@@ -1,25 +1,30 @@
-# Contacts windows on a phone
+# Contacts pages and windows on a phone
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
 **Please draw** · Not built yet · Needed for launch
 
-The ICE Contacts windows, such as the card details and the card form, opened in a phone browser.
+The ICE Contacts and Data Contacts pages and their windows, such as the card details and the card form, opened in a phone browser or a narrow window.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contacts%20windows%20on%20a%20phone&part=ICE-01.52.13.01%20Contacts%20windows%20on%20a%20phone)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contacts%20pages%20and%20windows%20on%20a%20phone&part=ICE-01.52.13.01%20Contacts%20pages%20and%20windows%20on%20a%20phone)
 
-> The windows exist, but with fixed sizes made for a computer.
+> The pages and windows exist and partly fit a small screen. Some windows still have fixed sizes made for a computer.
 
 ## Screens and states to draw
 
-- Card details on a phone
-- Card form on a phone, each tab
-- Sharing window on a phone
-- Question before removing a card on a phone
+- People list and card holder: cards only, no list view
+- Card details
+- Card form, each tab, as wide as the screen
+- Sharing window, with its two halves under each other
+- Question before removing a card
+- Data Contacts table: scrolls sideways, or becomes cards
 
 ## Rules the design must follow
 
 - Everything must work down to 360 pixels wide.
+- Below 1520 pixels, the lists show cards only.
+- Side panels take the full width.
+- Below 960 pixels, the two halves of the sharing window stack.
 - Every button that is only an icon needs a text label for screen readers.
 - All windows can be used with a keyboard.
 - Text and colours follow the WCAG 2.2 AA accessibility standard.
@@ -27,12 +32,16 @@ The ICE Contacts windows, such as the card details and the card form, opened in 
 ## Questions for you
 
 - Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind.
+- On a phone, should the Data Contacts table scroll sideways, as today, or turn into cards? Cards are easier to read. A table shows more people at once.
 
 ## In Figma
 
-- [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906)
+- [Phone app: contacts, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906)
 - [Card details on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=767-103096)
 - [Card form on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-94505)
+- [Phone app: card holder, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18758-96179)
+- [Phone app: My Card, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18333-11120)
+- [Phone app: Data Contacts, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49587-372445)
 
 *No picture yet.*
 

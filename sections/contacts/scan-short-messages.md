@@ -1,0 +1,31 @@
+# Scanning: short messages
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please check and approve** · Built with our own simple design · Needed for launch
+
+Short messages that come and go while a person scans or uploads a card.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Scanning%3A%20short%20messages&part=ICE-01.52.04.02%20Scanning%3A%20short%20messages)
+
+> All are built. Some may already be on the message sheet of the phone app; that is being checked.
+
+## Screens and states to draw
+
+- "Business card uploaded"
+- "QR code detected on the captured image"
+- "Unable to share your Contact Card. Please try again."
+
+## Rules the design must follow
+
+- Two related messages are drawn already: "'<Name>' Added to Your Card Holder" and "Your Contact Card Sent to '<Name>'". Use the same look.
+
+## In Figma
+
+- [Added message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443551)
+- [Sent message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443574)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.52.04.02</sub>

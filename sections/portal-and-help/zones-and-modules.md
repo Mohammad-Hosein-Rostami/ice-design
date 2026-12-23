@@ -15,6 +15,9 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - Card grid with the status labels
 - A zone or module that is coming soon
 - Phone layout
+- Loading, and no zones or modules
+- Texts today: "Every zone your ecosystem offers and its state for your organisation"; "Loading zones"; "Your ecosystem offers no zones yet"; "This zone has no modules yet"
+- Labels today: "Active"; "Suspended"; "Not subscribed"
 
 ## Rules the design must follow
 
@@ -23,6 +26,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - A Nomad (a person with no organisation) needs no own version of this page.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- Loading, empty and "coming soon" follow the parts with those names in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 
@@ -33,4 +37,4 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.12</sub>
+<sub>Our list number: ICE-01.22.12, ICE-01.62.06</sub>

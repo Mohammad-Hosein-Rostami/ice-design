@@ -10,8 +10,9 @@ Security, Billings and Plans, Connections, Support requests and Support desk eac
 
 ## Screens and states to draw
 
-- If it stays: page header with Refresh, on a computer
-- If it stays: page header with Refresh, on a phone
+- If it stays: page header with "Refresh", on a computer
+- If it stays: "Refresh" turning while the page is read again
+- If it stays: page header with "Refresh", on a phone
 
 ## Rules the design must follow
 

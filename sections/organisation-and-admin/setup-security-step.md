@@ -4,23 +4,27 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-The setup step where an organisation chooses its security rules, for example who must use two-step sign-in.
+The setup step where an organisation sees who manages it and chooses what each kind of controller may do, with one card for Admin, Zone and Module Controllers (people who run the organisation, one zone or one module).
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Organisation%20setup%3A%20Security%20step&part=ICE-01.22.01.02%20Organisation%20setup%3A%20Security%20step)
 
-> The ready state was built from Figma; only the other states are ours. The pictures are older than the newest rules about the switches.
+> The ready state was built from Figma; only the other states are ours. The pictures are older than the newest rules about the switches. The product owner chose this on purpose: the Admin Controller's own switches stay on and dimmed, and Figma's look of the switches is used in this step only.
 
 ## Screens and states to draw
 
 - The step with all switches
-- Loading
-- Failed to load, with Try again
-- As ICE staff see it
-- Below 1200 px and on a phone
+- Loading: a loader, no text
+- Failed to load: the reason and "Try again"
+- For a person who may only look: no "Save & Next"
+- As an ICE operator (staff who look after organisations) sees it: the full step, can be saved
+- Below 1200 px: the three cards stack
+- On a phone
 
 ## Rules the design must follow
 
 - Every switch in the design stays, and each one really works.
+- The Admin Controller's own switches are on and dimmed: they cannot be turned off.
+- The row menu has one entry: "Edit".
 - Turning off a role's right removes that right.
 - The module switches repeat for each real module.
 - Admins must use two-step sign-in; this is on by default.
@@ -51,9 +55,9 @@ The setup step where an organisation chooses its security rules, for example who
 
 <img src="../../pictures/organisation-and-admin/setup-security-step-03-computer.png" alt="Failed to load">
 
-**As ICE staff see it (older version)** (computer)
+**With no button that saves (older version)** (computer)
 
-<img src="../../pictures/organisation-and-admin/setup-security-step-04-computer.png" alt="As ICE staff see it (older version)">
+<img src="../../pictures/organisation-and-admin/setup-security-step-04-computer.png" alt="With no button that saves (older version)">
 
 **Tablet width** (computer)
 

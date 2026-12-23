@@ -13,11 +13,13 @@ A page behind the AI Network tile in the apps menu. For now it only says it is c
 ## Screens and states to draw
 
 - The coming-soon page
+- Texts today: "AI Network is coming soon"; "We're working on it. You'll find it here when it's ready."
 
 ## Rules the design must follow
 
 - The AI Network tile is hidden at launch.
 - Nothing more is built until someone decides what AI Network is.
+- The look comes from "Coming soon" in the section "Shared pieces: one look for every small thing".
 
 ## Questions for you
 
@@ -31,4 +33,4 @@ A page behind the AI Network tile in the apps menu. For now it only says it is c
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.06</sub>
+<sub>Our list number: ICE-01.22.06, ICE-01.48</sub>

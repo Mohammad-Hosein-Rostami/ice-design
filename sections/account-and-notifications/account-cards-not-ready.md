@@ -15,7 +15,7 @@ Some cards in Figma have nothing real behind them yet: payment cards, connected 
 - Billings and Plans without the payment cards
 - Connections without email, connected and social accounts
 - Security without API keys
-- A calm "coming soon" card, in case one is needed
+- A calm card, in case one is needed: "This part of your account is not available right now. Try again later." with the button "Try again"
 
 ## Rules the design must follow
 

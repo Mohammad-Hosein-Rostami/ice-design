@@ -8,14 +8,17 @@ A Collab Group is a group of ICE users who work together. People join after an i
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20take%20back%20an%20invitation&part=ICE-01.57.31%20Groups%3A%20take%20back%20an%20invitation)
 
-> The rules marked Planned still wait for a final yes from the product owner.
+> The texts are not written yet; please suggest them. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
-- Members page with the people who were invited
-- Take back an invitation
+- Members page with the people who were invited and have not answered
+- The action to take back an invitation
 - The question before it
+- Short message (toast) after it
+- It failed, for example because the person has just answered
 - The invited person's list after it is taken back
+- The same on a phone
 
 ## Rules the design must follow
 
@@ -24,6 +27,7 @@ A Collab Group is a group of ICE users who work together. People join after an i
 - Planned: an answered invitation leaves the list after 1 hour.
 - Planned: an invitation without an answer ends after 7 days.
 - Only people from the card holder (the cards other people shared with you) can be invited.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

@@ -10,11 +10,13 @@ A person registering an organisation can send themselves a link and carry on fro
 
 ## Screens and states to draw
 
-- Ask for the link
-- Link sent
-- Opened from the email
-- Opened, with an authenticator app
-- Link no longer works
+- Ask for the link: "Send a Registration Link", "Enter your email to start Organisation Registration on another device.", buttons "Send Email" and "Back to Registration"
+- Link sent: "Check your inbox for a link to start Organisation Registration on another device. Check your Spam/Junk folder too."
+- Asked again too soon: "Please wait [time] before asking for another link."
+- Opened from the email: "Continue Account Setup", "Continue setting up your Organisation on this device.", button "Continue Setup"
+- Opened, with an authenticator app; wrong code: "That code is not correct. Check your authenticator app and try again."
+- Opened, with a backup code: "Enter one of the backup codes you saved when you turned on the authenticator app.", field "Backup code", button "Continue Setup", links "Use the authenticator app", "Can’t use either? Contact support." and "Back to Login"
+- Link no longer works: "Setup link unavailable", "This link expired, was already used, or was replaced. Log in to continue setup or request a new link."
 
 ## What it looks like today
 

@@ -15,9 +15,10 @@ How the bigger parts of ICE look on a phone or tablet: contacts, calls and calen
 - Contacts: lists, pop-ups and side panels
 - Calls and calendar
 - Email and chat
-- ICE Cloud: every page from 320 to 1024 px
+- ICE Cloud: every page from 360 to 1024 px
 - Organisation setup: every step
 - Admin pages: tables, side panels and forms
+- The shared pieces on a phone: question window, toast, empty page, loading and field error
 
 ## Rules the design must follow
 
@@ -25,6 +26,7 @@ How the bigger parts of ICE look on a phone or tablet: contacts, calls and calen
 - Pop-ups and side panels that have a fixed size today must fit the screen.
 - Accessibility level WCAG 2.2 AA.
 - English only at launch.
+- Account settings on a phone have their own part in the account section.
 
 ## In Figma
 

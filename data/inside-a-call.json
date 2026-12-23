@@ -1,0 +1,1914 @@
+{
+ "section": "Inside a call",
+ "order": 6.5,
+ "parts": [
+  {
+   "id": "ICE-01.22.02.09",
+   "also": [
+    "ICE-01.53.06"
+   ],
+   "slug": "incoming-call-window",
+   "title": "Incoming call in its own small window",
+   "what": "When someone calls you, a small separate window opens at the bottom right of your screen. It rings and shows only the caller. You accept with video, accept with audio, or decline.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The small window with the caller's picture and name, \"is calling you\", \"Accept with video\", \"Accept with audio\" and \"Decline Call\"",
+    "The title of the window: \"... is calling you\", or \"Incoming ICE call\" when the name is not known",
+    "A caller with no picture, and a caller with a very long name",
+    "The browser does not allow the window: the same card shows inside the page",
+    "The computer's own alert when ICE is in the background: \"... is calling you\", \"Accept here joins with audio. Open ICE to join with video.\", \"Accept\" and \"Decline\"",
+    "You declined: the short message \"Call Declined\"",
+    "Accept or decline did not work: \"Action failed. Please try again.\"",
+    "The call was answered on another device: the window closes",
+    "Calling again after the first ring was closed",
+    "The incoming call on a phone"
+   ],
+   "rules": [
+    "Only one incoming call window is open at a time.",
+    "The window shows only the caller, not the other people in the call.",
+    "While the window is open, no second card shows inside the page.",
+    "The window looks like the small window of a minimized call.",
+    "The tab's title blinks with the caller's name while ICE is hidden behind other windows.",
+    "Muting a chat or its notifications never silences an incoming call.",
+    "While do not disturb is on, incoming calls are declined as busy."
+   ],
+   "figma": [
+    {
+     "label": "The incoming call card itself. Figma draws it inside the page, at the top right",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120"
+    },
+    {
+     "label": "The note about calls that come while you are in another section",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-527878"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts."
+  },
+  {
+   "id": "",
+   "slug": "decline-question",
+   "title": "Decline a call: are you sure?",
+   "what": "You press \"Decline Call\" on an incoming call. A small question asks if you are sure.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The question \"Are You sure You want to decline the call?\" with \"Cancel\" and \"Decline\", inside the small call window",
+    "The same question when the card shows inside the page"
+   ],
+   "rules": [
+    "The question must fit in the small call window."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the incoming call card, with no question",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the question when you leave a call, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690"
+    }
+   ],
+   "questions": [
+    "Is this question needed, or should one press on \"Decline Call\" be enough? A question protects from a wrong press. One press is quicker."
+   ],
+   "pictures": [],
+   "note": "Figma draws no question here. The capital letters in the question look wrong; please write it as a normal sentence. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "allow-call-windows",
+   "title": "Allow call windows: the pop-up permission step",
+   "what": "The browser must allow small windows before an incoming call can open in one. This step asks for it, checks that it works, and says what to do when the browser blocks it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The offer: \"Get incoming calls in their own window and as system alerts, even when this tab is in the background\" with \"Enable call windows\" and a close X",
+    "The browser's own question about alerts, which opens over the page",
+    "Checking: \"Checking whether call windows can open…\", with the button switched off",
+    "Blocked: \"Pop-ups are blocked for this site. Click the blocked pop-up icon in the address bar and choose “Always allow pop-ups”, or allow them in your browser's site settings\" with \"Check again\"",
+    "It worked: the short message \"Call Alerts Turned On\"",
+    "The same three results as one line in the call settings: \"Call windows are on: an incoming call opens in its own window\", \"Call windows are not set up yet. Turn on call alerts to test pop-ups for this site.\", and the blocked line",
+    "The phone layout, stacked"
+   ],
+   "rules": [
+    "The offer shows until the browser has been asked, and again when small windows are blocked.",
+    "Closing the offer hides it.",
+    "When the browser refuses the window, an incoming call still shows as a card in the page and as an alert of the computer."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the calls page, where the offer stands at the top",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "minimized-call",
+   "title": "Minimized call in its own small window",
+   "what": "During a call you press \"Minimize call\" or Back. The call goes on in a small separate window that stays on top of your other work. You see the speaker and yourself, and you can mute, stop the camera, share, leave or make it big again.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The small window with two people, cameras on and cameras off",
+    "The window title: \"Meeting with ...\", or \"ICE Call\"",
+    "The small buttons: microphone, camera, \"Share Screen\", \"End Call\" (one-to-one) or \"Leave Call\" (group), and \"Maximize call\"",
+    "Someone shares a screen: the shared screen inside the small window",
+    "You are alone in the call",
+    "Leaving from the small window: \"Are you sure you want to leave the call?\" with \"Cancel\" and \"Leave\", with no close X",
+    "Connecting again: a round loader over the window",
+    "The connection is lost: the button \"Reconnect\"",
+    "A browser that cannot do it: the card stays inside the page, with \"This browser keeps the minimized call inside the page. Use Chrome or Edge to pop it out into its own window.\"",
+    "The minimized call on a phone"
+   ],
+   "rules": [
+    "It shows at most two people: you and the person who speaks.",
+    "The top of the window has no rounded corners.",
+    "\"Maximize call\" always closes the small window and brings the full call back."
+   ],
+   "figma": [
+    {
+     "label": "The minimized call card. Figma draws it inside the page, at the top right",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658"
+    },
+    {
+     "label": "The note about the minimized call",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9198-265809"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "call-in-another-tab",
+   "title": "The call goes on in another tab",
+   "what": "You open the same call in a second browser tab. The call moves there, and the first tab says so.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "In the first tab: the short message \"Call Continued In Another Tab\"",
+    "What the first tab shows after that"
+   ],
+   "rules": [
+    "One person is in a call in one tab only."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "No frame found. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "call-layouts",
+   "title": "Change the layout of a call",
+   "what": "A button at the top right of the call opens a list of layouts. Each person chooses how they see the others; nobody else's screen changes.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The button \"Change layout\" in the top bar, at rest, on hover and open",
+    "The list in a group call: \"Auto\", \"Grid\", \"Speaker\", \"Sidebar\", \"Side by side\", \"Spotlight\", with a mark on the chosen one",
+    "The list in a one-to-one call: \"One-to-one\", \"Side by side\", \"Spotlight\", \"Grid\"",
+    "Layout Auto: it follows who speaks",
+    "Layout Grid: everyone the same size",
+    "Layout Speaker: one big person, the others small",
+    "Layout Sidebar: one big person, the others in a column",
+    "Layout Side by side: two people the same size",
+    "Layout Spotlight: one person fills the screen, with your own small card in the corner",
+    "Each layout with cameras off, and while someone shares a screen",
+    "The card that stands for the people who do not fit, for example \"... & 4 Others\"",
+    "The list and the layouts on a phone"
+   ],
+   "rules": [
+    "Inviting or adding people never changes the layout.",
+    "\"Sidebar\" is for computers only.",
+    "Side by side: the cards are 206 x 130, the picture 64, the corner 13 and the gap 16 pixels, as in Figma.",
+    "One pinned person in Speaker, Sidebar and Spotlight; two in the others.",
+    "The ring around a speaker shows only for speech that people can hear."
+   ],
+   "figma": [
+    {
+     "label": "The layout with one big speaker",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-386888"
+    },
+    {
+     "label": "The layout with two big speakers",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16586-386793"
+    },
+    {
+     "label": "The grid",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-387018"
+    },
+    {
+     "label": "The written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the layout button is in the top bar, in the same icon style as its neighbours, and inviting people never changes the layout. In Figma there is no such button; the layout follows who speaks. Our choice so far: the six layouts for groups, the four for one-to-one calls with \"One-to-one\" as the first, the number of pinned people, and the small own card in Spotlight. Figma has one big, two big and grid; the button, the list and the other layouts have no frame. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "one-to-one-with-more-people",
+   "title": "A one-to-one call that others join, and a group call with nobody else",
+   "what": "You talk with one person and invite a third. The call keeps its one-to-one look, and the extra people show as small cards at the side. In a group call where you are alone, the screen says that you wait.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "One-to-one with one extra person: a small card in a column at the side",
+    "One-to-one with several extra people",
+    "The same with cameras off, and while someone shares a screen",
+    "A group call with nobody else in it: \"Waiting for others to Join\"",
+    "Both on a phone"
+   ],
+   "rules": [
+    "A one-to-one call stays one-to-one when others are added. It gets no new name and no group panel.",
+    "The first person you called stays the big one.",
+    "Your own card stays small, in the corner."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: a one-to-one call with both cameras on",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5005-142716"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a one-to-one call stays one-to-one when others are added. The screen must not turn into a group call. Figma does not show what happens when a third person joins. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.14",
+   "slug": "pages-in-big-calls",
+   "title": "Pages in big calls",
+   "what": "A big call does not fit on one screen, so people are spread over pages. A small chip tells you when someone on another page speaks.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The page buttons \"Previous page\" and \"Next page\" with \"Page 2 of 4\"",
+    "The first and the last page, where one button is off",
+    "The chip for one person: \"... is speaking\"",
+    "The chip for several people: \"... and 2 others are speaking\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "Pressing the chip goes to that person's page.",
+    "A call holds up to 100 people."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the grid with everyone on one page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-387018"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a big call has page buttons, and a chip names a speaker who is on another page. Figma draws everyone on one page. Ships as built; the new design can come after launch.",
+   "also": [
+    "ICE-01.22.02"
+   ]
+  },
+  {
+   "id": "ICE-01.22.02.15",
+   "also": [
+    "ICE-01.53.28"
+   ],
+   "slug": "video-tile-menu",
+   "title": "Menu on a person's video: pin, full screen, fit or fill",
+   "what": "Each person's video has a small menu behind three dots. You can pin the person for yourself, open the video full screen, or choose how it fills the frame. A host also finds mute and remove here.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The buttons on a big video when the mouse is over it, with \"More options\"",
+    "The menu on another person's video, for everyone: \"Pin for me\", \"Full screen\", \"Fit to frame\"",
+    "The same menu for a host, with \"Spotlight for everyone\", \"Mute\" or \"Unmute\" and \"Remove from Meeting\"",
+    "The menu on your own video",
+    "A small video: no buttons on it, the menu opens with a right click or a long press",
+    "A pinned video, with a pin mark, and \"Unpin for me\"",
+    "\"Pin for me\" and \"Unpin for me\" in the people list",
+    "Full screen, with \"Exit full screen\"",
+    "\"Fit to frame\" and \"Fill frame\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "Pin changes only your own view.",
+    "Everyone may pin.",
+    "The host's spotlight, which changes the view for everyone, is a different action and must look different.",
+    "A click on a video pins it. A double click opens it full screen.",
+    "Videos narrower than 220 pixels have no buttons on them."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the menu on a person, with \"Send Email\", \"Mute\" and \"Remove from Meeting\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: \"Pin for me\" is there at launch. Our choice so far: the buttons that show on hover, click to pin, double click for full screen, no buttons on small videos, and the lines of the menu. Full screen and fit or fill are built. The two pin lines in the menus are not shown yet."
+  },
+  {
+   "id": "ICE-01.22.02.16",
+   "also": [
+    "ICE-01.06.05"
+   ],
+   "slug": "spotlight-for-everyone",
+   "title": "Spotlight a person for everyone",
+   "what": "The host puts one person's video in the big place on everybody's screen.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Spotlight for everyone\" in the menu on a person's video, and in the menu in the people list",
+    "The mark on the video of the person in the spotlight",
+    "\"Stop spotlighting\"",
+    "What the others in the call see",
+    "The spotlight on a phone"
+   ],
+   "rules": [
+    "This is the host's action, and it changes the view for everyone.",
+    "It must be easy to tell apart from Pin, which changes only your own view."
+   ],
+   "figma": [
+    {
+     "label": "The layout with one big speaker",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-386888"
+    },
+    {
+     "label": "The layout with two big speakers",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16586-386793"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a host can spotlight a person for everyone, and this comes before launch. Figma has the big layouts, but no action and no mark for it. Taking over a screen share has its own part."
+  },
+  {
+   "id": "ICE-01.22.02.12",
+   "slug": "raise-hand-and-reactions",
+   "title": "Raise hand and reactions",
+   "what": "During a call you can raise your hand or send a quick reaction. Everyone sees it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The extra button \"Reactions\" in the bar, at rest and open",
+    "The reaction picker with 6 emoji: thumbs up, clapping, heart, laughing, surprised, party",
+    "\"Raise Hand\" and \"Lower Hand\" in the same picker",
+    "A reaction on the sender's own video, at the top left",
+    "A raised hand on the sender's own video, at the top left, and in the people list",
+    "Reactions and hands of people who are not on this page: their names at the side",
+    "The short messages \"Hand Raised\", \"Hand Lowered\", \"Reaction Sent\" and \"Could Not Send Reaction\"",
+    "On a phone: \"Raise Hand\" and the emoji inside the More menu"
+   ],
+   "rules": [
+    "Everyone in the call may use both.",
+    "The hand and the emoji are on the sender's own video, at the top left. They never cover a name.",
+    "At most 5 names show for people who are not on this page."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: reactions and the raised hand are on the sender's own video, at the top left, and never over a name. The bar in Figma has no button for them. Ships as built; the new design can come after launch.",
+   "also": [
+    "ICE-01.22.02"
+   ]
+  },
+  {
+   "id": "ICE-01.53.21",
+   "slug": "top-of-the-call",
+   "title": "The top of the call: no encryption line",
+   "what": "The top of the call shows who you talk to, the buttons for layout, minimize and info, and in the middle a line when someone shares a screen.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The top bar in a one-to-one call and in a group call",
+    "The middle with nobody sharing: no line and no padlock",
+    "You share: \"You are Presenting to Everyone\"",
+    "Someone else shares: \"... is Presenting to Everyone\"",
+    "A locked meeting: the small lock",
+    "The top bar on a phone, with the line below it"
+   ],
+   "rules": [
+    "No sign and no text about encryption anywhere in a call.",
+    "No signs for connection quality, the kind of connection or other technical details."
+   ],
+   "figma": [
+    {
+     "label": "The call with the line \"Secured with End-To-End encryption\". Please take this line out of the design",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-386888"
+    },
+    {
+     "label": "The call while you share your screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080"
+    },
+    {
+     "label": "The line on a phone while someone shares",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268622"
+    }
+   ],
+   "questions": [
+    "When the encryption line is gone, the middle of the top bar is empty while nobody shares. Should it stay empty, or should something take its place?"
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: nothing about encryption is visible in a call. Figma still shows \"Secured with End-To-End encryption\" at the top; that line goes away in the product. Our choice so far: no connection signs at the top either."
+  },
+  {
+   "id": "ICE-01.22.02.18",
+   "slug": "lock-the-meeting",
+   "title": "Lock and unlock a meeting",
+   "what": "The host closes the meeting to new people, from the menu at the top of the people list or from the call settings. A small lock shows at the top of the call.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Lock the meeting\" and \"Unlock the meeting\" in the menu of the people list",
+    "The switch \"Lock the meeting\" in the call settings, off and on",
+    "The lock sign at the top of the call, with \"Meeting Locked\" on hover",
+    "The messages \"Meeting Locked\" and \"Meeting Unlocked\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "Only the host's side can lock and unlock.",
+    "There is no meeting password."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: an older guest page with a password, not used",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "call-buttons-bar",
+   "title": "The buttons under the call: microphone and camera colours",
+   "what": "The bar at the bottom has microphone, camera, share screen, reactions, people, chat, More and leave. The colour of the microphone and camera buttons tells if they are on.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Microphone: on (white) and off (gray)",
+    "Camera: on, and off",
+    "Camera switched off because audio only is on, with \"Camera is off while audio only is on\"",
+    "Share screen: ready, sharing, and not possible in this browser (\"Screen sharing isn't available in this browser\")",
+    "The bar with the extra \"Reactions\" button, which Figma does not have",
+    "The place of the chat button, which is empty now",
+    "The bar on a phone"
+   ],
+   "rules": [
+    "White means on, gray means off."
+   ],
+   "figma": [
+    {
+     "label": "The call screen with its bar",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "The microphone and camera buttons, white and gray",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16228-392920"
+    },
+    {
+     "label": "The bar on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268196"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the microphone button is white when it is on and gray when it is off, as in Figma. An open point for the product owner: the camera button is white in both states now. Should it follow the same rule as the microphone, white for on and gray for off?"
+  },
+  {
+   "id": "ICE-01.53.13",
+   "slug": "more-menu",
+   "title": "More menu in a call",
+   "what": "The three dots in the bar open a short menu.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "On a computer: \"Start recording\", \"Turn on caption\", \"Audio only (stop video)\", \"Setting\"",
+    "The same with things switched on: recording runs, \"Turn Off Caption\", \"Turn off audio only\"",
+    "The extra line \"Live transcript\", which opens the whole text of the call",
+    "Someone who may not record: the menu without that line",
+    "On a phone: the same, with \"Share Screen\", \"Raise Hand\" and the emoji"
+   ],
+   "rules": [
+    "\"Report a problem\" and \"Help Center\" are not in this menu.",
+    "On a phone, share and reactions move from the bar into this menu."
+   ],
+   "figma": [
+    {
+     "label": "The More menu. It still shows \"Report a problem\" and \"Help Center\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146653"
+    },
+    {
+     "label": "The panel \"Report a problem\", not used",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-219040"
+    },
+    {
+     "label": "The panel \"Help Center\", not used",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5665-168375"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: calls have no \"Report a problem\" and no \"Help Center\" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch."
+  },
+  {
+   "id": "ICE-01.22.02.13",
+   "slug": "audio-only",
+   "title": "Audio only",
+   "what": "A choice in the call's More menu that stops all video, for a weak connection.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The menu entry, off: \"Audio only (stop video)\"",
+    "The menu entry, on: \"Turn off audio only\"",
+    "The camera button switched off, with \"Camera is off while audio only is on\"",
+    "The call while audio only is on: pictures in place of all videos"
+   ],
+   "rules": [
+    "While audio only is on, you neither send nor receive video.",
+    "The choice is in the More menu only, not on the page before joining.",
+    "No note on the call screen says that audio only is on."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the More menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146653"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: audio only is only in the More menu, and the note \"Audio only: you are not sending or receiving video\" was taken out. Please do not add it back. Figma's More menu does not have this line. Ships as built; the new design can come after launch.",
+   "also": [
+    "ICE-01.22.02"
+   ]
+  },
+  {
+   "id": "ICE-01.53.37",
+   "also": [
+    "ICE-01.105.18"
+   ],
+   "slug": "leave-or-end-the-call",
+   "title": "Leave the call, or end it for everyone",
+   "what": "You press the red button. A small question asks if you want to leave. The host of a group call can also end it for everyone.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Everyone: \"Are you sure you want to leave the call?\" with \"Cancel\" and \"Leave\"",
+    "The host of a group call: \"How would you like to leave the meeting?\" with \"Leave\" and \"End for All\"",
+    "Each button while it works",
+    "\"End for All\" before the meeting's start: \"This meeting has not started yet. You can leave it.\"",
+    "\"End for All\" in a repeating meeting: does the question say that only this date ends?",
+    "The phone layout"
+   ],
+   "rules": [
+    "A co-host cannot end the call for everyone.",
+    "In a one-to-one call you can only leave.",
+    "\"End for All\" in a repeating meeting ends only that date. The other dates stay.",
+    "Switching to another profile (for example from an organisation to your own) leaves the call. Switching back offers to rejoin."
+   ],
+   "figma": [
+    {
+     "label": "The question for everyone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690"
+    },
+    {
+     "label": "The question for a host, with \"End for All\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411849"
+    }
+   ],
+   "questions": [
+    "Before \"End for All\" in a repeating meeting: should the question say \"only this date\"? The words are the same for all meetings now."
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a co-host cannot end the call for everyone, and switching profile leaves the call with an offer to rejoin. Our choice so far: the message before the start, and that only one date ends. The two questions are built from Figma. The message before the start is not built."
+  },
+  {
+   "id": "",
+   "slug": "keyboard-shortcuts",
+   "title": "Keyboard shortcuts in a call",
+   "what": "Press \"?\" during a call. A small window lists the keys.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The window \"Keyboard shortcuts\" with \"Close\"",
+    "Its lines: \"Mute / unmute\" (M), \"Camera on / off\" (V), \"Raise / lower hand\" (H), \"Open chat\" (C), \"Open participants\" (P), \"Show this help\" (?)"
+   ],
+   "rules": [
+    "The window works without a mouse.",
+    "\"Open chat\" belongs in the list only once the call has its chat."
+   ],
+   "figma": [],
+   "questions": [
+    "People find this window only by pressing \"?\". Should the More menu also have a line for it?"
+   ],
+   "pictures": [],
+   "note": "No frame found. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "place-for-notices",
+   "title": "The place and look of notices during a call",
+   "what": "During a call, short notices show as one small rounded box at the top right, under the top bar. They never cover the videos or the buttons.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The notice with text only",
+    "The notice with one button, and with two buttons",
+    "The notice with a close X (\"Dismiss\")",
+    "The kinds: information, warning, problem",
+    "The short form of a long text, for example \"... wants to share\" for \"... wants to share their screen\"",
+    "Two notices at the same moment: the next one waits",
+    "The notice on a phone: a full-width row under the top bar",
+    "A short message (it comes and goes by itself) during a call, on a computer and on a phone"
+   ],
+   "rules": [
+    "One small notice at a time.",
+    "It stands in its own row under the top bar, at the right.",
+    "It never covers videos, buttons or a shared screen.",
+    "The text is short. A long text gets a short form.",
+    "On a phone it is as wide as the screen."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the bar about waiting people, at nearly the same place",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786"
+    },
+    {
+     "label": "Nearest frame, not this part itself: a newer look of short messages, not used in calls so far",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25378-477985"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the older notices were too long and covered the call, so each is now one small notice at a time, at the top right under the top bar. On a phone they are full width. Figma has no frame for them. Today two can show next to each other; the design should have one. Our choice so far: the short messages in a call keep their older look. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "notices-we-took-out",
+   "title": "Notices that must not come back",
+   "what": "Some notices were made for the call screen and then taken out on purpose. This list is here so that nobody designs them again.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Nothing to draw. Please check that none of these is in your frames"
+   ],
+   "rules": [
+    "No \"Video reduced\" and no \"Try video\". The picture quality changes by itself, without a word.",
+    "No \"Calling... Cancel call\" layer over the call.",
+    "No \"Not fully encrypted\" and no other encryption sign.",
+    "No note that audio only is on.",
+    "No warning before a screen share stops because nothing moves.",
+    "No lasting notice for a lost microphone or camera.",
+    "No recording sign for the whole call. Only the video of the person who records has one.",
+    "No signs for connection quality or the kind of connection."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: these notices were taken out of the call. Figma draws none of them, except the encryption line at the top. The last line, about connection signs, is our choice so far."
+  },
+  {
+   "id": "",
+   "slug": "someone-declined",
+   "title": "Someone declined your call, or is busy",
+   "what": "You called someone and wait in the call. A small notice says that they declined or are busy. Your call screen stays as it is.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "One-to-one: \"... declined your call\" with \"Call again\"",
+    "One-to-one: \"... is on another call\" with \"Call again\"",
+    "One-to-one: \"... is unavailable\" with \"Call again\"",
+    "Group: \"... declined\"",
+    "Group: \"... and 1 other declined\" and \"... and 2 others declined\"",
+    "The phone layout, full width"
+   ],
+   "rules": [
+    "A declined call never ends your call, never replaces the screen and never sends you to another page.",
+    "The notice goes away after 10 seconds.",
+    "\"Call again\" shows only in one-to-one calls.",
+    "In a group call only the host and co-hosts see who declined, added together in one notice.",
+    "Someone who blocked you shows as \"unavailable\", never as \"blocked\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: declining only sends a small notice, with \"Call again\" in one-to-one calls, and the caller stays in the call. Figma has no frame for it. Our choice so far: no \"Call again\" for a group. An open point for the product owner: there is also a full screen \"... declined the call\" (in the section about calls and calendar). When should people see the full screen, and when the small notice? The results \"busy\" and \"unavailable\" are not connected yet. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "second-call",
+   "title": "Someone calls while you are in a call",
+   "what": "You are in a call and another person calls you. A small notice lets you decline, or let it ring.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"... is calling\" and \"Leave this call to answer, or decline\", with \"Decline\" and \"Keep ringing\"",
+    "The short form, because the notice must be small",
+    "The phone layout, full width"
+   ],
+   "rules": [
+    "You stay in your call until you leave it yourself.",
+    "While do not disturb is on, the new call is declined as busy and nothing shows."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the incoming call card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: there is a small notice for a second call, and a do-not-disturb setting. Figma has neither. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "who-is-being-called",
+   "title": "Group call: who has answered so far",
+   "what": "You start a group call. One line tells how many invited people still ring, joined, declined or missed the call.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Invited: 2 ringing, 1 joined, 1 declined, 0 missed\"",
+    "The line with only some of the four numbers",
+    "The phone layout"
+   ],
+   "rules": [
+    "Everyone in the call sees it.",
+    "It goes away when everybody has answered or missed the call."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [
+    "Should the numbers that are zero show, or only the ones that say something?"
+   ],
+   "pictures": [],
+   "note": "No frame found. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.25",
+   "slug": "reconnecting-banner",
+   "title": "Reconnecting to the call",
+   "what": "A notice while the connection comes back. If your screen share stopped meanwhile, a second notice offers to start it again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Reconnecting to Call…\"",
+    "\"Your screen share stopped while reconnecting\" with \"Resume sharing\" and \"Dismiss\"",
+    "The videos while the connection is away",
+    "Both notices on a phone"
+   ],
+   "rules": [
+    "The screen share never starts again by itself.",
+    "There is no notice about lower video quality."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: no notice says that the video quality is lower. It changes by itself, and people should not be told. Figma has no frame for reconnecting. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.26",
+   "slug": "camera-and-sound-notices",
+   "title": "Notices: camera, microphone and sound problems",
+   "what": "Notes during a call when the browser blocks the camera, the microphone or the sound, or when a video stops moving.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Microphone Access Denied\", \"Camera Access Denied\" and \"Camera and Microphone Access Denied\", each with \"Allow camera and microphone access in your browser settings, then try again\" and \"Try Again\"",
+    "\"Your browser is blocking call audio\" with \"Enable audio\"",
+    "The \"Frozen\" chip on a person's video",
+    "\"Screen Sharing Stopped Because Nothing Was Updating\"",
+    "Each on a phone"
+   ],
+   "rules": [
+    "You can stay in the call without a camera or microphone.",
+    "A share stops by itself when no new picture arrives for about 45 seconds, for example because the shared window was minimised.",
+    "No warning comes before the share stops. One short message comes after.",
+    "No lasting notice shows for a microphone or camera that was unplugged. A short message is enough; it has its own part."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: no warning before a share stops, and no lasting notice for a lost microphone or camera. Figma has no frame for any of these. Ships as built; the new design can come after launch.",
+   "also": [
+    "ICE-01.22.02"
+   ]
+  },
+  {
+   "id": "",
+   "slug": "device-messages",
+   "title": "Messages: microphone, camera or speaker changed",
+   "what": "You plug in a headset, pull it out, or another program takes the camera. A short message says what happened.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Microphone Switched\", \"Camera Switched\", \"Speaker Switched\"",
+    "\"Microphone Disconnected\", \"Camera Disconnected\", \"Speaker Disconnected\"",
+    "\"Microphone is in use by another app. Close it and try again.\"",
+    "\"Camera is in use by another app. Close it and try again.\"",
+    "\"Speaker Switch Failed\"",
+    "Two of them at once, because a headset is a microphone and a speaker"
+   ],
+   "rules": [
+    "These are short messages that go away by themselves. They never stay on the screen."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: there is no lasting notice for a lost microphone or camera. These short messages stayed. No frame found. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "talking-while-muted",
+   "title": "Messages: you talk while muted, noisy microphone",
+   "what": "You speak but your microphone is off, or your microphone sends a lot of noise. A short message tells you.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "You talk while muted. The text is now \"Your Talking in Muted State\" and needs correct English, for example \"You are muted\"",
+    "\"Noisy Microphone Detected\""
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [
+    "What should the two texts be, and should the first one have an \"Unmute\" button?"
+   ],
+   "pictures": [],
+   "note": "No frame found. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.20",
+   "slug": "new-host-notices",
+   "title": "Notices: you are now the host",
+   "what": "Short messages when a person's role in a call changes, for example when the host leaves.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The new host: \"You Are Now the Host\"",
+    "For the others: \"New Host Assigned\"",
+    "You became a host or co-host: \"You are now a host of this call\"",
+    "You lost the role: \"You are no longer a host. Host controls were closed.\"",
+    "Another change: \"Your role in this call changed\"",
+    "The marks \"Host\" and \"Co-Host\" beside a name in the people list",
+    "The phone layout"
+   ],
+   "rules": [
+    "When the host leaves, the co-host who joined first becomes the host. With no co-host it is the person who joined first.",
+    "The owner of the meeting who comes back is a normal participant.",
+    "A host who is alone and leaves stays the host.",
+    "Losing the role closes the host's open panels.",
+    "A hand-over is told once."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the new host reads \"You Are Now the Host\", the others read \"New Host Assigned\", and the role goes to the co-host who joined first, or else to the person who joined first. Figma has no frame for these. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.06.03",
+   "slug": "ask-to-unmute",
+   "title": "Ask someone to unmute",
+   "what": "A host asks a muted person to turn on their microphone. That person sees a small panel and decides.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Ask to Unmute\" in the menu on a person",
+    "The message \"Unmute Request Sent\"",
+    "The panel for the other person: \"A host asked you to unmute\" with \"Unmute\" and \"Not Now\"",
+    "The microphone sign, on and off, on each person",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "A host can mute someone but never turns on another person's microphone. They can only ask."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    },
+    {
+     "label": "The microphone control on the call screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-139072"
+    },
+    {
+     "label": "The people list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47391-515337"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: a host can only ask. A simple stand-in panel exists, but it is not connected yet, so nobody sees it."
+  },
+  {
+   "id": "ICE-01.22.02.27",
+   "also": [
+    "ICE-01.53.32"
+   ],
+   "slug": "call-minutes-warning",
+   "title": "Warning: call minutes used up",
+   "what": "An organisation has a number of call minutes. When they are used up, people see a warning.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "A warning when the limit is near",
+    "A warning when the limit is reached, at the start of a new call",
+    "The same warning during a running call, as one small notice",
+    "Who sees it: a normal member, and someone who can change the plan"
+   ],
+   "rules": [
+    "The limit only warns. It never stops a call.",
+    "A running call goes on to its end, and new calls start with a warning."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: calls only warn. This comes together with payments, not with the launch itself. An open point for the product owner: at what point should the first warning come? The texts are not written yet."
+  },
+  {
+   "id": "ICE-01.105.20",
+   "slug": "meeting-deleted-while-inside",
+   "title": "The meeting was deleted, or you were taken off it, while you are inside",
+   "what": "The organiser deletes a meeting while people are in its call, or takes one guest off the meeting. The call closes for them, and a page must say why.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "For everyone inside: the meeting was deleted, with \"Return to ICE Calls\"",
+    "For one guest: you were taken off this meeting, with \"Return to ICE Calls\"",
+    "Someone still in the waiting room when the meeting is deleted",
+    "The phone layout"
+   ],
+   "rules": [
+    "The call ends for everyone who is inside when the meeting is deleted.",
+    "A guest taken off the meeting leaves the call too.",
+    "For people who were in it, the call stays in the history."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Waiting to Join, for the dark full screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    }
+   ],
+   "questions": [
+    "Should these use the same dark screen as \"Removed from Meeting\", with their own words?"
+   ],
+   "pictures": [],
+   "note": "The texts are not written yet."
+  },
+  {
+   "id": "ICE-01.22.02.22",
+   "slug": "removed-from-call",
+   "title": "You cannot be in this call: removed, blocked, ended",
+   "what": "A dark full screen for someone who cannot be in the call: a host took them out, a host blocked them, or the call is over. One button leads back to ICE Calls.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Removed from Meeting\" and \"A host removed you from this call\", with \"Return to ICE Calls\"",
+    "\"You Cannot Join\" and \"A host blocked you from joining this call\", with \"Return to ICE Calls\"",
+    "\"This call has ended\" and \"Nobody is in this call any more\", with \"Return to ICE Calls\"",
+    "The phone layout of each"
+   ],
+   "rules": [
+    "After a removal the call stays in the person's history as \"Removed\".",
+    "A link to a call that is over shows the \"ended\" screen."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Waiting to Join",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No frame shows these three screens. Blocking itself has its own part. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.53.07",
+   "slug": "could-not-enter-the-call",
+   "title": "Messages: you could not enter the call",
+   "what": "The call room does not open, or the connection ends for good. A short message says why.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Call Not Found\"",
+    "\"Not Allowed for This Call\"",
+    "\"Sign In Required\"",
+    "\"Could Not Connect to Call\"",
+    "\"Call Authentication Failed\"",
+    "\"Could Not Enter Call Room\"",
+    "\"Unable to join the call. Please try again.\"",
+    "New, text not written: the call is full",
+    "New, text not written: the call is locked",
+    "New, text not written: you are blocked from this call",
+    "New, text not written: sound and video are not available right now",
+    "New, text not written: wait before you ask again, with the seconds (also \"1 second\"), and with no number",
+    "New, text not written: the meeting is not open yet, or its time is over",
+    "New, text not written: the call is over, or not available right now",
+    "New, text not written: you do not take part in this call"
+   ],
+   "rules": [
+    "Each reason has its own short text.",
+    "The text says what happened and what the person can do.",
+    "A technical name never shows.",
+    "Someone who was not invited can still ask to be let in.",
+    "A call that is over never leaves the person waiting without an end."
+   ],
+   "figma": [],
+   "questions": [
+    "\"Call Authentication Failed\" and \"Could Not Enter Call Room\" mean little to people. Which plain words should replace them?"
+   ],
+   "pictures": [],
+   "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar."
+  },
+  {
+   "id": "ICE-01.53.47",
+   "slug": "something-was-refused",
+   "title": "Messages: an action in a call did not work",
+   "what": "You press something in a call and it is refused. A short message says so.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Something Went Wrong. Please Try Again.\"",
+    "\"Invalid Request. Please Try Again.\"",
+    "\"Call Conflict. Please Try Again.\": someone else changed the same thing",
+    "\"Request Already Processed\"",
+    "\"Too many attempts. Please wait a moment and try again.\"",
+    "\"Transcription Not Allowed\"",
+    "\"Action failed. Please try again.\""
+   ],
+   "rules": [
+    "Each real reason gets its own short text.",
+    "The texts for a call you cannot enter (full, locked, over) have their own part."
+   ],
+   "figma": [],
+   "questions": [
+    "\"Invalid Request\", \"Call Conflict\" and \"Request Already Processed\" are technical. Which plain words should replace them?"
+   ],
+   "pictures": [],
+   "note": "No frame found. \"That contact is busy on another call\" and \"Upload Checksum Mismatch\" go away, so please do not design them. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "call-screen-stopped",
+   "title": "The call screen cannot go on",
+   "what": "Something goes wrong with the call page itself. The person needs one line of text and a way to continue.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "A dark full screen: what happened, in one line",
+    "A button to open the call again, and a button \"Return to ICE Calls\"",
+    "The same inside the small window of a minimized call",
+    "The phone layout"
+   ],
+   "rules": [
+    "The person must never see an empty screen."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Waiting to Join, for the dark full screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    }
+   ],
+   "questions": [
+    "Which words? Our suggestion: \"The call screen stopped working\" with \"Open the call again\"."
+   ],
+   "pictures": [],
+   "note": "There is no design and no text for this yet."
+  },
+  {
+   "id": "ICE-01.53.12",
+   "slug": "people-list",
+   "title": "People list in a call",
+   "what": "The people button opens a panel at the side. Everyone sees who is in the call. The host and co-hosts also see who waits, who was invited, who declined and who is blocked, with a button for each.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "For everyone: the title, \"Search participants\" and the people in the call",
+    "For the host: the tabs \"Participants\" and \"Settings\"",
+    "The marks \"Host\", \"Co-Host\" and \"Invited\" beside a name",
+    "The group \"Waiting to Join\" with \"Admit\" and \"Deny\" for each person, and \"Admit All\"",
+    "The group \"Invited\"",
+    "The group \"Declined Invites\" with \"Re-invite\"",
+    "The group \"Blocked\" with \"Unblock\"",
+    "\"Invite\", and the list \"Add Members\" that it opens",
+    "Nobody found in the search",
+    "Loading, and could not load",
+    "The menu at the top: \"Lock the meeting\" or \"Unlock the meeting\", and \"Download Attendance List\"",
+    "\"Admit All\" could not let in everybody: a message with the names of the people who still wait (not built)",
+    "One person could not be let in: a message, and the list updates (not built)",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "The notice about waiting people shows only in calls with a waiting room, and only for people who really asked to come in.",
+    "\"Admit All\" lets in everyone it can and names the others.",
+    "People who declined can be invited again.",
+    "The host and co-hosts run the call. Other people see no buttons."
+   ],
+   "figma": [
+    {
+     "label": "The people list with one group \"Members\", \"Search for a name to Add\" and \"Share invite\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    },
+    {
+     "label": "The list before joining: \"Host\" and \"In this Call (19)\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47391-515337"
+    },
+    {
+     "label": "The host's bar about waiting people, with \"Admit All\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786"
+    },
+    {
+     "label": "Participants, invite and add, on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "",
+   "slug": "menu-on-a-person",
+   "title": "Menu on a person in the people list",
+   "what": "The host presses three dots beside a name and chooses what to do with this person.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The full menu for the host: \"Pin for me\", \"Spotlight for everyone\", \"Mute\", \"Ask to Unmute\", \"Allow Unmute\" or \"Block Unmute\", \"Make Co-Host\" or \"Remove Co-Host\", \"Remove from Meeting\", \"Block from Call\"",
+    "The menu for a co-host",
+    "The menu for a normal participant: \"Pin for me\" only",
+    "The menu on the owner of the meeting: no remove and no block",
+    "The menu on another co-host",
+    "\"Remove from Meeting\" and \"Block from Call\": they work at once now, with no question",
+    "The phone layout"
+   ],
+   "rules": [
+    "The owner of the meeting can never be removed or blocked.",
+    "Only the host makes someone a co-host, one person at a time by choice.",
+    "A co-host cannot remove, mute or block another co-host. The host can."
+   ],
+   "figma": [
+    {
+     "label": "The menu in Figma: \"Send Email\", \"Mute\", \"Remove from Meeting\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730"
+    },
+    {
+     "label": "The people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [
+    "Nine lines are a long menu. Should they be in groups, with the two strong actions (remove, block) at the end?",
+    "Should \"Remove from Meeting\" and \"Block from Call\" ask \"are you sure?\" first?"
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch."
+  },
+  {
+   "id": "",
+   "slug": "messages-after-host-actions",
+   "title": "Messages after a host's action",
+   "what": "The host presses a button in the people list or the waiting room. A short message confirms it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Waiting room: \"Guest Admitted\", \"Guest Denied\", \"All Guests Admitted\"",
+    "Invitations: \"Invited to Call\", \"Re-invited to Call\", \"Invite Link Copied\"",
+    "Microphones: \"Mute Request Sent\", \"Unmute Request Sent\", \"Unmute Allowed\", \"Unmute Blocked\"",
+    "Roles: \"Co-Host Added\", \"Co-Host Removed\"",
+    "People: \"... Removed\", \"User Blocked\", \"User Unblocked\"",
+    "Meeting: \"Meeting Locked\", \"Meeting Unlocked\"",
+    "Any of them did not work: \"Action failed. Please try again.\""
+   ],
+   "rules": [
+    "All of them have one look."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No frame found for these messages. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.17",
+   "slug": "block-a-person",
+   "title": "Block a person from a call",
+   "what": "A host can keep someone out of a call. Blocked people are in a list, where the host can unblock them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Block from Call\" in the menu on a person",
+    "The group \"Blocked\" in the people list, with \"Unblock\"",
+    "The messages \"User Blocked\" and \"User Unblocked\"",
+    "What the person who was unblocked can do next: ask to join again",
+    "The phone layout"
+   ],
+   "rules": [
+    "The owner of the meeting can never be removed or blocked.",
+    "A co-host cannot remove, mute or block another co-host. The host can.",
+    "A third refusal in the waiting room also blocks the person."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked. Our choice so far: the other two rules. The blocked person's screen \"You Cannot Join\" and the blocked list in the call settings have their own parts. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.19",
+   "also": [
+    "ICE-01.53.38"
+   ],
+   "slug": "meeting-settings",
+   "title": "Call settings for the host, with start muted",
+   "what": "A Settings tab in the call's people panel, only for the owner of the call. The same settings are in the form that plans a meeting.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The tab \"Call Settings\" with all rows",
+    "\"Lock the meeting\"",
+    "\"Join Policy\": \"Invitees Only\" or \"Lobby\"",
+    "\"Screen Sharing\": \"Everyone\" or \"Host and Co-hosts\"",
+    "\"Max participants\", empty and with a number. The help text \"Leave empty to use the provider default\" needs plain words",
+    "A wrong number: \"Enter A Number Of 1 Or More\"",
+    "Start muted: turn the microphone, the camera or both off for new people",
+    "\"After Participant Count\": how many people join before this starts",
+    "The list of blocked people with \"Unblock\": with people, empty, and could not load",
+    "\"Save Changes\", saving, \"Call Settings Saved\" and could not save",
+    "Someone else changed the settings: \"Call Conflict. Please Try Again.\" with \"Reload Settings\"",
+    "The same rows in the planning form",
+    "The tab on a phone"
+   ],
+   "rules": [
+    "Only the owner of the call sees this tab.",
+    "Most people allowed is 100.",
+    "Start muted begins after 10 people.",
+    "Leave room for more rows: hosts can stop people from unmuting, from using the camera and from writing in the chat."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the personal settings panel, \"Advanced Setting\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5463-198922"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the call has \"start muted\" and a limit of 100 people. He also wants us to look at what other call programs offer, so more rows may follow; which ones is still open for him. Our choice so far: start muted begins after 10 people. The tab with today's rows is built. Start muted and the blocked list are not. Figma has no settings for the host of a call."
+  },
+  {
+   "id": "ICE-01.22.02.23",
+   "slug": "call-sounds-and-alerts-settings",
+   "title": "Settings: call sounds, do not disturb, call alerts",
+   "what": "Switches in the call settings. You choose if calls make a sound, if you want to be left alone, and if your computer shows alerts.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Call sounds\" with \"Play sounds for incoming calls, waiting to connect, and when a call ends\"",
+    "\"Do not disturb\" with \"Decline incoming calls as busy while this is on\"",
+    "\"Desktop call alerts\" with \"Show a system notification with Accept and Decline when a call comes in while ICE is in the background\"",
+    "Alerts blocked: \"Notifications are blocked for this site. Allow them in your browser's site settings.\"",
+    "\"This browser cannot show desktop notifications\"",
+    "The line about call windows: on, not set up yet, blocked",
+    "The phone layout"
+   ],
+   "rules": [
+    "Each switch has one line of help under it.",
+    "While do not disturb is on, incoming calls are declined as busy.",
+    "Muting a chat never silences its calls. Only these switches do."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call settings drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.24",
+   "slug": "sound-and-picture-settings",
+   "title": "Settings: sound and picture",
+   "what": "The panel \"Setting\" in the More menu. It has more rows for sound and picture than Figma draws.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Sound: \"Microphone level\", a moving bar",
+    "Sound: \"Test speaker\", at rest and while it plays",
+    "Sound: \"Auto gain control\" (evens out your volume) and \"Enhanced noise suppression\"",
+    "\"No microphone found\" and \"No speaker found\"",
+    "\"Speaker selection is not supported in this browser\"",
+    "\"Audio Setting Failed\"",
+    "Picture: \"Mirror my video\" with \"Flip your camera preview horizontally. Others still see you unmirrored.\"",
+    "Picture: \"Background blur\" with \"Optional. Uses about 2 MB of models and extra CPU on your device.\" The help text needs plain words",
+    "\"Background Blur Failed\"",
+    "\"No camera found\"",
+    "Quality: \"Auto\", \"Low (180p)\", \"Standard (360p)\", \"High (720p)\"",
+    "The whole panel with all rows, scrolled, on a computer and on a phone"
+   ],
+   "rules": [
+    "The panel has three tabs: sound, picture and caption. There is no tab about the meeting.",
+    "Mirroring changes only your own preview. Others see you as normal.",
+    "Background blur is optional and uses more of the computer's power."
+   ],
+   "figma": [
+    {
+     "label": "The sound settings, with the rows that are drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5463-198922"
+    },
+    {
+     "label": "The picture settings, with the rows that are drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    },
+    {
+     "label": "The settings panel with the tab \"Caption\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-217116"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.97",
+   "slug": "group-panel-in-a-call",
+   "title": "Group panel in a call: invite members",
+   "what": "The info button of a group call opens a panel about the group. It has an \"Invite Members\" button. On a computer, Figma has no frame for what opens next.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The step that opens after \"Invite Members\": pick people and confirm",
+    "Sent",
+    "Could not send",
+    "The place of \"Leave\" and of \"remove\" beside a member in this panel. The steps themselves have their own part in the section about calls and calendar",
+    "A normal member's panel: what they do not see",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "The invite button must work at launch.",
+    "It can use the same list of people as \"Create new group\".",
+    "A member can leave a call group, and its members can be changed. Both come before launch.",
+    "A one-to-one call never gets this panel, also when others join it."
+   ],
+   "figma": [
+    {
+     "label": "The group panel, \"Group info\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061"
+    },
+    {
+     "label": "Nearest frame, not this part itself: inviting from the people list on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Create new group, with its list of people",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6850-242555"
+    },
+    {
+     "label": "Nearest frame, not this part itself: copy or share the link",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the invite button must work at launch, leaving a call group and changing its members come before launch, and a one-to-one call never gets the group panel. Our choice so far: the panel counts \"Members\", where Figma writes \"Contacts\". The other words are not written yet."
+  },
+  {
+   "id": "",
+   "slug": "shared-files-in-the-info-panel",
+   "title": "Info panel in a call: shared files",
+   "what": "The info button opens a panel about the person or the group you talk to. It also lists the files you shared in the chat.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The list is empty",
+    "Loading, and could not load",
+    "Many files: how to see more",
+    "A file that is gone or cannot open",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "The list shows the files that were shared in the chat with that person or group."
+   ],
+   "figma": [
+    {
+     "label": "The panel about a person, with its files",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271"
+    },
+    {
+     "label": "The panel about a group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the files list in the call's side panel is there at launch. Figma draws the filled list, so only the other states are missing. Our choice so far: which files the list shows."
+  },
+  {
+   "id": "ICE-01.53.41",
+   "slug": "share-earlier-messages",
+   "title": "Invite to a chat's call: share earlier messages?",
+   "what": "You invite someone to a call that was started from a group chat. They also join that chat, so ICE asks you if they may see the earlier messages.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The question, when you invite people to the call",
+    "The same question, when you let someone in from the waiting room",
+    "The question once for \"Admit All\" or for several people",
+    "Its two answers: share the earlier messages, or do not share them",
+    "The phone layout"
+   ],
+   "rules": [
+    "Closing the question sends nothing.",
+    "One answer counts for everybody you invite or let in at that moment.",
+    "ICE asks only when the call was started from a group chat and you may add people to it.",
+    "The text must not promise that everybody joins the chat, because some people cannot be added."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the invite window of a call, with the link",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Add Members in a collab group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23661-441720"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Add Members in a group chat",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20889-429483"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet."
+  },
+  {
+   "id": "ICE-01.06.01.02",
+   "slug": "chat-in-a-call",
+   "title": "Chat in a call: the states Figma does not show",
+   "what": "The chat button opens the chat beside the call, so people can write while they talk.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "No messages: \"No messages yet\"",
+    "Loading older messages",
+    "A message was not sent: \"Failed to send\" with \"Retry\"",
+    "The short messages \"Could Not Send Message\" and \"Could Not Upload Attachment\"",
+    "You may not read this chat: \"You cannot access this chat\"",
+    "The chat button with new messages",
+    "Someone who joined later: which older messages they see",
+    "The chat on a phone"
+   ],
+   "rules": [
+    "A group call that belongs to a group writes into the group's normal chat.",
+    "A one-to-one call writes into the chat of the two people.",
+    "A saved call group has its own chat. A call that began in a chat gets no new chat."
+   ],
+   "figma": [
+    {
+     "label": "The chat panel",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5458-153359"
+    },
+    {
+     "label": "The chat panel with files",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5458-153730"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a call has no chat of its own next to the normal one; what people write in a group's call goes into the group's normal chat. An open point for the product owner: older texts have \"Send to\", \"Everyone\", \"Private\" and \"Only the selected participant will see this message\". Private messages do not fit a shared chat, so please leave them out until he decides. The chat is not built yet; its button has an empty place in the bar."
+  },
+  {
+   "id": "ICE-01.06.01.01",
+   "slug": "attendance-list",
+   "title": "Download the attendance list",
+   "what": "A window lets you download who was in the call, and when. You open it from the menu at the top of the people list, or after the call.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Download Attendance List\" in the menu of the people list",
+    "The window while it makes the file, with the button switched off",
+    "Nothing chosen: \"Select an Export Format\"",
+    "The list is empty, because nobody else came",
+    "It could not be made",
+    "Done: \"Attendance List Downloaded\"",
+    "The window on a phone"
+   ],
+   "rules": [
+    "Everyone who was in the call can see and download the list.",
+    "The choices: \"CSV (Excel / Spreadsheets)\" or \"PDF Summary Report\", with \"Join & Leave Timestamps\" and \"Participant Role (Host / Guest)\"."
+   ],
+   "figma": [
+    {
+     "label": "The window \"Download Attendance List\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415"
+    },
+    {
+     "label": "The people list it opens from",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: everyone who was in the call can do this, not only the host. Figma draws the window itself; the states above have no frame. It is not built yet. The call details after the call also open it."
+  },
+  {
+   "id": "",
+   "slug": "screen-share-could-not-start",
+   "title": "Screen share could not start",
+   "what": "You press \"Share Screen\" and it does not start. A short message says why.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Someone else is already sharing their screen. Ask them to stop first.\"",
+    "\"Someone Else is Already Sharing\": two people started at the same moment, and yours stopped",
+    "\"Screen Sharing Access Denied\": the browser or the computer does not allow it",
+    "\"Screen Share Failed\"",
+    "You are not allowed to share in this call"
+   ],
+   "rules": [
+    "Only one person shares at a time.",
+    "The first message goes away when people can ask to take over the share."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call while you share your screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.11",
+   "slug": "take-over-screen-share",
+   "title": "Take over a screen share",
+   "what": "Someone is already sharing their screen and you want to share yours. A host takes over at once. Others ask first.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "You press Share while someone else shares: \"Someone else is sharing\"",
+    "For a host or co-host: \"Taking over stops their share so you can present\" with \"Take over\" and \"Cancel\"",
+    "For everyone else: \"Ask them to hand over the screen. They can accept or ignore the request.\" with \"Request take-over\" and \"Cancel\"",
+    "\"Request sent. You can share as soon as they accept.\"",
+    "The short form of the button: \"Request\"",
+    "\"Could not send the request. Try again.\" and \"Could not take over the share. Try again.\"",
+    "The sharer is asked: \"... wants to share\" with \"Hand over\" and \"Keep sharing\"",
+    "Accepted: \"Your turn to share\" with \"Share screen\"",
+    "The sharer is told: \"Another participant took over screen sharing, so your share stopped\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "Only one person shares at a time.",
+    "The host and co-hosts take over at once. Others need a yes from the sharer.",
+    "The sharer is always told.",
+    "Each notice is short and follows the common look for notices in a call."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: a call where someone shares their screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21979-414914"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: a host takes over at once, and everyone else asks first. An open point for the product owner: does this come at launch? Only the spotlight, which has its own part, is confirmed. A first version was made and is not shown now."
+  },
+  {
+   "id": "ICE-01.06.01.03",
+   "slug": "call-recording",
+   "title": "Record a call",
+   "what": "The host records a call. Figma shows what the host sees. It does not show what the others see, or what happens when recording fails.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The others, when recording starts: \"This call is being recorded. By staying you consent to the recording; you can leave at any time.\" with \"Privacy policy\"",
+    "The mark \"REC\" on the video of the person who records, as the others see it",
+    "The others, when it stops: \"Recording stopped\"",
+    "The host chooses what to record: \"Choose a Screen Tab Or Window To Record\"",
+    "It could not start: \"Recording Failed to Start\", \"Recording Not Allowed\", \"Recording Already in Progress\", each with \"Try Again\" or \"Dismiss\"",
+    "\"Recording and Captions Cannot Run Together\"",
+    "It broke off or did not stop: \"Recording Failed\", \"Recording Stop Timed Out\", \"Recording Not Active\"",
+    "After the call: \"Recording is Processing. It Will Appear in History Shortly.\" and \"Recording Saved\"",
+    "The settings row \"Recording quality\" with its 3 steps",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Everyone in the call must be told that it is recorded.",
+    "Only the video of the person who records has the \"REC\" mark. There is no sign for the whole call.",
+    "The time beside the red dot is the real time of the recording.",
+    "Only one recording runs at a time.",
+    "The host's side controls the recording.",
+    "On a phone the start of a recording is an alert, not a short message.",
+    "Recordings are kept for 30 days."
+   ],
+   "figma": [
+    {
+     "label": "The host's start notice and Stop Recording",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-147386"
+    },
+    {
+     "label": "The running time",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-148361"
+    },
+    {
+     "label": "\"Recording Saved Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-148720"
+    },
+    {
+     "label": "The start notice on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147164"
+    },
+    {
+     "label": "Stop recording on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-146907"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: \"REC\" is only on the video of the person who records, and everyone else gets the notice about consent. A sign for the whole call was tried and taken out. Figma draws only the recorder's own notice and the red dot with a fixed time. He also decided that recording stays for launch. Our choice so far: who may record, and 30 days. Recording is not shown yet. Playing and deleting a recording are in the section about calls and calendar."
+  },
+  {
+   "id": "ICE-01.06.01.05",
+   "slug": "captions-and-transcript",
+   "title": "Captions and live transcript",
+   "what": "Captions show what people say as text, in one line at the bottom of the call. A panel keeps the whole text of the call. Figma has the line and the menu entry, but not the settings or the panel.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Captions on the call screen, with the speaker's name",
+    "The tab \"Caption\": \"Caption language\" with \"Applies to this call. A language that is not available falls back to English.\"",
+    "\"Show captions on stage\", \"Caption size\" (4 sizes), \"Caption background\" (4 steps), \"Caption position\" (\"Top\", \"Bottom\"), \"Show speaker names\"",
+    "\"Mask profanity\" and \"Mask personal details\", each with one line of help",
+    "The panel \"Live transcript\": the list, \"Search transcript\", \"All speakers\" or one speaker, \"Copy\", \"Export\" (3 kinds)",
+    "One line of the transcript with \"Report\" and \"Reported\"",
+    "\"No caption lines yet\" and \"No matching lines\"",
+    "The short messages \"Captions On\", \"Captions Off\", \"Transcript Copied\", \"Caption Reported\"",
+    "\"Could Not Start Captions\", \"Captions Not Allowed\", \"Could Not Change the Caption Language\"",
+    "\"Captions Are Not Available in That Language. Using English\"",
+    "Captions and the panel on a phone"
+   ],
+   "rules": [
+    "Captions are one line that rolls, at the bottom.",
+    "The line shows the person's real name, never a made-up one.",
+    "Bad words are masked.",
+    "Masking changes only your own screen.",
+    "Captions start in English. German and Arabic are planned for later.",
+    "A language that is not available falls back to English, and the person is told."
+   ],
+   "figma": [
+    {
+     "label": "The caption line on the call screen, with the bar about waiting people",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786"
+    },
+    {
+     "label": "The caption line itself",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411808"
+    },
+    {
+     "label": "The settings panel with the tab \"Caption\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-217116"
+    },
+    {
+     "label": "Live captioning in the More menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146692"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the call settings drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: one rolling line at the bottom as in Figma, with the person's real name and with bad words masked, and captions stay for launch. Our choice so far: size, background and position are settings, and the order of the languages. The settings and the transcript panel have no frame. Captions are not shown yet."
+  },
+  {
+   "id": "",
+   "slug": "call-on-a-phone",
+   "title": "A call on a phone: what the phone frames do not show",
+   "what": "On a narrow screen the call follows the phone design. Some screens and menus have no phone frame.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The dark full screens: removed, blocked, ended",
+    "The people list with its tabs and groups",
+    "The host's settings tab",
+    "The list of layouts, without \"Sidebar\"",
+    "The More menu with \"Share Screen\", \"Raise Hand\" and the emoji",
+    "Full-width notices under the top bar, one and several",
+    "Short messages under the top bar",
+    "Captions in one line",
+    "The phone held sideways",
+    "Before joining: \"See All\" opens a small list of who is in the call"
+   ],
+   "rules": [
+    "The website at phone width follows the phone design.",
+    "Share and reactions are in the More menu.",
+    "Notices are as wide as the screen.",
+    "Captions stay in one line."
+   ],
+   "figma": [
+    {
+     "label": "The bar on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268196"
+    },
+    {
+     "label": "The line \"... presenting\" on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268622"
+    },
+    {
+     "label": "Share screen and stop, on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147167"
+    },
+    {
+     "label": "Participants, invite and add, on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.64.01",
+   "also": [
+    "ICE-01.51.04"
+   ],
+   "slug": "extra-tools-not-decided",
+   "title": "Breakout rooms, polls and other tools that are not on the screen",
+   "what": "Some tools for bigger meetings were made in a simple form, but nobody can open them now. The product owner decides which of them come back.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Please wait with drawing. After the decision, only for the tools that stay:",
+    "Breakout rooms: \"Create\", \"Room name\", \"No breakout rooms yet\", \"Send\", \"Remove\", \"Return to Main Room\"",
+    "Moved to another room: \"Moved to Breakout Room\", \"A host sent you to another room. Join to continue the call there.\" with \"Join Room\" and \"Not Now\"",
+    "Polls: \"Create Poll\", \"Ask a question\", \"Allow multiple answers\", \"Vote\", \"End poll\", \"Poll ended\", \"No polls yet\"",
+    "\"Mute All\" and \"Everyone Muted\"",
+    "\"Speaker Stats\": who spoke how long, and \"No speaker stats yet\"",
+    "The list of viewers, \"Visitors & Capacity\"",
+    "\"Allow Members to Invite\"",
+    "Rules for who may switch on a microphone or camera, \"AV Moderation\""
+   ],
+   "rules": [
+    "These never come back: signs for the connection, the kind of connection and technical names, and a switch for encryption."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "An open point for the product owner: do polls, speaker stats, the list of viewers, breakout rooms and \"Mute All\" come back, and when? They were made and then taken off the screen, and no decision of his is written down. No frame found for any of them."
+  }
+ ]
+}

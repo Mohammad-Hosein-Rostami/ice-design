@@ -8,13 +8,16 @@ What people see when the form for a new card has a mistake, or when the card cou
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Add%20a%20card%3A%20errors%20in%20the%20form&part=ICE-01.52.37%20Add%20a%20card%3A%20errors%20in%20the%20form)
 
-> Figma has no frame for these errors.
+> Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card.
 
 ## Screens and states to draw
 
-- Field missing or too long
-- The card could not be saved
+- Field missing or too long, with the text under the field
+- Phone number hint: "International format: choose the country code, then type the number"
+- Phone number wrong: "Enter the number in international format, for example +44 7700 900123"
+- The card could not be saved: a red box above the buttons, with the reason
 - Error on a tab that is not open
+- The same on a phone
 
 ## Rules the design must follow
 
@@ -23,6 +26,12 @@ What people see when the form for a new card has a mistake, or when the card cou
 - A card holds up to 10 each of phones, emails, websites and social links.
 - Landline numbers are allowed.
 - After an error, everything the person typed stays.
+- Phone numbers have one format everywhere in ICE.
+- A new card starts with only the mobile number from sign-up filled in.
+
+## In Figma
+
+- [Card form, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26018-481937)
 
 *No picture yet.*
 

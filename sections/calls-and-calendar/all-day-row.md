@@ -8,6 +8,8 @@ All-day items and items over several days are in a row above the hours. In Figma
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calendar%3A%20All-Day%20row%20in%20week%20and%20day&part=ICE-01.53.54%20Calendar%3A%20All-Day%20row%20in%20week%20and%20day)
 
+> The product owner chose this on purpose: an all-day item is no clash. The rest is our own plan.
+
 ## Screens and states to draw
 
 - The row in the computer's day view
@@ -25,6 +27,7 @@ All-day items and items over several days are in a row above the hours. In Figma
 - The hours must stay reachable on a phone.
 - The filters for calls, meetings, tasks and reminders also count for this row.
 - A meeting from 23:00 to 01:00 stays among the hours.
+- All-day items never count as a clash with another item.
 
 ## Questions for you
 

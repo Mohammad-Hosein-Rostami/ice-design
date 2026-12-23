@@ -1,0 +1,26 @@
+# Call buttons that are switched off for a while
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Sometimes nobody can start a call for a short time, for example during work on ICE. The buttons then stay on the page, but they are gray.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while&part=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while)
+
+> The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and "Rejoin" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- Work on ICE is going on: the New Call button, "Call" and "Go To Call" are gray
+- We cannot check what the person may do: "We can't check your access right now, so actions are paused. Try again in a moment."
+- You changed to another profile during a call: the call is left. Back in the first profile, "Rejoin" is offered
+
+## Rules the design must follow
+
+- The buttons are gray, not hidden.
+- The text about access is only a sentence: no box, no "Try again" button and no full page.
+- The buttons come back by themselves.
+
+*No picture yet.*
+

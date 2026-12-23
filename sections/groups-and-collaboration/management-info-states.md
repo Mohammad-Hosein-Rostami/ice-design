@@ -12,24 +12,29 @@ Management Information (M.I.) shows counts for the organisation, such as calls a
 
 ## Screens and states to draw
 
-- Overview loading
-- One count could not load
-- The whole page could not load, with Try again
-- A detail page loading, and could not load
+- Overview loading: a spinner in the place of the counts
+- One count could not load: a mark in its card, and the other cards stay
+- The whole page could not load: "This report is currently unavailable. Try again later" with the button "Try again"
+- The same after too many tries: "Try again" is grey and waits
+- A detail page (contact cards or data contacts) loading
+- A detail page could not load, with "Try again"
+- All of these on a phone
 
 ## Rules the design must follow
 
 - There is no empty state. A count with nothing to show is 0.
 - Planned: launch has plain counts only, with no report to download.
 - Planned: the page is for Admin Controllers (they run the organisation), Zone Controllers (they each run one zone) and people whose role includes M.I.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 
 - [Statistics page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13076-344527)
 - [Statistics page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13067-340488)
 - [Note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335)
+- [Your note: M.I. has no empty state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451736)
 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.49.12</sub>
+<sub>Our list number: ICE-01.49.12, ICE-01.49.04</sub>

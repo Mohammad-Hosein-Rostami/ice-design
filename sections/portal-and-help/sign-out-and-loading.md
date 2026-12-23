@@ -20,12 +20,14 @@ The short screens between ICE and the sign-in page: "Do you want to sign out?", 
 - The loading screen while ICE opens
 - ICE could not check the sign-in, with Try again
 - Each one on a phone
+- Texts today: "Loading, please wait..."; "Logout Failed", as a toast (a short message at the top)
 
 ## Rules the design must follow
 
 - Everyone sees these screens, every time.
 - They follow the look of the sign-in page.
 - English only at launch. German and Arabic texts come later.
+- The loading screen follows "Loading: rows, page and button" in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

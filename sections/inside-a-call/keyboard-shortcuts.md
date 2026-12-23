@@ -1,0 +1,28 @@
+# Keyboard shortcuts in a call
+
+[All sections](../../README.md) › [Inside a call](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Press "?" during a call. A small window lists the keys.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Keyboard%20shortcuts%20in%20a%20call&part=Keyboard%20shortcuts%20in%20a%20call)
+
+> No frame found. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- The window "Keyboard shortcuts" with "Close"
+- Its lines: "Mute / unmute" (M), "Camera on / off" (V), "Raise / lower hand" (H), "Open chat" (C), "Open participants" (P), "Show this help" (?)
+
+## Rules the design must follow
+
+- The window works without a mouse.
+- "Open chat" belongs in the list only once the call has its chat.
+
+## Questions for you
+
+- People find this window only by pressing "?". Should the More menu also have a line for it?
+
+*No picture yet.*
+

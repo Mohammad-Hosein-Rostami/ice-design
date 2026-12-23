@@ -8,9 +8,11 @@ A Nomad is a person who uses ICE without an organisation. The Collaboration zone
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready&part=ICE-01.12.15%20Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready)
 
+> The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says "This page is coming soon". Figma has no frame for this page.
+
 ## Screens and states to draw
 
-- The "coming soon" page with the side menu
+- The page with the words "This page is coming soon" and the side menu
 - The same page on a phone
 
 ## Rules the design must follow

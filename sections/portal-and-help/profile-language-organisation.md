@@ -8,7 +8,7 @@ Three small screens: choose which of your profiles to use, choose the language, 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Profile%20picker%2C%20language%20and%20Enter%20organisation&part=ICE-01.22.10%20Profile%20picker%2C%20language%20and%20Enter%20organisation)
 
-> No clean picture of the profile picker, the language window or Enter organisation was found.
+> No clean picture of the profile picker, the language window or Enter organisation was found. The product owner chose this on purpose: the member menu in the left bar becomes the way to change organisation, and it asks which one when a person has several.
 
 ## Screens and states to draw
 
@@ -18,6 +18,13 @@ Three small screens: choose which of your profiles to use, choose the language, 
 - Enter organisation, ICE staff only
 - The profile menu that opens the first two
 - Each one on a phone
+- Profile picker with no active profile
+- The profile menu of ICE staff inside a customer's organisation, with a line under the name
+- Changing the profile or the language failed
+- Texts, profile picker: "Choose a profile"; "There are no active profiles for this account"
+- Texts, the line under the name, ICE staff only: "ICE operator"
+- Texts, toast when the profile could not change (planned): "Couldn't switch profile. Please try again."
+- Texts, toast when the language could not change: "Something went wrong. Please try again later."
 
 ## Rules the design must follow
 
@@ -26,6 +33,7 @@ Three small screens: choose which of your profiles to use, choose the language, 
 - Later the list grows to 25 languages, some with their own scripts and some read from right to left.
 - Enter organisation is for ICE staff only, and every visit is recorded.
 - ICE staff see basic facts by default, never the content of chats, mail or files.
+- Searching an organisation to enter, its states and its refusals are in the section "ICE staff dashboard".
 
 ## In Figma
 
@@ -43,4 +51,4 @@ Three small screens: choose which of your profiles to use, choose the language, 
 <img src="../../pictures/portal-and-help/profile-language-organisation-01-computer.png" alt="The profile menu, with the language row">
 
 ---
-<sub>Our list number: ICE-01.22.10, ICE-07.01</sub>
+<sub>Our list number: ICE-01.22.10, ICE-07.01, ICE-01.62.06, ICE-01.22.03</sub>

@@ -8,10 +8,15 @@ Someone who was not invited, also someone without an ICE account, opens a call l
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Guests%20who%20join%20by%20a%20link&part=ICE-01.06.02%20Guests%20who%20join%20by%20a%20link)
 
+> The product owner chose this on purpose: guest links come right after launch. The words for the refused and the waiting page are not written yet; they can follow the waiting room for people with an account.
+
 ## Screens and states to draw
 
 - The guest was refused
 - The guest is still waiting after a long time
+- The guest typed wrong details
+- The guest's page on a computer, without the password field
+- Each of them on a phone
 
 ## Rules the design must follow
 
@@ -26,6 +31,7 @@ Someone who was not invited, also someone without an ICE account, opens a call l
 - ["Welcome to ICE Call!", the guest's page on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32281-221375)
 - [Copy or share the link](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214)
 - [The password note, not used for now](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=888-130382)
+- ["Welcome to ICE Call!", the guest's page on a computer, with an email and a password field](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234)
 
 *No picture yet.*
 

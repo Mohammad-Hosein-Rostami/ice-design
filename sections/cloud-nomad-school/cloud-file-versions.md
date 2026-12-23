@@ -12,12 +12,14 @@ ICE Cloud is where people keep and share files. When someone opens the details o
 
 ## Screens and states to draw
 
-- Versions tab with a list of versions
-- Upload a new version, with the optional note
-- Restore an old version, with the question before it happens
+- Versions tab with a list: "Version [number]", "Current", "Restored from version [number]", "Restore version [number]" and "Download"
+- "Upload new version", with the optional note
+- Short messages (toasts): "New version uploaded" and "Version [number] restored"
+- Restore an old version, with the question before it happens. Not built: today it restores at once
 - The file has reached its version limit
 - A new version was refused, with the reason
-- Loading, and could not load with Try again
+- Loading, and could not load with "Try again"
+- The tab on a phone
 
 ## Rules the design must follow
 
@@ -26,6 +28,12 @@ ICE Cloud is where people keep and share files. When someone opens the details o
 - Restoring an old version never removes the newer ones.
 - A restore also shows in the file's Activity tab.
 - When a new version is refused, the screen says why: storage is full, the version limit is reached, or the security scan found a problem.
+- The organisation can keep fewer versions than 100.
+- Uses the shared look of the section Shared pieces.
+
+## Questions for you
+
+- Should ICE ask before it restores an old version? The newer versions stay, so nothing is lost. Without a question it is quicker. With one, nobody restores by mistake.
 
 ## In Figma
 

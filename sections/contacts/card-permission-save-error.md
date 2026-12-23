@@ -8,12 +8,14 @@ In the card holder (the cards other people shared with you), a person can change
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20holder%3A%20a%20sharing%20change%20was%20not%20saved&part=ICE-01.52.10.01%20Card%20holder%3A%20a%20sharing%20change%20was%20not%20saved)
 
-> Today a failed save shows nothing at all.
+> The window is built. The message for a failed save is not final.
 
 ## Screens and states to draw
 
-- The sharing window with the error
-- The same window while it saves
+- The window "Edit Your Permissions" while it saves
+- The same window when nothing could be saved, with the reason
+- Saved: the short message "Changes Saved"
+- The same on a phone
 
 ## Rules the design must follow
 
@@ -25,6 +27,7 @@ In the card holder (the cards other people shared with you), a person can change
 - [Edit sharing window, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1832-139583)
 - [Shared look for messages](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-142784)
 - [Shared look for messages, second state](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-141968)
+- [Edit Your Permissions, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31739-537378)
 
 *No picture yet.*
 

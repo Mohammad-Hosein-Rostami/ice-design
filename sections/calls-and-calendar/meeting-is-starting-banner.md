@@ -8,11 +8,11 @@ A dark card at the bottom right, anywhere in the zone, shortly before a planned 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Banner%3A%20your%20meeting%20is%20starting&part=ICE-01.22.02.10%20Banner%3A%20your%20meeting%20is%20starting)
 
-> Ships as built; the new design can come after launch.
+> Ships as built; the new design can come after launch. What happens after "Join" has its own part.
 
 ## Screens and states to draw
 
-- "Starts in 10 min" with Join and Dismiss
+- "Scheduled call", the meeting's name and "Starts in 10 min", with "Join" and "Dismiss"
 - "Starts now"
 - The computer alert when ICE is in the background
 - The phone layout

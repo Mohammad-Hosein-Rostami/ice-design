@@ -15,11 +15,14 @@ How people reach older mails in ICE Email. Figma scrolls. Our version has Previo
 - Row at the end of the list while more mails load
 - More mails could not load
 - End of the list
-- Or: Previous and Next, if they stay
+- The same inside a long conversation
+- Or, if they stay: "Previous", "Next" and the page number, such as "2 / 7"
+- "Select this page" at the top of the list
 
 ## Rules the design must follow
 
 - Planned: more mails load while the person scrolls, as in Figma, with a loading row at the end.
+- "Select this page" selects only the mails on the page, not all mails in the folder.
 
 ## Questions for you
 
@@ -28,6 +31,7 @@ How people reach older mails in ICE Email. Figma scrolls. Our version has Previo
 ## In Figma
 
 - [Email page with a scrolling list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
+- [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
 ## What it looks like today
 

@@ -8,7 +8,7 @@ A person changes the email address they sign in with. They ask in Account Settin
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Change%20the%20email%20you%20sign%20in%20with&part=ICE-01.07.06%20Change%20the%20email%20you%20sign%20in%20with)
 
-> That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided.
+> That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided. The words are not written yet; the lines above are our suggestion.
 
 ## Screens and states to draw
 

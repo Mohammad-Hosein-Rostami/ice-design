@@ -28,6 +28,7 @@ See all in the bell opens a full page with every notification.
 - It has tabs for the person's own ecosystems (Innovation, School and so on).
 - It loads 20 notifications at a time.
 - There is no search and there are no drop-down filters.
+- It uses the same loading, empty and error looks as the bell.
 
 ## In Figma
 

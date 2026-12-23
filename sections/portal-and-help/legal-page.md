@@ -40,4 +40,4 @@ A public page with ICE's Terms and Privacy Policy. It opens with or without sign
 <img src="../../pictures/portal-and-help/legal-page-02-phone.png" alt="The page on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.22.17, ICE-01.20.02</sub>
+<sub>Our list number: ICE-01.22.17, ICE-01.20.02, ICE-01.26</sub>

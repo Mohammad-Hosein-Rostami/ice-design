@@ -11,10 +11,14 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Page for an admin: plan, organisation usage and the free-period notice",
+    "Page for an admin: \"Your Current Plan is [plan]\", marks \"Standard plan\" and \"Active organisation\", \"My usage\", \"Organisation usage\" and the free-period notice",
     "Page for an ordinary member: only their own usage and the notice",
-    "Page for someone who belongs to several organisations",
-    "One part could not load, with Try again",
+    "Page for someone who belongs to several organisations: one block for each",
+    "Usage rows: \"File storage\", \"Data contacts\", \"Card requests\", \"Call minutes\", each with \"[used] of [limit]\"",
+    "No limit: \"Unlimited\" and \"No usage limits apply\"",
+    "Empty: \"You are not in any organisation yet\"",
+    "One part could not load: \"Usage is not available right now. Try again later.\" with the button \"Try again\"",
+    "Loading: grey bars",
     "The same pages on a phone"
    ],
    "rules": [
@@ -23,7 +27,9 @@
     "An admin sees the plan and the usage of the whole organisation.",
     "An ordinary member sees only their own usage.",
     "Cards, billing address and invoices stay hidden until payments start.",
-    "The page tells people that the free period will end, and when."
+    "The page tells people that the free period will end, and when.",
+    "Each organisation has its own block with plan and usage.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -51,9 +57,19 @@
      "src": "pictures/billing-and-support/billing-page-at-launch-03-computer.png",
      "caption": "Plan card for an admin, with their own usage and the organisation's usage",
      "device": "computer"
+    },
+    {
+     "src": "pictures/billing-and-support/billing-page-at-launch-04-computer.png",
+     "caption": "Billing page today: plan and usage at the top, payment parts that are not ready below",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/billing-and-support/billing-page-at-launch-05-phone.png",
+     "caption": "The same page on a phone",
+     "device": "phone"
     }
    ],
-   "note": "A billing page with plan and usage is built. The launch version, with the payment parts hidden and the notice added, is not.",
+   "note": "A billing page with plan and usage is built. The launch version, with the payment parts hidden and the notice added, is not. The product owner chose this on purpose: only plan, limits and usage at launch, no payments. Figma draws the full page with payments.",
    "also": [
     "ICE-01.18.11"
    ]
@@ -105,7 +121,22 @@
     "Billing details form: organisation name, address, VAT number and billing contacts",
     "Change between monthly and yearly",
     "Choose who keeps a seat when the new plan has fewer seats",
-    "The upgrade failed"
+    "The upgrade failed",
+    "Add a card: \"Card Number\", \"Expiry Date\" (\"MM/YY\"), \"CVV Code\", \"Save card for future billing?\"",
+    "Field errors: \"Enter a valid card number\", \"Enter a date as MM/YY that has not passed\", \"Enter the 3- or 4-digit code\"",
+    "No cards: \"No saved payment methods yet\"",
+    "A card in the list: \"Primary\", \"Card expires on [date]\"",
+    "Window \"Edit Card\", with \"Set as primary card\"",
+    "Confirm: \"Delete this payment method?\", \"[name]'s payment method is removed from your account.\"",
+    "Confirm: \"Cancel the subscription?\", \"[organisation] keeps its plan until the end of this period, then moves to its standard plan.\", buttons \"Keep plan\" and \"Cancel Subscription\"",
+    "Toast: \"Payment method saved\"",
+    "Toast: \"Payment method deleted\"",
+    "Toast: \"Card updated\"",
+    "Toast: \"Billing address saved\"",
+    "Toast: \"The plan ends on [date]\"",
+    "Error: \"Your payment provider declined this payment method. Try another one.\"",
+    "Error: \"This payment method was removed. Refresh the list.\"",
+    "Error: \"You can't change this organisation's plan\""
    ],
    "rules": [
     "Payments run through Stripe, an outside payment service.",
@@ -124,7 +155,8 @@
     "At first only customers in the UK can buy, and they pay in pounds.",
     "The customer sees the exact amount before a change.",
     "Planned: from yearly to monthly starts at the next renewal; from monthly to yearly starts at once.",
-    "Planned: when the smaller plan is below what the organisation uses, ICE keeps all data and only stops new items above the limit."
+    "Planned: when the smaller plan is below what the organisation uses, ICE keeps all data and only stops new items above the limit.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -190,6 +222,14 @@
     {
      "label": "Early concept: upgrade failed",
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137576"
+    },
+    {
+     "label": "The page behind these windows",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
    "questions": [],
@@ -205,7 +245,7 @@
      "device": "phone"
     }
    ],
-   "note": "The windows are built with sample data only and are hidden at launch. Prices are not final, so use placeholder amounts. It is still open whether Stripe's own page takes the card details, so it is best to wait for that before drawing the card windows.",
+   "note": "The windows are built with sample data only and are hidden at launch. Prices are not final, so use placeholder amounts. It is still open whether Stripe's own page takes the card details, so it is best to wait for that before drawing the card windows. The exact words above are the ones in the windows we built; they may change if Stripe's own page takes the card details.",
    "also": [
     "ICE-01.11.09"
    ]
@@ -305,54 +345,6 @@
    ]
   },
   {
-   "id": "ICE-01.23.06",
-   "slug": "billing-emails",
-   "title": "Billing emails",
-   "what": "Emails that ICE sends about money: receipts, trial reminders, plan changes and payment problems. They reach the people who handle billing.",
-   "state": "not-built",
-   "need": "draw",
-   "launch": false,
-   "draw": [
-    "One shared look for all billing emails, on a computer and a phone",
-    "Receipt",
-    "Renewal reminder",
-    "Trial: started, ending soon, ended",
-    "Payment failed, and organisation blocked",
-    "Plan or number of seats changed",
-    "Cancellation planned, and cancellation done",
-    "Warning that data will be deleted",
-    "Refund sent",
-    "Card is about to expire",
-    "Usage limit reached",
-    "Prices will change"
-   ],
-   "rules": [
-    "Emails go to the Admin Controllers (the people who run the organisation in ICE) and the billing contacts.",
-    "A Nomad (a person who uses ICE without an organisation) gets their own billing emails.",
-    "Trial reminders go out 7 days and 1 day before the end.",
-    "Card reminders go out 30 days and 7 days before the card expires.",
-    "The emails are in English first.",
-    "There are no emails about credits, because ICE has no credits.",
-    "Our team writes the first version of the texts."
-   ],
-   "figma": [
-    {
-     "label": "Nearest frame: general email template",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
-    },
-    {
-     "label": "Subscription page with the list of people who receive billing emails",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155"
-    }
-   ],
-   "questions": [],
-   "pictures": [],
-   "note": "Needed when payments start, not at launch. Use placeholder amounts, because prices are not final.",
-   "also": [
-    "ICE-01.11.12"
-   ]
-  },
-  {
    "id": "ICE-01.23.07",
    "slug": "nomad-billing-page",
    "title": "Billing page for a Nomad",
@@ -445,64 +437,38 @@
    ]
   },
   {
-   "id": "ICE-01.61.09.01",
-   "slug": "support-reset-tool",
-   "title": "Support tool to help someone who cannot sign in",
-   "what": "ICE support staff use this when a person has lost the phone with their sign-in codes or can no longer open their email. After an identity check, staff reset the second sign-in step or change the sign-in email.",
-   "state": "not-built",
-   "need": "draw",
+   "id": "ICE-01.22.01.09",
+   "slug": "contact-us-window",
+   "title": "Contact us window",
+   "what": "A person who is setting up an organisation as Admin Controller (the person who runs it in ICE) can write to ICE before they are inside. Contact us opens a small form.",
+   "state": "built",
+   "need": "redraw",
    "launch": true,
    "draw": [
-    "Find the person",
-    "Identity check, with each step done or waiting",
-    "Waiting for the organisation to confirm",
-    "Waiting time for a Nomad",
-    "Reset the second sign-in step: reason and confirm",
-    "Change the sign-in email: reason and confirm",
-    "Done, and refused",
-    "History of what staff did"
+    "The form: \"Contact Us\", with \"First Name\", \"Last Name\", \"Email\", \"Mobile (Optional)\", \"Message\" and the button \"Send\"",
+    "Empty and wrong fields",
+    "Sending",
+    "Sent: a short thank-you message",
+    "Could not send: \"Something went wrong. Please try again later.\"",
+    "Planned: the form of a normal support request, with the topic already filled in",
+    "The form on a phone"
    ],
    "rules": [
-    "Only ICE support staff can open this tool.",
-    "Nothing changes before the identity check is finished.",
-    "For a member of an organisation, their Admin Controller (the person who runs the organisation in ICE) confirms first.",
-    "For a Nomad (a person with no organisation), there are extra checks and a waiting time, and ICE sends them an email about the change.",
-    "Staff must write a reason for every action.",
-    "Every action is recorded."
+    "The mobile number is optional.",
+    "Planned: Contact us opens the same form as a support request, so people learn one form.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
-     "label": "Nearest frame: Help page",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
-    },
-    {
-     "label": "Nearest frame: Help page, second frame",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
-    },
-    {
-     "label": "Nearest frame: questions and answers page",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+     "label": "Contact us, a side panel",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=1382-68325"
     }
    ],
-   "questions": [],
-   "pictures": [
-    {
-     "src": "pictures/billing-and-support/support-reset-tool-01-computer.png",
-     "caption": "The support desk today, when it cannot load. The reset tool is not in it yet",
-     "device": "computer"
-    },
-    {
-     "src": "pictures/billing-and-support/support-reset-tool-02-phone.png",
-     "caption": "The support desk today with a list of requests from made-up test people",
-     "device": "phone"
-    },
-    {
-     "src": "pictures/billing-and-support/support-reset-tool-03-phone.png",
-     "caption": "One support request today, from a made-up test person",
-     "device": "phone"
-    }
+   "questions": [
+    "Side panel as in Figma, or a window in the middle as today? The panel keeps the page in view; the window needs less space on a phone."
    ],
-   "note": "The support desk for answering requests is built. The reset tool is not. It is still open whether the tool lives in this support desk or in the new dashboard for ICE staff."
+   "pictures": [],
+   "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists."
   },
   {
    "id": "ICE-01.11.02",
@@ -621,7 +587,10 @@
    "launch": false,
    "draw": [
     "List of invoices with date, amount and status",
-    "No invoices yet",
+    "Search and filter: \"Search invoices\", \"All statuses\"",
+    "Status marks: \"Paid\", \"Sent\", \"Draft\", \"Partial payment\", \"Past due\"",
+    "No invoices yet, or no match: \"No invoices found\"",
+    "Error: \"This invoice was not found. Refresh the list.\"",
     "One invoice with all its lines",
     "Paid, unpaid, failed and refunded",
     "Download as PDF",
@@ -632,7 +601,8 @@
     "Invoices belong to the organisation, not to one person.",
     "Amounts are in pounds.",
     "VAT has its own line, with one fixed UK rate.",
-    "Invoices stay hidden until payments start on 15 February 2027."
+    "Invoices stay hidden until payments start on 15 February 2027.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -654,6 +624,10 @@
     {
      "label": "Billing page copied from a template",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630"
+    },
+    {
+     "label": "Billing page with the invoices card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
     }
    ],
    "questions": [],
@@ -698,82 +672,6 @@
    "note": "Our plans disagree on the date: the older one says after launch, the newest one says before launch. What exactly the export contains is not decided yet."
   },
   {
-   "id": "ICE-01.11.06",
-   "slug": "staff-plans-limits-stop",
-   "title": "ICE staff pages: plans, limits and stopping an organisation",
-   "what": "Pages that only the staff of ICE see. Here they look after the plans, give one organisation another limit, turn a function on or off, and stop an organisation or bring it back.",
-   "state": "not-built",
-   "need": "draw",
-   "launch": true,
-   "draw": [
-    "List of organisations with plan and status",
-    "One organisation: plan, limits, use and status",
-    "Give this organisation another limit, with a reason",
-    "Turn a function on or off for this organisation",
-    "Stop an organisation, and bring it back, with a reason",
-    "Name a new Admin Controller (the person who runs an organisation in ICE)",
-    "List of plans, and change a plan",
-    "Saved, and could not save"
-   ],
-   "rules": [
-    "Only ICE staff can open these pages, in their own space apart from the normal ICE.",
-    "Staff see names, numbers and status, not the content of chats, emails or files.",
-    "Staff write a reason for a change.",
-    "Every change is recorded.",
-    "After a price change, a customer keeps the old price until the next renewal and hears about it 30 days before."
-   ],
-   "figma": [
-    {
-     "label": "Early concept: rules and plans",
-     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799"
-    },
-    {
-     "label": "Nearest frame for tables: activity log",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
-    }
-   ],
-   "questions": [],
-   "pictures": [],
-   "note": "No current frame exists. The newest decision needs stopping an organisation, billing actions and naming a new Admin Controller at launch; changing plans can follow when payments start. Our team makes the first version, and you can redraw it later. Older notes put all of this after launch."
-  },
-  {
-   "id": "ICE-01.11.07",
-   "slug": "staff-business-overview",
-   "title": "ICE staff page: business overview",
-   "what": "A page that only the staff of ICE see. It shows the main figures of the business, such as customers and income, and a list of failed payments.",
-   "state": "not-built",
-   "need": "draw",
-   "launch": false,
-   "draw": [
-    "Overview with the main figures",
-    "List of failed payments",
-    "One failed payment",
-    "No failed payments",
-    "Loading, and could not load with Try again"
-   ],
-   "rules": [
-    "Only ICE staff can open this page.",
-    "Until this page exists, staff use the reports of Stripe, the outside payment service."
-   ],
-   "figma": [
-    {
-     "label": "Early concept: business overview",
-     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854"
-    },
-    {
-     "label": "Early concept: payment problem",
-     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138066"
-    },
-    {
-     "label": "Nearest frame for the layout: Management Information for an admin",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-189747"
-    }
-   ],
-   "questions": [],
-   "pictures": [],
-   "note": "This comes after launch. Which figures the page shows is not decided yet, so it can wait."
-  },
-  {
    "id": "ICE-01.08.06",
    "slug": "browser-notifications",
    "title": "Permission for browser notifications",
@@ -783,7 +681,9 @@
    "launch": false,
    "draw": [
     "ICE's own question before the question of the browser",
+    "The browser needs a yes: \"We need Permission from your Browser to Show Notifications\"",
     "The browser blocks notifications: how to allow them again",
+    "The browser cannot do it: \"This browser cannot show notifications\"",
     "The switch in the settings when notifications are on, off and blocked"
    ],
    "rules": [

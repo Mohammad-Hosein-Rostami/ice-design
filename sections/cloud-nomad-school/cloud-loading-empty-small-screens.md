@@ -8,20 +8,31 @@ What a person sees in ICE Cloud while a page loads, when it has nothing in it, w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Loading%2C%20empty%2C%20error%20and%20small-screen%20states%20of%20ICE%20Cloud&part=ICE-01.19.01.08%20Loading%2C%20empty%2C%20error%20and%20small-screen%20states%20of%20ICE%20Cloud)
 
-> These states are built in our own design. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.
+> The product owner chose this on purpose: 360 pixels is the smallest width. An older text here said 320. These states are built in our own design. The text for the security scan is approved but does not show yet. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.
 
 ## Screens and states to draw
 
 - Loading state of each page
-- Empty state of each page except Starred, which you already drew
-- Could not load, with Try again, for each page
+- Empty folder: "This folder is empty"
+- A search found nothing: "Nothing matches your search"
+- Recent with nothing in it: "No files yet"
+- Activity with nothing in it: "No activity recorded yet"
+- Starred with nothing in it. You drew this one with "No Starred Item found!"; ours says "Star files and folders to find them here"
+- Could not load, with "Try again", for each page
 - Upload refused by the security scan
-- Each page on a tablet and on a phone, from 1024 down to 320 pixels wide
+- Each page on a tablet and on a phone, from 1024 down to 360 pixels wide
 
 ## Rules the design must follow
 
 - Every page that can fail offers Try again.
 - When the security scan refuses a file, the text is: "This file can't be uploaded because our security scan found a problem with it. Please choose another file."
+- An empty folder and a search with no result have different words.
+- Pages work in a browser down to 360 pixels wide.
+- Uses the shared look of the section Shared pieces.
+
+## Questions for you
+
+- Which words should the empty Starred page have, yours or ours? Yours says that nothing is there. Ours says how to put something there.
 
 ## In Figma
 

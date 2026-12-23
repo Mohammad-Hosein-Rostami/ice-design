@@ -8,10 +8,13 @@ My Memberships shows where a person belongs, as a small tree. When they belong t
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20several%20organisations%20side%20by%20side&part=ICE-01.18.08%20My%20Memberships%3A%20several%20organisations%20side%20by%20side)
 
+> The product owner chose this on purpose: all organisations stand side by side, and long names are cut after two lines. Figma shows only the style of the lines.
+
 ## Screens and states to draw
 
-- Two organisations with different roles
+- Two organisations with different roles, under "Select below to see Your Memberships"
 - Three organisations
+- A long organisation name, cut after two lines, with the full name in a small hint
 - The same on a phone, with long names
 
 ## Rules the design must follow
@@ -19,6 +22,7 @@ My Memberships shows where a person belongs, as a small tree. When they belong t
 - Every organisation the person belongs to has its own branch.
 - The chosen branch is outlined in green.
 - An Admin Controller (the person who runs an organisation) has two cards: Admin Control and Staff Member.
+- A long name is cut after two lines, and a small hint shows the full name.
 
 ## Questions for you
 

@@ -11,7 +11,7 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "The \"coming soon\" page with the side menu",
+    "The page with the words \"This page is coming soon\" and the side menu",
     "The same page on a phone"
    ],
    "rules": [
@@ -34,7 +34,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Figma has no frame for this page."
   },
   {
    "id": "ICE-01.49.12",
@@ -45,15 +45,19 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Overview loading",
-    "One count could not load",
-    "The whole page could not load, with Try again",
-    "A detail page loading, and could not load"
+    "Overview loading: a spinner in the place of the counts",
+    "One count could not load: a mark in its card, and the other cards stay",
+    "The whole page could not load: \"This report is currently unavailable. Try again later\" with the button \"Try again\"",
+    "The same after too many tries: \"Try again\" is grey and waits",
+    "A detail page (contact cards or data contacts) loading",
+    "A detail page could not load, with \"Try again\"",
+    "All of these on a phone"
    ],
    "rules": [
     "There is no empty state. A count with nothing to show is 0.",
     "Planned: launch has plain counts only, with no report to download.",
-    "Planned: the page is for Admin Controllers (they run the organisation), Zone Controllers (they each run one zone) and people whose role includes M.I."
+    "Planned: the page is for Admin Controllers (they run the organisation), Zone Controllers (they each run one zone) and people whose role includes M.I.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -67,11 +71,18 @@
     {
      "label": "Note: no report in phase 1",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335"
+    },
+    {
+     "label": "Your note: M.I. has no empty state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451736"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.49.04"
+   ]
   },
   {
    "id": "ICE-01.57.29",
@@ -79,20 +90,26 @@
     "ICE-01.57.08"
    ],
    "slug": "group-list-states",
-   "title": "Groups: loading, more groups and hidden groups",
-   "what": "A Collab Group is a group of ICE users who work together. These are the states of the group lists: loading, refreshing, and when more groups cannot load at the end of a list. A hidden group also needs a mark on its card.",
+   "title": "Groups: loading, more groups and the marks on a card",
+   "what": "A Collab Group is a group of ICE users who work together. These are the states of the group pages while they load, and when more groups cannot load at the end of a list. Each group card also has a small mark that says if the group is open, closed or hidden.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "List loading",
-    "List refreshing while the old groups still show",
-    "More groups could not load, with Try again",
-    "Group card with a mark for a hidden group"
+    "List loading: grey card shapes",
+    "List refreshing: a spinner over the old groups, which stay",
+    "More groups loading: a spinner in the last card of the list",
+    "More groups could not load, with \"Try again\"",
+    "The page of one group while it loads: a grey block",
+    "The member list of a group while it loads: grey rows",
+    "\"Choose members\" in the new-group panel while it loads: grey rows",
+    "The three marks on a card with their help text when the mouse is over them: \"Open Group\", \"Closed Group\", \"Hidden Group\""
    ],
    "rules": [
     "When more groups cannot load, a message with Try again shows.",
-    "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations."
+    "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.",
+    "Only the members of a hidden group can see it.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -104,13 +121,17 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427144"
     },
     {
-     "label": "My Groups, second frame",
+     "label": "My Groups, second frame, with the hidden mark (a small ghost) on \"Nanomedicine Lab\"",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916"
+    },
+    {
+     "label": "The marks on a card: locked, unlocked and hidden",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Loading and refreshing are built. When more groups cannot load, nothing shows today, so that message is not built yet. The hidden mark is our own icon."
+   "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, nothing shows today, so that message is not built yet."
   },
   {
    "id": "ICE-01.57.30",
@@ -124,17 +145,21 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Leave group, as the owner: pick a new owner first",
+    "The owner tries to leave: the message that a new owner comes first. Today: \"The Group owner cannot leave the Group\"",
     "Pick the new owner from the members",
-    "The question before handing over",
-    "Done, and the hand-over failed",
-    "The owner is the only member"
+    "The question before handing over, with the name of the new owner",
+    "Short message (toast) after handing over",
+    "The hand-over failed",
+    "The owner is the only member",
+    "The same on a phone"
    ],
    "rules": [
-    "Planned: the owner picks a new owner, confirms, and only then can leave.",
+    "The owner picks a new owner, confirms, and only then can leave.",
     "The new owner must already be a member of the group.",
-    "Planned: only the owner makes or removes group admins.",
-    "When an owner leaves the organisation, the group goes to the member who has been in it longest."
+    "Only the owner can hand the group over.",
+    "Only the owner can take the admin role away from someone.",
+    "Planned: when an owner leaves the organisation, the group goes to the member who has been in it longest.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -150,7 +175,7 @@
     "What should happen when the owner is the only member: offer to delete the group, or leave it empty? Deleting keeps the lists clean. It cannot be undone."
    ],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: handing over a group stays, and only the owner can do it. The texts are not written yet; please suggest them. The rule marked Planned still waits for a final yes. The Messages section has the same flow for a chat group; one design can serve both."
   },
   {
    "id": "ICE-01.57.31",
@@ -161,17 +186,21 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Members page with the people who were invited",
-    "Take back an invitation",
+    "Members page with the people who were invited and have not answered",
+    "The action to take back an invitation",
     "The question before it",
-    "The invited person's list after it is taken back"
+    "Short message (toast) after it",
+    "It failed, for example because the person has just answered",
+    "The invited person's list after it is taken back",
+    "The same on a phone"
    ],
    "rules": [
     "Planned: the person who sent the invitation and the group owner can take it back.",
     "The invited person's list changes at once.",
     "Planned: an answered invitation leaves the list after 1 hour.",
     "Planned: an invitation without an answer ends after 7 days.",
-    "Only people from the card holder (the cards other people shared with you) can be invited."
+    "Only people from the card holder (the cards other people shared with you) can be invited.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -185,7 +214,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The texts are not written yet; please suggest them. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.57.32",
@@ -196,13 +225,17 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "The question",
-    "Deleting, and the delete failed"
+    "The question: \"Are you sure you want to Delete this Group?\" with the buttons \"Cancel\" and \"Delete\"",
+    "Deleting: the button waits",
+    "The delete failed",
+    "Short message (toast) after it: \"The '[group name]' Deleted\"",
+    "The same on a phone"
    ],
    "rules": [
     "The group is deleted for all members, and this cannot be undone.",
-    "Planned: only the owner can delete a group.",
-    "Buttons for a negative action have a red outline."
+    "Only the owner can delete a group.",
+    "Buttons for a negative action have a red outline.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -216,11 +249,935 @@
     {
      "label": "The same question in Messages, nearest text",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448051"
+    },
+    {
+     "label": "Phone app: the short message \"The 'MMI Group' has been Deleted Successfully\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149835"
+    },
+    {
+     "label": "Nearest frame: the question before leaving a group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today group admins also see the Delete button. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours."
+  },
+  {
+   "id": "ICE-01.57.02",
+   "also": [
+    "ICE-01.57.22"
+   ],
+   "slug": "group-join-button",
+   "title": "Groups: the button to join a group",
+   "what": "A Collab Group is a group of ICE users who work together. On the card of a group, and in the panel that opens from it, a person joins or asks to join. The button shows where they stand.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Open group: \"Join Group\"",
+    "Closed group: \"Request to Join\"",
+    "After asking: a grey \"Request Sent\"",
+    "Already in the group: \"Joined\"",
+    "Closed group that takes no requests: a grey \"Group Locked\" with a red lock",
+    "The person was invited and has not answered yet",
+    "The person's own group: no join button",
+    "The button is grey because the person may not join",
+    "The same buttons in the panel and on a phone"
+   ],
+   "rules": [
+    "There is no join button on a group the person already belongs to.",
+    "Only members see a hidden group, so it has no join button."
+   ],
+   "figma": [
+    {
+     "label": "Cards with Request Sent, Group Locked and Join Group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23160-426291"
+    },
+    {
+     "label": "Card states: locked, unlocked and hidden",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387"
+    },
+    {
+     "label": "A closed group with Group Locked",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-417788"
+    },
+    {
+     "label": "The panel that opens from a closed group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490"
+    },
+    {
+     "label": "Your rule for closed groups",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23923-449059"
+    }
+   ],
+   "questions": [
+    "Two of your frames disagree about a closed group: one shows \"Group Locked\", the other \"Request to Join\". Which one is current? \"Group Locked\" means nobody can ask to join. \"Request to Join\" lets them ask."
+   ],
+   "pictures": [],
+   "note": "Built today: \"Join Group\", \"Request to Join\" and \"Joined\". \"Request Sent\" and \"Group Locked\" are in Figma but do not show yet. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?"
+  },
+  {
+   "id": "GROUP-NEW-01",
+   "slug": "group-short-messages",
+   "title": "Groups: short messages after an action",
+   "what": "A Collab Group is a group of ICE users who work together. A short message (toast) at the top of the screen says that an action worked. Many are in Figma; some have only our words.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Joined an open group: \"You Joined [group]\"",
+    "Asked to join: \"Request to Join [group] Sent\"",
+    "Group edited: \"Changes Saved\"",
+    "Left a group: \"You Left the '[group]'\"",
+    "Said no to an invitation, orange: \"You have Declined to Join the Group\"",
+    "Planned, new members added while editing: \"Invitations Sent to the New Members\"",
+    "Our shorter words for messages you drew: \"New Group Created & Invitations Sent\"",
+    "\"All Invitations Sent\"",
+    "\"New Announcement Sent\"",
+    "\"Announcement Edited\"",
+    "\"'[person]' Added to '[group]' Group\"",
+    "Orange: \"'[person]'s' Request to Join '[group]' Group Declined\"",
+    "\"Your Contact Card Sent to '[person]'\"",
+    "Orange: \"Your Request Cancelled\""
+   ],
+   "rules": [
+    "Green is for done. Orange is for declined and cancelled, as in your frames.",
+    "The word \"Successfully\" is not used in these messages.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: \"Group Changes has been Saved\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21943-138607"
+    },
+    {
+     "label": "Phone app: \"You left the 'MMI Group' Successfully\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149788"
+    },
+    {
+     "label": "Phone app: \"Group Created Successfully\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149807"
+    },
+    {
+     "label": "Phone app: \"1 member Added to MMI Group\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149838"
+    },
+    {
+     "label": "Group created and invitations sent. Yours ends with \"Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916"
+    },
+    {
+     "label": "All invitations sent. Yours ends with \"Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23661-442779"
+    },
+    {
+     "label": "\"New Announcement has been Sent Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23648-436759"
+    },
+    {
+     "label": "\"Announcement has been Edited Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23656-434479"
+    },
+    {
+     "label": "Person added to the group. Yours says \"has been Added to\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23234-431772"
+    },
+    {
+     "label": "Request declined. Yours says \"has been Declined\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-433328"
+    },
+    {
+     "label": "Contact card sent. Yours says \"has now been Sent to\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528"
+    },
+    {
+     "label": "\"Your request has been Cancelled\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478559"
+    },
+    {
+     "label": "\"You have Joined the Group\". Ours is the same",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-459389"
+    },
+    {
+     "label": "\"You have Re-Applied\". Ours is almost the same",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478065"
+    }
+   ],
+   "questions": [
+    "Please check our short words against yours. Are they fine as they are?"
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the person who makes a new group gets no notice about it in the bell. We found no frame for joining an open group, asking to join, or saying no to an invitation. \"Invitations Sent to the New Members\" does not show yet."
+  },
+  {
+   "id": "GROUP-NEW-02",
+   "slug": "group-errors",
+   "title": "Groups: something went wrong",
+   "what": "A Collab Group is a group of ICE users who work together. When a page or an action fails, the person sees why and what they can do. A failed page shows a red box in its place. A failed action shows a red message at the top.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Red box: no access. \"You do not have access to this Group\", without a button",
+    "Red box: gone. \"This Group or item is no longer available\", without a button",
+    "Red box: could not load or save. \"Unable to load or save this item — try again\" with \"Try Again\"",
+    "Red box: no connection. \"Unable to connect — check your connection and try again\" with \"Try Again\"",
+    "Red box: too many tries. \"Too many requests — wait before trying again\"",
+    "Someone else changed it: \"This item changed — refresh and try again\"",
+    "A form with a mistake: \"Check the highlighted fields\" at the top and \"Check this value\" under the field",
+    "The owner tries to leave: \"The Group owner cannot leave the Group\"",
+    "A contact card could not be sent to a member: \"Something went wrong\"",
+    "The plan has no more room: \"You have reached your plan's limit for this. See Billing in your account.\"",
+    "The red box in a side panel, in a tab and on a phone"
+   ],
+   "rules": [
+    "\"Try Again\" shows only where trying again can help.",
+    "When the limit of the plan is reached, the button stays. The message comes after the click.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the card was sent. The failed state has no frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528"
+    },
+    {
+     "label": "Nearest frame: the page where the red box shows",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "All of this is our own design; we found no frame for it. \"Something went wrong\" says little; please suggest better words."
+  },
+  {
+   "id": "ICE-01.57.06",
+   "slug": "group-empty-lists",
+   "title": "Groups: empty lists and nothing found",
+   "what": "A Collab Group is a group of ICE users who work together. When a list has nothing in it, the person should read why and what to do next. Today every group page shows the same general picture with \"Empty\" or \"not found\".",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A search or filter found nothing. This is not the same as an empty list",
+    "Announcements: no announcements yet",
+    "Shared Media: no files yet",
+    "\"Choose members\": nobody matches",
+    "Joined, Waiting and Declined: an empty list each",
+    "New Requests: no requests",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Each list has its own sentence, as you drew it, with the button \"See Examples\".",
+    "A search with no result has different words from a list that is really empty.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Empty My Groups with See Examples",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-519533"
+    },
+    {
+     "label": "Empty group page, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-520018"
+    },
+    {
+     "label": "Empty group page, third frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-520712"
+    },
+    {
+     "label": "Empty group page, fourth frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39383-463780"
+    },
+    {
+     "label": "Texts for the first time and for no invitations",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40634-478107"
+    },
+    {
+     "label": "Texts for empty group pages, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40633-478067"
+    },
+    {
+     "label": "Texts for empty group pages, third frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40634-478181"
+    },
+    {
+     "label": "All empty pages in Collaboration",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "\"No Groups Available\"",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-713397"
+    },
+    {
+     "label": "\"No Groups Joined\"",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-720416"
+    },
+    {
+     "label": "Phone app: an empty group page",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link."
+  },
+  {
+   "id": "ICE-01.57.07",
+   "slug": "group-grid-and-list",
+   "title": "Groups: grid and list",
+   "what": "A Collab Group is a group of ICE users who work together. A switch at the top right shows the groups as cards or as rows. Figma has it on every group page. Today only New Requests has it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A group as one row in the list: picture, name, mark, members and button",
+    "The row in all groups, My Groups, My Group Holder and invitations",
+    "The row while it loads",
+    "What happens to the switch on a phone"
+   ],
+   "rules": [
+    "The switch is on every group page.",
+    "ICE remembers the choice for each page."
+   ],
+   "figma": [
+    {
+     "label": "All groups with the switch",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-417704"
+    },
+    {
+     "label": "My Group Holder with the switch",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=17043-609270"
+    },
+    {
+     "label": "Invitations with the switch",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802"
+    },
+    {
+     "label": "Nearest frame: a list row for a request. A row for a group has no frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427989"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The switch itself is drawn. Only the row for a group is missing."
+  },
+  {
+   "id": "ICE-01.57.35",
+   "also": [
+    "ICE-01.57.34"
+   ],
+   "slug": "group-panel-not-a-member",
+   "title": "Groups: the panel for a person who is not a member",
+   "what": "A Collab Group is a group of ICE users who work together. A click on a card opens a panel with the details of the group. A person who is not in the group reads what it is about before they join.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Panel of an open group for a person outside it: picture, name, number of members, admin, company, short line, description and the join button",
+    "The same panel for a closed group",
+    "The panel for a member, with the tabs Details and Members",
+    "The members could not load: the message shows only inside the Members tab",
+    "The panel while it loads",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "A person outside the group sees the details without an error message.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Panel of an open group, with Details and Members",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23146-420808"
+    },
+    {
+     "label": "Panel of a closed group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: a person outside the group sees the details, and the Members tab is hidden for them. Figma shows them the Members tab too. Today the panel says \"You do not have access to this Group\" in place of the details; that changes. Open for the product owner: may a person see who is in an open group before joining?"
+  },
+  {
+   "id": "ICE-01.57.19",
+   "slug": "group-category",
+   "title": "Groups: the category of a group",
+   "what": "A Collab Group is a group of ICE users who work together. In the About tab, a person who manages the group chooses a category for it, or makes, changes or deletes one.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The list to choose from: \"No Category\", then the categories, then \"New Category\", \"Edit\" and \"Delete\"",
+    "The window to make or edit one: \"Category Name\", \"Category Symbol\" and \"Save Changes\"",
+    "The symbols we have today: \"Associates\", \"Partner\", \"Consultants\" and \"Students\"",
+    "The question before a category is deleted. It has no frame",
+    "Short messages (toasts): \"Category Saved\" and \"Category Deleted\"",
+    "It could not be saved or deleted"
+   ],
+   "rules": [
+    "Only people who manage the group can change the category.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Category panel, opened from the messages of the group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24895-458020"
+    },
+    {
+     "label": "Category panel with symbols",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27355-445446"
+    },
+    {
+     "label": "New Category",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-471458"
+    },
+    {
+     "label": "New Category, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-472244"
+    },
+    {
+     "label": "Choose a Symbol",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31050-442929"
+    },
+    {
+     "label": "Choose a Symbol, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30979-442628"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has a panel with recommended symbols, emoji and \"Choose a Symbol\", and opens it from the messages of the group. Ours is a list and a small window with four symbols. The question if a category is the same as a topic is in the part \"Groups: topics in a group chat\" of the Messages section."
+  },
+  {
+   "id": "ICE-01.57.25",
+   "slug": "group-announcement-actions",
+   "title": "Groups: delete, archive and bring back an announcement",
+   "what": "A Collab Group is a group of ICE users who work together. An announcement is a message from the people who manage the group to all its members. Its three-dot menu lets them delete or archive it, or bring it back.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The three-dot menu with edit, archive and delete",
+    "The menu when the announcement can no longer be changed",
+    "The question before deleting: \"Are You sure You want to delete the Announcement?\" with \"Cancel\" and \"Delete\"",
+    "Short messages (toasts): \"Announcement Deleted\", \"Announcement Archived\" and \"Announcement Unarchived\"",
+    "The list of archived announcements, with the way back",
+    "The list while it loads",
+    "It failed",
+    "The same on a phone"
+   ],
+   "rules": [
+    "An announcement can be edited only until someone has seen it.",
+    "Archiving does not ask first, because it can be brought back.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Announcements tab",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-453650"
+    },
+    {
+     "label": "Nearest frame: the same kind of question, for a file",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We found no frame for the question or for the three short messages."
+  },
+  {
+   "id": "ICE-01.57.05",
+   "slug": "group-shared-media",
+   "title": "Groups: Shared Media",
+   "what": "A Collab Group is a group of ICE users who work together. The Shared Media tab holds the files of the group. People look at them, filter them and download them. Those who manage the group also upload and delete.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The filter: \"All Shared Media\", \"Images\", \"Videos\", \"Audio\" and \"Files\". All and Audio have no frame",
+    "A file: small picture, name, kind, readable size and date, with \"Download\" and \"Delete\"",
+    "\"Upload File\" while the file goes up",
+    "The file was refused: too large, or a kind that is not allowed",
+    "The question before deleting: \"Are You sure You want to delete the File?\"",
+    "Short messages (toasts): \"File Uploaded\" and \"Media Deleted\"",
+    "The tab for a member who may not upload or delete",
+    "The tab on a phone"
+   ],
+   "rules": [
+    "Today only people who manage the group can upload.",
+    "Planned: every member can upload.",
+    "Planned: voice notes come later.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The tab with files",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24313-454422"
+    },
+    {
+     "label": "The tab with another kind of files",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24606-443645"
+    },
+    {
+     "label": "The tab with another kind of files, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24606-444325"
+    },
+    {
+     "label": "Voice notes and links",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24606-444978"
+    },
+    {
+     "label": "Voice notes and links, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24606-445948"
+    },
+    {
+     "label": "The viewer with the eye and delete",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23390-438312"
+    },
+    {
+     "label": "The question before deleting a file",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646"
+    },
+    {
+     "label": "The upload window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25960-477030"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has small pictures, readable sizes, a viewer and an upload window. Ours shows plain rows of text today and will follow Figma. Only the states above are missing there. Open for the product owner: may every member upload? The plan says yes."
+  },
+  {
+   "id": "GROUP-NEW-03",
+   "slug": "group-picture",
+   "title": "Groups: change or remove the picture",
+   "what": "A Collab Group is a group of ICE users who work together. In the new-group and edit-group panels, a click on the picture opens a small window to change or remove it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "No picture yet: \"Add Group Image\"",
+    "The window: \"How would you like to Edit the Image?\" with \"Upload New Image\" and \"Remove Image\"",
+    "The picture while it goes up",
+    "The picture is too large. Not built, no words yet",
+    "The file is not a picture. Not built, no words yet",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The people who can rename the group can also change its picture.",
+    "1000 x 1000 pixels is only advice. A smaller picture is fine.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: edit a group. The window has no frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23659-437029"
+    },
+    {
+     "label": "Nearest frame: edit a group, a later step",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39376-457361"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: who can rename the group can change its picture, and the size is only advice. The Messages section has the same window for a chat group, in \"Messages: warnings while making a new group\". One drawing serves both."
+  },
+  {
+   "id": "ICE-01.57.03",
+   "slug": "group-edit-members",
+   "title": "Groups: members in the edit panel",
+   "what": "A Collab Group is a group of ICE users who work together. In the edit panel, \"Add/Remove Members\" lets people who manage the group add and remove members. The owner can also make a member an admin.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Add/Remove Members\" with the line \"Select below to Add or remove Members Within the group\"",
+    "The menu of a member: \"Set as admin\" and remove",
+    "The menu of an admin: take the admin role away",
+    "The question before a member is removed. Not built: today the member goes at once",
+    "The question before the admin role is taken away. Not built",
+    "Some members could not be removed: who, and why. Not built",
+    "Short messages (toasts) for removed, made admin and no longer admin. No words yet",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The owner and the admins can rename the group, add members and remove members.",
+    "Only the owner can take the admin role away from someone.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Add members",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23661-440222"
+    },
+    {
+     "label": "A member shown as admin while a group is made",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-440386"
+    },
+    {
+     "label": "The window of one member",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23656-436112"
+    },
+    {
+     "label": "Your rule for the person who makes the group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434554"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Still open for the product owner: may an admin also make other admins, or only the owner?"
+  },
+  {
+   "id": "ICE-01.57.10",
+   "slug": "group-holder-cards",
+   "title": "My Group Holder: waiting and declined cards",
+   "what": "A Collab Group is a group of ICE users who work together. My Group Holder is the page with the groups a person joined or asked to join. Its tabs are Joined, Waiting and Declined.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Waiting card: \"Cancel Request\" and \"Date Requested: [date]\"",
+    "Waiting card with \"Re-Apply\", grey right after it was used, as in your frame",
+    "Declined card: \"Declined\", \"Re-Apply\" and \"Declined Date: [date]\"",
+    "Joined card: \"Joined Date: [date]\"",
+    "A line that tells the person when a declined card goes away. Not built",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Cancel Request asks nothing first, as in Figma.",
+    "Planned: a declined card goes away after 7 days.",
+    "Planned: an answered invitation goes away after 1 hour."
+   ],
+   "figma": [
+    {
+     "label": "Waiting, after Re-Apply",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478065"
+    },
+    {
+     "label": "Waiting, after Cancel Request",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478559"
+    },
+    {
+     "label": "Declined",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-479053"
+    },
+    {
+     "label": "Waiting, with Date Requested",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23759-477300"
+    },
+    {
+     "label": "Your rule: 7 days",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449414"
+    },
+    {
+     "label": "Your rule: 1 hour",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449416"
+    }
+   ],
+   "questions": [
+    "Should the card tell the person that it goes away after 7 days? With a line they know why it is gone. Without it the card stays simpler.",
+    "What is \"Re-Apply\" on a waiting card for, when the request has no answer yet? If it sends the request again, we add it. If not, we leave it out."
+   ],
+   "pictures": [],
+   "note": "Figma has \"Re-Apply\" on a waiting card. Ours has only \"Cancel Request\" there. The two planned times still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.49.05",
+   "also": [
+    "ICE-01.49"
+   ],
+   "slug": "management-info-overview",
+   "title": "Management Information: Overview and its tabs",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. Overview is its first page. A person who manages an organisation sees the figures of the organisation; others see their own.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Tabs at the top: \"Overview\", \"Contact Cards\" and \"Data Contacts\"",
+    "\"Timeline\" with a \"Custom range\", and the line \"Counts from [date] to [date]\"",
+    "Card \"People\": \"Members whose records these figures count\"",
+    "Card \"Cards Added\": \"Contact cards created in this organisation\"",
+    "Card \"Cards Received\": \"Cards that arrived in a Card Holder in this organisation\"",
+    "Card \"Cards Removed\": \"Received cards removed from a Card Holder\"",
+    "Card \"Incoming Calls\": \"Calls a member was invited to by someone else\"",
+    "Card \"Outgoing Calls\": \"Calls a member started or scheduled\"",
+    "Card \"Inbound Messages\": \"Direct messages a member received\"",
+    "Card \"Outbound Messages\": \"Direct messages a member sent\"",
+    "The page for a person who sees only their own figures",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Without a choice, the page counts the last 30 days.",
+    "A custom range is at most 366 days.",
+    "A count with nothing to show is 0.",
+    "A Nomad (a person with no organisation) has no M.I. page."
+   ],
+   "figma": [
+    {
+     "label": "Statistics page with nine cards",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13067-340488"
+    },
+    {
+     "label": "Statistics page for the section Data Contacts",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18187-453428"
+    },
+    {
+     "label": "A list opened from a card, with Back",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798"
+    },
+    {
+     "label": "Analytics page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14186-392229"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our page and your page are different. Figma has the tabs \"Statistics\" and \"Analytics\" and nine cards: Total, New and Deleted Data Contacts, My Card Holder, Accepted, Pending, New Requests, Declined and You Declined. Each has an eye that opens its list and a mark for up or down. Figma also has lists to pick the organisation, the menu section and the members. Our choice so far: plain counts at launch, with no trends and no Analytics. Open for the product owner: which page leads, ours or the one in Figma? Please wait for that answer before you draw."
+  },
+  {
+   "id": "GROUP-NEW-04",
+   "slug": "management-info-whose-card",
+   "title": "Management Information: whose card or contact it is",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A person who manages an organisation sees the cards and contacts of all its members, so each one says whose it is.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "On a card: \"Owner: [name]\"",
+    "On the manager's own card: \"You\"",
+    "The member is not known any more: \"Unknown member\"",
+    "The column \"Owner\" in the table of data contacts",
+    "The same line in the list view and on a phone"
+   ],
+   "rules": [
+    "Only a person who sees the whole organisation has this line and this column."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the table of data contacts, without this column",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12666-380605"
+    },
+    {
+     "label": "Nearest frame: a card list, without this line",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14127-387898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: managers see the records of their organisation, with the name of the owner on each. Figma has no frame for that."
+  },
+  {
+   "id": "ICE-01.49.03.01",
+   "also": [
+    "ICE-01.49.08"
+   ],
+   "slug": "management-info-report-tab",
+   "title": "Management Information: the Report tab",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. My Card Holder there has the tabs \"Cards\" and \"Report\". Report is a school table about how pupils behave.",
+   "state": "built",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "The tab only in a school: \"Cards\" and \"Report\"",
+    "The table with \"Pupils\", \"Chewing\", \"Community Issue\", \"Disrespectful to another Pupil\", \"Disrespectful to Staff Member\", \"E-Safety Incident\", \"Exam Offense\" and \"Spreading rumors\"",
+    "The table while it loads",
+    "The table with no rows",
+    "Any other organisation: no Report tab"
+   ],
+   "rules": [
+    "Planned: only schools have the Report tab.",
+    "School is hidden at launch, so at launch nobody sees this tab.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The report table",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15723-375342"
+    },
+    {
+     "label": "Your note: no report in phase 1",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31895-437549"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Your note says no report is needed in phase 1, so nothing needs a new design now. We hide the tab outside schools. The states without rows and while loading have no frame."
+  },
+  {
+   "id": "GROUP-NEW-05",
+   "slug": "management-info-data-contacts",
+   "title": "Management Information: Data Contacts",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. Its Data Contacts page lists the contacts people keep in ICE: all of them, the new ones and the deleted ones. A contact can be deleted or brought back.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The list to choose from: \"Total Data Contacts\", \"New Data Contacts\" and \"Deleted Data Contacts\", with \"Timeline\"",
+    "The row menu: \"Remove\"",
+    "The question before deleting: \"Are You sure You want to delete this Contact?\" with \"Cancel\"",
+    "Short message (toast): \"Contact Deleted\"",
+    "The row menu of a deleted contact. Earlier words: \"Change back to total\"",
+    "The question before bringing back. Earlier words: \"Are you sure you want to restore this contact?\"",
+    "Short message (toast): \"Contact Restored\"",
+    "It failed",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Bringing a contact back asks first.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Table of data contacts with three count boxes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12666-380605"
+    },
+    {
+     "label": "Data contacts, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-382035"
+    },
+    {
+     "label": "Data contacts, third frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798"
+    }
+   ],
+   "questions": [
+    "Which words do you want for bringing a contact back? \"Change back to total\" is hard to understand. \"Restore\" is shorter and says what happens."
+   ],
+   "pictures": [],
+   "note": "Figma has three boxes with a count and a mark for up or down above the table. Ours has a plain list to choose from. The two questions and the two short messages have no frame."
+  },
+  {
+   "id": "ICE-01.49.10",
+   "slug": "management-info-card-messages",
+   "title": "Management Information: messages for contact cards",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. On its Contact Cards page a person cancels or resends a request, or deletes a card. A short message says what happened.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Your Request Cancelled\"",
+    "\"Your Request Resent\"",
+    "A second try to resend: \"You can do it only once\"",
+    "The resend button before the 14 days are over. Not built",
+    "\"'[name]' Deleted from Your Contact Card Holder\"",
+    "A card was added to the card holder",
+    "A red box above the cards when an action failed",
+    "A list with no cards: today the general empty box shows",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "A request can be sent again only once, 14 days after the first.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Pending cards",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14127-387898"
+    },
+    {
+     "label": "The question before cancelling or resending",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-436449"
+    },
+    {
+     "label": "The question before deleting a card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14751-439603"
+    },
+    {
+     "label": "Your note about sending a request again",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775"
+    }
+   ],
+   "questions": [
+    "What should an empty card list show, since M.I. has no empty state in Figma: a short sentence, or only the count 0 at the top? A sentence is clearer. The count keeps the page calm."
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty."
+  },
+  {
+   "id": "ICE-01.107",
+   "also": [
+    "ICE-01.49.04"
+   ],
+   "slug": "management-info-zone",
+   "title": "Management Information as its own zone",
+   "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A zone is one large area of ICE, like Collaboration. Later M.I. gets a zone of its own in the header, with all the figures in one place.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "First page of the M.I. zone, with the figures of every zone",
+    "Side menu of the zone",
+    "A person who sees only their own figures",
+    "A zone with no figures yet",
+    "Loading, and could not load with \"Try again\"",
+    "The same pages on a phone"
+   ],
+   "rules": [
+    "The zone holds all figures of ICE.",
+    "For now the M.I. pages stay inside Collaboration.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the M.I. section inside Collaboration",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335"
+    },
+    {
+     "label": "Your note: a Sponsored member sees only their own figures",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26793-441031"
+    },
+    {
+     "label": "Your note: the same for a Nomad. At launch a Nomad has no M.I.",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26793-441038"
+    },
+    {
+     "label": "Older frame: Modules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8786-81627"
+    },
+    {
+     "label": "Older frame: Modules, second frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8827-259481"
+    },
+    {
+     "label": "Older frame: Modules, third frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10356-109234"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: M.I. becomes a zone with all figures. The pages come later; first we build only what is behind them, so please wait with the drawing. Open for the product owner: which page leads, ours or the one in Figma, and do Sponsored members (outside people an organisation brings in) see their own figures or no M.I. at all? The pages for people who run one module belong to the section about organisation setup."
+  },
+  {
+   "id": "GROUP-NEW-06",
+   "slug": "groups-and-management-info-phone",
+   "title": "Groups and Management Information on a phone",
+   "what": "A Collab Group is a group of ICE users who work together. M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. All these pages must also work in the browser of a phone.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "All groups, My Groups and My Group Holder: cards in one column, tabs and search",
+    "The panel of a group, full width",
+    "The page of one group with its tabs: About, Members, Announcements, Shared Media and Messages",
+    "New group and edit group",
+    "M.I. Overview: the count cards, the tabs and the timeline",
+    "M.I. Contact Cards: the cards and the filters",
+    "M.I. Data Contacts: a wide table on a small screen"
+   ],
+   "rules": [
+    "It must work in a phone browser down to 360 pixels wide.",
+    "The phone app is a separate product. Its frames are a guide for the browser."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: an empty group page in the phone app. We found no phone frame for M.I.",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: ICE works in a phone browser down to 360 pixels at launch. We have not checked these pages by eye on a phone. In M.I., the switch between grid and list goes away on screens under 1520 pixels."
   }
  ]
 }

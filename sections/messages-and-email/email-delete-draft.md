@@ -4,21 +4,24 @@
 
 **Please draw** · Not built yet · Needed for launch
 
-In ICE Email, a person deletes a draft from the Drafts list. A small question comes first.
+In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20delete%20a%20draft&part=ICE-01.54.21%20Email%3A%20delete%20a%20draft)
 
-> Today a draft can only be thrown away from inside the writing page.
+> Today a draft can only be thrown away from inside the writing page, with "Discard Draft". After that "Draft discarded" shows. The texts for the list are not written yet.
 
 ## Screens and states to draw
 
-- Drafts list with a Delete action
-- The question before deleting
-- The short message after
+- Drafts list with a Delete action on one row
+- Several drafts selected, with Delete
+- The question before deleting, for one draft and for several
+- The short message (toast) after
+- The draft could not be deleted
 
 ## Rules the design must follow
 
 - A draft can be deleted from the list, without opening it.
+- A deleted draft is gone for good. It does not go to the Deleted folder.
 
 ## In Figma
 
@@ -27,6 +30,7 @@ In ICE Email, a person deletes a draft from the Drafts list. A small question co
 - [Similar question: Move to Spam](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21886-398355)
 - [Similar question: Move to Inbox](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21891-400257)
 - [Written email flows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31638-529906)
+- [Nearest question: "Are You sure You want to Delete this Email?" with Cancel and Delete](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-580133)
 
 *No picture yet.*
 

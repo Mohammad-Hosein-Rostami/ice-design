@@ -1,0 +1,36 @@
+# Messages: not allowed, or plan limit reached
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+What people see in the ICE chat when their role or their organisation's plan does not allow an action, such as sending, attaching a file, or making a group or topic.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=CHAT-NEW-02%20Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)
+
+> One look for this in Messages and in Email would be best.
+
+## Screens and states to draw
+
+- The plan is used up: "You have reached your plan's limit for this. See Billing in your account."
+- An action is refused: "This action is not allowed"
+- No access to the chat page or a chat: "You do not have access to this content"
+- Writing field and buttons that are hidden or grey
+
+## Rules the design must follow
+
+- Without the right, the button is hidden or grey.
+- At the plan limit the button stays, and a message shows after the click.
+
+## Questions for you
+
+- When a button is grey, should a short text say why?
+
+## In Figma
+
+- [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
+
+*No picture yet.*
+
+---
+<sub>Our list number: CHAT-NEW-02</sub>

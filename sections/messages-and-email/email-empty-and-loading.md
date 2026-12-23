@@ -1,0 +1,37 @@
+# Email: empty and loading
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+What people see in ICE Email when a folder is empty, when no mail is open, and while mails load.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)
+
+## Screens and states to draw
+
+- Empty folder, with its own text for Inbox, Sent, Spam, Deleted and flagged mails
+- Filters or search find nothing: "No conversations match these filters"
+- No drafts: "No drafts saved"
+- No mail chosen yet, on the right side: "Select a conversation to read its messages"
+- Conversation without messages: "No messages in this conversation"
+- Folder list and mail list while they load
+- Open mail while it loads
+
+## Rules the design must follow
+
+- An empty folder and a search without a result need two texts. Today both say "No conversations match these filters".
+
+## Questions for you
+
+- Is the empty email page in Figma final, and is it for every folder?
+
+## In Figma
+
+- [Empty email page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476117)
+- [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.54.01</sub>

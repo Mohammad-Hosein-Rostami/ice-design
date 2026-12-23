@@ -8,17 +8,26 @@ A list of the apps a person has allowed to use their ICE account. They can remov
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Connections%3A%20apps%20with%20access&part=ICE-01.18.15%20Connections%3A%20apps%20with%20access)
 
+> The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card.
+
 ## Screens and states to draw
 
-- List with apps
-- No apps yet
-- Removing an app
-- Could not load
+- List with apps: "Apps with access to your ICE account", "Apps you allowed to use your ICE account"; each row has the app, what it may do, "Allowed on [date]" and "Last used [date]"
+- What an app may do: "Sign in with your ICE account", "Your name and picture", "Your email address", "Stay signed in", "Use ICE for you"
+- No apps yet: "No apps have access to your account"
+- Confirm: "Remove access for [app]? It loses access within 10 minutes.", button "Remove access"
+- Toast: "Access removed"
+- Error: "This app no longer has access"
+- An app that was never used
+- Could not load, with "Try again"
+- The list on a phone
 
 ## Rules the design must follow
 
 - The person sees every app they allowed.
 - Removing an app ends its access.
+- The delete button is red.
+- Uses the shared look of the section Shared pieces.
 
 ## Questions for you
 

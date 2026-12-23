@@ -1,0 +1,25 @@
+# Personal setup could not load
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please draw** · Built with our own simple design · Needed for launch
+
+On the first sign-in, My Hub (the home page) leads a person through setting up their account and card. This is what they see when that setup cannot be read, or when a finished step cannot be saved.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Personal%20setup%20could%20not%20load&part=Personal%20setup%20could%20not%20load)
+
+> Figma has no frame for these. The message for a failed step has no fixed words yet.
+
+## Screens and states to draw
+
+- Loading: the page is blank today and needs a loading look
+- Could not load: a notice in place of the page, with "Try again"
+- A step could not be saved: a red short message with the reason
+- The same on a phone
+
+## Rules the design must follow
+
+- Other areas of ICE stay closed until the setup is finished, so "Try again" is the way on.
+
+*No picture yet.*
+

@@ -2,20 +2,19 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
-**Please choose** · Waits for a decision · Needed for launch
+**Please draw** · Waits for a decision · Needed for launch
 
 On the Organisation page, an Admin Controller (a person who runs the organisation in ICE) can be taken away. The Authorised Person, who is legally responsible for the organisation, also has a "Contact us" button there.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Remove%20an%20Admin%20Controller%2C%20and%20Contact%20us&part=ICE-01.22.01.09%20Remove%20an%20Admin%20Controller%2C%20and%20Contact%20us)
 
-> Removing an admin is not built. A Contact us side panel exists and will change to open the support form.
+> Removing an admin is not built. What "Contact us" opens is the part "Contact us window" in the section "Billing, support and system emails": draw it once, there. The product owner chose this on purpose: Admin Controllers cannot remove each other. Open for the product owner: which higher account removes an Admin Controller, the Authorised Person or an ICE operator (staff who look after organisations)? It decides who sees the button, so draw Remove last. The operator's own window for this is in the section "ICE staff dashboard".
 
 ## Screens and states to draw
 
-- Remove Admin Controller: button, confirm, done
+- The "Contact us" button on the card of the Authorised Person
+- Remove Admin Controller: button, confirm, password again, done
 - It cannot be removed: the last one
-- Contact us: the support form with the topic filled in
-- Contact us: sent
 - Phone layout
 
 ## Rules the design must follow
@@ -27,10 +26,6 @@ On the Organisation page, an Admin Controller (a person who runs the organisatio
 - Contact us opens the normal support request form with the topic filled in.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
-
-## Questions for you
-
-- Which higher-level account removes an Admin Controller: the Authorised Person, or ICE staff? It decides who sees the button.
 
 ## In Figma
 
@@ -44,4 +39,4 @@ On the Organisation page, an Admin Controller (a person who runs the organisatio
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.01.09, ICE-01.09.04</sub>
+<sub>Our list number: ICE-01.22.01.09, ICE-01.09.04, ICE-01.84.03</sub>

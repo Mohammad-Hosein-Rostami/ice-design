@@ -6,23 +6,21 @@
    "id": "ICE-01.18.01",
    "slug": "sidebar-extra-rows",
    "title": "Extra rows in the account menu",
-   "what": "Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only ICE's own staff see the other two.",
+   "what": "Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only an ICE operator (the account of ICE's own staff) sees the other two.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Menu for a normal person: with Support requests",
-    "Menu for ICE support staff: with Support desk too",
-    "Menu for ICE staff: with Enter an organisation",
+    "Menu for a normal person: with \"Support requests\"",
+    "Menu for an ICE operator: with \"Support desk\" and \"Enter an organisation\" too",
     "Enter an organisation page: the form",
-    "Enter an organisation page: \"only for ICE staff\" message"
+    "Enter an organisation page: the calm message for anyone who is not an ICE operator"
    ],
    "rules": [
     "Everyone sees Support requests.",
-    "Only ICE support staff see Support desk.",
-    "Only ICE staff see Enter an organisation.",
+    "Only an ICE operator sees Support desk and Enter an organisation.",
     "Enter an organisation uses the door icon, not the general sign-in icon.",
-    "A person who is not ICE staff sees a calm \"only for ICE staff\" message and no form."
+    "Anyone else who opens Enter an organisation sees a calm message and no form."
    ],
    "figma": [
     {
@@ -38,7 +36,7 @@
    "pictures": [
     {
      "src": "pictures/account-and-notifications/sidebar-extra-rows-01-computer.png",
-     "caption": "Account menu of ICE support staff, with both support rows",
+     "caption": "Account menu of an ICE operator, with both support rows",
      "device": "computer"
     },
     {
@@ -47,7 +45,7 @@
      "device": "computer"
     }
    ],
-   "note": "The door icon and the \"only for ICE staff\" message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page."
+   "note": "The door icon and the calm message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page. There is one kind of ICE staff account, so one menu shows both staff rows. The product owner chose this on purpose: support requests moved from the Help page to their own row and page. Figma has no such page."
   },
   {
    "id": "ICE-01.18.02",
@@ -58,8 +56,9 @@
    "need": "choose",
    "launch": true,
    "draw": [
-    "If it stays: page header with Refresh, on a computer",
-    "If it stays: page header with Refresh, on a phone"
+    "If it stays: page header with \"Refresh\", on a computer",
+    "If it stays: \"Refresh\" turning while the page is read again",
+    "If it stays: page header with \"Refresh\", on a phone"
    ],
    "rules": [
     "The button reads the page again; it changes nothing."
@@ -101,6 +100,43 @@
    "note": ""
   },
   {
+   "id": "ICE-01.07.23",
+   "also": [
+    "ICE-01.99.55"
+   ],
+   "slug": "account-pages-loading-error",
+   "title": "Account Settings and Billing: loading and could not load",
+   "what": "What Account Settings and Billings and Plans show while they load, and when they could not load. Figma draws only the filled form.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading: grey bars in the shape of the form",
+    "Could not load: \"Something went wrong. Please try again later.\" with the button \"Try again\"",
+    "The country list could not load: the message stands at the Country field, and the rest of the form still works",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The form shows only after it is read, so nobody saves over details they did not see.",
+    "The message sits in the card, not in a pop-up.",
+    "Try again reads the page again without leaving it.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Account Settings, the filled form",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    },
+    {
+     "label": "Billing page, filled",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The message at the Country field is planned, not built. No picture exists."
+  },
+  {
    "id": "ICE-01.18.03",
    "also": [
     "ICE-01.07.16"
@@ -112,11 +148,15 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Enter the code",
-    "Wrong code",
-    "Code expired",
-    "Too many tries",
-    "Waiting before Resend works again",
+    "Enter the code: \"Confirm your new number\", \"We emailed a 6-digit code to [email]. Enter it to save [number] as your phone number. Until then your old number stays.\", field \"Code\", buttons \"Confirm\" and \"Send a new code\"",
+    "The same window for a text message, for later: \"We sent a 6-digit code by text message to [number]. Enter it to save the number. Until then your old number stays.\"",
+    "Wrong code: \"This code is wrong. Check it and try again.\"",
+    "Code expired: \"This code has expired or was already used. Send a new code.\"",
+    "Number in use: \"This mobile number is already used by another account\"",
+    "Not possible now: \"Phone numbers can't be changed right now. Try again later.\"",
+    "Too many tries: \"Too many attempts. Try again later.\"",
+    "Waiting before a new code can be sent",
+    "Toast: \"New code sent\"",
     "The same window over the edit drawer"
    ],
    "rules": [
@@ -124,7 +164,8 @@
     "The email address is shown partly hidden.",
     "The old number stays until the new one is confirmed.",
     "The code works for a short time and for a limited number of tries.",
-    "Resend has a waiting time."
+    "Resend has a waiting time.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -134,6 +175,10 @@
     {
      "label": "Nearest frame only: delete account window, for the window style",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
    "questions": [],
@@ -154,7 +199,7 @@
      "device": "computer"
     }
    ],
-   "note": "The hand-kept list has one line for both phone windows; the window that removes a number is its own part here."
+   "note": "The hand-kept list has one line for both phone windows; the window that removes a number is its own part here. The product owner chose this on purpose: the code comes by email until text messages work. This window is ours; Figma has none."
   },
   {
    "id": "ICE-01.18.04",
@@ -165,12 +210,14 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Asks for the password",
-    "Wrong password"
+    "Asks for the password: \"Remove your phone number?\", \"You will no longer be able to sign in with this number. Enter your password to remove it.\", field \"Password\", buttons \"Cancel\" and \"Remove\"",
+    "Wrong password: \"This password is wrong, so your number was not removed. Check it and try again.\"",
+    "The window on a phone"
    ],
    "rules": [
     "Removing a number always needs the current password.",
-    "A wrong password is shown in the window, which stays open."
+    "A wrong password is shown in the window, which stays open.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -184,9 +231,14 @@
      "src": "pictures/account-and-notifications/phone-remove-01-computer.png",
      "caption": "The window that removes the phone number",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/phone-remove-02-computer.png",
+     "caption": "Wrong password in the window",
+     "device": "computer"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: removing a number asks for the password. The window is ours; Figma has none."
   },
   {
    "id": "ICE-01.18.05",
@@ -200,8 +252,9 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Row closed",
+    "Row \"Time Zone\" closed",
     "List open on a computer",
+    "List open with a search",
     "List open on a phone"
    ],
    "rules": [
@@ -287,7 +340,10 @@
   {
    "id": "ICE-01.18.07",
    "also": [
-    "ICE-01.07.15"
+    "ICE-01.07.15",
+    "ICE-01.07.58",
+    "ICE-01.07.58.02",
+    "ICE-01.99.10"
    ],
    "slug": "delete-account-password",
    "title": "Delete your account: the password field",
@@ -296,16 +352,22 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Window with the password field",
-    "Wrong password",
-    "Too many tries",
-    "The date the account will be erased"
+    "Window with the password field: \"Are You Sure You Want to Delete Your ICE Account?\", \"Your account closes at once. ICE support can restore it within 30 days; after that, all your data is permanently removed.\", field \"Password\", buttons \"Cancel\" and \"Delete Account\"",
+    "Wrong password: \"This password is wrong, so your account was not deleted. Check it and try again.\"",
+    "Too many tries: \"Too many attempts. Try again later.\"",
+    "Refused, above the password field: \"Your account can't be deleted yet\", \"You are the last Admin Controller or Authorised Person of an organisation. Give this role to someone else first, then delete your account.\"",
+    "Goodbye page: \"We're sad to see you are leaving ICE 💔\", \"ICE support can restore your account within 30 days; after that, all your data is permanently removed. If you ever want to return, we'd love to have you back!\"",
+    "Goodbye page with the exact date the account will be erased, in place of \"30 days\"",
+    "The window on a phone, with the full button text"
    ],
    "rules": [
     "Closing an account always needs the current password.",
     "A wrong password is shown in the window, which stays open.",
     "The account is erased 30 days after closing, and the screen says that date.",
-    "Within the 30 days only ICE support can bring the account back."
+    "Within the 30 days only ICE can bring the account back, when the person asks for it.",
+    "The last Admin Controller (the person who runs an organisation) or the last Authorised Person (who is legally responsible for it) must hand the role over first.",
+    "When it is refused, the window stays open.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -337,9 +399,19 @@
      "src": "pictures/account-and-notifications/delete-account-password-03-phone.png",
      "caption": "The window on a phone; the button text is cut",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/delete-account-password-04-computer.png",
+     "caption": "Refused: the last person with this role",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/delete-account-password-05-phone.png",
+     "caption": "Refused, on a phone; the button text is cut",
+     "device": "phone"
     }
    ],
-   "note": "The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision."
+   "note": "The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision. The product owner chose this on purpose: closing asks for the password first, and the account is erased after 30 days. The words with the exact date are not written yet. Today the refusal shows twice, in the window and as a toast; once is enough."
   },
   {
    "id": "ICE-01.18.08",
@@ -350,14 +422,16 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Two organisations with different roles",
+    "Two organisations with different roles, under \"Select below to see Your Memberships\"",
     "Three organisations",
+    "A long organisation name, cut after two lines, with the full name in a small hint",
     "The same on a phone, with long names"
    ],
    "rules": [
     "Every organisation the person belongs to has its own branch.",
     "The chosen branch is outlined in green.",
-    "An Admin Controller (the person who runs an organisation) has two cards: Admin Control and Staff Member."
+    "An Admin Controller (the person who runs an organisation) has two cards: Admin Control and Staff Member.",
+    "A long name is cut after two lines, and a small hint shows the full name."
    ],
    "figma": [
     {
@@ -399,7 +473,7 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: all organisations stand side by side, and long names are cut after two lines. Figma shows only the style of the lines."
   },
   {
    "id": "ICE-01.18.09",
@@ -410,8 +484,10 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Suspended membership card",
-    "Zone Control card"
+    "Suspended membership card, with the mark \"Suspended\"",
+    "Zone Control card, with the name of the zone",
+    "Admin Control card, named \"Admin Control\"",
+    "The cards on a phone"
    ],
    "rules": [
     "A suspended membership stays visible and is clearly marked.",
@@ -427,7 +503,7 @@
     "Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one."
    ],
    "pictures": [],
-   "note": "No picture exists yet."
+   "note": "No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended."
   },
   {
    "id": "ICE-01.18.10",
@@ -438,13 +514,15 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Loading",
+    "Loading: grey cards in the shape of the tree",
     "Nothing to show",
-    "Could not load, with Try again"
+    "Could not load: \"Something went wrong. Please try again later.\" with the button \"Try again\"",
+    "Could not load, on a phone"
    ],
    "rules": [
     "The message sits where the tree would be, not in a pop-up.",
-    "Try again reads the page again without leaving it."
+    "Try again reads the page again without leaving it.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -481,13 +559,16 @@
    "need": "redraw",
    "launch": false,
    "draw": [
-    "Pick a plan",
+    "Pick a plan: \"Upgrade Plan\", \"Choose the plan for [organisation]. It changes now.\", list \"Plan\" with \"(current plan)\" beside the plan in use, buttons \"Cancel\" and \"Upgrade\"",
     "The chosen plan, before confirming",
-    "Done",
-    "Did not work"
+    "No other plan: \"No other plan is available\"",
+    "Toast: \"[organisation] is now on [plan]\"",
+    "Did not work: \"This plan is not available for this organisation\"",
+    "Not allowed: \"You can't change this organisation's plan\""
    ],
    "rules": [
-    "The window stays hidden until payments start."
+    "The window stays hidden until payments start.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -511,15 +592,17 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Mute off",
+    "Mute off: \"Mute Notifications\", \"No pop-ups, sounds or badges. You still see every notice in the bell.\"",
     "Mute on",
-    "The row on a phone"
+    "The row on a phone, with full button texts"
    ],
    "rules": [
     "Mute stops pop-ups, sounds and badges; notices still arrive in the bell.",
     "All notifications are on for a new person.",
     "The settings for browser pop-ups and text messages are hidden at launch.",
-    "The Smart zone settings are hidden at launch."
+    "The Smart zone settings are hidden at launch.",
+    "Mute also hides the number on the bell.",
+    "Mute never silences an incoming call."
    ],
    "figma": [
     {
@@ -558,7 +641,7 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: Mute stops pop-ups, sound and the number, and notices stay in the list. Figma draws Mute without a rule."
   },
   {
    "id": "ICE-01.18.14",
@@ -569,11 +652,13 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Loading",
-    "Could not load, with Try again"
+    "Loading: grey bars in the shape of the list",
+    "Could not load: \"Something went wrong. Please try again later.\" with the button \"Try again\"",
+    "Could not load, on a phone"
    ],
    "rules": [
-    "The message sits in the page, not in a pop-up."
+    "The message sits in the page, not in a pop-up.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -594,7 +679,43 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The message shown today says \"Support is not available\", which does not fit this page."
+  },
+  {
+   "id": "",
+   "slug": "notifications-saved-and-blocked-browser",
+   "title": "Notifications tab: saved, reset and blocked browser",
+   "what": "The small messages of the Notifications tab: after saving, after going back to the first settings, and when the browser cannot show notifications.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Toast: \"Changes Saved\"",
+    "Toast: \"Notifications Reset\", after the button \"Reset to Default\"",
+    "The browser cannot do it: \"This browser cannot show notifications\"",
+    "The browser needs a yes: \"We need Permission from your Browser to Show Notifications\"",
+    "Count beside a zone (an area of ICE, such as Contacts): \"[n] Enabled\" and \"All Enabled\"",
+    "Switches locked while they are being saved",
+    "The same on a phone"
+   ],
+   "rules": [
+    "A switch cannot be changed while it is being saved.",
+    "Reset to Default brings back the first settings.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The row that asks for permission",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists."
   },
   {
    "id": "ICE-01.18.15",
@@ -605,14 +726,21 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "List with apps",
-    "No apps yet",
-    "Removing an app",
-    "Could not load"
+    "List with apps: \"Apps with access to your ICE account\", \"Apps you allowed to use your ICE account\"; each row has the app, what it may do, \"Allowed on [date]\" and \"Last used [date]\"",
+    "What an app may do: \"Sign in with your ICE account\", \"Your name and picture\", \"Your email address\", \"Stay signed in\", \"Use ICE for you\"",
+    "No apps yet: \"No apps have access to your account\"",
+    "Confirm: \"Remove access for [app]? It loses access within 10 minutes.\", button \"Remove access\"",
+    "Toast: \"Access removed\"",
+    "Error: \"This app no longer has access\"",
+    "An app that was never used",
+    "Could not load, with \"Try again\"",
+    "The list on a phone"
    ],
    "rules": [
     "The person sees every app they allowed.",
-    "Removing an app ends its access."
+    "Removing an app ends its access.",
+    "The delete button is red.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -639,7 +767,7 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card."
   },
   {
    "id": "ICE-01.18.16",
@@ -653,19 +781,25 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Ask for the code",
-    "Enter the code",
-    "Wrong code",
-    "Choose a new password, with the rule rows",
-    "Done",
-    "The rule rows: not met, met"
+    "Ask for the code: \"Forgot Password\", \"We'll send a 6-digit code to the email address associated with your account, so you can reset your password\"",
+    "Enter the code: \"Enter the 6-digit code\", \"Check [email] for a verification code\"",
+    "Help lines under the code: \"Didn't get the email?\", \"If you don't see the email in your inbox, check your spam folder\", \"Can't access this email?\", \"Don't have access to any of these?\"",
+    "The same by text message, for later: \"Reset your password\", \"Didn't get the text?\"",
+    "Wrong code: \"This code is wrong or expired. Check it or send a new code.\"",
+    "Too late: \"This reset is no longer valid. Start again to get a new code.\"",
+    "Choose a new password: \"Set a new password\", with the rule rows",
+    "Toast: \"Password reset and other devices signed out\"",
+    "The rule rows: not met, met",
+    "The windows on a phone"
    ],
    "rules": [
     "The code goes by email and has 6 digits.",
     "Resend works again after 60 seconds.",
     "The number of tries is limited.",
     "A password has 12 to 128 characters, one capital letter, one number and one symbol; there is no rule about small letters.",
-    "Saving signs out all other devices."
+    "Saving signs out all other devices.",
+    "\"Can't access this email?\" opens the page Support requests.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -709,7 +843,7 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: \"Can't access this email?\" leads to the support page, and the text-message way stays hidden until text messages work."
   },
   {
    "id": "ICE-01.18.17",
@@ -723,9 +857,12 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Codes by email",
-    "Codes from an authenticator app",
-    "Password never changed",
+    "Codes by email: \"Sign-in\", \"Verified\", \"Password last changed on [date]\", \"Sign-in codes\", \"Email code to [email]\"",
+    "Not verified: \"Not verified\"",
+    "Codes from an authenticator app: \"Code from your authenticator app\"",
+    "Password never changed: \"Password not changed yet\"",
+    "A way that does not work now: \"Not available\"",
+    "Codes by text message, for later: \"Text message code to [number]\"",
     "On a phone"
    ],
    "rules": [
@@ -761,6 +898,75 @@
    "note": "The pictures may still show the text-message line; leave it out."
   },
   {
+   "id": "ICE-01.99.23",
+   "slug": "password-fields-on-security",
+   "title": "Security: password fields and their messages",
+   "what": "A person changes their password on the Security page. The rules tick while they type, and a line says what is wrong.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Before typing: \"Current password\", \"New password\", \"Confirm new password\", and the list \"Password Requirements:\"",
+    "The rules: \"12 to 128 characters\", \"One upper-case letter (A-Z)\", \"One number (0-9)\", \"One symbol (! @ # $ ...)\", \"Both new passwords match\"",
+    "A rule met, a rule not met, and a rule not checked yet",
+    "The eye button: \"Show password\" and \"Hide password\"",
+    "Caps Lock: \"Caps Lock is on\"",
+    "Error: \"The passwords do not match\"",
+    "Error: \"The current password is wrong. Check it and try again.\"",
+    "Error: \"This password appeared in a data leak. Choose a different one.\"",
+    "Error: \"Your new password must be different from your current password\"",
+    "Error: \"Your password was just changed elsewhere. Reload and try again.\"",
+    "Toast: \"Password changed and other devices signed out\"",
+    "The fields on a phone"
+   ],
+   "rules": [
+    "A password has 12 to 128 characters, one capital letter, one number and one symbol.",
+    "There is no rule about small letters.",
+    "The Caps Lock line shows on every password field.",
+    "Saving signs out all other devices.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Security page with the list of rules",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/password-fields-on-security-01-computer.png",
+     "caption": "Before typing",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/password-fields-on-security-02-computer.png",
+     "caption": "The new password typed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/password-fields-on-security-03-computer.png",
+     "caption": "The second field half typed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/password-fields-on-security-04-computer.png",
+     "caption": "All rules met",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/password-fields-on-security-05-phone.png",
+     "caption": "On a narrow phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters and asks for a small letter. There is no picture of the Caps Lock line."
+  },
+  {
    "id": "ICE-01.18.18",
    "also": [
     "ICE-01.20.01"
@@ -772,15 +978,21 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Card: off",
-    "Asks for the password",
-    "Set up: QR code, key to type and the first code",
-    "Set up: wrong code",
-    "Backup codes to save",
-    "Card: on",
-    "Turn off: code from the app",
-    "Turn off: with a backup code",
-    "Turn off: code not accepted"
+    "Card, off: \"Two-Step Verification\", \"Two-factor authentication is not enabled yet\", \"Two-factor authentication adds an additional layer of security to your account by requiring more than just a password to log in\", button \"Enable Two-Factor Authentication\"",
+    "Asks for the password: \"Set up your authenticator app\", \"Enter your current password to set up an authenticator app.\"",
+    "Set up: \"Scan the QR code with your authenticator app, or type the setup key into it. Then enter the 6-digit code the app shows.\", \"Setup key\", button \"Turn On\"",
+    "Wrong code: \"This code is wrong or expired. Enter the current code from your authenticator app.\"",
+    "Backup codes to save: \"Save your backup codes\", \"Each code signs you in once if you lose your phone. Store them somewhere safe: they are shown only now.\"",
+    "Toast after Copy: \"Text Copied to your clipboard\"",
+    "Copy did not work: \"Could not copy. Select the text and copy it yourself\"",
+    "Card, on: \"Two-factor authentication is on since [date]. Backup codes left: [n].\", button \"Disable Two-Factor Authentication\"",
+    "Turn off with the app: \"Turn off two-factor authentication?\", \"Enter the 6-digit code your authenticator app shows now. Signing in will then need only your password and a sign-in code.\", link \"Use a backup code instead\", button \"Turn Off\"",
+    "Turn off with a backup code: \"Enter one of your backup codes. It can't be used again. Signing in will then need only your password and a sign-in code.\", field \"Backup code\", link \"Use a code from the app instead\"",
+    "Turn off: code not accepted",
+    "Toast: \"Two-factor authentication turned on\"",
+    "Toast: \"Two-factor authentication turned off\"",
+    "Changed in another window: \"Two-factor authentication is already on. Refresh the page.\"",
+    "Account without a password of its own: \"Two-factor authentication is available only for accounts that sign in with an ICE password\""
    ],
    "rules": [
     "Setting it up starts with the current password.",
@@ -788,7 +1000,8 @@
     "Turning it off needs a code from the app or a backup code.",
     "Each backup code works once.",
     "The person gets 10 backup codes, shown once, to save.",
-    "ICE sends an email when it is turned off or a backup code is used."
+    "ICE sends an email when it is turned off or a backup code is used.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -802,9 +1015,15 @@
     {
      "label": "Nearest frame only: code window",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338"
+    },
+    {
+     "label": "The copy message, short notices of the phone app",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
     }
    ],
-   "questions": [],
+   "questions": [
+    "The card is named \"Two-Step Verification\" and its texts say \"two-factor authentication\". Which one name should we use everywhere?"
+   ],
    "pictures": [
     {
      "src": "pictures/account-and-notifications/two-step-sign-in-01-computer.png",
@@ -827,7 +1046,7 @@
      "device": "computer"
     }
    ],
-   "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned."
+   "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned. The product owner chose this on purpose: it is optional for each person, has our own windows and starts with the current password. Figma draws only the card. For the copy message we use Figma's words."
   },
   {
    "id": "ICE-01.18.19",
@@ -838,18 +1057,30 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Table with the sign-out column",
-    "Asks before signing out all other devices",
+    "Table with the sign-out column: \"This device\" on the device in use, \"Sign out\" on the others, and the button \"Sign out all other devices\"",
+    "Confirm: \"Sign out this device?\"",
+    "Confirm: \"Sign out all other devices? You stay signed in here.\"",
+    "Toast: \"Device signed out\"",
+    "Toast: \"Other sign-ins ended: [n]\"",
+    "Error: \"This is the device you are using now. To sign out here, use Logout in your profile menu.\"",
+    "Error: \"This sign-in was not found. Refresh the list.\"",
+    "A device we do not know: \"Unknown device\"",
     "Table on a phone"
    ],
    "rules": [
     "The device in use has a \"This device\" label and has no sign-out in the table.",
-    "Signing out all other devices asks first."
+    "Signing out all other devices asks first.",
+    "Signing out one device asks first too.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
      "label": "Recent Devices, without this column",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526414"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
    "questions": [
@@ -878,8 +1109,12 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Table with sign-ins",
-    "No sign-ins yet",
+    "Table with sign-ins: \"Sign-in history\"",
+    "What a row can say: \"Signed in\", \"Password sign-in failed\", \"Sign-in code not accepted\", \"Sign-in temporarily locked\", \"Password changed\", \"Signed out everywhere\", \"Other devices signed out\", \"Account deletion stopped by support\", \"Other account activity\"",
+    "No sign-ins yet: \"No sign-ins yet\"",
+    "More rows: the button \"Load more\"",
+    "A device we do not know: \"Unknown device\"",
+    "Line under the table: \"IP data by [name]\", which names the service that finds the place",
     "Table on a phone"
    ],
    "rules": [
@@ -910,7 +1145,7 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: anything without its own name reads \"Other account activity\"."
   },
   {
    "id": "ICE-01.18.21",
@@ -920,20 +1155,28 @@
    ],
    "slug": "support-requests",
    "title": "Help: support requests",
-   "what": "A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The Help page has a Contact support card that starts a new request.",
+   "what": "A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The page Support requests has a card that starts a new request.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Contact support card on Help",
-    "List of requests",
-    "No requests yet",
-    "New request",
-    "New request sent with an empty field",
-    "Conversation: open, with Reply and Close request",
-    "Conversation: closed",
-    "Could not load, with Try again",
-    "Too many requests: wait and try again"
+    "Contact support card: \"Can't find an answer? Send us a request.\", button \"New request\"",
+    "List: \"My requests\", with \"Number\", \"Status\" and \"Last update\"",
+    "Status marks: \"Waiting for support\", \"Answered\", \"Closed\"",
+    "No requests yet: \"You have no requests yet\"",
+    "New request: \"Category\" (\"Account\", \"Billing\", \"Technical problem\", \"Other\"), \"Subject\", \"Message\", button \"Send\"",
+    "New request sent with an empty field: \"This field is required\"",
+    "Toast: \"Request [number] sent\"",
+    "Conversation, open: messages from \"You\" and \"ICE Support\", with \"Reply\" and \"Close request\"",
+    "Toast: \"Reply sent\"",
+    "Confirm: \"Close this request? You can't reply to it afterwards.\"",
+    "Toast: \"Request closed\"",
+    "Conversation, closed: \"This request is closed; start a new request if you need more help\"",
+    "Conversation, full: \"This request has reached its message limit and takes no more replies\"",
+    "Request not found: \"This request was not found. Refresh the list.\"",
+    "Could not load: \"Support is not available right now. Try again later.\" with the button \"Try again\"",
+    "Too many requests: wait and try again",
+    "The list and a conversation on a phone"
    ],
    "rules": [
     "Every person can send a request.",
@@ -941,7 +1184,10 @@
     "A closed request says so.",
     "Try again reads the page again without leaving it.",
     "A person may send 5 new requests an hour and 30 messages an hour.",
-    "The help button in a call opens the same form."
+    "The help button in a call opens the same form.",
+    "A reply from ICE always shows the name \"ICE Support\".",
+    "A closed request takes no more replies.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -955,6 +1201,10 @@
     {
      "label": "Nearest frame only: common questions",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
    "questions": [
@@ -987,73 +1237,7 @@
      "device": "phone"
     }
    ],
-   "note": "Attaching files is not built."
-  },
-  {
-   "id": "ICE-01.18.22",
-   "slug": "support-desk",
-   "title": "Support desk",
-   "what": "The page where ICE's own support staff see everyone's requests, open one and answer it.",
-   "state": "built",
-   "need": "redraw",
-   "launch": true,
-   "draw": [
-    "List with the status filter",
-    "Empty list",
-    "Conversation, with the answer box",
-    "Could not load, with Try again",
-    "\"Only for ICE support staff\" message",
-    "List on a phone"
-   ],
-   "rules": [
-    "Only ICE support staff can use it; anyone else sees a message.",
-    "The list opens on requests that wait for support."
-   ],
-   "figma": [
-    {
-     "label": "Nearest frame only: Help",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
-    },
-    {
-     "label": "Nearest frame only: Help",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
-    },
-    {
-     "label": "Nearest frame only: common questions",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237"
-    }
-   ],
-   "questions": [
-    "How should the list look on a phone? Today it scrolls sideways."
-   ],
-   "pictures": [
-    {
-     "src": "pictures/account-and-notifications/support-desk-01-computer.png",
-     "caption": "List could not load",
-     "device": "computer"
-    },
-    {
-     "src": "pictures/account-and-notifications/support-desk-02-computer.png",
-     "caption": "A conversation, seen by support staff",
-     "device": "computer"
-    },
-    {
-     "src": "pictures/account-and-notifications/support-desk-03-phone.png",
-     "caption": "List could not load, on a phone",
-     "device": "phone"
-    },
-    {
-     "src": "pictures/account-and-notifications/support-desk-04-phone.png",
-     "caption": "List on a phone",
-     "device": "phone"
-    },
-    {
-     "src": "pictures/account-and-notifications/support-desk-05-phone.png",
-     "caption": "A conversation on a phone",
-     "device": "phone"
-    }
-   ],
-   "note": ""
+   "note": "Attaching files is not built. The product owner chose this on purpose: requests moved from Help to their own page, and requests get files only if your designs show them."
   },
   {
    "id": "ICE-01.18.23",
@@ -1064,18 +1248,25 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Loading",
-    "No notifications",
-    "Could not load, with Try again",
-    "Load more at the end of the list",
+    "Loading: grey rows",
+    "No notifications: \"There isn't any data to show\"",
+    "Could not load: \"Something went wrong. Please try again later.\" with the button \"Try again\"",
+    "More at the end of the list: the button \"Load More\"",
     "More could not load, with the rows still there",
+    "The chip \"[n] New\", also with \"0 New\"",
+    "Hints on the buttons: \"Delete Notification\", \"Mark All As Read\", \"Mark All As Unread\", \"Mute Notifications\", \"Unmute Notifications\"",
+    "After \"View Invitation\", a toast: \"Check your email to view and accept the invitation.\"",
+    "The link \"See all\"",
     "List without tabs"
    ],
    "rules": [
     "Tabs are All plus only the ecosystems the person belongs to (Innovation, School and so on).",
     "There is no Health tab.",
     "If loading more fails, the rows already on the screen stay.",
-    "See all is always there, also when the list is empty or could not load."
+    "See all is always there, also when the list is empty or could not load.",
+    "The New chip always shows, also at 0.",
+    "View Invitation only marks the row as read and points to the email; the person accepts in the email.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -1089,6 +1280,10 @@
     {
      "label": "Bell, another version",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
    "questions": [
@@ -1096,7 +1291,7 @@
     "Should a row name the organisation? We plan to show it only for people in several organisations."
    ],
    "pictures": [],
-   "note": "Try again and the always-there See all are planned, not built yet. No picture exists."
+   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several."
   },
   {
    "id": "ICE-01.18.24",
@@ -1124,7 +1319,8 @@
     "It has Mark all as read, Mute and Delete.",
     "It has tabs for the person's own ecosystems (Innovation, School and so on).",
     "It loads 20 notifications at a time.",
-    "There is no search and there are no drop-down filters."
+    "There is no search and there are no drop-down filters.",
+    "It uses the same loading, empty and error looks as the bell."
    ],
    "figma": [
     {
@@ -1441,11 +1637,17 @@
    "launch": true,
    "draw": [
     "List open downward",
-    "List open upward"
+    "List open upward",
+    "List with a search",
+    "Hint under the field: \"International format: choose the country code, then type the number\"",
+    "Error under the field: \"Enter the number in international format, for example +44 7700 900123\"",
+    "The error on a phone"
    ],
    "rules": [
     "It opens to the side with more room.",
-    "It never covers the name of the field."
+    "It never covers the name of the field.",
+    "The list has every country.",
+    "Every phone field in ICE uses the same format and the same words."
    ],
    "figma": [
     {
@@ -1469,9 +1671,119 @@
      "src": "pictures/account-and-notifications/country-code-list-03-computer.png",
      "caption": "Opens upward, in Arabic",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/country-code-list-04-computer.png",
+     "caption": "Error under the phone field in Account Settings",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/country-code-list-05-phone.png",
+     "caption": "The same error in the billing form, on a narrow phone",
+     "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: a full list of countries and one format everywhere."
+  },
+  {
+   "id": "ICE-01.99.10",
+   "also": [
+    "ICE-01.99.22"
+   ],
+   "slug": "account-settings-saved-and-city",
+   "title": "Account Settings: saved, half saved and city messages",
+   "what": "The messages after a person saves Account Settings. When one field could not be saved, only that field is marked. A city needs a country first.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Toast: \"Changes Saved\"",
+    "Half saved: red field with \"Not saved: select Save Changes to try again\", and the toast \"Something went wrong. Try again.\"",
+    "City without a country: \"Choose a country to save the city\"",
+    "City list: a last row that adds a new name, \"Add “[typed]”\"",
+    "The sign-in email, grey, because it cannot be changed here",
+    "Half saved, on a phone"
+   ],
+   "rules": [
+    "Fields that were saved stay saved; only the failed field is marked.",
+    "A person finds a city by typing and can add one that is not in the list.",
+    "The sign-in email can be read but not changed.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Account Settings, the filled form",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/account-settings-saved-and-city-01-computer.png",
+     "caption": "One field was not saved",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-settings-saved-and-city-02-phone.png",
+     "caption": "One field was not saved, on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-settings-saved-and-city-03-computer.png",
+     "caption": "A city without a country",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the email is read-only, and new cities can be added."
+  },
+  {
+   "id": "ICE-01.61.10",
+   "slug": "profile-picture-messages",
+   "title": "Profile picture: warning, done and refused file",
+   "what": "Changing or removing the profile picture first shows a warning, because the picture on the person's Primary Card (their main contact card) changes too. A file that does not fit is refused.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Menu: \"Change Image\", with \"Upload New Photo\" and \"Remove Photo\"",
+    "Confirm: \"Any changes you make here will affect your Primary Card\", buttons \"Cancel\" and \"Continue\"",
+    "Toast: \"Profile Picture Updated\"",
+    "Toast: \"Profile Picture Removed\"",
+    "Error, wrong kind of file: \"This file type is not supported. Upload a PNG or JPEG image.\"",
+    "Error, too big: \"This file is too large. Choose a smaller file.\"",
+    "Error, no other reason known: \"This value is not valid. Check it and try again.\"",
+    "Error: \"There is no profile picture to remove\"",
+    "The warning on a phone"
+   ],
+   "rules": [
+    "The warning comes before a new picture and before removing one.",
+    "The account picture and the Primary Cards always show the same picture.",
+    "PNG or JPEG, up to 10 MB.",
+    "1000 x 1000 pixels is advice, not a rule.",
+    "There is no step to crop the picture.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The warning window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16432-384131"
+    },
+    {
+     "label": "The picture menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42531-477339"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why."
   },
   {
    "id": "ICE-01.07.02",
@@ -1485,7 +1797,7 @@
     "Billings and Plans without the payment cards",
     "Connections without email, connected and social accounts",
     "Security without API keys",
-    "A calm \"coming soon\" card, in case one is needed"
+    "A calm card, in case one is needed: \"This part of your account is not available right now. Try again later.\" with the button \"Try again\""
    ],
    "rules": [
     "No card shows made-up content.",
@@ -1524,6 +1836,111 @@
     }
    ],
    "note": "Today some of these cards show an error message."
+  },
+  {
+   "id": "ICE-01.07.10.05",
+   "slug": "connections-email-accounts",
+   "title": "Connections: messages of email accounts",
+   "what": "On Connections a person adds their own email accounts to ICE and picks a default one. These are the small windows, empty lines and toasts around that card.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Toast: \"Your New Email Account has been Added Successfully\"",
+    "Toast: \"Your New Email Account has been Set as Default\"",
+    "Toast: \"Your New Email Account has been Added to Your Card Successfully\"",
+    "Toast: \"Your New Email Account has been Set as Default and Added to Your Card Successfully\"",
+    "Toast: \"Email Account Removed\"",
+    "Toast: \"Finish signing in at [provider] in the new tab\"",
+    "Confirm: \"Remove [email]?\"",
+    "Badge on an account that is not finished: \"Waiting for sign-in\"",
+    "Empty: \"No default email account\"",
+    "Empty: \"No other email accounts\"",
+    "Error: \"Enter a valid email address\"",
+    "Error: \"This email account is no longer connected\"",
+    "Loading: grey bars",
+    "The card on a phone"
+   ],
+   "rules": [
+    "This card is hidden at launch.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The four toasts",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42664-497150"
+    },
+    {
+     "label": "Connections card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640"
+    },
+    {
+     "label": "Connections page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/connections-email-accounts-01-computer.png",
+     "caption": "Connections page while these cards are not ready",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/connections-email-accounts-02-phone.png",
+     "caption": "The same page on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "Figma draws the first four toasts, and we use its words; today ICE shows shorter ones. The two about \"Your Card\" have no step in ICE yet. \"Email Account Removed\" is not drawn. Our choice so far: every row in the Non-Default tab has a Remove link."
+  },
+  {
+   "id": "ICE-01.07.02",
+   "slug": "connections-linked-accounts",
+   "title": "Connections: messages of connected and social accounts",
+   "what": "On Connections a person links other services, such as a calendar service, and their social profiles. These are the small windows, errors and toasts of the two cards.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Toast: \"Finish connecting [service] in the new tab\"",
+    "Toast: \"[service] Connected\"",
+    "Toast: \"[service] Disconnected\"",
+    "Toast: \"[network] Account Linked\"",
+    "Toast: \"[network] Account Unlinked\"",
+    "Window \"Add Account Link\", with a wrong link: \"Enter the https link to your profile\"",
+    "Confirm: \"Unlink your [network] account?\", button \"Unlink\"",
+    "A network with no account: \"Not Connected\"",
+    "Error: \"This service was not found. Refresh the list.\"",
+    "Error: \"This social account is no longer linked\"",
+    "Loading: grey bars",
+    "The cards on a phone"
+   ],
+   "rules": [
+    "These cards are hidden at launch.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Connections card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640"
+    },
+    {
+     "label": "Add Account Link window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11394-366819"
+    },
+    {
+     "label": "Tiles of the providers",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19053-509406"
+    },
+    {
+     "label": "The look of a toast (other words)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Hidden at launch, so it can wait. No picture of these windows exists."
   },
   {
    "id": "ICE-01.07.06",
@@ -1576,7 +1993,7 @@
      "device": "computer"
     }
    ],
-   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided."
+   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided. The words are not written yet; the lines above are our suggestion."
   },
   {
    "id": "ICE-01.07.08",
@@ -1587,16 +2004,22 @@
    "need": "draw",
    "launch": false,
    "draw": [
-    "List of keys",
-    "Make a key: name, access, end date",
-    "The new key, shown once with Copy",
-    "Asks before ending a key"
+    "Make a key: \"Create an API key\", \"API key type\" (\"Full Access\", \"Read Only\"), \"API key name\", button \"Create Key\"",
+    "The new key, shown once: \"Copy your API key\", \"This is the only time the full key is shown. Store it somewhere safe.\"",
+    "Toast after Copy: \"Text Copied to your clipboard\"",
+    "List of keys: \"API Key List & Access\", with \"Created on [date]\" and \"Revoke\"",
+    "No keys: \"No API keys yet. Create one above.\"",
+    "Confirm: \"Revoke this API key?\", \"Apps that use [name] stop working at once\", button \"Revoke\"",
+    "Toast: \"API key revoked\"",
+    "Error: \"This API key was not found. Refresh the list.\"",
+    "End date of a key"
    ],
    "rules": [
     "Access is Full or Read Only.",
     "A key is shown in full only once.",
     "Ending a key asks first.",
-    "The whole card is hidden at launch."
+    "The whole card is hidden at launch.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -1610,40 +2033,15 @@
     {
      "label": "Nearest frame only: window style",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338"
-    }
-   ],
-   "questions": [],
-   "pictures": [],
-   "note": "Not needed for launch, so it can wait."
-  },
-  {
-   "id": "ICE-01.07.48",
-   "slug": "security-alert-emails",
-   "title": "Security alert emails",
-   "what": "Three emails that warn a person about their own account: two-step sign-in was turned off, a backup code was used, and someone signed in from a new device.",
-   "state": "not-built",
-   "need": "draw",
-   "launch": true,
-   "draw": [
-    "Email: two-step sign-in was turned off",
-    "Email: a backup code was used",
-    "Email: new sign-in"
-   ],
-   "rules": [
-    "The text for turned off: \"Two-step sign-in was turned off. The authenticator app on your ICE account was turned off on <date>. If this was not you, reset your password now and contact ICE support.\"",
-    "The text for a new device: \"New sign-in to your ICE account. Your ICE account was signed in to on <date> from a device we have not seen before (<device>). If this was not you, reset your password now and contact ICE support.\"",
-    "The text for a backup code: \"A backup code was used. A backup code was used to sign in to your ICE account on <date>. <number> backup codes are left. If this was not you, reset your password now and contact ICE support.\"",
-    "Each email says what to do if it was not the person."
-   ],
-   "figma": [
+    },
     {
-     "label": "Email template that ICE's designed emails share",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+     "label": "The copy message, short notices of the phone app",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "They first go out as plain text; the designed look comes later."
+   "note": "Not needed for launch, so it can wait. The product owner chose this on purpose: the card is hidden at launch. The screens exist, but nothing works behind them yet. Figma has only an old placeholder."
   }
  ]
 }

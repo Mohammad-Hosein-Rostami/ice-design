@@ -1,0 +1,883 @@
+{
+ "section": "Shared pieces: one look for every small thing",
+ "order": 0,
+ "parts": [
+  {
+   "id": "",
+   "slug": "question-window",
+   "title": "Question window: confirm or cancel",
+   "what": "A small window that asks \"are you sure?\" before something important happens. It has a round icon, a question, sometimes one more line, and two buttons. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Red: something is deleted or cannot be undone",
+    "Orange: a warning, and the person may go on",
+    "Green and blue: the same window with a tick, or with a notice",
+    "With one more line under the question",
+    "With a field inside, for example a password or a reason",
+    "With the close cross, and without it",
+    "The button works on it: a loader in the button, the other button off",
+    "It failed: the window stays open with a red box inside, \"Action failed. Please try again.\"",
+    "One button only: \"Close\"",
+    "The window on a phone, also with long button texts",
+    "Texts, Quick Links: \"Are you sure you want to Delete '[page]' from your Quick Links?\" with \"Cancel\" and \"Delete\"",
+    "Texts, Account: \"Any changes you make here will affect your Primary Card\" with \"Cancel\" and \"Continue\"; \"Remove your phone number?\"; \"Are You Sure You Want to Delete Your ICE Account?\"; \"Sign out this device?\"; \"Sign out all other devices? You stay signed in here.\"; \"Turn off two-factor authentication?\"; \"Revoke this API key?\"; \"Remove access for [app]? It loses access within 10 minutes.\"; \"Remove [email]?\"; \"Unlink your [network] account?\"",
+    "Texts, Billing and Support: \"Delete this payment method?\"; \"Cancel the subscription?\" with \"Keep plan\"; \"Close this request? You can't reply to it afterwards.\"",
+    "Texts, Contacts: \"Are you sure you want to Delete this Card?\"; \"Remove these shared cards from the recipient's holder?\"; \"Are you sure you want to Delete '[name]' Contact Card from your Contact Card Holder?\"; \"Are you sure you want to delete this contact?\"; \"Are you sure you want to Delete this Data Contact?\"; \"Do you want to Retain this Data Contact?\"",
+    "Texts, Messages and Email: \"Are you sure you want to Delete this [file]?\"; \"Delete topic '[name]'?\"; \"Move the selected conversations to trash?\" with \"Move to Trash\"; \"Permanently delete these conversations from your mailbox? This cannot be undone.\" with \"Delete Permanently\"",
+    "Texts, Groups: \"Are You Sure You Want to Leave Group?\"; \"Are you sure you want to Delete this Group?\"; \"Are you sure you want to delete the Announcement?\"; \"Are you sure you want to delete the File?\"; \"How would you like to Edit the Image?\" with \"Remove Image\" and \"Upload New Image\"",
+    "Texts, Calls and Calendar: \"Are you sure you want to decline the call?\"; \"Delete Recording?\" with \"The recording is removed for everyone who attended. This cannot be undone.\"; \"Are you sure you want to Delete this [event]?\"; \"This time overlaps with an existing event. Do you still want to schedule it?\" with \"Cancel\" and \"Schedule anyway\"",
+    "Texts, Setup and admin pages: \"Are you sure you want to Delete this Role?\" with the field \"Move Members to\"; \"Remove the logo?\" with \"Keep Logo\" and \"Remove Logo\"; \"Suspend [name]?\"; \"Reinstate [name]?\"; \"Remove [name]?\" with \"Reason (optional)\"; \"Cancel the invitation to [email]?\"; \"Are you sure you want to Resend Email to 2nd Admin Controller?\"",
+    "Texts, ICE Cloud: \"Delete permanently?\" with \"This item and everything in it will be deleted. You can't undo this.\"; \"Delete [number] items permanently?\""
+   ],
+   "rules": [
+    "The safe button (\"Cancel\") is on the left with an outline. The button that acts is on the right and filled.",
+    "The button names the action, for example \"Delete\". Only a few old questions still say \"Yes\" and \"No\".",
+    "A delete button is red.",
+    "Our choice so far: when the action fails, the same window stays open and shows the error inside.",
+    "Bigger windows with a form of their own (codes, passwords, payment) are in their own sections. They use the same frame and buttons.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "A drawn question window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036"
+    },
+    {
+     "label": "The drawn warning about the Primary Card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16432-384131"
+    },
+    {
+     "label": "Button rules",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657"
+    }
+   ],
+   "questions": [
+    "Which style of capitals should every question use: \"Are you sure you want to delete this contact?\" or \"Are You Sure You Want to Delete This Contact?\" Today both exist. The first is easier to read.",
+    "Should Delete always be red, also when the thing can be brought back, for example \"Move to Trash\"? Today that button is blue."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/question-window-01-computer.png",
+     "caption": "Quick Links: delete question",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/question-window-02-computer.png",
+     "caption": "The same window after the delete failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/question-window-03-computer.png",
+     "caption": "Email: move to trash, no close cross and a blue button",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/question-window-04-computer.png",
+     "caption": "With a password field and an error, no icon",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/question-window-05-computer.png",
+     "caption": "Red icon, a red box and a password field",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/question-window-06-phone.png",
+     "caption": "The same on a phone: the button text is cut",
+     "device": "phone"
+    }
+   ],
+   "note": "Figma draws this window for some questions. The other questions use the same look with our own words."
+  },
+  {
+   "id": "",
+   "slug": "unsaved-changes",
+   "title": "Warning before leaving with unsaved changes",
+   "what": "A question that comes when a person closes a form, a panel or a page before saving. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Two buttons: close without saving, or stay",
+    "With a save button, so the person can save on the way out",
+    "The same question on a phone",
+    "Texts, Contacts, edit a card: \"If you Close this now, before Saving, your Edits will be Lost. Are you sure you want to Close?\"",
+    "Texts, Contacts, scanned card: \"Do you want to Save Changes?\" with \"Save Changes\" and \"Discard Changes\"",
+    "Texts, Contacts, choosing cards or permissions: \"If you Close this now, before Confirmation, your selections will be Lost. Are you sure you want to Close?\"; \"If you Close this now, before Confirmation, your process will be Lost. Are you sure you want to Close?\"",
+    "Texts, Messages, new group: \"If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?\"",
+    "Texts, Calls, new group call, corrected: \"If you Close this now, before creating the Group Call, your selections will be Lost. Are you sure you want to Close?\" with \"No\" and \"Yes\"",
+    "Texts, Email: \"Save your edits as a draft before closing?\" with \"Save Draft\" and \"Cancel\"; \"Discard this draft and its unsaved edits?\" with \"Discard Draft\"; \"Reload the latest draft and replace your unsaved edits?\"",
+    "Texts, Setup, checking the uploaded members: \"Discard your changes?\" with \"Cancel\" and \"Discard\"",
+    "Button \"Discard Changes\" beside \"Save Changes\", no question: checking a Data Contacts file, editing a role, group details, new group, new announcement"
+   ],
+   "rules": [
+    "The question comes only when something was changed.",
+    "Planned: the same question and the same buttons on every form.",
+    "It is a question window, so it follows the look of \"Question window: confirm or cancel\".",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "\"Do You want to Save Changes?\", drawn for a scanned card",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935"
+    }
+   ],
+   "questions": [
+    "Which form should every screen use: \"Save Changes\" and \"Discard Changes\", or \"Cancel\" and \"Discard\"? The first lets a person save on the way out; the second is shorter."
+   ],
+   "pictures": [],
+   "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found."
+  },
+  {
+   "id": "",
+   "slug": "toasts",
+   "title": "Toast: the short message at the top",
+   "what": "A small box that appears for a moment and tells a person what happened: done, warning, failed or for information. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Success, warning, error and information, one line and two lines, on a computer and on a phone",
+    "A long text on a phone",
+    "Two or three toasts at once",
+    "A toast over an open window or side panel",
+    "A toast with a link or a button, for example \"Undo\" or \"Privacy policy\"",
+    "Texts, everywhere, saved: \"Changes Saved\"",
+    "Texts, everywhere, failed: \"Something went wrong. Try again.\"; \"Action failed. Please try again.\"; \"You don't have permission to do this\"; \"We can't check your access right now, so actions are paused. Try again in a moment.\"; \"Some details are not valid. Check them and try again.\"; \"This value is not valid. Check it and try again.\"; \"This action is not allowed\"; \"Too many attempts. Try again later.\"; \"You have reached your plan's limit for this. See Billing in your account.\"; \"Your storage is full. Free up space or ask your admin for more.\"; \"Usage is not available right now. Try again later.\"",
+    "Texts, Account: \"Profile Picture Updated\"; \"Profile Picture Removed\"; \"New code sent\"; \"Notifications Reset\"; \"Access removed\"; \"Device signed out\"; \"Other sign-ins ended: [number]\"; \"Password changed and other devices signed out\"; \"Password reset and other devices signed out\"; \"Two-factor authentication turned on\"; \"Two-factor authentication turned off\"; \"API key revoked\"; \"Email Account Added\"; \"Default Email Account Changed\"; \"Email Account Removed\"; \"[service] Connected\"; \"[service] Disconnected\"; \"[network] Account Linked\"; \"[network] Account Unlinked\"; \"Logout Failed\"",
+    "Texts, Billing and Support: \"Payment method saved\"; \"Payment method deleted\"; \"Card updated\"; \"Billing address saved\"; \"The plan ends on [date]\"; \"[organisation] is now on [plan]\"; \"Request [number] sent\"; \"Reply sent\"; \"Request closed\"",
+    "Texts, header and side menus: \"New Quick Link Added\"; \"Check your email to view and accept the invitation.\"; \"Couldn't switch profile. Please try again.\" (planned)",
+    "Texts, Contacts, done: \"New Card Added\"; \"Contact Card Deleted\"; \"New Card Set as Your [organisation] Default Card\"; \"Card Request Resent\"; \"Card Request Cancelled\"; \"Shared Cards Removed\"; \"'[name]' Added to Your Card Holder\"; \"'[name]' Deleted from Your Contact Card Holder\"; \"Your Contact Card Sent to '[name]'\"; \"Business card uploaded\"; \"Business card added to Data Contacts\"; \"Contact Deleted\" with \"Undo\"; \"Contact Restored\"; \"Data Contacts Added\"; \"CSV File Uploaded\"; \"Company Created\"; \"Role Added\"; \"Role Deleted\"; \"Roles Deleted\"",
+    "Texts, Contacts, warning or failed: \"'[name]' will be Notified that you Declined to Accept their Card\"; \"Now you need to Edit Permissions on Your other Card\"; \"Your Contact Card was not shared\"; \"Unable to share your Contact Card. Please try again.\"; \"You have reached the resend limit for this Card Request\"; \"Unable to load contacts. Try again\"; \"Too many requests. Try again in [number] seconds\"; \"Fill out at least one field\"",
+    "Texts, Messages and Email: \"Email sent\"; \"Draft saved\"; \"Draft discarded\"; \"Marked as read\"; \"Marked as unread\"; \"Flags updated\"; \"Moved to trash\"; \"Moved to inbox\"; \"Moved to junk\"; \"Permanently deleted\"; \"Topic Created\"; \"Topic Renamed\"; \"Topic Deleted\"; \"'[file]' Deleted\"; \"File Downloaded\"",
+    "Texts, Groups: \"New Group Created & Invitations Sent\"; \"All Invitations Sent\"; \"You have Joined the Group\"; \"You Joined [group]\"; \"Request to Join [group] Sent\"; \"You have Re-applied\"; \"You Left '[group]'\"; \"'[group]' Deleted\"; \"You have Declined to Join the Group\"; \"New Announcement Sent\"; \"Announcement Edited\"; \"Announcement Deleted\"; \"Announcement Archived\"; \"Announcement Unarchived\"; \"'[name]' Added to '[group]'\"; \"Request of '[name]' to Join '[group]' Declined\"; \"Your Request Cancelled\"; \"Your Request Resent\"; \"Category Saved\"; \"Category Deleted\"; \"File Uploaded\"; \"Media Deleted\"",
+    "Texts, Calendar: \"New In Person Meeting has been Set Successfully\"; \"In-person Meeting Updated\"; \"Event Created\"; \"Event Updated\"; \"Event Deleted\"; \"New Task Created\"; \"Task Updated\"; \"Task Deleted\"; \"New Reminder Created\"; \"Reminder Updated\"; \"Reminder Deleted\"; \"[meeting] Was Updated\"; \"[meeting] Was Cancelled\"",
+    "Texts, Calls, what happened: \"Hand Raised\"; \"Hand Lowered\"; \"Reaction Sent\"; \"Guest Admitted\"; \"Guest Denied\"; \"All Guests Admitted\"; \"Invited to Call\"; \"Mute Request Sent\"; \"Unmute Request Sent\"; \"Unmute Allowed\"; \"Unmute Blocked\"; \"Co-Host Added\"; \"Co-Host Removed\"; \"[name] Removed\"; \"User Blocked\"; \"User Unblocked\"; \"Meeting Locked\"; \"Meeting Unlocked\"; \"You Are Now the Host\"; \"New Host Assigned\"; \"Microphone Switched\"; \"Camera Switched\"; \"Speaker Switched\"; \"Captions On\"; \"Captions Off\"; \"Recording Saved\"; \"Recording Deleted\"; \"Call Continued In Another Tab\"",
+    "Texts, Calls, failed or warning: \"Call Not Found\"; \"Call Already Ended\"; \"Could Not Connect to Call\"; \"Unable to join the call. Please try again.\"; \"Screen Sharing Access Denied\"; \"Someone Else is Already Sharing\"; \"Screen Sharing Stopped Because Nothing Was Updating\"; \"Microphone is in use by another app. Close it and try again.\"; \"Camera is in use by another app. Close it and try again.\"; \"Microphone Disconnected\"; \"You are talking while muted\"; \"Noisy Microphone Detected\"; \"Recording Failed to Start\"; \"Could Not Start Captions\"; \"That contact is busy on another call\"",
+    "Texts, Setup and admin pages, done (as they are today): \"Edits have been Saved Successfully\"; \"Role has been Added to the List Successfully\"; \"Role has been Deleted Successfully\"; \"Completed CSV has been Uploaded Successfully\"; \"CSV Template has been Downloaded Successfully\"; \"Member has been Deleted Successfully\"; \"[zone] Set Up Process has been Completed Successfully\"; \"Zone Controller has been Assigned Successfully\"; \"Staff Member Added\"; \"Invitations Saved\"; \"Logo Uploaded\"; \"Logo Removed\"; \"[name] is suspended\"; \"[name] is reinstated\"; \"[name] is removed\"; \"The invitation to [email] is sent again\"; \"The invitation to [email] is cancelled\"",
+    "Texts, Setup and admin pages, warning or failed: \"Saving your changes. Try again in a moment.\"; \"We could not save your progress. Try again.\"; \"[zone] cannot be finished yet. Assign a controller to the zone and to every enabled module first.\"; \"This Zone is mandatory and cannot be removed\"; \"Role could not be Added. Try again.\"; \"Staff Member could not be Added. Try again.\"; \"This member is no longer active. The list is up to date now.\"; \"This invitation was just sent. You can resend it in [number] seconds.\"",
+    "Texts, ICE Cloud: \"Folder created\"; \"Renamed\"; \"Moved\"; \"[number] items moved\"; \"Moved to trash\"; \"Restored\"; \"Deleted permanently\"; \"[number] files uploaded\"; \"New version uploaded\"; \"Version [number] restored\"; \"Shared with [name]\"; \"[name] no longer has access\"; \"Link made\"; \"Link revoked\"; \"Settings saved\"; \"[number] items were not changed: [reason]\""
+   ],
+   "rules": [
+    "Where it sits today: top centre, 118 px from the top of the page. On a phone, call toasts sit right under the header.",
+    "How long it stays today: 5 seconds. There is no close button.",
+    "More than one at a time: the newest goes below the others, 56 px apart.",
+    "From the Figma sheet, computer: as wide as its text, 46 px high, text 14 px. Phone: about 307 px wide, 44 px high for one line and 64 px for two, text 12 px.",
+    "From the Figma sheet, both: corners 6 px, icon 20 px on the left, text #424242. Success is #F4FBF6 with a green #28A745 tick; warning is #FEF8F2 with an orange \"!\".",
+    "The sheet does not say where a toast sits, how long it stays, or how an information toast looks. Today information uses the orange warning look.",
+    "Green is for done. Orange is for something declined, cancelled or not sent.",
+    "A toast of one sentence has no full stop.",
+    "Drawn on the sheet: messages about contact cards, business cards, Data Contacts, email, groups, chats, copied text, calls, recording, screen sharing, new meetings, Quick Links and My Sidebar.",
+    "Your notes on the sheet: no toast on a phone for a starred item, a new Quick List or My Sidebar, and none on the web for copied text. Recording and screen sharing may become alerts.",
+    "Starring an email shows no toast.",
+    "An error about one field stays under that field. An error in an open window stays in the window.",
+    "\"Too many attempts\" has a part of its own in the portal section: \"Too many tries\" message.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Toast sheet, with a Mobile and a Desktop column",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696"
+    },
+    {
+     "label": "A success toast in Collaboration",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
+    },
+    {
+     "label": "\"Contact Deleted\" with \"Undo\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-181871"
+    },
+    {
+     "label": "Short notices drawn for the phone and not used on the web",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
+    },
+    {
+     "label": "Toasts of Quick Links",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37359"
+    },
+    {
+     "label": "Toast after setting an in-person meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107"
+    }
+   ],
+   "questions": [
+    "How should an information toast look? The sheet has none.",
+    "The error icon is a red \"!\" on the sheet and a red cross in ICE today. Which one is right?",
+    "Success texts: short (\"Changes Saved\") or long (\"Edits have been Saved Successfully\")? Your rule from August was short, but the sheet and the setup pages still use long ones. One style would make all of ICE read the same.",
+    "Is 5 seconds right for every toast, or should errors stay longer or have a close button?",
+    "Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/toasts-01-computer.png",
+     "caption": "Error toast on a computer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/toasts-02-phone.png",
+     "caption": "Error toast on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/shared-pieces/toasts-03-computer.png",
+     "caption": "Success toast over a panel",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/toasts-04-computer.png",
+     "caption": "Two-line error toast above an open window",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/toasts-05-phone.png",
+     "caption": "Long error toast on a phone, over an open window",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, \"New In Person Meeting has been Set Successfully\" keeps Figma's words, and an edited meeting says \"In-person Meeting Updated\". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one?"
+  },
+  {
+   "id": "",
+   "slug": "empty-page-and-list",
+   "title": "Empty page and empty list",
+   "what": "What a person sees when a page, list, tab or panel has nothing in it yet. Today most lists show one general robot picture and one general line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A whole empty page: picture, title, one line that says what will appear here, and a button that starts it",
+    "An empty list or table inside a page",
+    "A small empty box: a side panel, a menu or a tab, one line only",
+    "All three on a phone",
+    "General text, corrected: \"There isn't any data to show\" and, on the Help page, \"There is no data to show\"",
+    "Texts, header and side menus: \"No Quick Links Yet\"; \"Your sidebar is Empty\"; \"No organisations to show\"; \"There are no active profiles for this account\"",
+    "Texts, Account: \"No saved payment methods yet\"; \"You are not in any organisation yet\"; \"No sign-ins yet\"; \"No apps have access to your account\"; \"No API keys yet. Create one above.\"; \"No default email account\"; \"No other email accounts\"; \"You have no requests yet\"",
+    "Texts, Support desk: \"Nothing here\"",
+    "Texts, Contacts: \"No contact notifications\"; the four first pages (ICE Contacts, My Card Holder, New Card Requests, Data Contacts) use the general line",
+    "Texts, Messages and Email: \"No messages in this conversation\"; \"No drafts saved\"; \"No topics yet\"; \"No Images yet\"; \"No Videos yet\"; \"No Files yet\"; \"No Audio yet\"; \"No Links yet\"",
+    "Nothing chosen yet, Messages and Email: \"Select a Chat to start a Conversation\"; \"Select a conversation to read its messages\"",
+    "Texts, Groups: \"Empty\" or the general line",
+    "Texts, Calls and Calendar: \"No events on this day\"; \"No messages yet\"; \"No polls yet\"; \"No reactions yet\"; \"No breakout rooms yet\"; \"No speaker stats yet\"; \"No connection stats yet\"; \"No caption lines yet\"",
+    "Texts, Setup and admin pages: \"No members have been uploaded yet\"; \"There are no members yet\"; \"No members with a Role yet\"; \"No members to invite yet. Add them in the members step.\"; \"There are no open Invitations\"; \"No one has joined [zone] through an invitation yet\"; \"You do not manage the members of any zone\"; \"Empty!\"",
+    "Good news, Setup: \"No Errors to Fix\" with \"Every Staff Member record is ready. Continue to Add Roles\"; \"Nothing Fixed Yet\" with \"Staff Members you fix appear here\"",
+    "Texts, ICE Cloud: \"This folder is empty\"; \"No files yet\"; \"Nothing has been shared with you yet\"; \"You have not shared anything yet\"; \"Star files and folders to find them here\"; \"The trash is empty\"; \"No activity recorded yet\"; \"No folders here\"; \"Not shared with anyone yet\"; \"No links yet\"; \"No one has stored files yet\"",
+    "Texts, Zones & Modules: \"Your ecosystem offers no zones yet\"; \"This zone has no modules yet\""
+   ],
+   "rules": [
+    "Empty is not the same as \"no search result\" or \"could not load\". Each has its own look and words.",
+    "Where Figma has the text, Figma's words are used.",
+    "Good text says what will appear here and how to start.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "\"No Quick Links Yet\"",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4049-104869"
+    },
+    {
+     "label": "My Sidebar, empty",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4044-102865"
+    }
+   ],
+   "questions": [
+    "Which pages deserve a picture of their own, and which can share the general robot?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/empty-page-and-list-01-computer.png",
+     "caption": "Messages before a chat is chosen, with its own robot",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-03-computer.png",
+     "caption": "Quick Links: nothing added yet",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-05-computer.png",
+     "caption": "Help page: one general line, no picture",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/empty-page-and-list-04-computer.png",
+     "caption": "Email before a conversation is chosen: one line, no picture",
+     "device": "computer"
+    }
+   ],
+   "note": "Our choice so far: the general robot and one line wherever Figma has no empty page."
+  },
+  {
+   "id": "",
+   "slug": "no-search-result",
+   "title": "No search result",
+   "what": "What a person sees when a search or a filter finds nothing. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "In a page or a table, with a button that clears the filters",
+    "In a small window, a side panel or a menu, one line only",
+    "In a drop-down field: \"No options\", and the row that adds what was typed: Add \"[typed text]\"",
+    "A table with filters on: filter chips with \"Clear Filters\", the filter panel with \"Remove Filter\" and \"Apply\", and the line \"Rows per page: / Showing: / Total:\"",
+    "On a phone",
+    "Texts, Data Contacts and Messages: \"No results for '[words]'\" or \"No results found\"; in Data Contacts also \"Try different Names, Spelling, or Check Filters\"",
+    "Texts, Add Quick Links, Calendar: \"No results found\"",
+    "Texts, Email: \"No conversations match these filters\"",
+    "Texts, Billing: \"No invoices found\"",
+    "Texts, Help page and AYA (the ICE helper): \"No help article matches your question\" with \"Contact support\"",
+    "Texts, Enter organisation (ICE staff only): \"No organisation matches\"; \"More organisations match. Type more of the name.\"",
+    "Texts, Setup and admin pages: \"No members match your search\"; \"No Roles or Members match your search\"; \"No groups or members match your search\"; \"No matching person found. Upload them as Staff Members first.\"",
+    "Texts, ICE Cloud: \"Nothing matches your search\"; \"No one in the organisation has that name\"",
+    "Texts, Calls: \"No matching lines\" in the transcript",
+    "Texts, lists of people in Contacts, Messages and Email: \"There isn't any data to show\""
+   ],
+   "rules": [
+    "It must not look like an empty page: the words say that the search found nothing.",
+    "The person's search stays in the box, so they can change it.",
+    "The product owner chose \"No results found\" for Quick Links.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "Nearest frame: the Add Quick Links window",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936"
+    }
+   ],
+   "questions": [
+    "Should one sentence be used everywhere, for example \"No results for '[words]'\" with \"Try other words or clear the filters\"? Today there are about ten. One sentence is easier to learn and to translate."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-01-computer.png",
+     "caption": "Add Quick Links: nothing found",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-02-computer.png",
+     "caption": "Help page: no matching answer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-01-computer.png",
+     "caption": "AYA: no matching answer",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "",
+   "slug": "loading",
+   "title": "Loading: rows, page and button",
+   "what": "What a person sees while ICE fetches something. Today there are four kinds: a full page with the ICE logo, a round loader, grey bars in the shape of the rows, and a loader inside a button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The full page while ICE opens: logo, \"Loading, please wait...\" and a round loader",
+    "A page or a panel: a round loader in the middle",
+    "A list or a table: grey rows",
+    "Cards: grey card shapes",
+    "A small round picture and a menu tile: grey shapes",
+    "More rows at the end of a long list: a loader, or \"Load More\"",
+    "A list that refreshes: the old rows stay, with a loader over them",
+    "A button that is working",
+    "On a phone",
+    "Round loader today: setup steps, Email, Groups (more cards and refresh), Management Info, calls list, lists of people",
+    "Grey bars today: Help page, Account settings, Billings and Plans, Notifications, My Memberships, member menu, bell, contact cards, group cards, members list, single and group call panels",
+    "Loader in a button today: \"Save & Next\" in setup, Save, Send and Delete",
+    "Texts: \"Loading, please wait...\"; \"Loading zones\"; \"Loading invitations\"; \"Loading recording…\"; \"Preparing the recording…\" with \"This takes a few seconds after a call ends\"; \"Loading chat…\"; \"Sending email…\"; \"Saving...\"; \"Working…\"",
+    "Texts, joining a call, step by step: \"Registering you for the call…\"; \"Preparing your call connection…\"; \"Initializing call media…\"; \"Connecting to the call server…\"; \"Joining the room…\""
+   ],
+   "rules": [
+    "Loading must never look like an empty page.",
+    "Grey bars have the size of what will come, so the page does not jump.",
+    "A button that is working cannot be pressed twice.",
+    "Where nothing is written, a screen reader still says that the page is loading.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame for the full page: the sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981"
+    }
+   ],
+   "questions": [
+    "When should a screen use grey bars and when the round loader? Our choice so far: bars for lists and cards, a loader for a whole page, a button or a panel.",
+    "Should the full page show a line of text, or only the logo and the loader?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/help-page-04-computer.png",
+     "caption": "Grey bars: Help page",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-01-computer.png",
+     "caption": "Round loader: a setup step",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/loading-03-computer.png",
+     "caption": "Grey shapes in the member menu",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/loading-04-computer.png",
+     "caption": "A grey square while the QR code loads",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the \"Save & Next\" button in setup turns while the cards load, with no text."
+  },
+  {
+   "id": "ICE-01.99.17",
+   "slug": "could-not-load",
+   "title": "\"Could not load\": in a page and as a full page",
+   "what": "What a person sees when ICE could not get the data. It says what went wrong and has a \"Try again\" button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Full page",
+    "Inside a card, a list or a side panel",
+    "One small card that failed while the rest of the page is fine",
+    "Without a button, when trying again cannot help",
+    "While it tries again",
+    "A list that is already on the screen and could not be refreshed: the rows stay",
+    "All of them on a phone",
+    "Texts, everywhere: \"Something went wrong. Try again.\"; \"Something went wrong. Please try again later.\"; \"We couldn't check your session. Please try again.\"",
+    "Texts, Account and Help: \"This part of your account is not available right now. Try again later.\"; \"Support is not available right now. Try again later.\"",
+    "Texts, Contacts and Data Contacts: \"Unable to load contacts. Try again\"; \"Unable to load Data Contacts. Try again\"; \"This contact is no longer available\"",
+    "Texts, Messages and Email: \"Something went wrong. Try again\"; \"This item is no longer available\"; \"This item changed. Refresh and try again\"",
+    "Texts, Groups: \"Unable to load or save this item. Try again\"; \"This Group or item is no longer available\"",
+    "Texts, Calls: \"Could not load your calls. Check your connection and try again.\"; \"Recording unavailable\"",
+    "Texts, Management Info: \"This report is currently unavailable. Try again later\"",
+    "Texts, Setup and admin pages: \"We could not load your Zones. Check your connection and try again.\"; \"Could not load your invitations\"; \"Could not load the members\"; \"Your saved Role selection could not be loaded\"; \"Your uploaded members could not be loaded\"; \"The search failed. Try again.\"",
+    "A part of ICE did not open: \"Failed to load [part]\", \"Please try reloading the page\", button \"Reload Page\"",
+    "Buttons today: \"Try again\", \"Try Again\", \"Retry\", \"Reload Page\""
+   ],
+   "rules": [
+    "There is always a way on, except when trying again cannot help.",
+    "The planned word for the button is \"Try again\" everywhere.",
+    "The message stands in the place of the data, not only in a toast that goes away.",
+    "The crash page and \"A part of ICE did not open\" are in the portal section and share this look.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [
+    "Should this have a picture, like the empty pages, or stay a line and a button? A picture makes it easier to see that something is wrong; in small cards there is no room for it."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-02-computer.png",
+     "caption": "Full page: a setup step",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/could-not-load-02-computer.png",
+     "caption": "Inside a card, with a toast at the same time",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-06-computer.png",
+     "caption": "Inside the Help page",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/could-not-load-04-phone.png",
+     "caption": "Inside a card, on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "Today some small panels in ICE Cloud and the admin pages use the full-page form; they will get the card form."
+  },
+  {
+   "id": "",
+   "slug": "no-access",
+   "title": "No access",
+   "what": "What a person sees when they may not open a page, a list or an item. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A full page inside the header and the side menu",
+    "A bare page",
+    "A quiet notice inside a page: the page opens, but its list is closed for this person",
+    "Inside a side panel",
+    "A button that is grey because the person may not use it",
+    "All of them on a phone",
+    "Texts, full page: \"Access denied\" with \"You don't have permission to open this page\"",
+    "Texts, Contacts: \"You do not have access to ICE Contacts\"; \"You don't have access to Data Contacts\"",
+    "Texts, Messages, Email and Groups: \"You do not have access to this content\"; \"You do not have access to this Group\"",
+    "Texts, Calls: \"Not Allowed for This Call\"; \"You are Not a Member of This Call\"; \"You are Blocked from This Call\"",
+    "Texts, Support desk: \"This page is for ICE staff\"",
+    "Texts, member window: \"You don't have access to this organisation. Switch to one of your organisations and try again.\"",
+    "Texts, ICE Cloud: \"This file or folder no longer exists or you can't open it\""
+   ],
+   "rules": [
+    "The product owner wants one page of its own for \"no access\", with the same look everywhere.",
+    "The words say what the person can do next: go back, go home or ask their admin.",
+    "The notice for Data Contacts is calm and blue, not red: nothing is wrong.",
+    "The full page is also in the part \"Home, no access and page not found\" in the portal section: draw it once.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [
+    "When a person may not use a button, should it be hidden or grey? Today both happen. Hidden is calmer; grey with a reason explains why."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/home-no-access-not-found-01-computer.png",
+     "caption": "Full page, inside the header and menu",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/home-no-access-not-found-02-computer.png",
+     "caption": "A bare page",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-list-states-01-computer.png",
+     "caption": "The quiet notice on Data Contacts",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: a page a person may not open has its own page."
+  },
+  {
+   "id": "",
+   "slug": "offline-and-reconnecting",
+   "title": "Offline and reconnecting",
+   "what": "What a person sees when their internet connection drops, and when it comes back. Today there is no sign for all of ICE, only a line when an action fails, and a banner in a call. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A thin banner on every page: you are offline",
+    "The same banner: trying to connect again",
+    "The connection is back, for a moment",
+    "A button or a form that cannot be used while offline",
+    "A message that waits to be sent",
+    "All of them on a phone",
+    "Texts, Contacts: \"You are offline. Reconnect and try again\"",
+    "Texts, Data Contacts: \"Unable to connect. Check your connection and try again\"",
+    "Texts, scanning a card or a QR code: \"Looks like you're offline! Check your connection\"",
+    "Texts, Messages, Email and Groups: \"Unable to connect. Try again\"; \"Unable to connect. Check your connection and try again\"",
+    "Texts, sign-up: \"We could not check your email and mobile number. Check your connection, then try again.\"",
+    "Texts, Calls: banner \"Reconnecting to Call…\"; button \"Reconnect\"; \"Your screen share stopped while reconnecting\""
+   ],
+   "rules": [
+    "Text the person has typed is never lost.",
+    "Messages, email and notices load again by themselves when the connection is back.",
+    "The banner in a call has its own part in the section \"Inside a call\". It should look like this one.",
+    "The grey \"offline\" dot on a person's picture means that the person is not in ICE. It is another thing.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: short notices drawn for the phone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
+    }
+   ],
+   "questions": [
+    "Should all of ICE show a banner when the connection is lost, or is a line at the failed action enough? A banner explains many failures at once, but it takes space on a phone."
+   ],
+   "pictures": [],
+   "note": "The banner for all of ICE is an idea that nobody has decided yet. For the product owner: do we want it at launch? The lines and the call banner exist today. No picture was found."
+  },
+  {
+   "id": "",
+   "slug": "field-error",
+   "title": "Error under a field",
+   "what": "A red line under a field that is empty or wrong. The field gets a red outline and its name turns red. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "A normal field, a drop-down, a phone number, a password and a large text box, each with an error",
+    "A long error on two lines, on a phone",
+    "A hint under the field that changes into the error",
+    "A red box above a form when the whole form is refused",
+    "A tick box that must be ticked",
+    "A list of rules with ticks and crosses, for a new password",
+    "Texts, every form, corrected: \"This field is required\"; \"Enter at least [number] characters\"; \"Enter no more than [number] characters\"; \"Select at least [number]\"; \"Select no more than [number]\"; \"Minimum [number]\"; \"Maximum [number]\"; \"Enter numbers only\"; \"Enter letters only\"; \"This is not in the right form\"; \"This date is not valid\"; \"This email is not valid\"; \"This web address is not valid\"; \"The passwords do not match\"",
+    "Texts, from the server, everywhere: \"This value is already in use\"; \"This value is not allowed here\"; \"Choose an option from the list\"; \"This person cannot be chosen here\"; \"Use [number] characters or fewer\"; \"Enter a valid email address\"; \"Enter a valid mobile number\"; \"Check this value\"; \"Check the highlighted fields and try again\"",
+    "Texts, Account: \"Not saved: select Save Changes to try again\"; \"Choose a country to save the city\"; \"Enter the number in international format, for example +44 7700 900123\"; \"This code is wrong. Check it and try again.\"; \"This code has expired or was already used. Send a new code.\"; \"This password is wrong, so your number was not removed. Check it and try again.\"",
+    "Texts, Billing: \"Enter a valid card number\"; \"Enter a date as MM/YY that has not passed\"; \"Enter the 3 or 4 digit code\"",
+    "Texts, password: \"12 to 128 characters\"; \"One upper-case letter (A-Z)\"; \"One number (0-9)\"; \"One symbol\"; \"Both new passwords match\"; \"This password appeared in a data leak. Choose a different one.\"; \"Caps Lock is on\"",
+    "Texts, Calendar: \"Conflict with an existing event!\"; \"Cannot schedule meetings in the past\"",
+    "Texts, Setup: \"This Role is already in the List\"; \"Choose a date and time that have not passed\"; \"No other Role is left for their Members to move to. Keep at least one Role.\"; \"[number] / [number] characters\"",
+    "Texts, ICE Cloud: \"Enter a name\"; \"The name is too long: use a shorter one\"; \"A name cannot be . or .., or contain / or \\ or control characters\""
+   ],
+   "rules": [
+    "The error goes away as soon as the field is right.",
+    "The first wrong field comes into view.",
+    "Colour is not the only sign: there is always a text.",
+    "The words say how to fix it.",
+    "Sign-in and sign-up have their own error part, with the same look.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: fields of the sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    },
+    {
+     "label": "Written list of sign-in messages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    }
+   ],
+   "questions": [
+    "Is there a drawn red field in your component library? We did not find one to link."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/field-error-01-computer.png",
+     "caption": "Wrong phone number",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/field-error-02-computer.png",
+     "caption": "A drop-down with an error",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/field-error-03-phone.png",
+     "caption": "A field that was not saved, on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/shared-pieces/field-error-04-computer.png",
+     "caption": "Rules of a new password with ticks and crosses",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-01-computer.png",
+     "caption": "A red box above a form",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "",
+   "slug": "copied",
+   "title": "Copied to clipboard",
+   "what": "A short sign that a text or a link was copied. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The button changes for a moment to a tick and \"Copied\", with no toast",
+    "A toast that says it was copied",
+    "It could not be copied",
+    "Both on a phone",
+    "Figma's text: \"Text Copied to your clipboard\"",
+    "Texts, Security, backup codes and API keys: \"Copied\"; failed: \"Could not copy. Select the text and copy it yourself\"",
+    "Texts, AYA (the ICE helper): \"Answer copied\"; failed: \"Could not copy. Select the text and copy it yourself\"",
+    "Texts, Messages: \"Text Copied to Your Clipboard\"",
+    "Texts, Calls: \"Invite Link Copied\"; \"Transcript Copied\"",
+    "Texts, ICE Cloud: \"Link copied\"; failed: \"The link could not be copied: select it and copy it yourself\""
+   ],
+   "rules": [
+    "If copying fails, the text can still be selected by hand.",
+    "Where Figma has the text, Figma's words are used.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "\"Text Copied to your clipboard\", drawn for the phone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
+    },
+    {
+     "label": "Toast sheet, with a Mobile and a Desktop column",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696"
+    }
+   ],
+   "questions": [
+    "Your note on the toast sheet says that the web does not need this toast. What should a person see on the web: the button that changes to a tick, or nothing? Today a toast shows.",
+    "One text for all (\"Text Copied to your clipboard\"), or a text that names the thing (\"Link copied\", \"Answer copied\")?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/copied-01-computer.png",
+     "caption": "\"Answer copied\" in AYA",
+     "device": "computer"
+    }
+   ],
+   "note": "Our choice so far: a toast with short words that name what was copied."
+  },
+  {
+   "id": "ICE-01.61.10",
+   "slug": "upload-download-and-refused-file",
+   "title": "Upload and download: progress and refused file",
+   "what": "What a person sees while a file goes up or comes down, and when ICE does not accept a file. It also covers the window that crops a picture. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The box where files are dropped or chosen, empty and with a file over it",
+    "Uploading one file: name, size, a progress line and a way to stop",
+    "Uploading several files",
+    "Done, and failed with a way to try again",
+    "The file is being checked before others can open it",
+    "Refused: too large, wrong type, did not pass the safety check, empty or not readable",
+    "The download card at the bottom right: file name, size, a progress line and a close cross. Up to five on top of each other",
+    "The crop window: move the picture, zoom, \"Save\" and \"Cancel\"",
+    "A red box with every refused file, its size and the reason",
+    "All of them on a phone",
+    "Texts, crop window, corrected: \"Upload new photo\"; \"For best results, upload images of at least 1000×1000 pixels\"; \"Zoom\"; \"Zoom in\"; \"Zoom out\"",
+    "Texts, profile, card and group pictures: \"This file type is not supported. Upload a PNG or JPEG image.\"; \"This file is too large. Choose a smaller file.\"; \"The file could not be found. Upload it again.\"",
+    "Texts, organisation logo: \"Use a PNG or JPEG image\"; \"This image is larger than 2 MB. Choose a smaller one.\"; \"This image is too large. Use one up to 4096 pixels wide and high.\"",
+    "Texts, Messages and Email: \"This attachment is still being scanned. Try sending it again shortly.\"; \"This attachment did not pass the security scan. Choose another file.\"; \"This file type is not supported\"; \"This file is too large\"; \"Attachments must total no more than 25 MB\"; \"Scanning\"; \"Ready to download\"; \"File rejected\"",
+    "Texts, file box: \"Max size [number] MB\"; \"[file] is larger than [number] MB\"",
+    "Texts, member and contact files (CSV, a plain table file): \"Choose a .csv file\"; \"This file is empty. Choose a CSV with Members in it\"; \"This file is too large. The limit is [size]\"; \"This file has too many rows. The limit is [number] rows per file\"; \"The CSV file is too large\"; \"Upload a valid CSV file using the template\"",
+    "Texts, business card: \"Could not read that image. Try another photo of the business card.\"",
+    "Texts, ICE Cloud: \"Uploading [file]\"; \"1 file uploaded\"; \"[number] files uploaded\"; \"[file] was not uploaded: files must be between 1 byte and [size]\"; \"[file] was not uploaded: your organisation does not allow this file type\"; \"[file] was not uploaded: [reason]\"",
+    "Download card: it has no sentence, only the file name and the size. Used for the sample file of Data Contacts and of the setup members step"
+   ],
+   "rules": [
+    "The refusal names the file and says what is allowed.",
+    "1000 x 1000 pixels is a recommendation, never a limit.",
+    "Planned: a picture that is too big is made smaller by ICE, instead of being refused.",
+    "The download card closes by itself a few seconds after it is done.",
+    "The account picture has no crop window today.",
+    "Special screens (many member files, card scan, ICE Cloud) are in their own sections and use these pieces.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Upload a new photo, the drawn flow; not compared with our crop window one by one",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26388-478854"
+    },
+    {
+     "label": "Nearest frame for the download card: the button that starts it",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109"
+    }
+   ],
+   "questions": [
+    "Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page."
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: 1000 x 1000 pixels is advice, not a limit. For the product owner: the crop window says that a picture may be 2 MB, but ICE accepts more. Which size should people read? No picture of these pieces was found."
+  },
+  {
+   "id": "",
+   "slug": "coming-soon",
+   "title": "Coming soon",
+   "what": "A page or a button for something that is not ready yet. The page has a robot, a title and one line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "A full page inside the normal header and side menu",
+    "The same page on a phone",
+    "A zone in the top bar that is not ready",
+    "A row, a tile or a card with a small \"coming soon\" label",
+    "Texts, Integrations: \"Integrations is coming soon\" with \"We're working on it. You'll find it here when it's ready.\"",
+    "Texts, AI Network: \"AI Network is coming soon\" with the same second line",
+    "Texts, Collaboration Zone pages of a Nomad (a person with no organisation): \"This page is coming soon\"",
+    "Planned with this page: Communication Zone, and zones that are not made yet"
+   ],
+   "rules": [
+    "It never looks like an error.",
+    "A tile that is not ready must not open a \"not found\" page.",
+    "The title names the thing: \"[name] is coming soon\".",
+    "The Integrations and AI Network tiles are hidden at launch.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [
+    "The full page and the page inside Collaboration show different robots today. Which one should all of them use?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/coming-soon-01-computer.png",
+     "caption": "Inside the Collaboration Zone (with an error toast above it)",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: every zone a person may use is in the top bar, and one that is not made yet says \"coming soon\"."
+  },
+  {
+   "id": "",
+   "slug": "session-ended",
+   "title": "Session ended: sign in again",
+   "what": "What a person sees when their sign-in has ended while they were in ICE, or when a page was open too long. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Back on the sign-in page, with a calm line that says why",
+    "A short warning before it happens, with \"Stay signed in\"",
+    "The sign-in ended in another tab",
+    "The person's access to this organisation ended while they were signed in",
+    "All of them on a phone",
+    "Texts, sign-in page, after too many wrong codes or too long a wait: \"That sign-in has ended (too many wrong codes or it timed out). Please log in again.\"",
+    "Texts, sign-up: \"This page has expired. Reload the page, then try again.\"",
+    "Texts, Messages, Email and Groups: \"Sign in to continue\" with a button \"Sign in\"",
+    "Texts, Calls: \"Sign In Required\"",
+    "Texts, ICE could not check: \"We couldn't check your session. Please try again.\""
+   ],
+   "rules": [
+    "The reason is in plain words: a quiet time, or the time limit of a sign-in.",
+    "After signing in, the person returns to the page they were on.",
+    "It is a notice, not an error: the person did nothing wrong.",
+    "The sign-in page with the reason is also in the part \"You were signed out\" notice in the portal section: draw it once.",
+    "It must work in a phone browser down to 360 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: start of the sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    },
+    {
+     "label": "Written list of sign-in messages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    }
+   ],
+   "questions": [
+    "Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/session-ended-01-computer.png",
+     "caption": "Today: a sign-in that ended while a code was asked",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/session-ended-02-phone.png",
+     "caption": "The same on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The lines for a wrong code and for sign-up are built. The notice after a quiet time is not. The warning before the end is an idea; for the product owner: do we want it at launch?"
+  }
+ ]
+}

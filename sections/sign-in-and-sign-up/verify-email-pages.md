@@ -1,0 +1,35 @@
+# Verify your email: the pages behind the link
+
+[All sections](../../README.md) › [Sign-in and sign-up](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+After sign-up a person presses the link in the email. These are the page that confirms the address, the problems with the link, and the page after it worked.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Verify%20your%20email%3A%20the%20pages%20behind%20the%20link&part=Verify%20your%20email%3A%20the%20pages%20behind%20the%20link)
+
+> Two points for the product owner. "Link already used" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says "check your Spam/Junk" today, although no email was sent; we suggest leaving that out too. No picture exists.
+
+## Screens and states to draw
+
+- Confirm: "Verify your email address", "Confirm that this email address is yours.", button "Verify my Email"
+- Link too old: "Link expired or invalid", "Request a new verification link below.", an email field, buttons "Resend verification email" and "Go to Login"
+- Link used before: "Link already used", "This email is already verified. You can log in.", button "Go to Login"
+- Link not whole: "Link incomplete", "Open the link from your email again.", button "Go to Login"
+- It worked: "Success!", "Your Account has been Verified", "You can now Log In to your Account"
+- It worked, but the email to the Authorised Person did not go out: "Your email is verified. Log in to review the nominated Authorised Person’s details and request their verification email.", button "Go to Login"
+- Each case on a phone too
+
+## Rules the design must follow
+
+- Opening the link changes nothing; only the button does.
+- The Authorised Person is the one who is legally responsible for the organisation.
+- Uses the shared look of the section Shared pieces.
+
+## In Figma
+
+- [Check your inbox, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232562)
+- [The page after it worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222302)
+
+*No picture yet.*
+

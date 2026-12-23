@@ -14,7 +14,7 @@ A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidd
 
 - Chat row with a pin mark
 - Pinned chats at the top of the list
-- Pin and Unpin in the chat menu
+- "Pin Chat" and "Unpin Chat" in the three-dot menu of a chat
 
 ## Rules the design must follow
 

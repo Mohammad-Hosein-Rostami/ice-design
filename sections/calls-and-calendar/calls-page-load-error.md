@@ -4,7 +4,7 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-When your calls cannot be loaded, the page shows a short message in the middle with a Retry button.
+When your calls cannot be loaded, the page shows a short message in the middle with a Retry button. The same block shows in the drawer where you call one person, and in a call you opened from a notice.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20page%20could%20not%20load&part=ICE-01.22.02.04%20Calls%20page%20could%20not%20load)
 
@@ -12,17 +12,21 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 
 ## Screens and states to draw
 
-- The message "Could not load your calls. Check your connection and try again." with Retry
-- Retry switched off for a moment, when the person must wait
-- No access: a message with no Retry
+- On the calls page: "Could not load your calls. Check your connection and try again." with "Retry"
+- The same block in the "Individual Call" drawer
+- The same block in the "Call Details" drawer, after you opened the call from a notice
+- "Retry" switched off for a moment, when the person must wait
+- No access: a message with no "Retry"
 
 ## Rules the design must follow
 
-- No Retry when the person has no access, because it would not help.
+- No "Retry" when the person has no access, because it would not help.
+- A failed load never looks like an empty history.
 
 ## In Figma
 
 - [Nearest frame, not this part itself: the calls page with its lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
+- [Nearest frame, not this part itself: the empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
 *No picture yet.*
 

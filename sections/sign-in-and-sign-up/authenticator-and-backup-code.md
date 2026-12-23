@@ -8,14 +8,19 @@ The second step of sign-in, for people who use an authenticator app. If they los
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Authenticator%20app%20code%20and%20backup%20code&part=ICE-01.63.26%20Authenticator%20app%20code%20and%20backup%20code)
 
-> “Too many tries” returns to the sign-in page; its picture is on the page “Error messages”.
+> “Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person.
 
 ## Screens and states to draw
 
-- Enter the app code
-- Wrong app code
-- Enter a backup code
-- Wrong backup code
+- Enter the app code: "Enter the 6-digit code from your authenticator app.", link "Use a backup code"
+- Wrong app code: "That code is not correct. Check your authenticator app and try again."
+- Enter a backup code: "Enter one of the backup codes you saved when you turned on the authenticator app.", field "Backup code", link "Use the authenticator app"
+- Wrong backup code: "That backup code is not correct or was already used."
+- Neither works: "Can’t use either? Contact support."
+
+## Rules the design must follow
+
+- Each backup code works once.
 
 ## In Figma
 

@@ -12,9 +12,9 @@ Someone gets a link to a file and opens it without signing in to ICE. The page s
 
 ## Screens and states to draw
 
-- Normal page with the file name and Download
-- The link does not work
-- Loading, and could not load with Try again
+- Normal page: the file name and size, "Available until [date]", "Download" and the line "Shared with you through ICE Cloud. Anyone with this link can download the file."
+- The link does not work: "This link does not work" with "It may have expired or been turned off. Ask the person who shared it for a new link."
+- Loading, and could not load with "Try again"
 - All of these on a phone
 
 ## Rules the design must follow
@@ -24,6 +24,8 @@ Someone gets a link to a file and opens it without signing in to ICE. The page s
 - That message never says which of these reasons it was.
 - A link can have an end date.
 - For now a link can point to a file only; links to folders come later.
+- Planned: when an organisation is suspended, its links show the same "This link does not work" page.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

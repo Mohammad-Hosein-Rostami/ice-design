@@ -14,11 +14,17 @@ A search box above the calendar finds calls, meetings, tasks and reminders.
 
 - The box, empty and with text
 - Results
-- No results
+- Nothing found, in the list view: "No results found"
+- The longest text the box takes
+
+## Rules the design must follow
+
+- A search takes at most 200 characters (planned).
 
 ## In Figma
 
 - [Nearest frame, not this part itself: the week view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)
+- [Nearest frame, not this part itself: the list view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775)
 
 ## What it looks like today
 
@@ -27,4 +33,4 @@ A search box above the calendar finds calls, meetings, tasks and reminders.
 <img src="../../pictures/calls-and-calendar/calendar-search-01-computer.png" alt="The search box above the calendar. No picture of the results exists.">
 
 ---
-<sub>Our list number: ICE-01.22.02.29</sub>
+<sub>Our list number: ICE-01.22.02.29, ICE-01.53.29</sub>

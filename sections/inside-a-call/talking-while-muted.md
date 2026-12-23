@@ -1,0 +1,23 @@
+# Messages: you talk while muted, noisy microphone
+
+[All sections](../../README.md) › [Inside a call](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+You speak but your microphone is off, or your microphone sends a lot of noise. A short message tells you.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20you%20talk%20while%20muted%2C%20noisy%20microphone&part=Messages%3A%20you%20talk%20while%20muted%2C%20noisy%20microphone)
+
+> No frame found. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- You talk while muted. The text is now "Your Talking in Muted State" and needs correct English, for example "You are muted"
+- "Noisy Microphone Detected"
+
+## Questions for you
+
+- What should the two texts be, and should the first one have an "Unmute" button?
+
+*No picture yet.*
+

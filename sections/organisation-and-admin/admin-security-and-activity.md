@@ -8,17 +8,19 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Admin%3A%20Security%20page%20and%20Activity%20Log&part=ICE-01.09.06%20Admin%3A%20Security%20page%20and%20Activity%20Log)
 
-> The three screens behind the Security page's buttons have no frame; we make simple ones first.
+> The three screens behind the Security page's buttons have no frame; we make simple ones first. The words are not written yet. The product owner chose this on purpose: every security switch of the design, and the admin extras that have no frame, come before launch.
 
 ## Screens and states to draw
 
-- Security: Methods screen
-- Security: Edit Policy screen
-- Security: Manage Admins screen
+- Security: what the button "Methods" opens
+- Security: what the button "Edit Policy" opens
+- Security: what the button "Manage Admins" opens
 - Security: loading, failed, saved
-- Activity Log: empty, loading, failed
+- Security: password again before a change is saved
+- Activity Log: loading, failed
+- Activity Log: empty, and nothing found with these filters
 - Activity Log: details of one event
-- Activity Log: export running and ready
+- Activity Log: export running, ready, failed
 - Phone layouts
 
 ## Rules the design must follow
@@ -26,6 +28,8 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 - Only the Admin Controller (the person who runs the organisation) sees both pages.
 - Every switch the design shows really works, or is hidden.
 - Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.
+- Two-step sign-in is on by default for admins.
+- A password has at least 12 characters.
 - Admins are signed out after 15 quiet minutes.
 - A trusted device skips two-step sign-in for 30 days.
 - Changing a security setting and exporting data ask for the password again.
@@ -44,4 +48,4 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.06</sub>
+<sub>Our list number: ICE-01.09.06, ICE-01.09.06.01, ICE-01.09.06.02, ICE-01.09.33</sub>

@@ -8,7 +8,7 @@ A Nomad is a person who uses ICE without an organisation. They send a request wi
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20Nomad%20applies%20to%20join%20an%20organisation&part=ICE-01.12.05%20A%20Nomad%20applies%20to%20join%20an%20organisation)
 
-> Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss.
+> The product owner chose this on purpose: at launch a Nomad joins an organisation only by invitation, and applying comes later. Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss.
 
 ## Screens and states to draw
 
@@ -19,6 +19,8 @@ A Nomad is a person who uses ICE without an organisation. They send a request wi
 - Rejected
 - Withdrawn, with the question before it happens
 - What the organisation sees: a new application, with Accept and Reject
+- Loading, and could not send or load with "Try again"
+- The same on a phone
 
 ## Rules the design must follow
 
@@ -27,6 +29,7 @@ A Nomad is a person who uses ICE without an organisation. They send a request wi
 - A Nomad can withdraw while the application is waiting.
 - The answer comes in the bell and by email.
 - An accepted Nomad gets Collaboration only, like a Sponsored member (an outside person an organisation brings in).
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

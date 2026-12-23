@@ -8,14 +8,20 @@ From the Security page a person who forgot their password can set a new one: ask
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Reset%20your%20password%20while%20signed%20in&part=ICE-01.18.16%20Reset%20your%20password%20while%20signed%20in)
 
+> The product owner chose this on purpose: "Can't access this email?" leads to the support page, and the text-message way stays hidden until text messages work.
+
 ## Screens and states to draw
 
-- Ask for the code
-- Enter the code
-- Wrong code
-- Choose a new password, with the rule rows
-- Done
+- Ask for the code: "Forgot Password", "We'll send a 6-digit code to the email address associated with your account, so you can reset your password"
+- Enter the code: "Enter the 6-digit code", "Check [email] for a verification code"
+- Help lines under the code: "Didn't get the email?", "If you don't see the email in your inbox, check your spam folder", "Can't access this email?", "Don't have access to any of these?"
+- The same by text message, for later: "Reset your password", "Didn't get the text?"
+- Wrong code: "This code is wrong or expired. Check it or send a new code."
+- Too late: "This reset is no longer valid. Start again to get a new code."
+- Choose a new password: "Set a new password", with the rule rows
+- Toast: "Password reset and other devices signed out"
 - The rule rows: not met, met
+- The windows on a phone
 
 ## Rules the design must follow
 
@@ -24,6 +30,8 @@ From the Security page a person who forgot their password can set a new one: ask
 - The number of tries is limited.
 - A password has 12 to 128 characters, one capital letter, one number and one symbol; there is no rule about small letters.
 - Saving signs out all other devices.
+- "Can't access this email?" opens the page Support requests.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

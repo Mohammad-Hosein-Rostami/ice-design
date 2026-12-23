@@ -1,0 +1,32 @@
+# File upload box: refused files and loading
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A box where people drop or choose files. It is used for the picture of a new chat group, and in School, Data Contacts, groups and calls.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=File%20upload%20box%3A%20refused%20files%20and%20loading&part=CHAT-NEW-01%20File%20upload%20box%3A%20refused%20files%20and%20loading)
+
+## Screens and states to draw
+
+- Empty box with the size line: "Max size 5 MB" (the number changes)
+- A file is dragged over the box
+- Upload running, with a layer over the box
+- File row with a remove button
+- Refused files: a red panel with each file, its size and the reason, such as "photo.png is larger than 5 MB"
+- A file of the wrong type
+- The box on a phone
+
+## Rules the design must follow
+
+- A file that is too large or of the wrong type is refused before it is uploaded.
+
+## In Figma
+
+- [Picture of a group, nearest frame. The red panel is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
+
+*No picture yet.*
+
+---
+<sub>Our list number: CHAT-NEW-01</sub>

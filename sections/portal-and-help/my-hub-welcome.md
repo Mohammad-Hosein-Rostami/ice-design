@@ -51,4 +51,4 @@ My Hub is the first page after sign-in. Today everyone in an organisation sees o
 <img src="../../pictures/portal-and-help/my-hub-welcome-03-computer.png" alt="Before the profile is complete">
 
 ---
-<sub>Our list number: ICE-01.22.16</sub>
+<sub>Our list number: ICE-01.22.16, ICE-01.62.06</sub>

@@ -1,0 +1,52 @@
+# Session ended: sign in again
+
+[All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+What a person sees when their sign-in has ended while they were in ICE, or when a page was open too long. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Session%20ended%3A%20sign%20in%20again&part=Session%20ended%3A%20sign%20in%20again)
+
+> The lines for a wrong code and for sign-up are built. The notice after a quiet time is not. The warning before the end is an idea; for the product owner: do we want it at launch?
+
+## Screens and states to draw
+
+- Back on the sign-in page, with a calm line that says why
+- A short warning before it happens, with "Stay signed in"
+- The sign-in ended in another tab
+- The person's access to this organisation ended while they were signed in
+- All of them on a phone
+- Texts, sign-in page, after too many wrong codes or too long a wait: "That sign-in has ended (too many wrong codes or it timed out). Please log in again."
+- Texts, sign-up: "This page has expired. Reload the page, then try again."
+- Texts, Messages, Email and Groups: "Sign in to continue" with a button "Sign in"
+- Texts, Calls: "Sign In Required"
+- Texts, ICE could not check: "We couldn't check your session. Please try again."
+
+## Rules the design must follow
+
+- The reason is in plain words: a quiet time, or the time limit of a sign-in.
+- After signing in, the person returns to the page they were on.
+- It is a notice, not an error: the person did nothing wrong.
+- The sign-in page with the reason is also in the part "You were signed out" notice in the portal section: draw it once.
+- It must work in a phone browser down to 360 px wide.
+
+## Questions for you
+
+- Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window.
+
+## In Figma
+
+- [Nearest frame: start of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
+- [Written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
+
+## What it looks like today
+
+**Today: a sign-in that ended while a code was asked** (computer)
+
+<img src="../../pictures/shared-pieces/session-ended-01-computer.png" alt="Today: a sign-in that ended while a code was asked">
+
+**The same on a phone** (phone)
+
+<img src="../../pictures/shared-pieces/session-ended-02-phone.png" alt="The same on a phone" width="300">
+

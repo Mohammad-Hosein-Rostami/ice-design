@@ -1,0 +1,36 @@
+# "Deleted user" and "Unknown person"
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+What people see in ICE chats and emails in place of a person who closed the account or cannot be found any more.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22Deleted%20user%22%20and%20%22Unknown%20person%22&part=CHAT-NEW-06%20%22Deleted%20user%22%20and%20%22Unknown%20person%22)
+
+> The product owner chose this on purpose: a person who closed the account is called "Deleted user" everywhere.
+
+## Screens and states to draw
+
+- Chat row of a "Deleted user"
+- Open chat with a "Deleted user"
+- Sender and receiver "Deleted user" in an email
+- A "Deleted user" in a group chat and in its member list
+- "Unknown person", when ICE cannot find who it was
+- Someone tries to write: "This person is no longer available on ICE"
+- The stand-in picture
+
+## Rules the design must follow
+
+- The old messages stay.
+- No picture, no contact card and no call button show.
+- The same words are used everywhere, in chats and in emails.
+
+## In Figma
+
+- [All states of a chat row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
+
+*No picture yet.*
+
+---
+<sub>Our list number: CHAT-NEW-06</sub>

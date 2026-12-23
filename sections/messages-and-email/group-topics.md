@@ -12,18 +12,28 @@ A Collab Group is a group of ICE users who work together. Inside its chat, peopl
 
 ## Screens and states to draw
 
-- List of topics
-- New topic
-- Rename and delete a topic
+- "Topics" button in the head of the group chat
+- List of topics, with an unread number or dot
+- Topics under their group in the chat list, open and closed
+- "New Topic" with the field "Topic Name"
+- Rename a topic
+- The question before deleting: "Delete topic “Budget”?" (with the topic name)
+- Short messages (toasts): "Topic Created", "Topic Renamed", "Topic Deleted"
 - Inside one topic
-- No topics yet
+- "No topics yet"
+- The list while it loads, and "Load More" at its end
+- The list could not load, with a button to try again
+- Too many tries, wait a moment, with a countdown
+- The view of a member who may not make, rename or delete topics
 
 ## Rules the design must follow
 
 - A topic has a name only, no picture.
 - Planned: every member can upload files.
 - Planned: voice notes come later.
-- Planned: group admins can delete messages in their group.
+- Group admins can delete messages in their group.
+- A topic name can be up to 200 characters.
+- The role in the group decides who can make, rename or delete a topic.
 
 ## Questions for you
 

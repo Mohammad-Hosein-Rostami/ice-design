@@ -3,25 +3,29 @@
 Every part of ICE that has no Figma design: what we designed ourselves, and what we will design next. Each part has
 its own page with what it does, the screens to draw, the rules, Figma links, and pictures where we have them.
 
-**Every section is in. We are now checking every screen, dialog and message in ICE, so small parts are still being added.**
+**Every screen, dialog and message of ICE on the web is in. Still to come: a full check of the School pages and of the phone apps.**
 
 [راهنمای فارسی](README.fa.md) · [What is new](NEWS.md)
 
 <!-- table -->
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
-| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 11 | 11 | 8 | 9 |
-| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 34 | 34 | 31 | 25 |
-| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 22 | 22 | 18 | 13 |
-| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 20 | 20 | 18 | 2 |
-| [ICE Contacts and Data Contacts](sections/contacts/README.md) | 24 | 24 | 24 | 4 |
-| [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 47 | 17 |
-| [Messages and Email](sections/messages-and-email/README.md) | 18 | 18 | 16 | 5 |
-| [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 6 | 6 | 6 | 0 |
-| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 13 | 1 |
-| [Billing, support and system emails](sections/billing-and-support/README.md) | 16 | 16 | 6 | 3 |
+| [Shared pieces: one look for every small thing](sections/shared-pieces/README.md) | 14 | 14 | 14 | 11 |
+| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 20 | 20 | 16 | 11 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 27 |
+| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 27 | 27 | 23 | 15 |
+| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 42 | 42 | 38 | 2 |
+| [ICE Contacts and Data Contacts](sections/contacts/README.md) | 44 | 44 | 43 | 6 |
+| [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 24 |
+| [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 0 |
+| [Messages and Email](sections/messages-and-email/README.md) | 43 | 43 | 40 | 5 |
+| [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 0 |
+| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 30 | 30 | 25 | 1 |
+| [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 2 |
 | [Phone apps](sections/phone-apps/README.md) | 2 | 2 | 0 | 0 |
-| **All** | **222** | **222** | **187** | **79** |
+| [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
+| [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
+| **All** | **463** | **463** | **405** | **107** |
 <!-- /table -->
 
 ## How it works

@@ -11,11 +11,22 @@
    "need": "redraw",
    "launch": null,
    "draw": [
-    "Asks for permission",
-    "The request is too old"
+    "Sign-in page opened by an app, blue line: \"An app asked you to sign in with your ICE account.\"",
+    "Sign-in needed first: \"Please log in to continue.\"",
+    "Asks for permission: \"Allow [app] to use your ICE account?\", \"The app will be able to:\", buttons \"Allow\" and \"Deny\", \"After you choose, you return to [address of the app]\"",
+    "What the app can do: \"Confirm who you are\", \"See your name and profile\", \"See your email address\", \"See your phone number\", \"Stay signed in when you are not using it\", \"Use ICE on your behalf\"",
+    "Something the app asks for the first time, with the mark \"New\"",
+    "The request is too old: \"Sign-in request expired\", \"Return to the app and try again.\""
    ],
-   "rules": [],
-   "figma": [],
+   "rules": [
+    "The list shows only what this app asks for."
+   ],
+   "figma": [
+    {
+     "label": "The sign-in page, nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    }
+   ],
    "questions": [],
    "pictures": [
     {
@@ -50,18 +61,22 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Wrong email or password",
-    "Too many tries, wait",
-    "Wrong code",
-    "Too many wrong codes, or timed out",
-    "Email not verified yet",
-    "New-password link expired",
-    "Invitation no longer works",
-    "Invitation was for another email",
-    "Page was open too long",
-    "General error"
+    "Wrong email or password: \"The details you entered are not correct.\"",
+    "Too many tries, wait: \"Too many attempts. Please try again in [time].\"",
+    "Wrong code: \"That code is not correct. Check the latest message and try again.\"",
+    "Too many wrong codes, or timed out: \"That sign-in has ended (too many wrong codes or it timed out). Please log in again.\"",
+    "Email not verified yet: \"Please verify your email first. We sent a link to [email].\", with \"Resend verification email\"",
+    "New-password link expired: \"Link expired or invalid\", \"Ask for a new link on the Set a New Password page.\"",
+    "Invitation no longer works: \"Invitation unavailable\", \"This invitation expired, was revoked or was already accepted. Ask the person who invited you to send a new one.\"",
+    "Invitation was for another email: \"Invitation for another email\", \"This invitation was sent to a different email address. Log in with the account for the invited email to accept it.\"",
+    "Page was open too long: \"Page expired\", \"Please go back, reload the page and try again.\"",
+    "General error: \"Something went wrong\", \"We could not complete that. Please try again in a moment.\""
    ],
-   "rules": [],
+   "rules": [
+    "After too many wrong tries a person waits 5 minutes.",
+    "The time reads \"1 minute\" and \"2 minutes\", \"1 second\" and \"2 seconds\".",
+    "Uses the shared look of the section Shared pieces."
+   ],
    "figma": [
     {
      "label": "The written list in Figma",
@@ -171,7 +186,367 @@
      "device": "phone"
     }
    ],
-   "note": "Please draw one frame for each case."
+   "note": "Please draw one frame for each case. The product owner chose this on purpose: the wait of 5 minutes."
+  },
+  {
+   "id": "",
+   "slug": "new-password-asked-and-refused",
+   "title": "New password: after asking, and when it is refused",
+   "what": "Someone who forgot their password asks for a link by email and then chooses a new password. These are the page after asking and the messages around it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "After asking: \"Check your email\", \"If an account uses this address, we sent a link to set a new password. It works for one hour.\", button \"Go to Login\"",
+    "Asked too often: \"Too many requests. Please try again in [time].\"",
+    "Line above the new password: \"You will be signed out on every device.\"",
+    "Error: \"Your new password must be different from your current password.\"",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "The page after asking reads the same for every email address.",
+    "The link works for one hour.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Ask for the link",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-223988"
+    },
+    {
+     "label": "Choose the new password",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224168"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists."
+  },
+  {
+   "id": "ICE-01.63.33",
+   "also": [
+    "ICE-01.07.74"
+   ],
+   "slug": "sign-in-code-problems",
+   "title": "Sign-in: problems with choosing or asking for a code",
+   "what": "After the password, a person chooses where the sign-in code goes and types it. These are the messages when that does not work.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The code step: \"We’ve sent a Code to your Email [email]\", \"Resend Code in [n] seconds\", then \"Resend Code\"",
+    "Nothing chosen: \"Choose where to send your code.\"",
+    "Choice not possible: \"That option is not available yet. Choose another one.\"",
+    "No codes now: \"We can't send sign-in codes right now. Please try again later.\"",
+    "Asked too soon: \"Please wait [n] seconds before asking for another code.\"",
+    "Code too short: \"Enter the 6-digit code.\"",
+    "Empty email form: \"Enter your email address and password.\"",
+    "Empty phone form, for later: \"Enter your phone number and password.\"",
+    "Choose where the code goes, with only Email",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "A code has 6 digits, so there are 6 boxes.",
+    "The Phone choice is hidden until text messages work.",
+    "A message about a field stands under that field; a message about the whole step stands above the form.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    },
+    {
+     "label": "Choose where the code goes",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219146"
+    },
+    {
+     "label": "Enter the code",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists."
+  },
+  {
+   "id": "",
+   "slug": "sign-up-form-messages",
+   "title": "Sign-up: messages on the forms",
+   "what": "What people read under the fields when something is missing or wrong at sign-up, in an invitation or in a nomination. Figma has only a written list of names of errors.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Top of the form: \"Please check the highlighted fields.\"",
+    "Top of the form, too many tries: \"Too many attempts. Please try again in [time].\" Also on \"Send a Registration Link\".",
+    "Account type not chosen: \"Choose Organisation or Individual.\"",
+    "Wrong account type page: \"Invalid account type\", \"Go back and choose Organisation or Individual.\"",
+    "Email in use: \"An account with this email already exists. Log in or reset your password.\"",
+    "Mobile in use: \"This mobile number is already used by another account.\"",
+    "Authorised Person's email in use: \"This email already belongs to an ICE account. Enter a different email for the Authorised Person.\"",
+    "Authorised Person with the same email: \"Enter a different email address from your own.\"",
+    "Yes or No not chosen: \"Choose Yes or No.\"",
+    "The check did not work: \"We could not check your email and mobile number. Check your connection, then try again.\"",
+    "Page too old: \"This page has expired. Reload the page, then try again.\"",
+    "Mobile not right: \"Enter a valid mobile number. Pick the country in the list, then type the rest of the number.\"",
+    "Mobile, wrong length: \"A [code] mobile number has [n] digits after the country code. Leave out the first 0.\" or \"A [code] mobile number has [n] to [n] digits after the country code. Leave out the first 0.\"",
+    "Mobile, wrong start: \"A [code] mobile number starts with [n] after the country code.\"",
+    "Fields: \"This field is required.\", \"Enter a valid email address.\", \"Choose an option.\", \"Choose one of the options.\", \"Choose one of the organisation types.\", \"This value contains characters that are not allowed.\", \"Use [n] characters or fewer.\"",
+    "Terms not accepted: \"Accept the terms to continue.\" and \"You need to accept the Terms of Service and Privacy Policy.\"",
+    "A form with several messages at once",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "A message stands under its field, and one line stands at the top.",
+    "Some messages are long and must wrap on a phone.",
+    "The step waits until ICE has checked the email and the mobile number.",
+    "A name has up to 255 letters.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "A written list of errors",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    },
+    {
+     "label": "The sign-up form",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-221276"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists."
+  },
+  {
+   "id": "",
+   "slug": "password-rule-messages",
+   "title": "Choosing a password: messages when it is refused",
+   "what": "Wherever a person chooses a password before they are in ICE: sign-up, invitation, nomination and new password. The rules tick while they type, and a line says what is missing.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The rules: \"Password Requirements:\", \"12 to 128 characters\", \"One upper-case letter (A-Z)\", \"One number (0-9)\", \"One symbol (! @ # $ ...)\"",
+    "A rule met, not met, and not checked yet",
+    "Caps Lock: \"Caps Lock is on\"",
+    "The eye button: \"Show password\"",
+    "Error: \"The passwords do not match.\"",
+    "Error: \"This password appeared in a data leak. Choose a different one.\"",
+    "Errors, one thing missing: \"Use at least 12 characters.\", \"Use at most 128 characters.\", \"Add an upper-case letter.\", \"Add a number.\", \"Add a symbol.\"",
+    "Error, more things missing: \"Use 12 to 128 characters with an upper-case letter, a number and a symbol.\"",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "There is no rule about small letters.",
+    "The Caps Lock line shows on every password field.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The list of rules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-233179"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists."
+  },
+  {
+   "id": "",
+   "slug": "verify-email-pages",
+   "title": "Verify your email: the pages behind the link",
+   "what": "After sign-up a person presses the link in the email. These are the page that confirms the address, the problems with the link, and the page after it worked.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Confirm: \"Verify your email address\", \"Confirm that this email address is yours.\", button \"Verify my Email\"",
+    "Link too old: \"Link expired or invalid\", \"Request a new verification link below.\", an email field, buttons \"Resend verification email\" and \"Go to Login\"",
+    "Link used before: \"Link already used\", \"This email is already verified. You can log in.\", button \"Go to Login\"",
+    "Link not whole: \"Link incomplete\", \"Open the link from your email again.\", button \"Go to Login\"",
+    "It worked: \"Success!\", \"Your Account has been Verified\", \"You can now Log In to your Account\"",
+    "It worked, but the email to the Authorised Person did not go out: \"Your email is verified. Log in to review the nominated Authorised Person’s details and request their verification email.\", button \"Go to Login\"",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "Opening the link changes nothing; only the button does.",
+    "The Authorised Person is the one who is legally responsible for the organisation.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Check your inbox, nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232562"
+    },
+    {
+     "label": "The page after it worked",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222302"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too. No picture exists."
+  },
+  {
+   "id": "",
+   "slug": "verify-email-send-again",
+   "title": "Verify your email: sending it again",
+   "what": "After sign-up a page tells the person to check their inbox. They can ask for the email again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The page: \"Verify your Email Address\", \"Didn’t get the Email?\", \"Resend\"",
+    "Sending: \"Sending email…\"",
+    "Waiting: \"Resend available in [time]\"",
+    "Toast: \"Email has been Resent Successfully\"",
+    "Sent, after typing the address again: \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
+    "Asked too soon: \"Please wait [time] before asking for another link.\"",
+    "Failed: \"We could not send the email. Try again.\"",
+    "We know the mail service: button \"Go to [mail service]\"",
+    "We do not know it: \"Open your inbox and select the verification link.\"",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "Resend has a waiting time.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Sending again, drawn for a phone",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076"
+    },
+    {
+     "label": "The written rule for sending again",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222661"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists."
+  },
+  {
+   "id": "",
+   "slug": "invitation-existing-account",
+   "title": "Invitation: you already have an account, or are already a member",
+   "what": "The link in an invitation opens one of these pages when the person already has an ICE account, or already belongs to that organisation.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Already has an account: \"You’re invited\", \"You have been invited to join [organisation] as a [membership]. You already have an ICE Account for [email]. Log In to accept the invitation.\", button \"Log In to Accept\"",
+    "Already a member: \"You are already a member of [organisation]\", \"Your Membership in [organisation] is already active, so this invitation is closed.\", button \"Open [organisation]\"",
+    "A long organisation name",
+    "Each case on a phone too"
+   ],
+   "rules": [
+    "Opening the page for an existing member closes the invitation."
+   ],
+   "figma": [
+    {
+     "label": "Confirm your details, for a person who has an account",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7042-173249"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws only the step after this one. No picture exists."
+  },
+  {
+   "id": "ICE-01.04.14",
+   "also": [
+    "ICE-01.04.14.01",
+    "ICE-01.03.31"
+   ],
+   "slug": "language-list",
+   "title": "Language list on the sign-in pages",
+   "what": "In the corner of every sign-in and sign-up page a person can choose the language. Figma draws only the closed button.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Closed: \"Language: [name]\"",
+    "Open: \"Choose a Language\", first \"Suggested\", then all languages in their own writing",
+    "The page with no language button, as at launch",
+    "The list on a phone"
+   ],
+   "rules": [
+    "ICE starts in English only.",
+    "Planned: the button is hidden while there is only one language.",
+    "Each language is written in its own script.",
+    "Arabic and Persian read from right to left."
+   ],
+   "figma": [
+    {
+     "label": "Sign-in page with the closed button",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    },
+    {
+     "label": "Nearest frame: language list on the public pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2019-90338"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/language-list-01-computer.png",
+     "caption": "The sign-in page with the closed language button, top right",
+     "device": "computer"
+    }
+   ],
+   "note": "The language list inside ICE is in the section Portal shell, My Hub and Help. No picture of the open list yet."
+  },
+  {
+   "id": "",
+   "slug": "sign-in-pages-on-phone",
+   "title": "The main sign-in and sign-up pages on a phone",
+   "what": "People open the links from our emails on their phone, so these pages are often seen in a phone browser. Figma draws them for a computer and for the phone app, not for the browser on a phone.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Sign in, with email",
+    "Choose where the code goes, and enter the code",
+    "Ask for a new password, and choose it",
+    "Choose an account type",
+    "Nomad sign-up form (a Nomad is a person with no organisation)",
+    "Organisation sign-up form",
+    "Check your inbox",
+    "Accept an invitation",
+    "It worked"
+   ],
+   "rules": [
+    "The words are the same as on a computer.",
+    "They work on screens as narrow as 360 pixels: no text or button is cut off, and nothing scrolls sideways.",
+    "A long organisation name must stay inside the screen.",
+    "Setting up an organisation itself needs a computer or a tablet.",
+    "If a browser blocks scripts, the pages still work, but with no countdown, no eye button on the password and no rules that tick while typing."
+   ],
+   "figma": [
+    {
+     "label": "The phone app's sign-in, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320"
+    },
+    {
+     "label": "Sending the email again, drawn for a phone",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-pages-on-phone-01-phone.png",
+     "caption": "Sign up as a Nomad",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-pages-on-phone-02-phone.png",
+     "caption": "Sign up an organisation, the step with your details",
+     "device": "phone"
+    }
+   ],
+   "note": "The pages work on a phone today, but nobody has designed them for it. The pictures show the two sign-up forms."
   },
   {
    "id": "ICE-01.63.26",
@@ -182,12 +557,15 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Enter the app code",
-    "Wrong app code",
-    "Enter a backup code",
-    "Wrong backup code"
+    "Enter the app code: \"Enter the 6-digit code from your authenticator app.\", link \"Use a backup code\"",
+    "Wrong app code: \"That code is not correct. Check your authenticator app and try again.\"",
+    "Enter a backup code: \"Enter one of the backup codes you saved when you turned on the authenticator app.\", field \"Backup code\", link \"Use the authenticator app\"",
+    "Wrong backup code: \"That backup code is not correct or was already used.\"",
+    "Neither works: \"Can’t use either? Contact support.\""
    ],
-   "rules": [],
+   "rules": [
+    "Each backup code works once."
+   ],
    "figma": [
     {
      "label": "Nearest frame: the email code step",
@@ -237,7 +615,7 @@
      "device": "phone"
     }
    ],
-   "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”."
+   "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person."
   },
   {
    "id": "ICE-01.63.27",
@@ -248,15 +626,21 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Asks before signing out",
-    "Signing out",
-    "Signed out",
-    "Was already signed out",
-    "Sign-out failed",
-    "Opened while not signed in",
-    "Sign-out link not valid"
+    "Asks before signing out: \"Sign out of ICE?\", \"Signing out ends your ICE session on this browser. Other apps that use your ICE account here will ask you to sign in again.\", buttons \"Sign out\" and \"Cancel\"",
+    "Who asked, in the same window: \"[app] asked to sign you out.\", \"An app asked to sign you out.\" or \"You’re signed in to ICE on this browser.\"",
+    "Signing out: \"Signing you out…\", \"Ending your ICE session…\"",
+    "Signed out: \"You’re signed out\", \"Your ICE session has been securely ended.\", then \"Redirecting you back to [app]…\" and \"Continue to [app]\"",
+    "Was already signed out: \"You’re already signed out\", \"There is no ICE session on this browser.\"",
+    "Sign-out failed: \"We couldn’t sign you out\", \"Your ICE session may still be active.\", \"Something went wrong while ending your session. Nothing was reported as done.\", buttons \"Try again\" and \"Check my ICE session\"",
+    "Opened while not signed in: \"You’re signed out of ICE\", \"There is no ICE sign-in on this browser.\"",
+    "Sign-out link not valid: \"Sign-out link not valid\", \"This sign-out request did not come from an app registered with ICE. Nothing was changed.\"",
+    "Account deleted: the goodbye page",
+    "The hand-off to sign-in or sign-up: only the ICE loading animation",
+    "The website's own sign-out: \"Logging Out...\" and then \"You Logged Out\""
    ],
-   "rules": [],
+   "rules": [
+    "The goodbye page is described in the section Account settings, in the part Delete your account."
+   ],
    "figma": [
     {
      "label": "Account deleted: this frame is already in Figma",
@@ -346,22 +730,32 @@
      "device": "phone"
     }
    ],
-   "note": "Two small screens have no picture here. The hand-off to sign-in or sign-up shows only the ICE loading animation. The website’s own sign-out screen shows only “Logging Out...” and then “You Logged Out” in the middle of an empty page."
+   "note": "Two small screens have no picture here. The hand-off to sign-in or sign-up shows only the ICE loading animation. The website’s own sign-out screen shows only “Logging Out...” and then “You Logged Out” in the middle of an empty page. The product owner chose this on purpose: these pages have their own headings in place of \"Welcome Back\".",
+   "also": [
+    "ICE-01.22.03"
+   ]
   },
   {
    "id": "ICE-01.63.28",
    "slug": "closed-account",
    "title": "Closed account message",
-   "what": "Someone tries to sign in to an account that was closed. Support can bring it back until the date shown.",
+   "what": "Someone tries to sign in to an account that was closed. ICE can bring it back until the date shown, when the person asks support.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "With the last date",
-    "When there is no date"
+    "With the last date: \"This account is closed; contact support before [date].\"",
+    "When there is no date: \"This account is closed; contact support.\""
    ],
-   "rules": [],
-   "figma": [],
+   "rules": [
+    "No sign-in code is sent for a closed account."
+   ],
+   "figma": [
+    {
+     "label": "A written list of errors, nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    }
+   ],
    "questions": [],
    "pictures": [
     {
@@ -385,7 +779,10 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "The product owner chose this on purpose: the message shows right after the password step.",
+   "also": [
+    "ICE-01.22.03"
+   ]
   },
   {
    "id": "ICE-01.63.29",
@@ -396,11 +793,13 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Ask for the link",
-    "Link sent",
-    "Opened from the email",
-    "Opened, with an authenticator app",
-    "Link no longer works"
+    "Ask for the link: \"Send a Registration Link\", \"Enter your email to start Organisation Registration on another device.\", buttons \"Send Email\" and \"Back to Registration\"",
+    "Link sent: \"Check your inbox for a link to start Organisation Registration on another device. Check your Spam/Junk folder too.\"",
+    "Asked again too soon: \"Please wait [time] before asking for another link.\"",
+    "Opened from the email: \"Continue Account Setup\", \"Continue setting up your Organisation on this device.\", button \"Continue Setup\"",
+    "Opened, with an authenticator app; wrong code: \"That code is not correct. Check your authenticator app and try again.\"",
+    "Opened, with a backup code: \"Enter one of the backup codes you saved when you turned on the authenticator app.\", field \"Backup code\", button \"Continue Setup\", links \"Use the authenticator app\", \"Can’t use either? Contact support.\" and \"Back to Login\"",
+    "Link no longer works: \"Setup link unavailable\", \"This link expired, was already used, or was replaced. Log in to continue setup or request a new link.\""
    ],
    "rules": [],
    "figma": [],
@@ -507,10 +906,13 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Already signed in",
-    "Terms and Privacy"
+    "Already signed in: \"You’re signed in\", \"This sign-in lasts until [time]\", button \"Log Out\"",
+    "Terms and Privacy: \"ICE Terms of Service and Privacy Policy\"",
+    "Terms pop-up on a phone"
    ],
-   "rules": [],
+   "rules": [
+    "The public page uses the same style as the Terms pop-up."
+   ],
    "figma": [
     {
      "label": "The Terms pop-up, already in Figma",
@@ -540,7 +942,10 @@
      "device": "phone"
     }
    ],
-   "note": "The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version."
+   "note": "The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version. The product owner chose this on purpose: the pop-up from Figma at sign-up, plus one public page in the same style.",
+   "also": [
+    "ICE-01.26"
+   ]
   },
   {
    "id": "ICE-01.63.32",
@@ -551,13 +956,16 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Authorised person",
-    "Admin controller",
-    "Confirmation not ticked",
-    "Details already in use",
-    "Link no longer works"
+    "Authorised person: \"Complete your ICE Account\", \"You have been nominated as the Authorised Person. Confirm your details and choose a password.\", tick box \"I confirm that I am authorised to represent this Organisation.\", button \"Confirm Account\"",
+    "Admin controller: \"You have been nominated as an Admin Controller. Confirm your details and choose a password.\", tick box \"I confirm that I am authorised to act as an Admin Controller.\"",
+    "Confirmation not ticked: \"Please complete your details and confirm that you are authorised.\"",
+    "Details already in use: \"These account details are already in use. Review the details or log in to your existing account.\"",
+    "Password changed in another window: \"Your password was just changed elsewhere. Enter a password again.\"",
+    "Link no longer works: \"Nomination link unavailable\", \"Ask the person who nominated you to review your details and send a new email.\""
    ],
-   "rules": [],
+   "rules": [
+    "The Authorised Person is legally responsible for the organisation. An Admin Controller runs it in ICE."
+   ],
    "figma": [],
    "questions": [],
    "pictures": [
@@ -618,7 +1026,7 @@
    "id": "ICE-01.63.04",
    "slug": "restore-closed-account",
    "title": "Bring back a closed account yourself",
-   "what": "An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that only ICE support brings an account back.",
+   "what": "An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.",
    "state": "not-built",
    "need": "choose",
    "launch": false,
@@ -628,7 +1036,7 @@
    ],
    "rules": [
     "A closed account is erased after 30 days.",
-    "Within those 30 days only ICE support can bring it back."
+    "Within those 30 days ICE can bring it back when the person asks support."
    ],
    "figma": [
     {
@@ -646,7 +1054,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Most likely nothing to draw: a newer decision leaves this to ICE support."
+   "note": "Most likely nothing to draw: a newer decision leaves this to ICE."
   },
   {
    "id": "ICE-01.12.07",

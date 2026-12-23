@@ -4,20 +4,28 @@
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
-The steps before you enter a call. You set your camera and microphone. If you were not invited, you wait in the waiting room until a host lets you in.
+The steps before you enter a call. You set your camera and microphone and press "Join Now". If you were not invited, you wait in the waiting room until a host lets you in.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Before%20joining%3A%20get%20ready%2C%20wait%20to%20be%20let%20in&part=ICE-01.22.02.08%20Before%20joining%3A%20get%20ready%2C%20wait%20to%20be%20let%20in)
 
-> Ships as built; the new design can come after launch. Only the waiting screen follows a frame. The other states have none.
+> The product owner chose this on purpose: the "Audio only" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word "WebRTC"; a simpler text is welcome. Ships as built; the new design can come after launch.
 
 ## Screens and states to draw
 
-- Get ready: camera, microphone and speaker
-- "Waiting to Join..."
-- "Still waiting?" with "Ask to join again"
-- "Join Request Denied", with a countdown until you can ask again
-- The final no: "The host declined your request to join"
-- "You Cannot Join": a host blocked you
+- Get ready: camera, microphone and speaker, with a small moving bar for "Microphone level"
+- On a phone: the people in the call as small pictures, "+3" for the rest, and "See all", which opens the full list
+- The words on the Join button while it works, one after the other: "Registering you for the call…", "Preparing your call connection…", "Initializing call media…", "Connecting to the call server…", "Joining the room…"
+- Joining did not work, with the button "Reconnect"
+- Access is blocked: "Microphone Access Denied", "Camera Access Denied" or "Camera and Microphone Access Denied" / "Allow camera and microphone access in your browser settings, then try again" / "Try Again"
+- The browser cannot make calls: "This browser can't make calls (no WebRTC). Use a current Chrome, Edge, Firefox or Safari."
+- The browser cannot share: "Screen sharing isn't available in this browser"
+- "Waiting to Join..." / "Please wait, the meeting host will let you in soon", with "Leave"
+- "Still waiting?" / "The host has not responded yet. You can ask to join again.", with "Ask to join again"
+- "Join Request Denied" / "A host denied your request to join this call", with "You can ask again in 30 s" counting down
+- The final no: "Join Request Denied" / "The host declined your request to join", with "Return to ICE Calls"
+- "You Cannot Join": a host does not let you in
+- The call is over: "This call has ended" / "Nobody is in this call any more", with "Return to ICE Calls"
+- The call is not there: the message "Call Not Found", then back to ICE Calls
 
 ## Rules the design must follow
 
@@ -25,11 +33,17 @@ The steps before you enter a call. You set your camera and microphone. If you we
 - A request waits 10 minutes, then the person can ask again.
 - There are 30 seconds between two requests.
 - The third refusal is final.
+- A person can join with no camera or microphone.
+- The host is asked only for calls that have a waiting room, and only for people who really asked to come in.
+- There is no "Audio only" switch here.
+- There is no meeting password.
+- No text promises encryption.
 
 ## In Figma
 
 - [Waiting to Join](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 - [Ready to Join?](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412571)
+- [Ready to Join?, with the button at rest](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24303-451246)
 
 *No picture yet.*
 

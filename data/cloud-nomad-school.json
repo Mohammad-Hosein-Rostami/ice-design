@@ -11,19 +11,23 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Versions tab with a list of versions",
-    "Upload a new version, with the optional note",
-    "Restore an old version, with the question before it happens",
+    "Versions tab with a list: \"Version [number]\", \"Current\", \"Restored from version [number]\", \"Restore version [number]\" and \"Download\"",
+    "\"Upload new version\", with the optional note",
+    "Short messages (toasts): \"New version uploaded\" and \"Version [number] restored\"",
+    "Restore an old version, with the question before it happens. Not built: today it restores at once",
     "The file has reached its version limit",
     "A new version was refused, with the reason",
-    "Loading, and could not load with Try again"
+    "Loading, and could not load with \"Try again\"",
+    "The tab on a phone"
    ],
    "rules": [
     "A file keeps up to 100 versions.",
     "Each version can carry a note of up to 256 characters.",
     "Restoring an old version never removes the newer ones.",
     "A restore also shows in the file's Activity tab.",
-    "When a new version is refused, the screen says why: storage is full, the version limit is reached, or the security scan found a problem."
+    "When a new version is refused, the screen says why: storage is full, the version limit is reached, or the security scan found a problem.",
+    "The organisation can keep fewer versions than 100.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -35,7 +39,9 @@
      "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77543"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Should ICE ask before it restores an old version? The newer versions stay, so nothing is lost. Without a question it is quicker. With one, nobody restores by mistake."
+   ],
    "pictures": [],
    "note": "Figma draws two tabs in the file details. Versions is a third tab that we added in our own design, so it has no frame. The redraw can come after launch."
   },
@@ -48,9 +54,9 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Normal page with the file name and Download",
-    "The link does not work",
-    "Loading, and could not load with Try again",
+    "Normal page: the file name and size, \"Available until [date]\", \"Download\" and the line \"Shared with you through ICE Cloud. Anyone with this link can download the file.\"",
+    "The link does not work: \"This link does not work\" with \"It may have expired or been turned off. Ask the person who shared it for a new link.\"",
+    "Loading, and could not load with \"Try again\"",
     "All of these on a phone"
    ],
    "rules": [
@@ -58,7 +64,9 @@
     "A wrong, ended, turned-off or removed link always shows the same message.",
     "That message never says which of these reasons it was.",
     "A link can have an end date.",
-    "For now a link can point to a file only; links to folders come later."
+    "For now a link can point to a file only; links to folders come later.",
+    "Planned: when an organisation is suspended, its links show the same \"This link does not work\" page.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -82,17 +90,20 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Organisation space with files and folders, as an ordinary staff member",
+    "Organisation space with files and folders, as an ordinary staff member. The title is \"Organisation\", with \"Organisation: [size] of [size] used\"",
     "The same page for someone who may delete and share",
+    "The menu of a file for someone who may not delete: no \"Move to trash\", \"Restore\" or \"Delete permanently\"",
     "Empty organisation space",
-    "Side menu with its own Organisation entry"
+    "Side menu with its own Organisation entry",
+    "The page on a phone"
    ],
    "rules": [
     "Every staff member can see the files and add new ones.",
     "Only the Admin Controller (the person who runs the organisation in ICE) and the roles they pick can delete, share and change settings.",
     "People who may not delete do not see delete buttons.",
     "Planned: Organisation gets its own entry in the side menu, separate from the person's own files.",
-    "Planned: the shared space is for staff only. Sponsored members (outside people an organisation brings in) keep only their own files."
+    "Planned: the shared space is for staff only. Sponsored members (outside people an organisation brings in) keep only their own files.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -113,16 +124,20 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Row of recent files on the home page, with See all",
-    "Full Recent page with a switch between My Files and Organisation",
-    "The row could not load, with Try again",
-    "Full page: loading, empty and could not load"
+    "Row of recent files on the home page, with \"See all\"",
+    "Full page \"Recent\" with a switch between My Files and Organisation",
+    "The row could not load, with \"Try again\"",
+    "Full page while it loads",
+    "Full page with nothing in it: \"No files yet\"",
+    "Full page that could not load, with \"Try again\"",
+    "The row and the page on a phone"
    ],
    "rules": [
     "Planned: the home page gets a row of recent files, and See all opens the full page.",
     "Planned: Recent then leaves the side menu.",
     "When there are no recent files, the row is hidden.",
-    "When the row fails to load, the file list below it still works."
+    "When the row fails to load, the file list below it still works.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -138,23 +153,33 @@
    "id": "ICE-01.19.01.05",
    "slug": "cloud-select-many-and-trash",
    "title": "Working with many files at once, and Deleted files",
-   "what": "A person ticks several files and a bar appears with actions for all of them. On the Deleted page they can bring files back or remove them for good, one page at a time.",
+   "what": "ICE Cloud is where people keep and share files. A person ticks several files and a bar appears with actions for all of them. On the Deleted page they can bring files back or remove them for good, one page at a time.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Bar that appears when files are ticked, on the file list",
-    "The same bar on the Deleted page",
-    "Question before files move to Deleted",
-    "Question before files are removed for good, with Delete page permanently",
-    "Result when some of the files were refused"
+    "Bar that appears when files are ticked: \"1 selected\" or \"[number] selected\", \"Download\", \"Move to…\", \"Move to trash\" and \"Clear selection\"",
+    "The same bar on the Deleted page: \"Restore\", \"Delete permanently\" and \"Clear selection\"",
+    "Deleted page with a switch between My Files and Organisation",
+    "The line at its top: \"Items in the trash are deleted permanently [number] days after they were moved there.\"",
+    "The other line, when nothing is set: \"Items in the trash stay until you restore them or delete them permanently.\"",
+    "The button \"Delete everything on this page permanently\"",
+    "Deleted page with nothing in it: \"The trash is empty\"",
+    "Question before one file moves to Deleted, and before many do. Not built: today they move at once",
+    "Question before one item goes for good: \"Delete permanently?\" with \"This item and everything in it will be deleted. You can't undo this.\"",
+    "Question before many go for good: \"Delete [number] items permanently?\" with \"These items and everything in them will be deleted. You can't undo this.\"",
+    "Result when some were refused: \"1 item was not changed: [reason]\" or \"[number] items were not changed: [reason]\"",
+    "The bar and the page on a phone"
    ],
    "rules": [
     "Delete actions show only for people who may delete.",
     "ICE asks \"are you sure?\" before it moves files to Deleted.",
     "ICE does not ask before it restores files.",
     "Removing files for good cannot be undone, and the question must say so.",
-    "When some files are refused, the message says which ones."
+    "When some files are refused, the message says why.",
+    "The organisation sets how many days files stay in Deleted.",
+    "Planned: the page is called \"Deleted\", as in Figma. The texts then say \"Deleted\" in place of \"trash\".",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -176,33 +201,70 @@
     {
      "label": "Delete window for one item",
      "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-68566"
+    },
+    {
+     "label": "Question before one file moves to Deleted",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-49976"
+    },
+    {
+     "label": "Short message after a file moved to Deleted",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-49847"
+    },
+    {
+     "label": "Question before a folder moves to Deleted",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76576"
+    },
+    {
+     "label": "Question before Restore. ICE does not ask this, so please do not use it",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-68567"
+    },
+    {
+     "label": "Short message after Restore",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71889"
+    },
+    {
+     "label": "Short message after an item went for good",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71417"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "The bar and Delete page permanently have no frame of their own. The redraw can come after launch."
+   "note": "The product owner chose this on purpose: ICE asks before files move to Deleted and does not ask before Restore. Figma does draw a question before Restore. The question before a file goes for good is in Figma and is built. The bar, the switch, the two lines and the button for the whole page have no frame. The redraw can come after launch."
   },
   {
    "id": "ICE-01.19.01.06",
    "slug": "cloud-settings",
    "title": "ICE Cloud settings for the organisation",
-   "what": "The person who runs the organisation decides here how files may be shared by link and how large a file may be.",
+   "what": "ICE Cloud is where people keep and share files. Here the organisation decides how files may be shared by link, how large a file may be, which kinds of file are blocked, and how long old things are kept.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Settings page",
-    "Shared links turned off for the organisation",
-    "Largest file size",
-    "Saved, and could not save",
-    "Loading, and could not load with Try again"
+    "Settings page as a whole, with \"Last changed [date]\" or \"Your organisation uses the default settings.\"",
+    "\"Sharing\": the switch \"Allow links to files for people outside the organisation\", with \"Anyone with such a link can download the file without signing in. Turning this off stops the links that already exist.\"",
+    "\"Uploads\": \"Largest file (MB)\" with \"Empty: the server's limit, [size].\"",
+    "A wrong size: \"Enter a size above 0 and no larger than the server's limit\"",
+    "\"Blocked file types\": \"File types nobody may upload, separated by commas, for example exe, bat. Empty: none.\"",
+    "A wrong file type: \"Use file types of letters, digits, - or _ only (at most 16 characters each, 100 in all)\"",
+    "\"Retention\" (how long things are kept): \"Leave a field empty to keep everything. What is due is deleted within the hour and cannot be brought back.\"",
+    "Its four fields: \"Empty the trash after (days)\", \"Versions kept per file\", \"Delete replaced versions after (days)\" and \"Delete item activity after (days)\"",
+    "The help under these fields: \"Empty: keep. Up to [number] days.\" and \"Empty: keep all. Up to [number].\"",
+    "A wrong number: \"Enter a whole number in the range shown, or leave it empty\"",
+    "Question before a shorter time is saved, which says what will be deleted. Not built, no words yet",
+    "Question before links are turned off. Not built, no words yet",
+    "Short message (toast): \"Settings saved\"",
+    "Could not save",
+    "Loading, and could not load with \"Try again\"",
+    "The page on a phone"
    ],
    "rules": [
     "Only the Admin Controller (the person who runs the organisation in ICE) and the roles they pick can change these settings.",
     "Other people do not see Settings in the menu.",
     "Shared links can be turned off for the whole organisation.",
     "The largest file is 25 MB at first, and the organisation can raise it up to 2 GB.",
-    "Some file types are always blocked."
+    "Some file types are always blocked.",
+    "A shorter time deletes old files, versions or activity within the hour. Nobody can bring them back.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -210,24 +272,32 @@
      "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
     }
    ],
-   "questions": [],
+   "questions": [
+    "\"Retention\" is a hard word. Is \"How long we keep things\" a better title? It is longer, but everyone understands it."
+   ],
    "pictures": [],
-   "note": "The redraw can come after launch."
+   "note": "All of this is our own design. Open for the product owner: today nothing asks \"are you sure?\" when a shorter time is saved, although it deletes things for good. We suggest a question first, so please draw it. The redraw can come after launch."
   },
   {
    "id": "ICE-01.19.01.07",
    "slug": "cloud-storage-per-member",
    "title": "Storage page, with storage per member",
-   "what": "Shows how much space files take. Each person sees their own storage; an admin also sees the whole organisation below it, member by member.",
+   "what": "ICE Cloud is where people keep and share files. The Storage page shows how much space files take. Each person sees their own storage; an admin also sees the whole organisation below it, member by member.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Storage page for an ordinary person",
-    "Storage page for an admin, with the organisation part below",
-    "List of members and how much each one uses",
+    "Storage page for an ordinary person: \"[size] of [size] used\", or \"[size] used\" when there is no limit",
+    "A line under the cards that says what else counts: the trash, older versions and files in Organisation. No words yet",
+    "Storage page for an admin, with the organisation part below: \"Where your organisation's ICE Cloud storage goes. Each copy and each version counts in full, as the storage limit counts them.\"",
+    "Three cards of the organisation part: \"Files\", \"In the trash\" and \"Older versions\", each with \"[number] items\"",
+    "List \"Members by storage used\" with \"Name\", \"Used\", \"Limit\" and \"No limit\"",
+    "A member who has no name: \"A member without a name\"",
+    "Nobody has files yet: \"No one has stored files yet\"",
     "Give one member their own limit",
-    "One part could not load while the rest still shows"
+    "Line for damaged files, for an admin. The words are in the part \"A damaged file\"",
+    "One part could not load while the rest still shows, with \"Try again\"",
+    "The page on a phone"
    ],
    "rules": [
     "Everyone sees their own storage first.",
@@ -235,7 +305,8 @@
     "ICE sets one limit for the organisation, and an admin can give a member their own limit.",
     "When there is a limit, the text reads \"X of Y\"; when there is none, it reads \"X used\".",
     "Four cards split the space: Images, Videos, Documents and Others.",
-    "When one part fails, it shows Try again and the other parts stay."
+    "When one part fails, it shows Try again and the other parts stay.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -249,7 +320,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The admin page is built. The page for every person is agreed but not built yet; today only admins can open Storage. The redraw can come after launch.",
+   "note": "The product owner chose this on purpose: each person sees their own use, and an admin also sees the total. The admin page is built. The page for every person is agreed but not built yet; today only admins can open Storage. Open for the product owner: is there one limit for the whole organisation only, or may an admin also give a member their own limit? The redraw can come after launch.",
    "also": [
     "ICE-01.11.01"
    ]
@@ -264,14 +335,21 @@
    "launch": true,
    "draw": [
     "Loading state of each page",
-    "Empty state of each page except Starred, which you already drew",
-    "Could not load, with Try again, for each page",
+    "Empty folder: \"This folder is empty\"",
+    "A search found nothing: \"Nothing matches your search\"",
+    "Recent with nothing in it: \"No files yet\"",
+    "Activity with nothing in it: \"No activity recorded yet\"",
+    "Starred with nothing in it. You drew this one with \"No Starred Item found!\"; ours says \"Star files and folders to find them here\"",
+    "Could not load, with \"Try again\", for each page",
     "Upload refused by the security scan",
-    "Each page on a tablet and on a phone, from 1024 down to 320 pixels wide"
+    "Each page on a tablet and on a phone, from 1024 down to 360 pixels wide"
    ],
    "rules": [
     "Every page that can fail offers Try again.",
-    "When the security scan refuses a file, the text is: \"This file can't be uploaded because our security scan found a problem with it. Please choose another file.\""
+    "When the security scan refuses a file, the text is: \"This file can't be uploaded because our security scan found a problem with it. Please choose another file.\"",
+    "An empty folder and a search with no result have different words.",
+    "Pages work in a browser down to 360 pixels wide.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -283,9 +361,11 @@
      "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Which words should the empty Starred page have, yours or ours? Yours says that nothing is there. Ours says how to put something there."
+   ],
    "pictures": [],
-   "note": "These states are built in our own design. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.",
+   "note": "The product owner chose this on purpose: 360 pixels is the smallest width. An older text here said 320. These states are built in our own design. The text for the security scan is approved but does not show yet. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.",
    "also": [
     "ICE-01.19.01",
     "ICE-01.59.04.01"
@@ -295,19 +375,29 @@
    "id": "ICE-01.19.01.09",
    "slug": "cloud-share-upload-folders",
    "title": "Sharing with an end date, upload progress and folder path",
-   "what": "A person shares a file or folder and can set a day when the access ends. They upload files or a whole folder and see how far it is. Inside a folder, a path at the top shows where they are.",
+   "what": "ICE Cloud is where people keep and share files. A person shares a file or folder and can set a day when the access ends. They upload files or a whole folder and see how far it is. Inside a folder, a path at the top shows where they are.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Share window with an end date for a person and for a link",
-    "Role list with Can view, Can edit and Can manage",
+    "Share window: \"Add people\", \"Find people by name\", the role, \"Ends (optional)\" and \"Add\"",
+    "Before anyone is found: \"Type at least [number] letters of a name\"",
+    "Nobody found: \"No one in the organisation has that name.\"",
+    "Role list with \"Can view\", \"Can edit\" and \"Can manage\"",
+    "List \"Who has access\", with \"Until [date]\" for each person",
+    "Nobody has access yet: \"Not shared with anyone yet.\"",
+    "Access that has ended: \"Ended [date]\"",
+    "Change the end date: \"Change end date\", \"New end date\", \"Save\", \"No end\" and \"Cancel\"",
+    "Question before a person loses access. Not built: \"Remove [name]\" works at once today",
+    "Short messages (toasts): \"Shared with [name]\", \"[name]'s role changed\", \"[name] no longer has access\", \"End date changed\" and \"End date removed\"",
+    "End date for a link",
     "Upload button with the choice File or Folder",
     "Upload card with several files: waiting, uploading, done, failed and cancelled",
     "Upload card folded",
     "Question when the person leaves during an upload",
     "Folder path at the top, also when it is very long",
-    "Inside a folder that someone else shared"
+    "Inside a folder that someone else shared: \"Shared with you as [role].\"",
+    "All of these on a phone"
    ],
    "rules": [
     "A person's access and a link can both have an end date.",
@@ -318,7 +408,8 @@
     "Planned: a small file shows \"uploading\" with no percentage.",
     "Planned: a cancel that comes too late shows the file as uploaded.",
     "Planned: leaving ICE Cloud during an upload asks first.",
-    "Uploading a folder with a name that already exists adds to the existing folder."
+    "Uploading a folder with a name that already exists adds to the existing folder.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -344,11 +435,25 @@
     {
      "label": "Nearest frame: Shared page. Inside a shared folder has no frame",
      "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-306935"
+    },
+    {
+     "label": "Manage access, fourth frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-41412"
+    },
+    {
+     "label": "Short message after sharing",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-42248"
+    },
+    {
+     "label": "Short message after sharing, second frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2565-264035"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Should ICE ask before it takes a person's access away? A question stops mistakes. Without it, it is quicker, and the person can be added again."
+   ],
    "pictures": [],
-   "note": "End dates and the folder path are built. The upload card with progress and Cancel is planned; today files go up one at a time with a single line of text. Can manage is a role we added, so it has no frame. The redraw can come after launch.",
+   "note": "The product owner chose this on purpose: the roles are \"Can view\", \"Can edit\" and \"Can manage\". Figma has Owner, Can View, Can Edit and No Access. ICE still shows Viewer, Editor and Manager today; that changes. End dates and the folder path are built. The upload card with progress and Cancel is planned; today files go up one at a time with a single line of text. The redraw can come after launch.",
    "also": [
     "ICE-01.59.04.02"
    ]
@@ -357,14 +462,17 @@
    "id": "ICE-01.19.01.10",
    "slug": "cloud-storage-full",
    "title": "Storage is full",
-   "what": "When there is no space left, new files cannot be uploaded. A notice at the top of the file pages tells the person what happened and what they can do.",
+   "what": "ICE Cloud is where people keep and share files. When there is no space left, new files cannot be uploaded. A notice at the top of the file pages tells the person what happened and what they can do.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
     "Notice for an admin",
     "Notice for an ordinary member",
-    "Upload card with the files that were not uploaded",
+    "Upload card with the files that were not uploaded, and a line on each that says why",
+    "The same notice after a new version or a copy did not fit",
+    "The notice goes away when there is room again",
+    "The notice on a phone",
     "Later version with an upgrade button"
    ],
    "rules": [
@@ -373,7 +481,8 @@
     "The upload stops at the first file that does not fit, and the files not sent are marked.",
     "An ordinary member does not see the organisation's limit.",
     "There is no upgrade button at launch; it comes once people can buy a plan.",
-    "Planned text: \"Your files are safe. Free up space or ask your admin for more\"."
+    "Planned text: \"Your files are safe. Free up space or ask your admin for more\".",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -463,7 +572,7 @@
      "device": "computer"
     }
    ],
-   "note": "The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations."
+   "note": "The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations. The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Open for the product owner: does the admin page for a Nomad stay?"
   },
   {
    "id": "ICE-01.12.14",
@@ -477,12 +586,14 @@
     "Open bell panel with entries for a Nomad",
     "Each kind of Collaboration entry, read and unread",
     "Empty bell panel",
+    "The panel while it loads, and could not load with \"Try again\"",
     "The same panel on a phone"
    ],
    "rules": [
     "A Nomad gets news about Collaboration only.",
     "A Nomad gets no news about Management Information, the reports an organisation sees.",
-    "Every entry opens the page it is about."
+    "Every entry opens the page it is about.",
+    "Uses the shared look of the section Shared pieces for the empty bell."
    ],
    "figma": [
     {
@@ -617,6 +728,7 @@
     "ICE Calls",
     "Groups",
     "Empty state of each page",
+    "Each page while it loads, and could not load with \"Try again\"",
     "The same pages on a phone"
    ],
    "rules": [
@@ -626,7 +738,8 @@
     "A Nomad has no \"All Contacts\" list until they apply to an organisation.",
     "Nomads and people in organisations can reach each other.",
     "A Nomad sees another Nomad's online status only when the two are connected.",
-    "A Nomad does not get Management Information, the reports an organisation sees."
+    "A Nomad does not get Management Information, the reports an organisation sees.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -648,11 +761,39 @@
     {
      "label": "Nearest frame for empty pages: Collaboration for staff",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "ICE Contacts for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9482-123153"
+    },
+    {
+     "label": "My Card and My Card Holder for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9482-125194"
+    },
+    {
+     "label": "New card request for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9486-128266"
+    },
+    {
+     "label": "Messages for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9498-129277"
+    },
+    {
+     "label": "Emails for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9498-130203"
+    },
+    {
+     "label": "ICE Calls for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-131660"
+    },
+    {
+     "label": "Groups for a Nomad, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-132550"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today these pages say \"coming soon\" for a Nomad. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section."
+   "note": "Today these pages say \"This page is coming soon\" for a Nomad. The product owner chose that on purpose until they are ready. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section."
   },
   {
    "id": "ICE-01.12.05",
@@ -669,14 +810,17 @@
     "Accepted",
     "Rejected",
     "Withdrawn, with the question before it happens",
-    "What the organisation sees: a new application, with Accept and Reject"
+    "What the organisation sees: a new application, with Accept and Reject",
+    "Loading, and could not send or load with \"Try again\"",
+    "The same on a phone"
    ],
    "rules": [
     "This comes after launch. At launch a Nomad joins an organisation only by invitation.",
     "There is one cover-letter template for everyone.",
     "A Nomad can withdraw while the application is waiting.",
     "The answer comes in the bell and by email.",
-    "An accepted Nomad gets Collaboration only, like a Sponsored member (an outside person an organisation brings in)."
+    "An accepted Nomad gets Collaboration only, like a Sponsored member (an outside person an organisation brings in).",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -694,7 +838,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss."
+   "note": "The product owner chose this on purpose: at launch a Nomad joins an organisation only by invitation, and applying comes later. Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss."
   },
   {
    "id": "ICE-01.12.08",
@@ -714,7 +858,8 @@
    "rules": [
     "This comes after launch, together with applying to an organisation.",
     "Only organisations that accept Nomads are listed.",
-    "An organisation chooses to be listed itself."
+    "An organisation chooses to be listed itself.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -728,7 +873,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "There is no frame for a computer. Finding a whole ecosystem, a family of organisations, comes later."
+   "note": "The product owner chose this on purpose: this comes after launch, because at launch a Nomad joins only by invitation. There is no frame for a computer. Finding a whole ecosystem, a family of organisations, comes later."
   },
   {
    "id": "ICE-01.50.01",
@@ -750,7 +895,8 @@
    "rules": [
     "At launch the zone shows \"coming soon\".",
     "The bar at the top shows the zones that fit what a person may use.",
-    "The pages are built after launch."
+    "The pages are built after launch.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
@@ -792,7 +938,642 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up."
+   "note": "The product owner chose this on purpose: Communication is a zone of its own and says \"coming soon\" at launch. The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up."
+  },
+  {
+   "id": "ICE-01.59.04.01.01",
+   "slug": "cloud-side-menu",
+   "title": "Side menu of ICE Cloud, with the storage meter",
+   "what": "ICE Cloud is where people keep and share files. The menu on the left leads to each list of files. At its foot a small meter shows how much space the person uses.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The whole menu, as planned: \"Home\", \"Organisation\", \"Shared\", \"Starred\", \"Deleted\", \"Storage\" and \"Settings\"",
+    "The menu for a person who may not open Organisation or Settings",
+    "The meter with a limit: \"[size] of [size]\"",
+    "The meter without a limit: \"[size] used\"",
+    "The meter while it loads",
+    "The meter could not load: no wrong number, and the menu still works",
+    "The narrow menu, without the meter",
+    "The menu on a phone"
+   ],
+   "rules": [
+    "Settings shows only to people who may change them.",
+    "Organisation shows only to people who may see its files.",
+    "Planned: Shared is one page with two tabs, \"With me\" and \"By me\".",
+    "Planned: the meter is hidden while My Sidebar (a person's own shortcuts) is open.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Side menu, also with storage used up",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=1644-464433"
+    },
+    {
+     "label": "The whole ICE Cloud section",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2565-264029"
+    },
+    {
+     "label": "Home, with the menu",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: we follow the menu in Figma and add Organisation and Settings, which have no frame. Today the menu says \"My Files\", \"Organisation\", \"Shared with me\", \"Shared by me\", \"Recent\", \"Starred\", \"Trash\", \"Storage\" and \"Settings\", and has no meter."
+  },
+  {
+   "id": "ICE-01.59.04",
+   "also": [
+    "ICE-01.59.04.01.05",
+    "ICE-01.59.03"
+   ],
+   "slug": "cloud-my-files",
+   "title": "My Files: the first page of ICE Cloud, and its filters",
+   "what": "ICE Cloud is where people keep and share files. My Files is the first page. A person sees their own files and folders, makes a folder, uploads, searches and filters.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "No file fits the filters: a sentence of its own with \"Clear filters\". It has no frame",
+    "The chosen filters as small chips, each with its own clear, and one to clear all",
+    "The page as built today: \"New folder\", \"Upload\", \"Your files: [size] of [size] used\" and \"Search in My Files\"",
+    "The menu of a row, with \"Move to…\", \"Copy to…\", \"Rename\", \"Share\", \"Details\" and \"Move to trash\"",
+    "The filters on a phone"
+   ],
+   "rules": [
+    "Planned: the page follows Figma, with a row of recent files, cards in two sizes, a list, and the columns Owner and Location.",
+    "Planned: the filters are type, date, people and place.",
+    "A folder that someone shared has no filters.",
+    "\"Nothing fits these filters\" is not the same as \"This folder is empty\".",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Home",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
+    },
+    {
+     "label": "Home as a list",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78779"
+    },
+    {
+     "label": "Home with larger cards",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78924"
+    },
+    {
+     "label": "Menus of the home page: upload and filters",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78632"
+    },
+    {
+     "label": "Filters with the date picker",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78917"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The page is simpler today than in Figma: only a table with name, date and size. It will follow Figma, so only the states above need a design."
+  },
+  {
+   "id": "ICE-01.59.18",
+   "slug": "cloud-upload-refused",
+   "title": "A file was not uploaded, and why",
+   "what": "ICE Cloud is where people keep and share files. A file can be refused before or during the upload. The person reads which file it is and what they can do.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "One file goes up today: \"Uploading [name]\" with a percentage",
+    "Done: \"1 file uploaded\" or \"[number] files uploaded\"",
+    "A folder was made: \"Folder created\"",
+    "Too large or empty: \"[name] was not uploaded: files must be between 1 byte and [size]\"",
+    "The kind of file is blocked: \"[name] was not uploaded: your organisation does not allow this file type\"",
+    "Any other reason: \"[name] was not uploaded: [reason]\"",
+    "The security scan refused it. Not built: \"This file can't be uploaded because our security scan found a problem with it. Please choose another file.\"",
+    "Several files were refused at once",
+    "The same reasons inside the upload card",
+    "The messages on a phone"
+   ],
+   "rules": [
+    "The message always names the file.",
+    "The other files of the same upload go on.",
+    "The text for the security scan is approved as it is.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Upload card with progress",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78330"
+    },
+    {
+     "label": "Short message after the upload",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78483"
+    },
+    {
+     "label": "Short message after a folder was made",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75794"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner approved the text for the security scan word for word. Figma draws the upload card and the message for a good upload. A refused file has no frame."
+  },
+  {
+   "id": "ICE-01.59.04.01.09",
+   "also": [
+    "ICE-01.19.05"
+   ],
+   "slug": "cloud-new-folder-and-rename",
+   "title": "New folder and Rename",
+   "what": "ICE Cloud is where people keep and share files. A person makes a new folder, or gives a file or folder a new name. When the name does not work, the reason shows at the field.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"New folder\" with the field \"Name\" and \"Create\"",
+    "Rename in its place, on the row or the card, with a wrong name",
+    "No name: \"Enter a name\"",
+    "A sign that is not allowed: \"A name cannot be . or .., or contain / or \\ or control characters\"",
+    "Too long: \"The name is too long: use a shorter one\"",
+    "The name exists: \"An item with this name is already in this folder\"",
+    "Short message (toast): \"Renamed\"",
+    "A new folder made inside the move window",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The name that was typed stays when it is refused.",
+    "Planned: renaming happens on the row or card, as in Figma. Enter saves and Escape stops.",
+    "Planned: only the name is selected, not the ending of the file.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Rename a file",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43838"
+    },
+    {
+     "label": "Short message after renaming",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2659-97791"
+    },
+    {
+     "label": "Rename a folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75883"
+    },
+    {
+     "label": "New folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75708"
+    },
+    {
+     "label": "New folder window",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76783"
+    },
+    {
+     "label": "Short message after a folder was made",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75794"
+    },
+    {
+     "label": "New folder inside the move window",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43226"
+    }
+   ],
+   "questions": [
+    "The text about signs that are not allowed is hard to read. Can you suggest a shorter one, for example \"Please do not use / or \\ in a name\"?"
+   ],
+   "pictures": [],
+   "note": "Today both use a small window. The errors have no frame."
+  },
+  {
+   "id": "CLOUD-NEW-01",
+   "slug": "cloud-move-and-copy",
+   "title": "Choose a folder: move and copy",
+   "what": "ICE Cloud is where people keep and share files. A person moves or copies files. A window shows the folders, with the path at the top, and they choose where the files go.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Move to…\" with the button \"Move here\"",
+    "\"Copy to…\" with the button \"Copy here\". It has no frame",
+    "A folder without folders in it: \"No folders here\"",
+    "The list of folders while it loads, and could not load with \"Try again\"",
+    "A folder that cannot be chosen, for example the folder that is being moved",
+    "\"Duplicate\": a copy in the same place, without a window",
+    "The window on a phone"
+   ],
+   "rules": [
+    "A folder cannot move into itself.",
+    "Planned: \"Duplicate\" comes next to \"Copy to\", as in Figma.",
+    "Planned: the name of a duplicate gets the word \"copy\" before its ending.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Move window",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43070"
+    },
+    {
+     "label": "Move window, second frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43383"
+    },
+    {
+     "label": "Move window, third frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43539"
+    },
+    {
+     "label": "Move window with Create New Folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43226"
+    },
+    {
+     "label": "Short message after Duplicate",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-47917"
+    },
+    {
+     "label": "Duplicate a folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76271"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our choice so far: \"Copy to\" stays and \"Duplicate\" is added. Figma has only \"Duplicate\"."
+  },
+  {
+   "id": "CLOUD-NEW-02",
+   "slug": "cloud-short-messages",
+   "title": "Short messages after an action on files",
+   "what": "ICE Cloud is where people keep and share files. A short message (toast) says that an action on one or many files worked.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Copied\"",
+    "\"Moved\" and \"[number] items moved\"",
+    "\"Moved to trash\" and \"[number] items moved to trash\"",
+    "\"Restored\" and \"[number] items restored\"",
+    "\"Deleted permanently\" and \"[number] items deleted permanently\"",
+    "Some were refused: \"1 item was not changed: [reason]\" and \"[number] items were not changed: [reason]\""
+   ],
+   "rules": [
+    "The message counts the items when there is more than one.",
+    "Planned: the messages use the words in Figma where a frame has them.",
+    "Planned: \"trash\" becomes \"Deleted\".",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "After an upload: \"File has been Uploaded Successfully\"",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78483"
+    },
+    {
+     "label": "After making a folder: \"Folder 'X' has been Created Successfully\"",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75794"
+    },
+    {
+     "label": "After moving",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43695"
+    },
+    {
+     "label": "After moving to Deleted",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-49847"
+    },
+    {
+     "label": "After Restore",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71889"
+    },
+    {
+     "label": "After removing for good",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71417"
+    },
+    {
+     "label": "After Duplicate",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-47917"
+    },
+    {
+     "label": "After renaming",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2659-97791"
+    },
+    {
+     "label": "After sharing",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-42248"
+    },
+    {
+     "label": "After copying a link",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78001"
+    }
+   ],
+   "questions": [
+    "Which words should we use for many items at once, for a copy, and for \"some were refused\"?"
+   ],
+   "pictures": [],
+   "note": "Figma has a message for one item after most actions. We found no frame for many items at once, for a copy, or for \"some were refused\". Our words are shorter and leave out \"Successfully\"."
+  },
+  {
+   "id": "ICE-01.59.17",
+   "slug": "cloud-action-refused",
+   "title": "Why an action on a file did not work",
+   "what": "ICE Cloud is where people keep and share files. When ICE cannot do what the person asked, a red message says why and, where possible, what to do.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"An item with this name is already in this folder\"",
+    "\"This file or folder no longer exists or you can't open it\"",
+    "\"Only items in the trash can be deleted permanently\"",
+    "\"Its folder is in the trash: restore the folder first\"",
+    "\"Too many at once: choose fewer files or a smaller folder\"",
+    "\"File storage is not available right now. Try again later.\"",
+    "\"The upload is not finished. Try again.\"",
+    "\"The upload lost its place. Try again.\"",
+    "\"Someone changed this item. Reload and try again.\"",
+    "\"Your organisation does not allow links to files\"",
+    "Already shared with this person. Not built, no words yet",
+    "The limit of people, links or versions is reached. Not built, no words yet",
+    "The message on a phone"
+   ],
+   "rules": [
+    "The message says what happened in plain words.",
+    "One item can have at most 200 people, 20 links and 100 versions.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the message after an upload. A refusal has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78483"
+    }
+   ],
+   "questions": [
+    "Please suggest words for \"already shared with this person\" and for each of the three limits."
+   ],
+   "pictures": [],
+   "note": "We found no frame for any of these."
+  },
+  {
+   "id": "CLOUD-NEW-03",
+   "slug": "cloud-shared-pages",
+   "title": "Shared with me and Shared by me",
+   "what": "ICE Cloud is where people keep and share files. One list has the files other people shared with the person. The other has what the person shared.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "With me: the line \"Files and folders others shared with you, the newest first. What you can do with each depends on the role they gave you.\"",
+    "By me: the line \"What you shared, and your own files others can open, the newest share first. Open Share on one to see or change who has it.\"",
+    "The column \"Shared\" with the date",
+    "Nothing with me: \"Nothing has been shared with you yet\"",
+    "Nothing by me: \"You have not shared anything yet\"",
+    "Inside a shared folder: \"Shared with you as [role].\"",
+    "One page with the two tabs and these lines",
+    "The page on a phone"
+   ],
+   "rules": [
+    "Planned: one page \"Shared\" with two tabs, \"With me\" and \"By me\", as in Figma.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Shared with me",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-308725"
+    },
+    {
+     "label": "Shared with me, as a list",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-308867"
+    },
+    {
+     "label": "Shared with me, with larger cards",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-309012"
+    },
+    {
+     "label": "Shared by me",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-58079"
+    }
+   ],
+   "questions": [
+    "Do the two lines that explain the lists stay? They help a new person. Without them there is more room for files."
+   ],
+   "pictures": [],
+   "note": "Today these are two pages. The lines that explain them are ours and have no frame."
+  },
+  {
+   "id": "CLOUD-NEW-04",
+   "slug": "cloud-details-and-activity",
+   "title": "Details of a file, and its activity",
+   "what": "ICE Cloud is where people keep and share files. A click on \"Details\" opens a panel with facts about a file or folder. The tab Activity lists what happened to it, one sentence each.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Panel with four tabs: \"Details\", \"Versions\", \"Sharing\" and \"Activity\"",
+    "Details: a large picture of the file, \"Type\", \"Size\", \"Space\", \"Created\", \"Modified\" and \"Your access\"",
+    "A file that has no picture, and a folder",
+    "Activity, about the file: \"[name] created this\", \"made this as a copy\", \"renamed this from [old] to [new]\", \"moved this\", \"moved this to the trash\" and \"restored this from the trash\"",
+    "Activity, about versions: \"uploaded version [number]\", \"restored version [number] as version [number]\" and \"Old versions [list] were removed by the organisation's retention settings\"",
+    "Activity, about people: \"shared this with [name] as [role]\", \"changed [name]'s access to [role]\" and \"stopped sharing this with [name]\". A share with all says \"everyone in the organisation\"",
+    "Activity, about links: \"made a link to this file\", \"changed when a link to this file ends\", \"turned off a link to this file\" and \"Someone downloaded this file through a link\"",
+    "Activity, about folders: \"stopped this folder taking access from the folders above it\" and \"let this folder take access from the folders above it\"",
+    "Activity, any other change: \"changed this\"",
+    "No activity: \"No activity recorded yet\"",
+    "Loading, and could not load with \"Try again\"",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "Each sentence starts with who did it, except a download by link.",
+    "The newest activity comes first.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "File info tab",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77355"
+    },
+    {
+     "label": "Folder info",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76360"
+    },
+    {
+     "label": "Activity tab",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77543"
+    },
+    {
+     "label": "Activity of a folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-87005"
+    }
+   ],
+   "questions": [
+    "Should sharing be a tab in the panel, as we built it, or a window of its own, as in Figma? In the panel everything is in one place. A window has more room for people and links."
+   ],
+   "pictures": [],
+   "note": "Figma has two tabs and a window of its own for sharing. Ours has four tabs. The list of activity is drawn; most of the sentences are ours."
+  },
+  {
+   "id": "CLOUD-NEW-05",
+   "slug": "cloud-damaged-file",
+   "title": "A damaged file",
+   "what": "ICE Cloud is where people keep and share files. In rare cases the content of a stored file is damaged and cannot be opened any more. ICE marks the file and says what the person can do.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The mark \"Damaged\" on a row and on a card",
+    "In Details: \"This file's stored content is damaged and cannot be downloaded. Restore an older version or upload a new one.\"",
+    "A damaged file among several to download: \"A damaged file cannot be downloaded. Leave it out of the selection.\"",
+    "On the Storage page, for an admin: \"[number] stored file contents are damaged. Their files are marked Damaged; restore an older version or upload a new one.\"",
+    "These on a phone"
+   ],
+   "rules": [
+    "A damaged file can still be seen, moved and deleted.",
+    "A damaged file cannot be downloaded.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: file info. A damaged file has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77355"
+    },
+    {
+     "label": "Nearest frame: Storage page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our own design; we found no frame."
+  },
+  {
+   "id": "CLOUD-NEW-06",
+   "slug": "cloud-share-everyone-and-folders-above",
+   "title": "Share with everyone, and access from the folders above",
+   "what": "ICE Cloud is where people keep and share files. A person can share with the whole organisation at once. A folder also takes over the people who have access to the folders above it, and that can be switched off.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Share with everyone in the organisation\"",
+    "The row \"Everyone in the organisation\" in the list of people",
+    "A person who has access \"Through a folder above\", without a way to remove them here",
+    "Only on a folder: the switch \"Pass down access from the folders above\", on",
+    "The same switch, off: \"Off: only the people given access here, and the space's managers, can open this folder.\"",
+    "Short messages (toasts): \"Access from the folders above stopped\" and \"Access from the folders above passes down again\"",
+    "Question before the switch goes off, because people lose access. Not built, no words yet",
+    "These on a phone"
+   ],
+   "rules": [
+    "A person who has access through a folder above cannot be removed here. That happens on the folder above.",
+    "Only a folder has the switch.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Manage access, with general access. The switch has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-39650"
+    }
+   ],
+   "questions": [
+    "Is \"Pass down access from the folders above\" easy to understand? If you know a shorter name for the switch, please suggest it."
+   ],
+   "pictures": [],
+   "note": "Our own design; we found no frame for the switch."
+  },
+  {
+   "id": "CLOUD-NEW-07",
+   "slug": "cloud-share-links",
+   "title": "Links to a file",
+   "what": "ICE Cloud is where people keep and share files. A person makes a link to a file and sends it to anyone, also outside ICE. They see the links they made and can turn each one off.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Links\" with the line \"Anyone holding a link can download this file without signing in.\"",
+    "Make one: \"Link ends (optional)\" and \"Make a link\"",
+    "The new link: \"Copy the link now: it is shown only once.\" with \"Copy\"",
+    "List \"Links made\": \"Made [date] by [name]\", \"Until [date]\" or \"Ended [date]\", and \"Revoke\"",
+    "No links: \"No links yet.\"",
+    "Links are turned off: \"Your organisation does not allow links to files.\"",
+    "Question before a link is turned off. Not built: \"Revoke\" works at once today",
+    "Short messages (toasts): \"Link made\", \"Link copied\" and \"Link revoked\"",
+    "Copying failed: \"The link could not be copied: select it and copy it yourself\"",
+    "These on a phone"
+   ],
+   "rules": [
+    "A link shows only once, right after it is made. Later only its dates show.",
+    "A link that was turned off cannot be turned on again; the person makes a new one.",
+    "A file can have up to 20 links.",
+    "The organisation can turn links off for everyone.",
+    "For now a link can point to a file only; links to folders come later.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Share window with a link",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-51865"
+    },
+    {
+     "label": "Share window, second frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-51889"
+    },
+    {
+     "label": "Manage access, with \"Anyone with link\"",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-40513"
+    },
+    {
+     "label": "Short message after copying a link",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78001"
+    },
+    {
+     "label": "Copy the link of a folder. This comes later",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76184"
+    }
+   ],
+   "questions": [
+    "\"Revoke\" is a hard word. Is \"Turn off\" better? It is plain and matches the other texts.",
+    "Should ICE ask before a link is turned off? The link stops for everyone who has it. A question stops mistakes; without it, it is quicker."
+   ],
+   "pictures": [],
+   "note": "Figma has a window to share by message, email or link; that is planned. The list of links, \"shown only once\" and turning a link off have no frame."
+  },
+  {
+   "id": "ICE-01.12.06",
+   "slug": "become-a-nomad-too",
+   "title": "Become a Nomad too",
+   "what": "A Nomad is a person who uses ICE without an organisation. A person who already has ICE through an organisation can add a Nomad membership of their own to the same account.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The person has asked and waits: the membership is not active yet",
+    "It could not be sent, with \"Try again\"",
+    "The person already is a Nomad",
+    "The code from the email is wrong or too old",
+    "The flow on a phone"
+   ],
+   "rules": [
+    "Planned: this comes after launch.",
+    "At launch a person becomes a Nomad only by invitation.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "The whole flow: explore, confirm the email, confirm the details, waiting",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4146-158170"
+    },
+    {
+     "label": "First step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4174-185051"
+    },
+    {
+     "label": "Confirm step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4146-160973"
+    },
+    {
+     "label": "Start of the Nomad setup",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8254-224090"
+    },
+    {
+     "label": "The setup has started, the membership is not active yet",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4288-23256"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: at launch a person becomes a Nomad only by invitation. Figma draws the flow when all goes well; the states above are missing. Open for the product owner: when does this come, and can one account hold both memberships? Please wait for that answer."
   }
  ]
 }

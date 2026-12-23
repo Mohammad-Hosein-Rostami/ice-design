@@ -8,22 +8,26 @@ A Collab Group is a group of ICE users who work together. Its owner can give the
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20the%20owner%20hands%20over%20and%20leaves&part=ICE-01.57.30%20Groups%3A%20the%20owner%20hands%20over%20and%20leaves)
 
-> The rules marked Planned still wait for a final yes from the product owner.
+> The product owner chose this on purpose: handing over a group stays, and only the owner can do it. The texts are not written yet; please suggest them. The rule marked Planned still waits for a final yes. The Messages section has the same flow for a chat group; one design can serve both.
 
 ## Screens and states to draw
 
-- Leave group, as the owner: pick a new owner first
+- The owner tries to leave: the message that a new owner comes first. Today: "The Group owner cannot leave the Group"
 - Pick the new owner from the members
-- The question before handing over
-- Done, and the hand-over failed
+- The question before handing over, with the name of the new owner
+- Short message (toast) after handing over
+- The hand-over failed
 - The owner is the only member
+- The same on a phone
 
 ## Rules the design must follow
 
-- Planned: the owner picks a new owner, confirms, and only then can leave.
+- The owner picks a new owner, confirms, and only then can leave.
 - The new owner must already be a member of the group.
-- Planned: only the owner makes or removes group admins.
-- When an owner leaves the organisation, the group goes to the member who has been in it longest.
+- Only the owner can hand the group over.
+- Only the owner can take the admin role away from someone.
+- Planned: when an owner leaves the organisation, the group goes to the member who has been in it longest.
+- Uses the shared look of the section Shared pieces.
 
 ## Questions for you
 

@@ -22,6 +22,7 @@ The Help & Support page. A person reads common questions, or types a question an
 - The thumbs up or down could not be saved
 - An open article
 - Phone layout of the list and of the answer
+- Texts today: "No help article matches your question"; "Help articles that may answer it"; "Contact support"; "Thanks for your feedback"; "This answer is no longer available. Ask your question again."
 
 ## Rules the design must follow
 
@@ -31,6 +32,7 @@ The Help & Support page. A person reads common questions, or types a question an
 - There is always a way on: Try again or Contact support.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- Loading, empty and "could not load" follow the parts with those names in the section "Shared pieces: one look for every small thing".
 
 ## In Figma
 

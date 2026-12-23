@@ -8,7 +8,7 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20Links%20and%20My%20Sidebar%3A%20loading%2C%20failed%20and%20empty&part=ICE-01.62.04%20Quick%20Links%20and%20My%20Sidebar%3A%20loading%2C%20failed%20and%20empty)
 
-> The limits and the hidden-link rule still wait for a final yes.
+> The limits and the hidden-link rule still wait for a final yes. The words for loading and for "could not load" are not written yet.
 
 ## Screens and states to draw
 
@@ -17,6 +17,8 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 - My Sidebar could not load, with Try again
 - A change could not be saved, with the reason
 - Empty Content tab and Workflow tab in Add Quick Links
+- Texts, Quick Links empty: "No Quick Links Yet"; "Add Links you Use Most from Different Zones for Faster Access"; button "Add from the List"
+- Texts, My Sidebar empty: "Your sidebar is Empty"
 
 ## Rules the design must follow
 
@@ -26,6 +28,7 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 - The Tips button shows only on pages that have tips.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- Loading, empty and "could not load" follow the parts with those names in the section "Shared pieces: one look for every small thing".
 
 ## Questions for you
 
@@ -38,6 +41,8 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 - [Quick Links](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191)
 - [Quick Links icons](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=45-83711)
 - [Tips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931)
+- [Quick Links, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4049-104869)
+- [My Sidebar, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4044-102865)
 
 ## What it looks like today
 

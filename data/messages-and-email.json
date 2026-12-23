@@ -14,13 +14,17 @@
    "need": "choose",
    "launch": true,
    "draw": [
-    "Search field empty, and with text",
+    "Search field empty, with \"Search mail\" in it",
+    "Search field with text, and a way to clear it",
     "Search results",
-    "Search finds nothing",
+    "Search finds nothing: \"No conversations match these filters\"",
+    "Search used together with read status or flagged mails",
     "The field on a phone"
    ],
    "rules": [
-    "The search looks in the subject and in the text."
+    "The search looks in the subject and in the text.",
+    "The search works in every folder, together with the other filters.",
+    "\"Nothing found\" and \"this folder is empty\" are two situations and need two texts."
    ],
    "figma": [
     {
@@ -58,12 +62,13 @@
    "need": "choose",
    "launch": true,
    "draw": [
-    "The box off and on, if it stays",
+    "The box \"Flagged only\", off and on, if it stays",
     "The folder entry for flagged mails",
-    "No flagged mails"
+    "No flagged mails",
+    "The box next to the sort icon and its menu (All, Unread, Read)"
    ],
    "rules": [
-    "Planned: no pop-up message shows after a mail is flagged."
+    "No short message (toast) shows after a mail is flagged."
    ],
    "figma": [
     {
@@ -73,6 +78,10 @@
     {
      "label": "Flag label in Figma",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24722-450717"
+    },
+    {
+     "label": "Sort icon with All, Unread and Read",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19822-406618"
     }
    ],
    "questions": [
@@ -91,7 +100,7 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message."
   },
   {
    "id": "ICE-01.54.17",
@@ -102,12 +111,13 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Deleted folder with the notice",
-    "Empty Deleted folder"
+    "Deleted folder with the notice. Text today: \"Messages in Trash are automatically deleted after 30 days\"",
+    "Empty Deleted folder",
+    "The notice on a phone"
    ],
    "rules": [
     "Mails in Deleted are removed for good after 30 days.",
-    "The folder is called \"Deleted\", not \"Trash\"."
+    "The folder is called \"Deleted\", not \"Trash\". The notice text must use that name too."
    ],
    "figma": [
     {
@@ -117,29 +127,36 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The notice stays as it is until your version comes."
+   "note": "The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma."
   },
   {
    "id": "ICE-01.54.18",
    "slug": "email-errors",
    "title": "Email: error messages",
-   "what": "What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent.",
+   "what": "What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent. Most errors show as a bar above the list, the open mail or the writing form.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Folders or list could not load, with Try again",
-    "No access",
-    "A field is wrong, such as the receiver or the subject",
-    "Too many mails, with a countdown",
-    "Offline",
-    "Email is not available right now"
+    "The error bar above the mail list, above an open mail, and above the writing form",
+    "Mail not sent: \"Email could not be sent. Check your draft and try again.\" with the button \"Retry\"",
+    "Not signed in any more: \"Sign in to continue\"",
+    "No access: \"You do not have access to this content\"",
+    "A field is wrong, such as the receiver or the subject: \"Check the highlighted fields and try again\", with a text under the field",
+    "Too many mails: \"Too many requests — try again after the waiting period\", with the countdown \"Try again in 30 seconds\"",
+    "No connection: \"Unable to connect — try again\"",
+    "The mail is gone: \"This item is no longer available\"",
+    "The mail changed somewhere else: \"This item changed — refresh and try again\"",
+    "Any other error: \"Something went wrong — try again\"",
+    "Email is not available right now",
+    "The error bar on a phone"
    ],
    "rules": [
     "A field error names the field in the person's own language.",
     "What the person typed stays after an error.",
     "A person can send up to 60 mails in an hour.",
-    "A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters."
+    "A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters.",
+    "The button to try again works only after the countdown ends."
    ],
    "figma": [
     {
@@ -153,7 +170,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Some field errors still show a technical name today. That is being fixed."
+   "note": "The texts are the ones people see today. You may suggest better ones."
   },
   {
    "id": "ICE-01.54.19",
@@ -167,15 +184,22 @@
     "Row at the end of the list while more mails load",
     "More mails could not load",
     "End of the list",
-    "Or: Previous and Next, if they stay"
+    "The same inside a long conversation",
+    "Or, if they stay: \"Previous\", \"Next\" and the page number, such as \"2 / 7\"",
+    "\"Select this page\" at the top of the list"
    ],
    "rules": [
-    "Planned: more mails load while the person scrolls, as in Figma, with a loading row at the end."
+    "Planned: more mails load while the person scrolls, as in Figma, with a loading row at the end.",
+    "\"Select this page\" selects only the mails on the page, not all mails in the folder."
    ],
    "figma": [
     {
      "label": "Email page with a scrolling list",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    },
+    {
+     "label": "Mail list while it loads",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922"
     }
    ],
    "questions": [
@@ -199,20 +223,23 @@
    "id": "ICE-01.54.20",
    "slug": "email-writing-dialogs",
    "title": "Email: dialogs while writing",
-   "what": "Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away or closed.",
+   "what": "Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away. The question on closing is already in Figma.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Draft was changed somewhere else",
-    "Not certain that the mail was sent",
-    "Throw this draft away?",
-    "Close with unsaved changes?",
+    "Draft was changed somewhere else: \"This draft changed in another session. Reload the latest version before saving or sending. Your edits are kept until you choose to reload.\" with the button \"Reload Draft\"",
+    "The question after \"Reload Draft\": \"Reload the latest draft and replace your unsaved edits?\"",
+    "Not certain that the mail was sent: \"Delivery is not confirmed yet. Retry this send to check the same message before making further edits.\" with the button \"Retry send\"",
+    "Throw the draft away: \"Discard this draft and its unsaved edits?\"",
+    "Buttons while something is being saved or sent: \"Working…\"",
     "Writing page with its buttons"
    ],
    "rules": [
     "Drafts save by themselves while the person writes.",
-    "A second try never sends the same mail twice."
+    "A second try never sends the same mail twice.",
+    "Nothing the person typed is lost without a yes.",
+    "Closing a new mail uses the question you drew: \"Do You want this Email to be Saved as Draft?\" with \"Delete Email\" and \"Save as Draft\"."
    ],
    "figma": [
     {
@@ -222,13 +249,21 @@
     {
      "label": "Writing page",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20395-407006"
+    },
+    {
+     "label": "The question on closing a new mail. This one is drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25864-476791"
+    },
+    {
+     "label": "The same question in the phone app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200401"
     }
    ],
    "questions": [
     "The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma."
    ],
    "pictures": [],
-   "note": ""
+   "note": "The question on closing needs no new drawing. Our version still uses other words and will follow your frame."
   },
   {
    "id": "ICE-01.54.21",
@@ -237,17 +272,20 @@
    ],
    "slug": "email-delete-draft",
    "title": "Email: delete a draft",
-   "what": "In ICE Email, a person deletes a draft from the Drafts list. A small question comes first.",
+   "what": "In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Drafts list with a Delete action",
-    "The question before deleting",
-    "The short message after"
+    "Drafts list with a Delete action on one row",
+    "Several drafts selected, with Delete",
+    "The question before deleting, for one draft and for several",
+    "The short message (toast) after",
+    "The draft could not be deleted"
    ],
    "rules": [
-    "A draft can be deleted from the list, without opening it."
+    "A draft can be deleted from the list, without opening it.",
+    "A deleted draft is gone for good. It does not go to the Deleted folder."
    ],
    "figma": [
     {
@@ -269,29 +307,36 @@
     {
      "label": "Written email flows",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31638-529906"
+    },
+    {
+     "label": "Nearest question: \"Are You sure You want to Delete this Email?\" with Cancel and Delete",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-580133"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today a draft can only be thrown away from inside the writing page."
+   "note": "Today a draft can only be thrown away from inside the writing page, with \"Discard Draft\". After that \"Draft discarded\" shows. The texts for the list are not written yet."
   },
   {
    "id": "ICE-01.54.22",
    "slug": "email-on-phones",
    "title": "Email on phones and tablets",
-   "what": "ICE Email in a phone or tablet browser. The folders sit above the list, and a mail opens in place of the list.",
+   "what": "ICE Email in a phone or tablet browser. The folders sit above the list. A mail opens in place of the list and takes the full width.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
     "Mail list on a phone",
     "Folders on a phone",
-    "Reading a mail on a phone",
+    "Search and filters on a phone",
+    "Reading a mail on a phone, with \"Back\" to the list",
     "Writing a mail on a phone",
+    "Errors and empty folders on a phone",
     "Tablet width"
    ],
    "rules": [
-    "Everything must work down to 360 pixels wide."
+    "Everything must work down to 360 pixels wide.",
+    "One column shows at a time: the list, or one mail."
    ],
    "figma": [
     {
@@ -312,7 +357,374 @@
      "device": "computer"
     }
    ],
-   "note": "On a phone the filters take half of the screen today. The picture still shows the folder names Trash and Junk. They become Deleted and Spam."
+   "note": "On a phone the filters take half of the screen today. The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The phone app frames show the folders, swipe, select and writing. They do not show search, labels, signature or errors."
+  },
+  {
+   "id": "ICE-01.54.01",
+   "slug": "email-empty-and-loading",
+   "title": "Email: empty and loading",
+   "what": "What people see in ICE Email when a folder is empty, when no mail is open, and while mails load.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Empty folder, with its own text for Inbox, Sent, Spam, Deleted and flagged mails",
+    "Filters or search find nothing: \"No conversations match these filters\"",
+    "No drafts: \"No drafts saved\"",
+    "No mail chosen yet, on the right side: \"Select a conversation to read its messages\"",
+    "Conversation without messages: \"No messages in this conversation\"",
+    "Folder list and mail list while they load",
+    "Open mail while it loads"
+   ],
+   "rules": [
+    "An empty folder and a search without a result need two texts. Today both say \"No conversations match these filters\"."
+   ],
+   "figma": [
+    {
+     "label": "Empty email page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476117"
+    },
+    {
+     "label": "Mail list while it loads",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922"
+    }
+   ],
+   "questions": [
+    "Is the empty email page in Figma final, and is it for every folder?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.54.14",
+   "slug": "email-success-messages",
+   "title": "Email: short messages after an action",
+   "what": "A short message (toast) in ICE Email that says an action worked.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "\"Email sent\"",
+    "\"Draft saved\"",
+    "\"Draft discarded\"",
+    "\"Marked as read\" and \"Marked as unread\"",
+    "\"Moved to trash\", which becomes the Deleted folder",
+    "\"Moved to junk\", which becomes the Spam folder",
+    "\"Moved to inbox\"",
+    "\"Permanently deleted\""
+   ],
+   "rules": [
+    "Flagging a mail shows no short message.",
+    "Today the text is the same for one mail and for several.",
+    "The texts must use the folder names Deleted and Spam."
+   ],
+   "figma": [
+    {
+     "label": "Short message in Email, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606"
+    }
+   ],
+   "questions": [
+    "Should the text change when several mails are moved or deleted, for example with a number?"
+   ],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: flagging a mail shows no short message."
+  },
+  {
+   "id": "ICE-01.54.09",
+   "slug": "email-recipients",
+   "title": "Email: choosing the receivers",
+   "what": "In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from a list.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "List open under the field, with the help line \"Choose ICE contacts, shared group members, or people in this conversation\"",
+    "People picked, shown in the field",
+    "List while it loads",
+    "\"Load more recipients\" at the end of the list",
+    "No match. Today: \"There isn't any data to show\"",
+    "The list on a phone"
+   ],
+   "rules": [
+    "Only people the sender may write to are in the list.",
+    "A free email address cannot be typed until outside mailboxes are connected."
+   ],
+   "figma": [
+    {
+     "label": "To, Cc and Bcc fields. The list with help line is not drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26740-441634"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.54.04.05",
+   "slug": "email-attachments",
+   "title": "Email: attached files",
+   "what": "Files in an ICE Email, while writing and in a received mail. Each file is checked for viruses first.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Attachments\" with \"Add Attachment\"",
+    "File row with name, size and \"Remove\"",
+    "File is being checked: \"Scanning\"",
+    "File is fine: \"Ready to download\"",
+    "File was refused: \"File rejected\"",
+    "File without a known name: \"Attachment 1\"",
+    "Too large together: \"Attachments must total no more than 25 MiB\"",
+    "Too many files: a text when someone adds an 11th file",
+    "The rows on a phone"
+   ],
+   "rules": [
+    "A mail can have up to 10 files, 25 MB in total.",
+    "A file can be opened only after the virus check."
+   ],
+   "figma": [
+    {
+     "label": "Add an attachment",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-585704"
+    },
+    {
+     "label": "Note about attachments",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26786-441927"
+    },
+    {
+     "label": "Reply with a file",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24582-450405"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The three states of the check are not in Figma. The text for the 11th file is not built or written yet; please suggest one."
+  },
+  {
+   "id": "ICE-01.54.25",
+   "also": [
+    "ICE-01.54.26"
+   ],
+   "slug": "email-labels",
+   "title": "Email: labels",
+   "what": "A person makes labels, such as \"Work\", and puts them on mails to sort them. Each label has a name and a colour.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Labels in the side column, under the folders",
+    "No labels yet",
+    "New label: name and colour",
+    "Edit a label: name and colour",
+    "This name is already used",
+    "The name is empty or too long",
+    "The highest number of labels is reached",
+    "The question before deleting a label. It says that the mails stay",
+    "Labels on a row in the mail list, also with many labels",
+    "Labels in an open mail",
+    "Choose labels for one mail",
+    "Choose labels for several mails, when only some of them have the label",
+    "List that shows only one label",
+    "That list with no mails",
+    "Labels could not load or save",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Only the person sees their own labels. The sender and the other receivers do not.",
+    "Two labels cannot have the same name. Capitals make no difference.",
+    "Labels go on mails, not on drafts.",
+    "Deleting a label keeps the mails.",
+    "A reply, and a move to Deleted and back, keep the labels.",
+    "The label filter works together with folder, search and unread.",
+    "Planned: a name has 1 to 50 characters.",
+    "Planned: 8 fixed colours, up to 100 labels, up to 20 on one mail."
+   ],
+   "figma": [
+    {
+     "label": "Email page, nearest frame. The labels would sit in the folder column",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    }
+   ],
+   "questions": [
+    "Which 8 colours fit the ICE style?"
+   ],
+   "pictures": [],
+   "note": "The product owner decided that labels ship at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.54.27",
+   "slug": "email-signature",
+   "title": "Email: signature",
+   "what": "A person writes their own closing text once. ICE puts it into every new mail.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Signature in the settings, empty",
+    "Signature written and saved",
+    "Switch to turn it on or off",
+    "Switch to use it in replies too",
+    "The text is too long",
+    "Saving failed",
+    "The signature in a new mail",
+    "The signature in a reply, above the older text",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The person sees the signature in the mail and can change or remove it before sending.",
+    "It can have simple formatting and links, no pictures.",
+    "At first it is empty and both switches are off.",
+    "The text has a maximum length (10 KB).",
+    "Planned: one signature for each person."
+   ],
+   "figma": [
+    {
+     "label": "Note about ready-made signatures for outside mailboxes. It is not this screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26185-474814"
+    }
+   ],
+   "questions": [
+    "Where should the signature sit: in Account Settings, or in Email itself?"
+   ],
+   "pictures": [],
+   "note": "The product owner decided that the signature ships at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.54.24",
+   "slug": "email-connect-outside-mailbox",
+   "title": "Email: connect a Gmail or Outlook mailbox",
+   "what": "A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE Email. The phone app has frames for this. The website has none.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "No outside mailbox connected yet",
+    "Choose Gmail or Outlook",
+    "Going to the sign-in page of Google or Microsoft",
+    "Back in ICE: connected",
+    "Back in ICE: the person refused or cancelled",
+    "Mails are being loaded for the first time",
+    "Switch between mailboxes",
+    "The sign-in ran out, sign in again",
+    "The company's own admin must allow it first",
+    "The question before disconnecting a mailbox",
+    "The mailbox could not be reached",
+    "The same on a phone"
+   ],
+   "rules": [
+    "A person can connect more than one mailbox.",
+    "The sign-in itself happens on the page of Google or Microsoft, not in ICE."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: list of accounts with \"+ Add Account\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200397"
+    },
+    {
+     "label": "Phone app: Google sign-in",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=53332-350049"
+    },
+    {
+     "label": "Phone app: inbox of a connected account",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40538-295424"
+    },
+    {
+     "label": "Phone app: rule for the message \"Your Email Accounts Have Synced Successfully\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21942-140548"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the website are not written yet."
+  },
+  {
+   "id": "ICE-01.54.07",
+   "slug": "email-no-permission-or-plan-limit",
+   "title": "Email: not allowed, or plan limit reached",
+   "what": "What people see in ICE Email when their role does not allow something, or when their organisation's plan is used up.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Email page for a person who may not read mail: \"You do not have access to this content\"",
+    "Email page for a person who may read but not write",
+    "An action is refused: \"This action is not allowed\"",
+    "The plan is used up: \"You have reached your plan's limit for this. See Billing in your account.\"",
+    "Buttons that are hidden or grey"
+   ],
+   "rules": [
+    "Reading, writing and deleting are three separate rights.",
+    "A button the person may not use is hidden or grey."
+   ],
+   "figma": [
+    {
+     "label": "Email page, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    }
+   ],
+   "questions": [
+    "When a button is grey, should a short text say why?"
+   ],
+   "pictures": [],
+   "note": "One look for this in Email and in Messages would be best."
+  },
+  {
+   "id": "EMAIL-NEW-01",
+   "slug": "text-editor-states",
+   "title": "Text editor: error, grey and narrow",
+   "what": "The box where a person writes an ICE Email, with buttons for bold, italic, underline, lists and alignment. Other pages use the same box.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Empty box with \"Write your message…\"",
+    "Box with an error text under it",
+    "Box in grey, when it cannot be used",
+    "Narrow box: how the buttons fit on a phone"
+   ],
+   "rules": [
+    "In Email the box has no picture button. Other pages have one."
+   ],
+   "figma": [
+    {
+     "label": "Writing box in Email. The toolbar is drawn, these states are not",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=38132-645126"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "CHAT-NEW-01",
+   "slug": "file-uploader-states",
+   "title": "File upload box: refused files and loading",
+   "what": "A box where people drop or choose files. It is used for the picture of a new chat group, and in School, Data Contacts, groups and calls.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Empty box with the size line: \"Max size 5 MB\" (the number changes)",
+    "A file is dragged over the box",
+    "Upload running, with a layer over the box",
+    "File row with a remove button",
+    "Refused files: a red panel with each file, its size and the reason, such as \"photo.png is larger than 5 MB\"",
+    "A file of the wrong type",
+    "The box on a phone"
+   ],
+   "rules": [
+    "A file that is too large or of the wrong type is refused before it is uploaded."
+   ],
+   "figma": [
+    {
+     "label": "Picture of a group, nearest frame. The red panel is not drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
   },
   {
    "id": "ICE-01.55.21",
@@ -323,18 +735,22 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Search bar empty, and with text",
-    "Search finds chats",
-    "Search finds nothing",
+    "Search bar empty, with \"Search\" in it",
+    "Search bar with text",
+    "Results: people, groups and messages",
+    "Search finds nothing: \"No results for “holiday”\" (with the searched word), or only \"No results found\"",
+    "A long list of results that scrolls",
     "Search bar on a phone"
    ],
    "rules": [
     "A search can be up to 200 characters.",
-    "A long list of results has a maximum height and scrolls."
+    "A long list of results has a maximum height and scrolls.",
+    "The search finds people, groups and messages.",
+    "On a phone the bar is hidden while a chat is open."
    ],
    "figma": [
     {
-     "label": "Messages, nearest frame",
+     "label": "Messages with the filter bar as drawn: three dropdowns and a search",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980"
     },
     {
@@ -343,7 +759,7 @@
     }
    ],
    "questions": [
-    "Is one search field right, or should the three dropdowns return (ecosystem, organisation, type of contact)? One field is simpler. We did not find the frame the dropdowns came from. If you know it, please send it."
+    "Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations."
    ],
    "pictures": [
     {
@@ -358,16 +774,31 @@
    "id": "ICE-01.55.22",
    "slug": "messages-errors",
    "title": "Messages: error messages",
-   "what": "What people see in the ICE chat when a message is not sent, when they have no access, or when they send too many messages.",
+   "what": "What people see in the ICE chat when something goes wrong. A red bar comes above the chat. The same bar shows in the New Message drawer and in the topics panel.",
    "state": "built",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "A message was not sent, with Try again",
-    "No access to this chat",
-    "Too many messages, wait a moment"
+    "The red bar with a close button, above the chat",
+    "The bar inside the New Message drawer and the topics panel",
+    "A message was not sent, with a button to try again",
+    "Not signed in any more: \"Sign in to continue\", with a button to sign in",
+    "No access: \"You do not have access to this content\"",
+    "Not allowed: \"This action is not allowed\"",
+    "Wrong input: \"Check the highlighted fields and try again\"",
+    "Too many messages: \"Too many requests — try again after the waiting period\", with a countdown",
+    "No connection: \"Unable to connect — try again\"",
+    "The message or chat is gone: \"This item is no longer available\"",
+    "Changed somewhere else: \"This item changed — refresh and try again\"",
+    "The person closed the account: \"This person is no longer available on ICE\"",
+    "The group owner wants to leave: \"Transfer ownership before leaving this Group\"",
+    "Any other error: \"Something went wrong — try again\"",
+    "The bar on a phone"
    ],
-   "rules": [],
+   "rules": [
+    "The button to try again works only after the countdown ends.",
+    "The text the person typed stays in the field when sending fails."
+   ],
    "figma": [
     {
      "label": "Messages, nearest frame",
@@ -378,9 +809,11 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185"
     }
    ],
-   "questions": [],
+   "questions": [
+    "What should the two buttons in the bar say? We suggest \"Try again\" and \"Sign in\"."
+   ],
    "pictures": [],
-   "note": ""
+   "note": "The texts are the ones people see today. You may suggest better ones."
   },
   {
    "id": "ICE-01.55.23",
@@ -392,11 +825,14 @@
    "launch": true,
    "draw": [
     "Chat list on a phone",
-    "Open chat on a phone, with the keyboard up",
+    "Open chat on a phone, with the back arrow (\"Show chats\")",
+    "Open chat with the keyboard up",
+    "The list of zones (areas of ICE) open and closed: \"Show zones\" and \"Hide zones\"",
     "Chat details on a phone"
    ],
    "rules": [
-    "Everything must work down to 360 pixels wide."
+    "Everything must work down to 360 pixels wide.",
+    "The list shows first. An open chat takes the full width."
    ],
    "figma": [
     {
@@ -409,6 +845,586 @@
    "note": ""
   },
   {
+   "id": "CHAT-NEW-02",
+   "slug": "messages-no-permission-or-plan-limit",
+   "title": "Messages: not allowed, or plan limit reached",
+   "what": "What people see in the ICE chat when their role or their organisation's plan does not allow an action, such as sending, attaching a file, or making a group or topic.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The plan is used up: \"You have reached your plan's limit for this. See Billing in your account.\"",
+    "An action is refused: \"This action is not allowed\"",
+    "No access to the chat page or a chat: \"You do not have access to this content\"",
+    "Writing field and buttons that are hidden or grey"
+   ],
+   "rules": [
+    "Without the right, the button is hidden or grey.",
+    "At the plan limit the button stays, and a message shows after the click."
+   ],
+   "figma": [
+    {
+     "label": "Messages, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728"
+    }
+   ],
+   "questions": [
+    "When a button is grey, should a short text say why?"
+   ],
+   "pictures": [],
+   "note": "One look for this in Messages and in Email would be best."
+  },
+  {
+   "id": "CHAT-NEW-03",
+   "slug": "search-in-one-chat",
+   "title": "Messages: search inside one chat",
+   "what": "The magnifier at the top of an open ICE chat finds words in that chat. The search is drawn. Some states of the result list are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Results while they load",
+    "Nothing found: \"No results for “holiday”\" (with the searched word)",
+    "\"Load More\" at the end of the results",
+    "Arrows to the \"Previous result\" and \"Next result\""
+   ],
+   "rules": [
+    "The list has a maximum height and then scrolls."
+   ],
+   "figma": [
+    {
+     "label": "Search in a chat",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20368-431556"
+    },
+    {
+     "label": "Rule for the height of the results",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691"
+    },
+    {
+     "label": "Phone app: search in a chat",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28049-196967"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "CHAT-NEW-04",
+   "slug": "people-lists-empty-and-loading",
+   "title": "Messages: lists of people, empty and loading",
+   "what": "The list where a person picks people in the ICE chat: New Message, Add Member, Forward to and Share File.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The person has no contacts yet. Today: \"There isn't any data to show\"",
+    "The search finds nobody: \"No results for “Anna”\" (with the searched word)",
+    "Grey rows while the list loads",
+    "More people load at the end of the list",
+    "People picked, with their number: \"3 Selected\""
+   ],
+   "rules": [
+    "Having no contacts and finding nobody are two situations and need two texts."
+   ],
+   "figma": [
+    {
+     "label": "New Message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20704-435691"
+    },
+    {
+     "label": "Add Member",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819"
+    },
+    {
+     "label": "Forward to",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160"
+    }
+   ],
+   "questions": [
+    "For a person without contacts, should the empty list have a button that leads to finding contacts?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "CHAT-NEW-05",
+   "slug": "voice-messages",
+   "title": "Messages: recording a voice message",
+   "what": "A person presses the microphone in an ICE chat, records, listens and sends. Recording is drawn. Stopping, deleting and a blocked microphone are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Recording, with \"Stop recording\"",
+    "Recorded, with play, pause, \"Delete voice message\" and send",
+    "The browser asks to use the microphone",
+    "The microphone is blocked: a text that says how to allow it",
+    "No microphone found",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Nothing is sent until the person presses send."
+   ],
+   "figma": [
+    {
+     "label": "Voice message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20517-415720"
+    },
+    {
+     "label": "Phone app: voice message, step 1",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197567"
+    },
+    {
+     "label": "Phone app: voice message, step 2",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197619"
+    },
+    {
+     "label": "Phone app: voice message, step 3",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197673"
+    },
+    {
+     "label": "Phone app: voice message, step 4",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197727"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The texts for a blocked or missing microphone are not built or written yet. Calls has similar texts: \"Microphone Access Denied\" and \"No microphone found\"."
+  },
+  {
+   "id": "ICE-01.55.15",
+   "slug": "sending-files",
+   "title": "Messages: sending files",
+   "what": "What a person sees after sending a photo, video or file in an ICE chat. Each file is checked for viruses first, which can take up to 30 seconds.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "File is being uploaded and checked, with progress",
+    "The check takes longer: \"This attachment is still being scanned. Try sending it again shortly.\"",
+    "File did not pass: \"This attachment did not pass the security scan. Choose another file.\"",
+    "Wrong type: \"This file type is not supported\"",
+    "Too large: \"This file is too large\"",
+    "One of several files was refused",
+    "A forwarded message is no longer available. The text is not written yet",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Others see the file only after the check.",
+    "The text the person typed stays in the field when sending fails."
+   ],
+   "figma": [
+    {
+     "label": "Attach a file",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20371-433202"
+    },
+    {
+     "label": "Message with an attachment",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26375-477091"
+    },
+    {
+     "label": "Attachment with text",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46955-509594"
+    },
+    {
+     "label": "Window before sending",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=37998-442658"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The progress is not built yet. Today the writing field only turns grey during the check."
+  },
+  {
+   "id": "ICE-01.53.34",
+   "slug": "shared-media",
+   "title": "Messages: shared media",
+   "what": "The info drawer of an ICE chat has a list of all pictures, videos, files and audio from that chat. A person can open, share, download, print or delete them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Empty lists: \"No Images yet\", \"No Videos yet\", \"No Files yet\", \"No Audio yet\"",
+    "Lists while they load",
+    "Menu of one item: \"Share\", \"Download\", \"Print\", and delete",
+    "The question before deleting: \"Are you sure you want to Delete this Image?\" (the last word changes)",
+    "Short message (toast) after deleting: \"The 'Image' Deleted\" (the word changes)",
+    "\"Share File\" drawer: list of people, \"Cancel\" and \"Share\"",
+    "Attachments list with nothing in it"
+   ],
+   "rules": [
+    "No message shows after a download, as in Figma."
+   ],
+   "figma": [
+    {
+     "label": "Info drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728"
+    },
+    {
+     "label": "Rule: no message after a download",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39408-464906"
+    },
+    {
+     "label": "Forward to, nearest frame for Share File",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160"
+    },
+    {
+     "label": "Attachments list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271"
+    },
+    {
+     "label": "Attachments list, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Print is not built yet."
+  },
+  {
+   "id": "ICE-01.55.03",
+   "slug": "contact-info-empty-row",
+   "title": "Messages: empty row in Contact Info",
+   "what": "The \"Contact Info\" drawer of an ICE chat shows a person's details. The phone number row says \"No Set\" today.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A row without a value, such as the phone number. We suggest \"Not set\"",
+    "The drawer when most details are missing"
+   ],
+   "rules": [
+    "The same text or look is used for every empty row."
+   ],
+   "figma": [
+    {
+     "label": "Contact Info",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3133-186025"
+    },
+    {
+     "label": "Contact Info, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=951-139165"
+    }
+   ],
+   "questions": [
+    "Should an empty row show a text such as \"Not set\", or should the row be hidden?"
+   ],
+   "pictures": [],
+   "note": "The drawer itself is drawn. Only the empty row is missing. Open for the product owner: whether the phone number may show here at all."
+  },
+  {
+   "id": "CHAT-NEW-06",
+   "slug": "deleted-user-and-unknown-person",
+   "title": "\"Deleted user\" and \"Unknown person\"",
+   "what": "What people see in ICE chats and emails in place of a person who closed the account or cannot be found any more.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Chat row of a \"Deleted user\"",
+    "Open chat with a \"Deleted user\"",
+    "Sender and receiver \"Deleted user\" in an email",
+    "A \"Deleted user\" in a group chat and in its member list",
+    "\"Unknown person\", when ICE cannot find who it was",
+    "Someone tries to write: \"This person is no longer available on ICE\"",
+    "The stand-in picture"
+   ],
+   "rules": [
+    "The old messages stay.",
+    "No picture, no contact card and no call button show.",
+    "The same words are used everywhere, in chats and in emails."
+   ],
+   "figma": [
+    {
+     "label": "All states of a chat row, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: a person who closed the account is called \"Deleted user\" everywhere."
+  },
+  {
+   "id": "ICE-01.55.26.04",
+   "also": [
+    "ICE-01.55.26",
+    "ICE-01.55.26.05",
+    "ICE-01.55.26.06"
+   ],
+   "slug": "link-preview",
+   "title": "Messages: preview of a link",
+   "what": "When someone sends a link in an ICE chat, a small card shows the site name, title, text and picture of that page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Message just sent, before the card is there",
+    "Card with text, before its picture is there",
+    "Card without a picture",
+    "Card with a very long title or text",
+    "\"Links\" list in the info drawer, with and without previews",
+    "Empty list: \"No Links yet\"",
+    "The card on a phone"
+   ],
+   "rules": [
+    "The message is sent at once. The card comes later.",
+    "Only the first link in a message gets a card.",
+    "If the page gives nothing, no card and no error show.",
+    "If the message is edited to another first link, the card changes.",
+    "A forwarded message keeps its card."
+   ],
+   "figma": [
+    {
+     "label": "Message with a link card. This one is drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26375-477093"
+    },
+    {
+     "label": "Phone app: message with a link card",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28084-199701"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: previews are on for everyone, with text and picture. There is no switch to turn them off."
+  },
+  {
+   "id": "ICE-01.55.09.02",
+   "also": [
+    "ICE-01.55.09"
+   ],
+   "slug": "undo-send",
+   "title": "Messages: undo send, the missing states",
+   "what": "For 2 minutes after sending, a person can take an ICE chat message back. The undo itself is drawn. Two states are not.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Undo pressed too late: the 2 minutes are over and the message stays",
+    "A reply whose original message was taken back: the quote is empty"
+   ],
+   "rules": [
+    "Only the sender can undo.",
+    "The 2 minutes start when the message is sent. An edit does not restart them.",
+    "After an undo nothing stays: no line, no unread number.",
+    "A copy that someone already forwarded stays.",
+    "This is for chats, not for emails."
+   ],
+   "figma": [
+    {
+     "label": "Undo send",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31136-452571"
+    },
+    {
+     "label": "Undo send, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31136-455713"
+    },
+    {
+     "label": "Rule for undo send",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31302-572267"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them."
+  },
+  {
+   "id": "ICE-01.55.06.02",
+   "also": [
+    "ICE-01.55.06.01",
+    "ICE-01.55.06.03",
+    "ICE-01.55.06.04"
+   ],
+   "slug": "edit-and-delete-after-24-hours",
+   "title": "Messages: edit and delete after 24 hours",
+   "what": "In an ICE chat, a person can edit a message or delete it for everyone only for 24 hours. After that the message menu gets shorter.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Menu of an own message in the first 24 hours, with \"Edit Message\"",
+    "Menu of an own message after 24 hours, without it",
+    "Delete question with the box \"Delete for Everyone\": \"Are you sure you want to Delete the Message?\"",
+    "Delete question after 24 hours, without the box",
+    "The time ran out while the menu was open: \"This action is not allowed\"",
+    "Menu of a group admin on another person's message"
+   ],
+   "rules": [
+    "After 24 hours, \"Edit Message\" and \"Delete for Everyone\" are hidden.",
+    "A person can always delete a message for themselves.",
+    "A group admin can delete messages of others in their group."
+   ],
+   "figma": [
+    {
+     "label": "Delete question",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22769-416057"
+    },
+    {
+     "label": "Delete question, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26346-474485"
+    },
+    {
+     "label": "Phone app: the 24-hour rule",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31367-201970"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message."
+  },
+  {
+   "id": "ICE-01.57.04",
+   "slug": "new-group-existing-groups",
+   "title": "Messages: start from an existing group",
+   "what": "The drawer \"New Group Messages\" in the ICE chat has a tab with the person's Collab Groups (groups of ICE users who work together). They pick a group, then see its topics.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Tabs \"Existing Groups\" and \"Create New Group\"",
+    "List of groups while it loads, and \"Load More\" at its end",
+    "The person is in no group. Today: \"There isn't any data to show\"",
+    "Second step after picking a group: \"Topics\" and \"Back\"",
+    "Second step without topics: \"No topics yet\""
+   ],
+   "rules": [
+    "Only groups the person belongs to are in the list."
+   ],
+   "figma": [
+    {
+     "label": "The drawer with its list. The second step is not drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-441566"
+    }
+   ],
+   "questions": [
+    "We call the drawer \"New Group Messages\". Your frame says \"Message Groups\". Which name should show?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.55.24",
+   "slug": "new-group-warnings",
+   "title": "Messages: warnings while making a new group",
+   "what": "Making a new chat group in ICE takes two steps: pick people, then give it a name and a picture. These are the warnings on the way.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Too few people: \"To create a group, you must select at least two members\"",
+    "Too many people, more than 100",
+    "Closing early: \"If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?\"",
+    "Changing the picture: \"How would you like to Edit the Image?\" with \"Remove Image\" and \"Upload New Image\"",
+    "The group exists, but its picture was refused. The text says that the group exists, and the person tries only the picture again"
+   ],
+   "rules": [
+    "A chat group has 2 to 100 people.",
+    "A refused picture never makes a second group."
+   ],
+   "figma": [
+    {
+     "label": "Making a new group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-442280"
+    },
+    {
+     "label": "After success: \"New Group Created Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379"
+    },
+    {
+     "label": "Picture of the group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The state with the refused picture is not built, and its text is not written yet."
+  },
+  {
+   "id": "ICE-01.55.19",
+   "also": [
+    "ICE-01.55.06.05",
+    "ICE-01.55.01"
+   ],
+   "slug": "leave-delete-and-hand-over-group",
+   "title": "Messages: leave, delete or hand over a group",
+   "what": "From the three-dot menu of a group chat in ICE, a member leaves the group. The owner can hand the group over to someone else, or delete it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The owner wants to leave: \"Transfer ownership before leaving this Group\", with a way to do it",
+    "Choose the new owner from the members",
+    "The question before handing over, with the name of the new owner",
+    "Short message (toast) after handing over",
+    "What the new owner sees",
+    "What members see when the owner deletes the group",
+    "What a person sees when an admin removes them from the group",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Before leaving, the owner must hand the group over.",
+    "Handing over, and making or removing admins, ship before launch.",
+    "Planned: only the owner can delete the group for everyone."
+   ],
+   "figma": [
+    {
+     "label": "Rule for delete and leave",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448018"
+    },
+    {
+     "label": "Leave question. This one is drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448051"
+    },
+    {
+     "label": "Short message after leaving. This one is drawn",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448020"
+    },
+    {
+     "label": "Group admins",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21213-421875"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Already drawn, no new design needed: \"Are You Sure You Want to Leave Group?\", \"Are you sure you want to Delete this Group?\", \"You Left the 'Researchers'\" and \"The 'Researchers' Deleted\". Open for the product owner: what members see after the group is deleted. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "CHAT-NEW-07",
+   "slug": "system-lines-in-chat",
+   "title": "Messages: lines that ICE writes in a group chat",
+   "what": "A small grey line in the middle of a group chat that says what happened. Figma has one: \"Ava Olivia Created the Group 'Researchers'\".",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "Group created. This one is drawn",
+    "A person was added",
+    "A person left",
+    "A person was removed",
+    "The name or the picture of the group changed",
+    "A person became an admin",
+    "A person joined from a call: Planned: \"[name] joined from the call\"",
+    "Several of these lines in a row"
+   ],
+   "rules": [
+    "Each kind has one fixed sentence. It must work in English, German and Arabic.",
+    "A person invited to a call that started from a chat also joins that chat."
+   ],
+   "figma": [
+    {
+     "label": "Group created, with the line",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379"
+    },
+    {
+     "label": "Rule for divider lines",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20886-415857"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Please wait with this one. The product owner has not decided yet whether these lines come, and which kinds. The kinds above are our suggestion. Nothing of this shows today."
+  },
+  {
    "id": "ICE-01.57.04.01",
    "slug": "group-topics",
    "title": "Groups: topics in a group chat",
@@ -417,17 +1433,27 @@
    "need": "choose",
    "launch": true,
    "draw": [
-    "List of topics",
-    "New topic",
-    "Rename and delete a topic",
+    "\"Topics\" button in the head of the group chat",
+    "List of topics, with an unread number or dot",
+    "Topics under their group in the chat list, open and closed",
+    "\"New Topic\" with the field \"Topic Name\"",
+    "Rename a topic",
+    "The question before deleting: \"Delete topic “Budget”?\" (with the topic name)",
+    "Short messages (toasts): \"Topic Created\", \"Topic Renamed\", \"Topic Deleted\"",
     "Inside one topic",
-    "No topics yet"
+    "\"No topics yet\"",
+    "The list while it loads, and \"Load More\" at its end",
+    "The list could not load, with a button to try again",
+    "Too many tries, wait a moment, with a countdown",
+    "The view of a member who may not make, rename or delete topics"
    ],
    "rules": [
     "A topic has a name only, no picture.",
     "Planned: every member can upload files.",
     "Planned: voice notes come later.",
-    "Planned: group admins can delete messages in their group."
+    "Group admins can delete messages in their group.",
+    "A topic name can be up to 200 characters.",
+    "The role in the group decides who can make, rename or delete a topic."
    ],
    "figma": [
     {
@@ -464,6 +1490,7 @@
    "launch": true,
    "draw": [
     "Open chat with the line in place of the writing field",
+    "The three-dot menu and the message menu when only reading is possible",
     "The chat in the chat list",
     "The same on a phone"
    ],
@@ -480,7 +1507,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "The text of the line is not written yet. Please suggest one."
   },
   {
    "id": "ICE-01.55.02",
@@ -493,7 +1520,7 @@
    "draw": [
     "Chat row with a pin mark",
     "Pinned chats at the top of the list",
-    "Pin and Unpin in the chat menu"
+    "\"Pin Chat\" and \"Unpin Chat\" in the three-dot menu of a chat"
    ],
    "rules": [
     "Planned: Pin stays hidden in the menu until you have drawn it.",
@@ -522,9 +1549,11 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Row with a video as the last message",
+    "Row with a video as the last message, with a small picture. Today only the word \"Video\"",
     "Row with a video and a caption",
-    "Row with a voice message and its length",
+    "Row with a voice message and its length. Today only \"Voice Message\"",
+    "Row with several files: \"3 Files\", \"3 Photos\", \"3 Videos\"",
+    "Row with an unsent text: \"Draft:\" and the text",
     "The video has no picture yet"
    ],
    "rules": [],
@@ -546,7 +1575,7 @@
     "Is the frame with all states of a chat row final? The caption state in it is marked as a guess."
    ],
    "pictures": [],
-   "note": "A plain placeholder shows today."
+   "note": "A plain placeholder shows today. Open for the product owner: whether the caption shows in the row."
   },
   {
    "id": "ICE-01.55.08",
@@ -594,7 +1623,7 @@
     "Your note says more explanation will follow. Is anything missing from the list of states above?"
    ],
    "pictures": [],
-   "note": ""
+   "note": "The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account."
   },
   {
    "id": "ICE-01.55.07",
@@ -606,7 +1635,7 @@
    "launch": false,
    "draw": [
     "The setting in Account Settings, off and on",
-    "The alert at the top of a chat"
+    "The alert at the top of a chat, at computer width: \"This user has requested not to receive any Marketing Information.\" The phone app has it already"
    ],
    "rules": [
     "Planned: this comes after launch, after a legal check.",
@@ -628,42 +1657,37 @@
    "note": "Please wait with this one. Who can set it, and the final texts, are not decided."
   },
   {
-   "id": "ICE-01.08.07",
-   "slug": "system-and-activity-emails",
-   "title": "Emails that ICE sends",
-   "what": "ICE sends emails to people's normal mailbox. Eight of them are still plain text and move to the designed email card. Four new ones tell people what happened while they were away.",
+   "id": "ICE-01.63.10",
+   "slug": "report-this-person",
+   "title": "Report this person",
+   "what": "A person who gets unpleasant or unwanted messages, calls or card requests can report the sender. The report goes to people who can look at it.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "New message",
-    "Missed call",
-    "Card request (someone asks for your contact card)",
-    "Group invitation",
-    "Sign-in code",
-    "Password changed",
-    "Registration link",
-    "Continue the setup of an organisation",
-    "Account deleted",
-    "Three emails about handing over the Admin Controller role (the person who runs the organisation in ICE)"
+    "The action \"Report this person\" in the menu of a chat, of a contact card and of a person in a call",
+    "The window: choose a reason, add a few words, and send",
+    "Sending, and could not send with \"Try again\"",
+    "After sending: a short thank-you, and the choice to block the person too",
+    "The person was already reported",
+    "The same on a phone"
    ],
    "rules": [
-    "All of them use the designed email card.",
-    "A new-message email goes out only when the message is still unread after 30 minutes.",
-    "At most one such email goes out for each chat until the person reads it.",
-    "The emails are in English at launch."
+    "Planned: the button is there at launch.",
+    "Planned: the reported person is not told who reported them.",
+    "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
     {
-     "label": "The designed email card",
-     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+     "label": "Toast \"Problem Reported Successfully\". It is about a problem, not a person",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
     }
    ],
    "questions": [
-    "Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private."
+    "Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer."
    ],
    "pictures": [],
-   "note": "More security and email-change notices move to the same card."
+   "note": "The texts are not written yet; please suggest them. Open for the product owner: does a report go to the organisation's Admin Controller, to ICE, or to both?"
   }
  ]
 }

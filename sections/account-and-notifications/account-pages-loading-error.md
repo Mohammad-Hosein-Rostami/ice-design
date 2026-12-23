@@ -1,0 +1,35 @@
+# Account Settings and Billing: loading and could not load
+
+[All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+What Account Settings and Billings and Plans show while they load, and when they could not load. Figma draws only the filled form.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)
+
+> The message at the Country field is planned, not built. No picture exists.
+
+## Screens and states to draw
+
+- Loading: grey bars in the shape of the form
+- Could not load: "Something went wrong. Please try again later." with the button "Try again"
+- The country list could not load: the message stands at the Country field, and the rest of the form still works
+- The same on a phone
+
+## Rules the design must follow
+
+- The form shows only after it is read, so nobody saves over details they did not see.
+- The message sits in the card, not in a pop-up.
+- Try again reads the page again without leaving it.
+- Uses the shared look of the section Shared pieces.
+
+## In Figma
+
+- [Account Settings, the filled form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
+- [Billing page, filled](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.07.23, ICE-01.99.55</sub>

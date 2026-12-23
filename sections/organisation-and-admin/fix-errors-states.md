@@ -1,0 +1,54 @@
+# Fix Errors: empty, saving, done, and the same person twice
+
+[All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+After an upload, the Fix Errors page lists rows with a problem, in the tabs Errors and Fixed. These are its quiet moments, and rows that hold the same person twice.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice&part=ICE-01.09.13%20Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice)
+
+> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+
+## Screens and states to draw
+
+- Errors tab, empty: "No Errors to Fix", "Every Staff Member record is ready. Continue to Add Roles"
+- Fixed tab, empty: "Nothing Fixed Yet", "Staff Members you fix appear here"
+- Side panel while it saves: "Saving..."
+- Messages "Changes Saved", "Staff Member Retained", "Staff Member Deleted"
+- Next with a wrong role left: "Add this Staff Role or Select an Alternative Role"
+- Same person twice, in the list: type "Duplicate Members", tip "Delete the extra rows or change the Email Address"
+- Same person twice, banner: "Duplication Issue", "These rows are the same Staff Member. Delete the extra rows."
+- Same person twice, done: message "Duplicate Member Fixed"
+- Two more types: "Invalid First Name" with "Correct the First Name", "Invalid Last Name" with "Correct the Last Name"
+- Phone layout
+
+## Rules the design must follow
+
+- Figma has seven types of error: missing first name, missing last name, missing or invalid email, duplicated email, multiple roles, invalid role. The three above are added.
+- "Save & Next" is pale while errors remain.
+- Planned: the same email with the same role counts as the same person. Other cases stay, with a warning.
+- The Sponsored Members step has the same screens, with "Sponsored Member" in place of "Staff Member".
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## Questions for you
+
+- Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.
+- Your note says that each duplicate case needs a decision. What should ICE do when the same email has two different roles, or two different names?
+
+## In Figma
+
+- [Fix Errors, the pages we follow today](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4170-155337)
+- [The types of error](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=479-26626)
+- [Your note about duplicates](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10491-306250)
+- [Newer Fix Errors pages: Fix Errors, overview. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-626115)
+- [Newer Fix Errors pages: one record with several errors. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-629764)
+- [Newer Fix Errors pages: the edit panel. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-633469)
+- [Newer Fix Errors pages: partly fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
+- [Newer Fix Errors pages: all records fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.09.13, ICE-01.09.23</sub>

@@ -19,6 +19,7 @@ When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored an
 - Sign-in pages, mirrored
 - ICE emails, mirrored
 - Fonts for Arabic, Hebrew and Persian
+- The shared pieces, mirrored: question window, toast, empty page and field error
 
 ## Rules the design must follow
 

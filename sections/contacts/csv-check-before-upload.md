@@ -8,19 +8,19 @@ Data Contacts are private records about people who may not use ICE. People can a
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20check%20a%20file%20before%20upload&part=ICE-01.56.03.03%20Data%20Contacts%3A%20check%20a%20file%20before%20upload)
 
-> The table and its filter panel are our own design. The rules marked Planned still wait for a final yes from the product owner.
+> All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
-- All rows
-- Only rows of people with an ICE account
-- Only rows with errors
-- Editing a row, and the row is right now
-- Filter panel
-- The same person twice
+- Filter panel: the same fields as the Data Contacts filter
+- Delete one row: "Are you sure you want to Delete this Data Contact?"
+- Row deleted, and row kept
+- Loading, and could not load
+- The table on a phone
 
 ## Rules the design must follow
 
+- The window is called "Preview CSV". Its texts are "Data Contacts should have First Name / Last Name / Company / Role", "Retain or Delete as Required" and "This Data Contact may be a Duplicate".
 - The check always comes before the upload.
 - Only CSV files, up to 5,000 rows.
 - The check stays open for 24 hours.
@@ -38,6 +38,11 @@ Data Contacts are private records about people who may not use ICE. People can a
 - [Duplicate note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786)
 - [Duplicate window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149)
 - [Colour of a field being edited](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47552-516131)
+- [Table with errors, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47060-528930)
+- [Table with errors, second state, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-518896)
+- ["Do you want to Retain this Data Contact?", drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=44904-636254)
+- [Delete the whole file, nearest frame for deleting a row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505412)
+- [Unsaved changes, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505414)
 
 *No picture yet.*
 

@@ -1,0 +1,38 @@
+# Notices: you are now the host
+
+[All sections](../../README.md) › [Inside a call](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Short messages when a person's role in a call changes, for example when the host leaves.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notices%3A%20you%20are%20now%20the%20host&part=ICE-01.22.02.20%20Notices%3A%20you%20are%20now%20the%20host)
+
+> The product owner chose this on purpose: the new host reads "You Are Now the Host", the others read "New Host Assigned", and the role goes to the co-host who joined first, or else to the person who joined first. Figma has no frame for these. Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- The new host: "You Are Now the Host"
+- For the others: "New Host Assigned"
+- You became a host or co-host: "You are now a host of this call"
+- You lost the role: "You are no longer a host. Host controls were closed."
+- Another change: "Your role in this call changed"
+- The marks "Host" and "Co-Host" beside a name in the people list
+- The phone layout
+
+## Rules the design must follow
+
+- When the host leaves, the co-host who joined first becomes the host. With no co-host it is the person who joined first.
+- The owner of the meeting who comes back is a normal participant.
+- A host who is alone and leaves stays the host.
+- Losing the role closes the host's open panels.
+- A hand-over is told once.
+
+## In Figma
+
+- [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.22.02.20</sub>

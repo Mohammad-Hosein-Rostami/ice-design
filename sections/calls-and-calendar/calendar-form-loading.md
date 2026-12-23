@@ -4,7 +4,7 @@
 
 **Please draw** · Not built yet · Needed for launch
 
-When you open a call, a task or a reminder to edit it, the form first loads. If that fails, it says so.
+When you open a call, an in-person meeting, a task or a reminder to edit it, the form first loads. If that fails, it says so.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Open%20an%20event%3A%20loading%2C%20could%20not%20load&part=ICE-01.53.44%20Open%20an%20event%3A%20loading%2C%20could%20not%20load)
 
@@ -18,12 +18,15 @@ When you open a call, a task or a reminder to edit it, the form first loads. If 
 ## Rules the design must follow
 
 - Nothing can be saved before the item has loaded.
+- "The whole series" opens only with the values of the series, never with those of one date.
+- A meeting over midnight or over several days opens with its real start and end.
 - If a later update fails, what the person typed stays.
 - The states should look like those on the calls page.
 
 ## In Figma
 
 - [Nearest frame, not this part itself: the form drawer](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
+- [Nearest frame, not this part itself: the form of an event you change](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
 ## What it looks like today
 
@@ -32,4 +35,4 @@ When you open a call, a task or a reminder to edit it, the form first loads. If 
 <img src="../../pictures/calls-and-calendar/calendar-form-loading-01-computer.png" alt="The form after it has loaded. The two new states use the same drawer.">
 
 ---
-<sub>Our list number: ICE-01.53.44</sub>
+<sub>Our list number: ICE-01.53.44, ICE-01.53.45, ICE-01.53.51</sub>

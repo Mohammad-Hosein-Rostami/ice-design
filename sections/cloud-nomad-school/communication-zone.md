@@ -8,7 +8,7 @@ A zone is one large area of ICE, like Collaboration. In the Communication zone a
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Communication%20zone&part=ICE-01.50.01%20Communication%20zone)
 
-> The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up.
+> The product owner chose this on purpose: Communication is a zone of its own and says "coming soon" at launch. The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up.
 
 ## Screens and states to draw
 
@@ -25,6 +25,7 @@ A zone is one large area of ICE, like Collaboration. In the Communication zone a
 - At launch the zone shows "coming soon".
 - The bar at the top shows the zones that fit what a person may use.
 - The pages are built after launch.
+- Uses the shared look of the section Shared pieces.
 
 ## In Figma
 

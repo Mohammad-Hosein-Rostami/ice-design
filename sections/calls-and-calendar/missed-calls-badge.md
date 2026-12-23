@@ -8,7 +8,7 @@ A red count beside "ICE Calls" in the side menu shows how many calls you missed.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Missed-calls%20count%20in%20the%20side%20menu&part=ICE-01.22.02.01%20Missed-calls%20count%20in%20the%20side%20menu)
 
-> Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: the number means calls missed since your last visit, not all missed calls. We found no frame for it. Ships as built; the new design can come after launch.
 
 ## Screens and states to draw
 
@@ -18,6 +18,7 @@ A red count beside "ICE Calls" in the side menu shows how many calls you missed.
 
 ## Rules the design must follow
 
+- The count is the number of calls missed since your last visit to ICE Calls.
 - Opening ICE Calls clears the count.
 - It also clears for a Nomad (a person with no organisation), whose calls page is empty.
 - It should match the counts on Messages and Emails.

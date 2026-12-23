@@ -8,12 +8,14 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card&part=ICE-01.18.09%20My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card)
 
-> No picture exists yet.
+> No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended.
 
 ## Screens and states to draw
 
-- Suspended membership card
-- Zone Control card
+- Suspended membership card, with the mark "Suspended"
+- Zone Control card, with the name of the zone
+- Admin Control card, named "Admin Control"
+- The cards on a phone
 
 ## Rules the design must follow
 

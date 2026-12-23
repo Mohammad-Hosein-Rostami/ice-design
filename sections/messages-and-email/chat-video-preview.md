@@ -8,13 +8,15 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20video%20and%20voice%20in%20the%20chat%20list&part=ICE-01.55.05%20Messages%3A%20video%20and%20voice%20in%20the%20chat%20list)
 
-> A plain placeholder shows today.
+> A plain placeholder shows today. Open for the product owner: whether the caption shows in the row.
 
 ## Screens and states to draw
 
-- Row with a video as the last message
+- Row with a video as the last message, with a small picture. Today only the word "Video"
 - Row with a video and a caption
-- Row with a voice message and its length
+- Row with a voice message and its length. Today only "Voice Message"
+- Row with several files: "3 Files", "3 Photos", "3 Videos"
+- Row with an unsent text: "Draft:" and the text
 - The video has no picture yet
 
 ## Questions for you

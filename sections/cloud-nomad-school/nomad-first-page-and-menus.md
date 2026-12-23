@@ -8,7 +8,7 @@ A Nomad is a person who uses ICE without an organisation. This part is the first
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=First%20page%20and%20menus%20for%20a%20Nomad&part=ICE-01.12.13%20First%20page%20and%20menus%20for%20a%20Nomad)
 
-> The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations.
+> The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations. The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says "This page is coming soon". Open for the product owner: does the admin page for a Nomad stay?
 
 ## Screens and states to draw
 
