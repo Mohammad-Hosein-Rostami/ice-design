@@ -1,0 +1,35 @@
+# Closed account message
+
+[All sections](../../README.md) › [Sign-in and sign-up](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Someone tries to sign in to an account that was closed. Support can bring it back until the date shown.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Closed%20account%20message&part=ICE-01.63.28%20Closed%20account%20message)
+
+## Screens and states to draw
+
+- With the last date
+- When there is no date
+
+## What it looks like today
+
+**With the last date** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/closed-account-01-computer.png" alt="With the last date">
+
+**With the last date** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/closed-account-02-phone.png" alt="With the last date" width="300">
+
+**When there is no date** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/closed-account-03-computer.png" alt="When there is no date">
+
+**When there is no date** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/closed-account-04-phone.png" alt="When there is no date" width="300">
+
+---
+<sub>Our list number: ICE-01.63.28</sub>

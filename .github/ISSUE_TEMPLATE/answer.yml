@@ -1,0 +1,34 @@
+name: Answer about a part
+description: Approve it, send a new design, tell us a rule we missed, or ask something
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Which part
+      description: Filled in for you when you come from the part's page.
+    validations:
+      required: true
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Your answer
+      options:
+        - Approved as it is
+        - Small changes (written below)
+        - New design is ready in Figma
+        - I will redesign it later
+        - A business rule is missing or wrong
+        - Not needed, remove it
+        - I have a question
+    validations:
+      required: true
+  - type: input
+    id: figma
+    attributes:
+      label: Figma link
+      description: The link to the exact frame, when there is one.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any language. You can drop pictures here.

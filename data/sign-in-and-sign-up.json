@@ -1,0 +1,618 @@
+{
+ "section": "Sign-in and sign-up",
+ "order": 1,
+ "parts": [
+  {
+   "id": "ICE-01.14.11",
+   "slug": "phone-app-permission",
+   "title": "Permission page for the phone apps",
+   "what": "When someone signs in to the ICE phone app, this page asks whether the app may use their ICE account.",
+   "state": "built",
+   "need": "redraw",
+   "launch": null,
+   "draw": [
+    "Asks for permission",
+    "The request is too old"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/phone-app-permission-01-computer.png",
+     "caption": "Asks for permission",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/phone-app-permission-02-phone.png",
+     "caption": "Asks for permission",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/phone-app-permission-03-computer.png",
+     "caption": "The request is too old",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/phone-app-permission-04-phone.png",
+     "caption": "The request is too old",
+     "device": "phone"
+    }
+   ],
+   "note": "Lower priority: needed at launch only if the phone apps launch at the same time."
+  },
+  {
+   "id": "ICE-01.63.25",
+   "slug": "error-messages",
+   "title": "Error messages: sign-in, sign-up, new password, invitations",
+   "what": "What people see when something goes wrong. Figma has these only as a written list, with no screens.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Wrong email or password",
+    "Too many tries, wait",
+    "Wrong code",
+    "Too many wrong codes, or timed out",
+    "Email not verified yet",
+    "New-password link expired",
+    "Invitation no longer works",
+    "Invitation was for another email",
+    "Page was open too long",
+    "General error"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "The written list in Figma",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-01-computer.png",
+     "caption": "Wrong email or password",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-02-phone.png",
+     "caption": "Wrong email or password",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-03-computer.png",
+     "caption": "Too many tries, wait",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-04-phone.png",
+     "caption": "Too many tries, wait",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-05-computer.png",
+     "caption": "Wrong code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-06-phone.png",
+     "caption": "Wrong code",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-07-computer.png",
+     "caption": "Too many wrong codes, or timed out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-08-phone.png",
+     "caption": "Too many wrong codes, or timed out",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-09-computer.png",
+     "caption": "Email not verified yet",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-10-phone.png",
+     "caption": "Email not verified yet",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-11-computer.png",
+     "caption": "New-password link expired",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-12-phone.png",
+     "caption": "New-password link expired",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-13-computer.png",
+     "caption": "Invitation no longer works",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-14-phone.png",
+     "caption": "Invitation no longer works",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-15-computer.png",
+     "caption": "Invitation was for another email",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-16-phone.png",
+     "caption": "Invitation was for another email",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-17-computer.png",
+     "caption": "Page was open too long",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-18-phone.png",
+     "caption": "Page was open too long",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-19-computer.png",
+     "caption": "General error",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/error-messages-20-phone.png",
+     "caption": "General error",
+     "device": "phone"
+    }
+   ],
+   "note": "Please draw one frame for each case."
+  },
+  {
+   "id": "ICE-01.63.26",
+   "slug": "authenticator-and-backup-code",
+   "title": "Authenticator app code and backup code",
+   "what": "The second step of sign-in, for people who use an authenticator app. If they lose their phone they use a backup code.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Enter the app code",
+    "Wrong app code",
+    "Enter a backup code",
+    "Wrong backup code"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Nearest frame: the email code step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-01-computer.png",
+     "caption": "Enter the app code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-02-phone.png",
+     "caption": "Enter the app code",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-03-computer.png",
+     "caption": "Wrong app code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-04-phone.png",
+     "caption": "Wrong app code",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-05-computer.png",
+     "caption": "Enter a backup code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-06-phone.png",
+     "caption": "Enter a backup code",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-07-computer.png",
+     "caption": "Wrong backup code",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/authenticator-and-backup-code-08-phone.png",
+     "caption": "Wrong backup code",
+     "device": "phone"
+    }
+   ],
+   "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”."
+  },
+  {
+   "id": "ICE-01.63.27",
+   "slug": "sign-out-and-account-deleted",
+   "title": "Signing out, the hand-off screen and account deleted",
+   "what": "The pages around leaving ICE.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Asks before signing out",
+    "Signing out",
+    "Signed out",
+    "Was already signed out",
+    "Sign-out failed",
+    "Opened while not signed in",
+    "Sign-out link not valid"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Account deleted: this frame is already in Figma",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=39649-459183"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-01-computer.png",
+     "caption": "Asks before signing out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-02-phone.png",
+     "caption": "Asks before signing out",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-03-computer.png",
+     "caption": "Signing out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-04-phone.png",
+     "caption": "Signing out",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-05-computer.png",
+     "caption": "Signed out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-06-phone.png",
+     "caption": "Signed out",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-07-computer.png",
+     "caption": "Was already signed out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-08-phone.png",
+     "caption": "Was already signed out",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-09-computer.png",
+     "caption": "Sign-out failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-10-phone.png",
+     "caption": "Sign-out failed",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-11-computer.png",
+     "caption": "Opened while not signed in",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-12-phone.png",
+     "caption": "Opened while not signed in",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-13-computer.png",
+     "caption": "Sign-out link not valid",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-14-phone.png",
+     "caption": "Sign-out link not valid",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-15-computer.png",
+     "caption": "Account deleted",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-out-and-account-deleted-16-phone.png",
+     "caption": "Account deleted",
+     "device": "phone"
+    }
+   ],
+   "note": "Two small screens have no picture here. The hand-off to sign-in or sign-up shows only the ICE loading animation. The website’s own sign-out screen shows only “Logging Out...” and then “You Logged Out” in the middle of an empty page."
+  },
+  {
+   "id": "ICE-01.63.28",
+   "slug": "closed-account",
+   "title": "Closed account message",
+   "what": "Someone tries to sign in to an account that was closed. Support can bring it back until the date shown.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "With the last date",
+    "When there is no date"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/closed-account-01-computer.png",
+     "caption": "With the last date",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/closed-account-02-phone.png",
+     "caption": "With the last date",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/closed-account-03-computer.png",
+     "caption": "When there is no date",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/closed-account-04-phone.png",
+     "caption": "When there is no date",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.63.29",
+   "slug": "registration-link",
+   "title": "Registration link and continuing the setup",
+   "what": "A person registering an organisation can send themselves a link and carry on from another device.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Ask for the link",
+    "Link sent",
+    "Opened from the email",
+    "Opened, with an authenticator app",
+    "Link no longer works"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-01-computer.png",
+     "caption": "Ask for the link",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-02-phone.png",
+     "caption": "Ask for the link",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-03-computer.png",
+     "caption": "Link sent",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-04-phone.png",
+     "caption": "Link sent",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-05-computer.png",
+     "caption": "Opened from the email",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-06-phone.png",
+     "caption": "Opened from the email",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-07-computer.png",
+     "caption": "Opened, with an authenticator app",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-08-phone.png",
+     "caption": "Opened, with an authenticator app",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-09-computer.png",
+     "caption": "Link no longer works",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/registration-link-10-phone.png",
+     "caption": "Link no longer works",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.63.30",
+   "slug": "bot-check-and-age",
+   "title": "Bot check and \"16 or over\" on sign-up",
+   "what": "Two things must be added to the sign-up forms: a check that the visitor is not a robot, and a confirmation that they are 16 or over.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Nomad sign-up with both additions",
+    "Organisation sign-up with both additions"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/bot-check-and-age-01-computer.png",
+     "caption": "Nomad sign-up today",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/bot-check-and-age-02-phone.png",
+     "caption": "Nomad sign-up today",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/bot-check-and-age-03-computer.png",
+     "caption": "Organisation sign-up today",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/bot-check-and-age-04-phone.png",
+     "caption": "Organisation sign-up today",
+     "device": "phone"
+    }
+   ],
+   "note": "Not built yet. These are today’s forms, so you can choose where both should go. The bot-check tool and the exact age wording are not decided yet."
+  },
+  {
+   "id": "ICE-01.63.31",
+   "slug": "signed-in-and-terms",
+   "title": "\"You’re signed in\" page and the Terms and Privacy page",
+   "what": "A small page for someone already signed in, and the public page with the legal texts.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Already signed in",
+    "Terms and Privacy"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "The Terms pop-up, already in Figma",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/signed-in-and-terms-01-computer.png",
+     "caption": "Already signed in",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/signed-in-and-terms-02-phone.png",
+     "caption": "Already signed in",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/signed-in-and-terms-03-computer.png",
+     "caption": "Terms and Privacy",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/signed-in-and-terms-04-phone.png",
+     "caption": "Terms and Privacy",
+     "device": "phone"
+    }
+   ],
+   "note": "The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version."
+  },
+  {
+   "id": "ICE-01.63.32",
+   "slug": "nominated-person",
+   "title": "Pages for a nominated person",
+   "what": "An organisation can nominate its authorised person or an admin controller. They open this page from an email and complete their account.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Authorised person",
+    "Admin controller",
+    "Confirmation not ticked",
+    "Details already in use",
+    "Link no longer works"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-01-computer.png",
+     "caption": "Authorised person",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-02-phone.png",
+     "caption": "Authorised person",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-03-computer.png",
+     "caption": "Admin controller",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-04-phone.png",
+     "caption": "Admin controller",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-05-computer.png",
+     "caption": "Confirmation not ticked",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-06-phone.png",
+     "caption": "Confirmation not ticked",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-07-computer.png",
+     "caption": "Details already in use",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-08-phone.png",
+     "caption": "Details already in use",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-09-computer.png",
+     "caption": "Link no longer works",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/nominated-person-10-phone.png",
+     "caption": "Link no longer works",
+     "device": "phone"
+    }
+   ],
+   "note": "Please check first whether these are already drawn somewhere in Figma. If they are, just send the link."
+  }
+ ]
+}
