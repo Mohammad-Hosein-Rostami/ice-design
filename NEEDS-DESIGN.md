@@ -291,7 +291,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Staff: find a person and see their page](sections/staff-dashboards/staff-find-person.md) | Please check and approve | Not built yet |  |
 | [Staff: small help actions for a person](sections/staff-dashboards/staff-help-actions.md) | Please check and approve | Not built yet |  |
 | [Staff: help someone who cannot sign in](sections/staff-dashboards/support-reset-tool.md) | Please check and approve | Not built yet | 3 |
-| [Lost sign-in: what the customer sees](sections/staff-dashboards/sign-in-reset-customer-side.md) | Please draw | Not built yet |  |
+| [Lost sign-in: what the customer sees](sections/staff-dashboards/sign-in-reset-customer-side.md) | Please check and approve | Not built yet |  |
 | [Staff: ask to see a customer's content](sections/staff-dashboards/staff-ask-for-access.md) | Please check and approve | Not built yet |  |
 | [Staff: list of access requests](sections/staff-dashboards/staff-access-requests.md) | Please check and approve | Not built yet |  |
 | [Let ICE staff look inside](sections/staff-dashboards/staff-access-consent.md) | Please draw | Not built yet |  |

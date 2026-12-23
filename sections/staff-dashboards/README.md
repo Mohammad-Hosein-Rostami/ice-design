@@ -21,7 +21,7 @@
 | [Staff: find a person and see their page](staff-find-person.md) | Please check and approve | Not built yet | yes |  |
 | [Staff: small help actions for a person](staff-help-actions.md) | Please check and approve | Not built yet | yes |  |
 | [Staff: help someone who cannot sign in](support-reset-tool.md) | Please check and approve | Not built yet | yes | 3 |
-| [Lost sign-in: what the customer sees](sign-in-reset-customer-side.md) | Please draw | Not built yet | yes |  |
+| [Lost sign-in: what the customer sees](sign-in-reset-customer-side.md) | Please check and approve | Not built yet | yes |  |
 | [Staff: ask to see a customer's content](staff-ask-for-access.md) | Please check and approve | Not built yet | yes |  |
 | [Staff: list of access requests](staff-access-requests.md) | Please check and approve | Not built yet | yes |  |
 | [Let ICE staff look inside](staff-access-consent.md) | Please draw | Not built yet | yes |  |
