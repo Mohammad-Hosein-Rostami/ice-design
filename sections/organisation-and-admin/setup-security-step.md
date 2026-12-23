@@ -26,7 +26,7 @@ The setup step where an organisation sees who manages it and chooses what each k
 - The Admin Controller's own switches are on and dimmed: they cannot be turned off.
 - The row menu has one entry: "Edit".
 - Turning off a role's right removes that right.
-- The module switches repeat for each real module.
+- At launch there is one set of module switches, because only ICE Cloud has its own controller. After launch the set repeats for each module (our plan, not confirmed yet).
 - Admins must use two-step sign-in; this is on by default.
 - Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.
 - Risky actions ask for the password again: deleting the organisation or a zone, exporting data, changing roles or admins, and changing security settings.
