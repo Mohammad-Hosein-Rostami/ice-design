@@ -10,7 +10,9 @@ The host presses a button in the people list or the waiting room. A short messag
 
 > No frame found for these messages. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - Waiting room: "Guest Admitted", "Guest Denied", "All Guests Admitted"
 - Invitations: "Invited to Call", "Re-invited to Call", "Invite Link Copied"
@@ -28,5 +30,5 @@ The host presses a button in the people list or the waiting room. A short messag
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -32,7 +32,7 @@ Staff cannot read a customer's chats, emails, files or recordings on their own. 
 - Planned: staff can only read. They cannot write, delete or download.
 - The window opens from a support request, a person or an organisation.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

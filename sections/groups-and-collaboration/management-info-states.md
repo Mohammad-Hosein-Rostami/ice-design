@@ -10,7 +10,9 @@ Management Information (M.I.) shows counts for the organisation, such as calls a
 
 > The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - Overview loading: a spinner in the place of the counts
 - One count could not load: a mark in its card, and the other cards stay
@@ -34,7 +36,7 @@ Management Information (M.I.) shows counts for the organisation, such as calls a
 - [Note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335)
 - [Your note: M.I. has no empty state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451736)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.49.12, ICE-01.49.04</sub>

@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. These are the states o
 
 > Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card "Nanomedicine Lab" in the frame "My Groups, second frame". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - List loading: grey card shapes
 - List refreshing: a spinner over the old groups, which stay
@@ -36,7 +38,7 @@ A Collab Group is a group of ICE users who work together. These are the states o
 - [My Groups, second frame, with the hidden mark (a small ghost) on "Nanomedicine Lab"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916)
 - [The marks on a card: locked, unlocked and hidden](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.29, ICE-01.57.08</sub>

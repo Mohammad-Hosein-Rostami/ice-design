@@ -10,7 +10,9 @@ The panel "Share My QR Code" on the scan page shows a person's own code, so othe
 
 > The product owner chose this on purpose: a code ends after 24 hours. Loading and could not load are built; the too old state is not. Still open for the product owner: is there also a button to make a new code at any time, or does the code only change after 24 hours?
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading: a grey square
 - Could not load, with "Try again"

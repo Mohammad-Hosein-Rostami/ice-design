@@ -10,7 +10,9 @@ What a person sees in ICE Cloud while a page loads, when it has nothing in it, w
 
 > The product owner chose this on purpose: 360 pixels is the smallest width. An older text here said 320. These states are built in our own design. The text for the security scan is approved but does not show yet. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Loading state of each page
 - Empty folder: "This folder is empty"
@@ -39,7 +41,7 @@ What a person sees in ICE Cloud while a page loads, when it has nothing in it, w
 - [Nearest frame: empty Starred page](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-66064)
 - [Nearest frame: ICE Cloud home on a computer](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.08, ICE-01.19.01, ICE-01.59.04.01</sub>

@@ -10,7 +10,9 @@ One switch that quiets everything. The text is "Mute Notifications: No pop-ups, 
 
 > The product owner chose this on purpose: Mute stops pop-ups, sound and the number, and notices stay in the list. Figma draws Mute without a rule.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Mute off: "Mute Notifications", "No pop-ups, sounds or badges. You still see every notice in the bell."
 - Mute on

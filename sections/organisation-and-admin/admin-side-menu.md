@@ -40,7 +40,7 @@ The menu at the left of every admin page. Figma draws it with ten entries and "A
 - [The side menu](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196904)
 - [The menu itself](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.21, ICE-01.60.19</sub>

@@ -37,7 +37,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Built from the two frames linked here, so the tab needs no new drawing. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Built from the two frames linked here, so the tab needs no new drawing. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.02.01",
@@ -95,7 +96,9 @@
    "note": "Removing with the two windows is built, with the old text. The new text and the notice are not built. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.52.02"
-   ]
+   ],
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.52.03.03",
@@ -163,7 +166,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.04.03",
@@ -213,7 +218,9 @@
     "ICE-01.52.04",
     "ICE-01.52.04.04",
     "ICE-01.52.04.05"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.09.02",
@@ -281,7 +288,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built."
+   "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.52.01.09",
@@ -313,7 +322,8 @@
     "What should the line say? For example: \"More details show once they share their card with you.\""
    ],
    "pictures": [],
-   "note": "The product owner chose who is listed. We have no frame for this window; if you already drew it, tell us where."
+   "note": "The product owner chose who is listed. We have no frame for this window; if you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "ICE-01.56.01.01",
@@ -369,7 +379,8 @@
     "We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick."
    ],
    "pictures": [],
-   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner)."
+   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner).",
+   "size": "full"
   },
   {
    "id": "ICE-01.56.05.01",
@@ -432,7 +443,8 @@
     "ICE-01.56.05.02",
     "ICE-01.56.05.05",
     "ICE-01.56.01.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.56.05",
@@ -486,7 +498,9 @@
    "also": [
     "ICE-01.56.05.06",
     "ICE-01.56.05.09"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.52.09.03",
@@ -549,7 +563,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts. Please do not draw the first-use empty list again: it is in Figma. The button here says \"Retry\", while ICE Contacts says \"Try again\"; one word for both would be better."
+   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts. Please do not draw the first-use empty list again: it is in Figma. The button here says \"Retry\", while ICE Contacts says \"Try again\"; one word for both would be better.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.52.10.01",
@@ -597,7 +613,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The window is built. The message for a failed save is not final."
+   "note": "The window is built. The message for a failed save is not final.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.13.01",
@@ -668,7 +686,8 @@
    "also": [
     "ICE-01.52.13.03",
     "ICE-01.52.13.04"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.52.35",
@@ -698,7 +717,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for this panel. The bell in the page header is another part."
+   "note": "Figma has no frame for this panel. The bell in the page header is another part.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.36",
@@ -734,7 +754,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem."
+   "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.37",
@@ -769,7 +790,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card."
+   "note": "Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.38",
@@ -835,7 +858,8 @@
    "also": [
     "ICE-01.52.15",
     "ICE-01.52.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.52.39",
@@ -863,7 +887,9 @@
     "The error text says \"contacts\", but this page shows the person's own cards. Which words fit better?"
    ],
    "pictures": [],
-   "note": "Figma has no frame for this state."
+   "note": "Figma has no frame for this state.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.52.40",
@@ -894,7 +920,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We built our own dialog. The Figma link is only the nearest frame."
+   "note": "We built our own dialog. The Figma link is only the nearest frame.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.52.41",
@@ -936,7 +964,8 @@
      "device": "computer"
     }
    ],
-   "note": "Both forms are built, and the page for the scan form is drawn. Which one stays, and what it saves, is also a choice for the product owner."
+   "note": "Both forms are built, and the page for the scan form is drawn. Which one stays, and what it saves, is also a choice for the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.42",
@@ -987,7 +1016,8 @@
    "also": [
     "ICE-01.52.18",
     "ICE-01.52.09.04"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.56.03.03",
@@ -1068,7 +1098,8 @@
    "note": "All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.56.01.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.56.12",
@@ -1107,7 +1138,9 @@
    "note": "The first-use page is drawn already, so it needs no work here.",
    "also": [
     "ICE-01.52.09.05"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.56.13",
@@ -1140,7 +1173,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours."
+   "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.56.14",
@@ -1184,7 +1219,8 @@
    "also": [
     "ICE-01.56.15",
     "ICE-01.56.15.01"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.58.02",
@@ -1248,7 +1284,8 @@
     "ICE-01.58.02.03",
     "ICE-01.58.02.04",
     "ICE-01.58.02.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "",
@@ -1270,7 +1307,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for these. The message for a failed step has no fixed words yet."
+   "note": "Figma has no frame for these. The message for a failed step has no fixed words yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.56.06",
@@ -1310,7 +1349,9 @@
     "What should the first line say to a Nomad (a person with no organisation)? It names an organisation today."
    ],
    "pictures": [],
-   "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones."
+   "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.52.22",
@@ -1348,7 +1389,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked."
+   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.48",
@@ -1384,7 +1427,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section."
+   "note": "The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.08",
@@ -1418,7 +1463,9 @@
    "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.52.08.01"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.52.34",
@@ -1461,7 +1508,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws only the received list, without the switch. All of this is built. The list of sent requests, and the empty pages, are in other parts."
+   "note": "Figma draws only the received list, without the switch. All of this is built. The list of sent requests, and the empty pages, are in other parts.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.24",
@@ -1492,7 +1540,9 @@
     "Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once."
    ],
    "pictures": [],
-   "note": "Built with our own words."
+   "note": "Built with our own words.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.52.30",
@@ -1521,7 +1571,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All are built. They may already be on the message sheet of the phone app; that is being checked."
+   "note": "All are built. They may already be on the message sheet of the phone app; that is being checked.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.17",
@@ -1574,7 +1626,9 @@
    "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.52.17.02"
-   ]
+   ],
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.52.01.04",
@@ -1615,7 +1669,9 @@
    "also": [
     "ICE-01.52.01.05",
     "ICE-01.52.01.06"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.33",
@@ -1642,7 +1698,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here."
+   "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.52.03.04",
@@ -1686,7 +1744,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found."
+   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.04.02",
@@ -1716,7 +1776,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked."
+   "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.52.03.05",
@@ -1752,7 +1814,9 @@
    "note": "The product owner chose this on purpose: a code ends after 24 hours. Loading and could not load are built; the too old state is not. Still open for the product owner: is there also a button to make a new code at any time, or does the code only change after 24 hours?",
    "also": [
     "ICE-01.52.03.06"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.56.18",
@@ -1787,7 +1851,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts at launch. Built, but not released yet."
+   "note": "The product owner chose this on purpose: Sponsored members have no Data Contacts at launch. Built, but not released yet.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.56.03",
@@ -1818,7 +1884,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number."
+   "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.56.05.09",
@@ -1848,7 +1916,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked."
+   "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.56.03.02",
@@ -1885,7 +1955,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All are built. The form and the \"added\" message are drawn; the ones above are not."
+   "note": "All are built. The form and the \"added\" message are drawn; the ones above are not.",
+   "size": "full"
   },
   {
    "id": "ICE-01.56.11",
@@ -1920,7 +1991,9 @@
     "One text says \"Refresh and try again\", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control."
    ],
    "pictures": [],
-   "note": "All are built."
+   "note": "All are built.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.56.16",
@@ -1955,7 +2028,9 @@
    "note": "The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.56.16.01"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.52.50.01",
@@ -1991,7 +2066,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The message is on the page today, but its link and its X do not work yet. The small window to choose an organisation has no frame. The new texts are ours; please correct them."
+   "note": "The message is on the page today, but its link and its X do not work yet. The small window to choose an organisation has no frame. The new texts are ours; please correct them.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.56.17.01",
@@ -2015,7 +2092,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The line is on the Add form today with other words. It is new on the other two forms, and there is no frame for them."
+   "note": "The line is on the Add form today with other words. It is new on the other two forms, and there is no frame for them.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.56.19.01",
@@ -2043,7 +2122,9 @@
    "note": "We only change colours that are too weak to read. If the shared colours change in Figma, we follow Figma.",
    "also": [
     "ICE-01.56.19.02"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   }
  ]
 }

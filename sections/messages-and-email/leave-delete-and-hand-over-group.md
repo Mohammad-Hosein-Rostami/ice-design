@@ -34,7 +34,7 @@ From the three-dot menu of a group chat in ICE, a member leaves the group. The o
 - [Short message after leaving. This one is drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448020)
 - [Group admins](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21213-421875)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.19, ICE-01.55.06.05, ICE-01.55.01</sub>

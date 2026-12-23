@@ -29,5 +29,5 @@ On iPhone, a person can change a picture before sending it in a chat: crop it, d
 - Should the picture tools come to Android too, or leave iPhone? Both apps then work the same; adding them is more to draw and build.
 - Should sending a place come to Android too, or leave iPhone?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -35,7 +35,7 @@ Someone is already sharing their screen and you want to share yours. A host take
 - [Nearest frame, not this part itself: a call where someone shares their screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21979-414914)
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.11</sub>

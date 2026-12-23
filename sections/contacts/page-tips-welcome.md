@@ -10,7 +10,9 @@ ICE has short tours that explain a page. They start from the T button in the hea
 
 > The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - First pop-up on Data Contacts and on My Hub: check it against the frame
 - The next steps of each tour, with their final words
@@ -33,7 +35,7 @@ ICE has short tours that explain a page. They start from the T button in the hea
 - [The tour, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4224-107158)
 - [The tour, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4972-140377)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.06, ICE-01.58.03, ICE-01.58.03.01</sub>

@@ -46,7 +46,7 @@ A tab on the page of one organisation. An ICE operator (a member of ICE's own st
 
 - [Early concept: business overview. Use the card layout only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

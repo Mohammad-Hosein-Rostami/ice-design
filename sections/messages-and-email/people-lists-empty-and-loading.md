@@ -8,7 +8,9 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading&part=CHAT-NEW-04%20Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading)
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - The person has no contacts yet. Today: "There isn't any data to show"
 - The search finds nobody: "No results for “Anna”" (with the searched word)
@@ -30,7 +32,7 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 - [Add Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819)
 - [Forward to](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CHAT-NEW-04</sub>

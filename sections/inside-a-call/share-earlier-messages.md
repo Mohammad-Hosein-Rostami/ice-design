@@ -10,7 +10,9 @@ You invite someone to a call that was started from a group chat. They also join 
 
 > The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The question, when you invite people to the call
 - The same question, when you let someone in from the waiting room
@@ -31,7 +33,7 @@ You invite someone to a call that was started from a group chat. They also join 
 - [Nearest frame, not this part itself: Add Members in a collab group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23661-441720)
 - [Nearest frame, not this part itself: Add Members in a group chat](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20889-429483)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.41</sub>

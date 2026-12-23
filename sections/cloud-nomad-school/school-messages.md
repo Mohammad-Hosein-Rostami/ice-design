@@ -10,7 +10,9 @@ A short message (a toast) tells the person that something was saved, sent or ans
 
 > Only the texts are needed. They are not written yet; please suggest them.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Built today, the only one: "Detention Created"
 - People: a pupil, teacher or staff member added; a CSV file of people uploaded
@@ -30,7 +32,7 @@ A short message (a toast) tells the person that something was saved, sent or ans
 - Green for done, red for failed.
 - They use the shared toast look in the section Shared pieces.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.46.01</sub>

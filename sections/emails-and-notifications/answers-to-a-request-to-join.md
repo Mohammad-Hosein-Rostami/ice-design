@@ -10,7 +10,9 @@ A person asked to join an organisation, or a Nomad (a person with no organisatio
 
 > Open for the product owner: is a person told that their request was declined, and with a reason? "Join Request Accepted" exists already, in the part "Bell: your membership". The pages for the application are in the section ICE Cloud, Nomad, School and Time Table.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Bell, request declined: Planned: "Join Request Declined": "Your request to join [organisation] was declined"
 - Bell, a Nomad's application accepted: Planned: "Application Accepted": "[organisation] accepted your application"
@@ -29,7 +31,7 @@ A person asked to join an organisation, or a Nomad (a person with no organisatio
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.03.01</sub>

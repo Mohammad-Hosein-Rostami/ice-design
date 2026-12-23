@@ -8,7 +8,9 @@ Two emails are drawn in Figma: "verify your email address" and "you are invited"
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Verify%20and%20invitation%20emails%3A%20the%20forms%20Figma%20does%20not%20show&part=MSG-NEW-02%20Verify%20and%20invitation%20emails%3A%20the%20forms%20Figma%20does%20not%20show)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Verify, for a Nomad (a person with no organisation): title "Welcome to the NOMAD ECOSystem", text "Please Verify", button "Verify"
 - Invitation, for all people: title "This is an invitation to Join [organisation] within the ICE Platform as a [role]"
@@ -34,7 +36,7 @@ Two emails are drawn in Figma: "verify your email address" and "you are invited"
 - [Invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 - [Verify email for a Nomad, in the flow for removed staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9194-123581)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-02</sub>

@@ -63,7 +63,7 @@ A page of its own in the menu, as you drew it. An Admin Controller (a person who
 - [Note beside the actions on a group](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305699)
 - [Question about groups](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9659-23387)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.02, ICE-01.09.02.06, ICE-01.09.02.07, ICE-01.09.02.08, ICE-01.09.02.09</sub>

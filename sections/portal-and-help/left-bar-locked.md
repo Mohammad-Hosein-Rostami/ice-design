@@ -10,7 +10,9 @@ The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Unt
 
 > The product owner chose this on purpose: My Sidebar, Quick Links and Calendar stay locked until setup and the My Hub steps end.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The bar with three locked links
 - A locked link under the mouse and with the keyboard

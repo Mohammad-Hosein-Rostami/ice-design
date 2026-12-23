@@ -39,7 +39,7 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 - [Written note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452188)
 - [Phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46806-312793)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.08</sub>

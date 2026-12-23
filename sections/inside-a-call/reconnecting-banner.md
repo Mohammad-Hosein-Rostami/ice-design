@@ -10,7 +10,9 @@ A notice while the connection comes back. If your screen share stopped meanwhile
 
 > The product owner chose this on purpose: no notice says that the video quality is lower. It changes by itself, and people should not be told. Figma has no frame for reconnecting. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Reconnecting to Call…"
 - "Your screen share stopped while reconnecting" with "Resume sharing" and "Dismiss"
@@ -26,7 +28,7 @@ A notice while the connection comes back. If your screen share stopped meanwhile
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.25</sub>

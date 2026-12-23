@@ -48,7 +48,7 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 - [Newer Fix Errors pages: partly fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
 - [Newer Fix Errors pages: all records fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.09.13, ICE-01.09.23, ICE-01.09.13.02</sub>

@@ -10,7 +10,9 @@ The organiser deletes a meeting while people are in its call, or takes one guest
 
 > The texts are not written yet.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - For everyone inside: the meeting was deleted, with "Return to ICE Calls"
 - For one guest: you were taken off this meeting, with "Return to ICE Calls"
@@ -31,7 +33,7 @@ The organiser deletes a meeting while people are in its call, or takes one guest
 
 - [Nearest frame, not this part itself: Waiting to Join, for the dark full screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.105.20</sub>

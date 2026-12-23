@@ -10,7 +10,9 @@ The three dots in the bar open a short menu.
 
 > Our choice so far: calls have no "Report a problem" and no "Help Center" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - On a computer: "Start recording", "Turn on caption", "Audio only (stop video)", "Setting"
 - The same with things switched on: recording runs, "Turn Off Caption", "Turn off audio only"
@@ -29,7 +31,7 @@ The three dots in the bar open a short menu.
 - [The panel "Report a problem", not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-219040)
 - [The panel "Help Center", not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5665-168375)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.13</sub>

@@ -10,7 +10,9 @@ Someone who was removed from their organisation signs in and is offered a Nomad 
 
 > Whether this is part of the launch is not written down.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - Mark one copy of the flow as current
 
@@ -28,7 +30,7 @@ Someone who was removed from their organisation signs in and is offered a Nomad 
 - [Copy 2](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4138-176161)
 - [My Hub pages with the texts for this](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.07</sub>

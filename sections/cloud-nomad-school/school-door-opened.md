@@ -10,7 +10,9 @@ On the Arrivals page a staff member presses "Door Access" to open the school doo
 
 > We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Built: window "Door Opened" with a green tick
 - Planned: a question before the door opens
@@ -26,7 +28,7 @@ On the Arrivals page a staff member presses "Door Access" to open the school doo
 
 - [Arrivals page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.46.02</sub>

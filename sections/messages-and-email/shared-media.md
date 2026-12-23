@@ -32,7 +32,7 @@ The info drawer of an ICE chat has a list of all pictures, videos, files and aud
 - [Attachments list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271)
 - [Attachments list, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.34</sub>

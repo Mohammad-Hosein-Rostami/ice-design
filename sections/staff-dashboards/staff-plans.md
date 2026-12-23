@@ -37,7 +37,7 @@ The list of all plans that ICE offers. An ICE operator (a member of ICE's own st
 - [Early concept: rules and plans](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799)
 - [Nearest frame, for the table: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.06</sub>

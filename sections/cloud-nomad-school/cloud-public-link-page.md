@@ -31,7 +31,7 @@ Someone gets a link to a file and opens it without signing in to ICE. The page s
 
 - [Nearest frame: the Share window where a link is made. The page itself has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-51865)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.02, ICE-01.59.05</sub>

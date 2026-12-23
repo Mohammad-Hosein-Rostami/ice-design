@@ -34,5 +34,5 @@ The people button opens a sheet with everyone in the call. Hosts and co-hosts al
 - [More actions, with the row to lock the call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49280-335956)
 - [Download the attendance list](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49280-336047)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

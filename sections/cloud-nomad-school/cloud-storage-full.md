@@ -36,7 +36,7 @@ ICE Cloud is where people keep and share files. When there is no space left, new
 - [Nearest frame for the notice: Storage page](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479)
 - [Early concept: storage message. An old draft, for reference only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138689)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.19.01.10</sub>

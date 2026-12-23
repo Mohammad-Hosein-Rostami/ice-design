@@ -41,7 +41,7 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 - [The host's bar about waiting people, with "Admit All"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786)
 - [Participants, invite and add, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.12</sub>

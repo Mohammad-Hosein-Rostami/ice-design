@@ -10,7 +10,9 @@ Sometimes ICE cannot save or change a calendar item. Today people mostly read "A
 
 > The new sentences are not written yet. We found no frame for them. The texts for a call you could not enter (full, locked, not open yet, over) are in the section "Inside a call".
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The item no longer exists
 - The meeting is over
@@ -29,5 +31,5 @@ Sometimes ICE cannot save or change a calendar item. Today people mostly read "A
 
 - A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

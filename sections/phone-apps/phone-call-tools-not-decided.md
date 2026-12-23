@@ -27,5 +27,5 @@ Extra tools that both apps have in a simple form. Polls ask a question in the ca
 - The website has no decision about polls, breakout rooms and speaker stats yet.
 - On the website, section "Inside a call": see "Breakout rooms, polls and other tools that are not on the screen".
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

@@ -50,7 +50,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts."
+   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts.",
+   "size": "full"
   },
   {
    "id": "",
@@ -81,7 +82,9 @@
     "Is this question needed, or should one press on \"Decline Call\" be enough? A question protects from a wrong press. One press is quicker."
    ],
    "pictures": [],
-   "note": "Figma draws no question here. The capital letters in the question look wrong; please write it as a normal sentence. Ships as built; the new design can come after launch."
+   "note": "Figma draws no question here. The capital letters in the question look wrong; please write it as a normal sentence. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "",
@@ -113,7 +116,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -152,7 +156,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -172,7 +177,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "No frame found. Ships as built; the new design can come after launch."
+   "note": "No frame found. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -223,7 +230,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the layout button is in the top bar, in the same icon style as its neighbours, and inviting people never changes the layout. In Figma there is no such button; the layout follows who speaks. Our choice so far: the six layouts for groups, the four for one-to-one calls with \"One-to-one\" as the first, the number of pinned people, and the small own card in Spotlight. Figma has one big, two big and grid; the button, the list and the other layouts have no frame. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the layout button is in the top bar, in the same icon style as its neighbours, and inviting people never changes the layout. In Figma there is no such button; the layout follows who speaks. Our choice so far: the six layouts for groups, the four for one-to-one calls with \"One-to-one\" as the first, the number of pinned people, and the small own card in Spotlight. Figma has one big, two big and grid; the button, the list and the other layouts have no frame. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -253,7 +261,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a one-to-one call stays one-to-one when others are added. The screen must not turn into a group call. Figma does not show what happens when a third person joins. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: a one-to-one call stays one-to-one when others are added. The screen must not turn into a group call. Figma does not show what happens when a third person joins. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.14",
@@ -293,7 +302,8 @@
    "note": "The product owner chose this on purpose: a big call has page buttons, and a chip names a speaker who is on another page. Figma draws everyone on one page. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.15",
@@ -341,7 +351,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: \"Pin for me\" is there at launch. Our choice so far: the buttons that show on hover, click to pin, double click for full screen, no buttons on small videos, and the lines of the menu. Full screen and fit or fill are built. The two pin lines in the menus are not shown yet."
+   "note": "The product owner chose this on purpose: \"Pin for me\" is there at launch. Our choice so far: the buttons that show on hover, click to pin, double click for full screen, no buttons on small videos, and the lines of the menu. Full screen and fit or fill are built. The two pin lines in the menus are not shown yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.16",
@@ -381,7 +392,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a host can spotlight a person for everyone, and this comes before launch. Figma has the big layouts, but no action and no mark for it. Taking over a screen share has its own part."
+   "note": "The product owner chose this on purpose: a host can spotlight a person for everyone, and this comes before launch. Figma has the big layouts, but no action and no mark for it. Taking over a screen share has its own part.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.12",
@@ -421,7 +433,8 @@
    "note": "The product owner chose this on purpose: reactions and the raised hand are on the sender's own video, at the top left, and never over a name. The bar in Figma has no button for them. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.53.21",
@@ -461,7 +474,9 @@
     "When the encryption line is gone, the middle of the top bar is empty while nobody shares. Should it stay empty, or should something take its place?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: nothing about encryption is visible in a call. Figma still shows \"Secured with End-To-End encryption\" at the top; that line goes away in the product. Our choice so far: no connection signs at the top either."
+   "note": "The product owner chose this on purpose: nothing about encryption is visible in a call. Figma still shows \"Secured with End-To-End encryption\" at the top; that line goes away in the product. Our choice so far: no connection signs at the top either.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.18",
@@ -494,7 +509,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch."
+   "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -532,7 +549,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the microphone button is white when it is on and gray when it is off, as in Figma. An open point for the product owner: the camera button is white in both states now. Should it follow the same rule as the microphone, white for on and gray for off?"
+   "note": "The product owner chose this on purpose: the microphone button is white when it is on and gray when it is off, as in Figma. An open point for the product owner: the camera button is white in both states now. Should it follow the same rule as the microphone, white for on and gray for off?",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.53.13",
@@ -569,7 +588,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: calls have no \"Report a problem\" and no \"Help Center\" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch."
+   "note": "Our choice so far: calls have no \"Report a problem\" and no \"Help Center\" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.13",
@@ -609,7 +630,9 @@
    "note": "The product owner chose this on purpose: audio only is only in the More menu, and the note \"Audio only: you are not sending or receiving video\" was taken out. Please do not add it back. Figma's More menu does not have this line. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.53.37",
@@ -650,7 +673,9 @@
     "Before \"End for All\" in a repeating meeting: should the question say \"only this date\"? The words are the same for all meetings now."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a co-host cannot end the call for everyone, and switching profile leaves the call with an offer to rejoin. Our choice so far: the message before the start, and that only one date ends. The two questions are built from Figma. The message before the start is not built."
+   "note": "The product owner chose this on purpose: a co-host cannot end the call for everyone, and switching profile leaves the call with an offer to rejoin. Our choice so far: the message before the start, and that only one date ends. The two questions are built from Figma. The message before the start is not built.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "",
@@ -673,7 +698,9 @@
     "People find this window only by pressing \"?\". Should the More menu also have a line for it?"
    ],
    "pictures": [],
-   "note": "No frame found. Ships as built; the new design can come after launch."
+   "note": "No frame found. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -712,7 +739,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the older notices were too long and covered the call, so each is now one small notice at a time, at the top right under the top bar. On a phone they are full width. Figma has no frame for them. Today two can show next to each other; the design should have one. Our choice so far: the short messages in a call keep their older look. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the older notices were too long and covered the call, so each is now one small notice at a time, at the top right under the top bar. On a phone they are full width. Figma has no frame for them. Today two can show next to each other; the design should have one. Our choice so far: the short messages in a call keep their older look. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -743,7 +771,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: these notices were taken out of the call. Figma draws none of them, except the encryption line at the top. The last line, about connection signs, is our choice so far."
+   "note": "The product owner chose this on purpose: these notices were taken out of the call. Figma draws none of them, except the encryption line at the top. The last line, about connection signs, is our choice so far.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -776,7 +806,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: declining only sends a small notice, with \"Call again\" in one-to-one calls, and the caller stays in the call. Figma has no frame for it. Our choice so far: no \"Call again\" for a group. An open point for the product owner: there is also a full screen \"... declined the call\" (in the section about calls and calendar). When should people see the full screen, and when the small notice? The results \"busy\" and \"unavailable\" are not connected yet. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: declining only sends a small notice, with \"Call again\" in one-to-one calls, and the caller stays in the call. Figma has no frame for it. Our choice so far: no \"Call again\" for a group. An open point for the product owner: there is also a full screen \"... declined the call\" (in the section about calls and calendar). When should people see the full screen, and when the small notice? The results \"busy\" and \"unavailable\" are not connected yet. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -803,7 +835,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: there is a small notice for a second call, and a do-not-disturb setting. Figma has neither. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: there is a small notice for a second call, and a do-not-disturb setting. Figma has neither. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -832,7 +866,9 @@
     "Should the numbers that are zero show, or only the ones that say something?"
    ],
    "pictures": [],
-   "note": "No frame found. Ships as built; the new design can come after launch."
+   "note": "No frame found. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.25",
@@ -860,7 +896,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: no notice says that the video quality is lower. It changes by itself, and people should not be told. Figma has no frame for reconnecting. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: no notice says that the video quality is lower. It changes by itself, and people should not be told. Figma has no frame for reconnecting. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.26",
@@ -894,7 +932,9 @@
    "note": "The product owner chose this on purpose: no warning before a share stops, and no lasting notice for a lost microphone or camera. Figma has no frame for any of these. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -918,7 +958,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: there is no lasting notice for a lost microphone or camera. These short messages stayed. No frame found. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: there is no lasting notice for a lost microphone or camera. These short messages stayed. No frame found. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -938,7 +980,9 @@
     "What should the two texts be, and should the first one have an \"Unmute\" button?"
    ],
    "pictures": [],
-   "note": "No frame found. Ships as built; the new design can come after launch."
+   "note": "No frame found. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.20",
@@ -972,7 +1016,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the new host reads \"You Are Now the Host\", the others read \"New Host Assigned\", and the role goes to the co-host who joined first, or else to the person who joined first. Figma has no frame for these. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the new host reads \"You Are Now the Host\", the others read \"New Host Assigned\", and the role goes to the co-host who joined first, or else to the person who joined first. Figma has no frame for these. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.06.03",
@@ -1008,7 +1054,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: a host can only ask. A simple stand-in panel exists, but it is not connected yet, so nobody sees it."
+   "note": "Our choice so far: a host can only ask. A simple stand-in panel exists, but it is not connected yet, so nobody sees it.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.27",
@@ -1039,7 +1086,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: calls only warn. This comes together with payments, not with the launch itself. An open point for the product owner: at what point should the first warning come? The texts are not written yet."
+   "note": "Our choice so far: calls only warn. This comes together with payments, not with the launch itself. An open point for the product owner: at what point should the first warning come? The texts are not written yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.105.20",
@@ -1070,7 +1119,9 @@
     "Should these use the same dark screen as \"Removed from Meeting\", with their own words?"
    ],
    "pictures": [],
-   "note": "The texts are not written yet."
+   "note": "The texts are not written yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.22",
@@ -1098,7 +1149,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No frame shows these three screens. Blocking itself has its own part. Ships as built; the new design can come after launch."
+   "note": "No frame shows these three screens. Blocking itself has its own part. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.07",
@@ -1137,7 +1189,9 @@
     "\"Call Authentication Failed\" and \"Could Not Enter Call Room\" mean little to people. Which plain words should replace them?"
    ],
    "pictures": [],
-   "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar."
+   "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.53.47",
@@ -1165,7 +1219,9 @@
     "\"Invalid Request\", \"Call Conflict\" and \"Request Already Processed\" are technical. Which plain words should replace them?"
    ],
    "pictures": [],
-   "note": "No frame found. \"That contact is busy on another call\" and \"Upload Checksum Mismatch\" go away, so please do not design them. Ships as built; the new design can come after launch."
+   "note": "No frame found. \"That contact is busy on another call\" and \"Upload Checksum Mismatch\" go away, so please do not design them. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -1194,7 +1250,8 @@
     "Which words? Our suggestion: \"The call screen stopped working\" with \"Open the call again\"."
    ],
    "pictures": [],
-   "note": "There is no design and no text for this yet."
+   "note": "There is no design and no text for this yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.12",
@@ -1246,7 +1303,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch."
+   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1285,7 +1343,8 @@
     "Should \"Remove from Meeting\" and \"Block from Call\" ask \"are you sure?\" first?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch."
+   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1315,7 +1374,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No frame found for these messages. Ships as built; the new design can come after launch."
+   "note": "No frame found for these messages. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.17",
@@ -1345,7 +1406,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked. Our choice so far: the other two rules. The blocked person's screen \"You Cannot Join\" and the blocked list in the call settings have their own parts. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked. Our choice so far: the other two rules. The blocked person's screen \"You Cannot Join\" and the blocked list in the call settings have their own parts. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.19",
@@ -1387,7 +1449,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the call has \"start muted\" and a limit of 100 people. He also wants us to look at what other call programs offer, so more rows may follow; which ones is still open for him. Our choice so far: start muted begins after 10 people. The tab with today's rows is built. Start muted and the blocked list are not. Figma has no settings for the host of a call."
+   "note": "The product owner chose this on purpose: the call has \"start muted\" and a limit of 100 people. He also wants us to look at what other call programs offer, so more rows may follow; which ones is still open for him. Our choice so far: start muted begins after 10 people. The tab with today's rows is built. Start muted and the blocked list are not. Figma has no settings for the host of a call.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.23",
@@ -1419,7 +1482,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.24",
@@ -1464,7 +1528,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.97",
@@ -1508,7 +1573,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the invite button must work at launch, leaving a call group and changing its members come before launch, and a one-to-one call never gets the group panel. Our choice so far: the panel counts \"Members\", where Figma writes \"Contacts\". The other words are not written yet."
+   "note": "The product owner chose this on purpose: the invite button must work at launch, leaving a call group and changing its members come before launch, and a one-to-one call never gets the group panel. Our choice so far: the panel counts \"Members\", where Figma writes \"Contacts\". The other words are not written yet.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1540,7 +1606,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the files list in the call's side panel is there at launch. Figma draws the filled list, so only the other states are missing. Our choice so far: which files the list shows."
+   "note": "The product owner chose this on purpose: the files list in the call's side panel is there at launch. Figma draws the filled list, so only the other states are missing. Our choice so far: which files the list shows.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.41",
@@ -1579,7 +1646,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet."
+   "note": "The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.06.01.02",
@@ -1616,7 +1685,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a call has no chat of its own next to the normal one; what people write in a group's call goes into the group's normal chat. An open point for the product owner: older texts have \"Send to\", \"Everyone\", \"Private\" and \"Only the selected participant will see this message\". Private messages do not fit a shared chat, so please leave them out until he decides. The chat is not built yet; its button has an empty place in the bar."
+   "note": "The product owner chose this on purpose: a call has no chat of its own next to the normal one; what people write in a group's call goes into the group's normal chat. An open point for the product owner: older texts have \"Send to\", \"Everyone\", \"Private\" and \"Only the selected participant will see this message\". Private messages do not fit a shared chat, so please leave them out until he decides. The chat is not built yet; its button has an empty place in the bar.",
+   "size": "full"
   },
   {
    "id": "ICE-01.06.01.01",
@@ -1651,7 +1721,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: everyone who was in the call can do this, not only the host. Figma draws the window itself; the states above have no frame. It is not built yet. The call details after the call also open it."
+   "note": "The product owner chose this on purpose: everyone who was in the call can do this, not only the host. Figma draws the window itself; the states above have no frame. It is not built yet. The call details after the call also open it.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1680,7 +1751,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch."
+   "note": "No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.11",
@@ -1720,7 +1793,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: a host takes over at once, and everyone else asks first. An open point for the product owner: does this come at launch? Only the spotlight, which has its own part, is confirmed. A first version was made and is not shown now."
+   "note": "Our choice so far: a host takes over at once, and everyone else asks first. An open point for the product owner: does this come at launch? Only the spotlight, which has its own part, is confirmed. A first version was made and is not shown now.",
+   "size": "full"
   },
   {
    "id": "ICE-01.06.01.03",
@@ -1775,7 +1849,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: \"REC\" is only on the video of the person who records, and everyone else gets the notice about consent. A sign for the whole call was tried and taken out. Figma draws only the recorder's own notice and the red dot with a fixed time. He also decided that recording stays for launch. Our choice so far: who may record, and 30 days. Recording is not shown yet. Playing and deleting a recording are in the section about calls and calendar."
+   "note": "The product owner chose this on purpose: \"REC\" is only on the video of the person who records, and everyone else gets the notice about consent. A sign for the whole call was tried and taken out. Figma draws only the recorder's own notice and the red dot with a fixed time. He also decided that recording stays for launch. Our choice so far: who may record, and 30 days. Recording is not shown yet. Playing and deleting a recording are in the section about calls and calendar.",
+   "size": "full"
   },
   {
    "id": "ICE-01.06.01.05",
@@ -1830,7 +1905,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: one rolling line at the bottom as in Figma, with the person's real name and with bad words masked, and captions stay for launch. Our choice so far: size, background and position are settings, and the order of the languages. The settings and the transcript panel have no frame. Captions are not shown yet."
+   "note": "The product owner chose this on purpose: one rolling line at the bottom as in Figma, with the person's real name and with bad words masked, and captions stay for launch. Our choice so far: size, background and position are settings, and the order of the languages. The settings and the transcript panel have no frame. Captions are not shown yet.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1878,7 +1954,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.64.01",
@@ -1908,7 +1985,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "An open point for the product owner: do polls, speaker stats, the list of viewers, breakout rooms and \"Mute All\" come back, and when? They were made and then taken off the screen, and no decision of his is written down. No frame found for any of them."
+   "note": "An open point for the product owner: do polls, speaker stats, the list of viewers, breakout rooms and \"Mute All\" come back, and when? They were made and then taken off the screen, and no decision of his is written down. No frame found for any of them.",
+   "size": "full"
   }
  ]
 }

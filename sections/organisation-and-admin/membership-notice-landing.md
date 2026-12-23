@@ -36,7 +36,7 @@ The bell tells a person that something changed in their membership. A click on i
 
 - [My Memberships, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.12</sub>

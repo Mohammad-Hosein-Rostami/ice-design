@@ -28,7 +28,7 @@ The drawer "New Group Messages" in the ICE chat has a tab with the person's Coll
 
 - [The drawer with its list. The second step is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-441566)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.04</sub>

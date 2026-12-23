@@ -10,7 +10,9 @@ What people see in ICE Email when their role does not allow something, or when t
 
 > One look for this in Email and in Messages would be best.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Email page for a person who may not read mail: "You do not have access to this content"
 - Email page for a person who may read but not write
@@ -31,7 +33,7 @@ What people see in ICE Email when their role does not allow something, or when t
 
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.07</sub>

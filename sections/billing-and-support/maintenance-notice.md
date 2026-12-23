@@ -31,7 +31,7 @@ Before planned work on ICE, a banner tells people when it will be closed. During
 
 - When several notices are open, how should they show? One below the other: people see all of them, but they push the page down. One at a time with arrows: it takes little space, but people may miss one.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.20.20, ICE-01.13.12</sub>

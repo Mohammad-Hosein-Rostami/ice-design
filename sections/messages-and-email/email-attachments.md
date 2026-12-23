@@ -33,7 +33,7 @@ Files in an ICE Email, while writing and in a received mail. Each file is checke
 - [Note about attachments](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26786-441927)
 - [Reply with a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24582-450405)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.04.05</sub>

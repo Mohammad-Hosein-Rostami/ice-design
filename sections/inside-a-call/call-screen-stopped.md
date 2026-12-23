@@ -29,5 +29,5 @@ Something goes wrong with the call page itself. The person needs one line of tex
 
 - [Nearest frame, not this part itself: Waiting to Join, for the dark full screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

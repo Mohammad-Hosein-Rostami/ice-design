@@ -52,7 +52,7 @@ The ICE Contacts and Data Contacts pages and their windows, such as the card det
 - [Phone app: My Card, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18333-11120)
 - [Phone app: Data Contacts, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49587-372445)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.13.01, ICE-01.52.13.03, ICE-01.52.13.04</sub>

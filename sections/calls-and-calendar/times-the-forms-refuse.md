@@ -10,7 +10,9 @@ The forms for a meeting, a task and a reminder do not take a start in the past, 
 
 > The product owner chose this on purpose: nothing can start in the past. The new texts are not written yet; the product owner has not seen them.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - A start in the past. Today: "Cannot schedule meetings in the past"; it becomes one text for all kinds
 - The end is before the start
@@ -29,7 +31,7 @@ The forms for a meeting, a task and a reminder do not take a start in the past, 
 
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.48</sub>

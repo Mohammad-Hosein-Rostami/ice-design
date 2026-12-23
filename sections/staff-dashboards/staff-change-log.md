@@ -35,7 +35,7 @@ Every change that an ICE operator (a member of ICE's own staff) makes is one lin
 - [Early idea for audit and activity logs](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053)
 - [Nearest frame, for the table: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.22</sub>

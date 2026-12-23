@@ -10,7 +10,9 @@ An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and 
 
 > The notes that show on the call screen itself are in the section ICE Calls and calendar.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - "Missed ICE Call": "You missed an ICE Call from [name]"
 - "ICE Call Declined": "[name] declined your ICE Call"
@@ -28,7 +30,7 @@ An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and 
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-11</sub>

@@ -10,7 +10,9 @@ What a person reads when signing in, a code, a new password or a new account is 
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Sign-in form, fields, iPhone: "Email is required", "Please enter a valid email address"
 - Sign-in refused, iPhone: "Invalid email/phone or password", "Email not verified", "MFA is currently unavailable", "An unexpected error occurred", "Internal server error. Please try again later"
@@ -40,5 +42,5 @@ What a person reads when signing in, a code, a new password or a new account is 
 
 - [Nearest frame: the section with sign-in on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

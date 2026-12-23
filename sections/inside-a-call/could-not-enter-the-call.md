@@ -10,7 +10,9 @@ The call room does not open, or the connection ends for good. A short message sa
 
 > No frame found. These older messages go away, so please do not design them: "Call Already Ended", "You are Not a Member of This Call", "You are Blocked from This Call", "Join Request Rejected", "Meeting Password Required", "Incorrect Meeting Password". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Call Not Found"
 - "Not Allowed for This Call"
@@ -40,7 +42,7 @@ The call room does not open, or the connection ends for good. A short message sa
 
 - "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.07</sub>

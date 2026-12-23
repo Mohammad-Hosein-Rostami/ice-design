@@ -34,7 +34,7 @@ An admin gives ICE the organisation's own brand: logo and colours, own web addre
 - [The section that holds it](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190840)
 - [Customisation, an early idea](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.18</sub>

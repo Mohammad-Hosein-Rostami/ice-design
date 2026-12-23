@@ -10,7 +10,9 @@ On the step where a person types the sign-in code they can tick a box. For 30 da
 
 > We found no frame for it. The product owner chose 30 days on purpose. Suggested words: "Trust this device for 30 days". When the trust ends early is our plan, not confirmed yet.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - The code step with the box, not ticked
 - The box ticked
@@ -33,7 +35,7 @@ On the step where a person types the sign-in code they can tick a box. For 30 da
 
 - Does the box stand above or under the button?
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.105.74</sub>

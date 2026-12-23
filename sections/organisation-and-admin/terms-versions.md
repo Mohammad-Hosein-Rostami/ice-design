@@ -33,7 +33,7 @@ When the Terms or the Privacy Policy change, people are asked to agree again. An
 - [Map of the admin pages, which only names this](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967)
 - [Nearest frame for the log: Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.19</sub>

@@ -34,7 +34,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - [Nearest: activity card of a zone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542)
 - [Nearest: activity card of a zone, second one](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.12, ICE-01.62.06</sub>

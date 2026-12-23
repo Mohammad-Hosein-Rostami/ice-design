@@ -29,7 +29,7 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 - [All states of a chat row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
 - [Voice message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20517-415720)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.05</sub>

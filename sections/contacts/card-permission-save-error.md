@@ -10,7 +10,9 @@ In the card holder (the cards other people shared with you), a person can change
 
 > The window is built. The message for a failed save is not final.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The window "Edit Your Permissions" while it saves
 - The same window when nothing could be saved, with the reason
@@ -33,7 +35,7 @@ In the card holder (the cards other people shared with you), a person can change
 - [Shared look for messages, second state](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-141968)
 - [Edit Your Permissions, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31739-537378)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.10.01, ICE-01.52.10, ICE-01.52.10.03</sub>

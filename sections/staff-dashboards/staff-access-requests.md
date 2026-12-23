@@ -31,7 +31,7 @@ A list of all requests to see a customer's content, and the page of one request 
 
 - [Nearest frame, for the table: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

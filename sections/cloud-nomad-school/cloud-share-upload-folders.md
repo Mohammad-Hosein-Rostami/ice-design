@@ -60,7 +60,7 @@ ICE Cloud is where people keep and share files. A person shares a file or folder
 - [Short message after sharing](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-42248)
 - [Short message after sharing, second frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2565-264035)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.09, ICE-01.59.04.02</sub>

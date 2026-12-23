@@ -10,7 +10,9 @@ What a person sees when they open a page and it does not arrive, for example on 
 
 > No picture was found.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The message inside the header and the side menu
 - The message on a bare page
@@ -33,7 +35,7 @@ What a person sees when they open a page and it does not arrive, for example on 
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.62.11</sub>

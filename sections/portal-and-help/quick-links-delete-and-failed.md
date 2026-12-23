@@ -10,7 +10,9 @@ Quick Links are a person's own shortcuts. Before one is deleted, ICE asks. If so
 
 > Our choice so far: the delete question, and the error inside the window.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - Delete question
 - Delete failed: the same window with a red box inside

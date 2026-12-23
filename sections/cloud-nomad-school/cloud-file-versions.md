@@ -40,7 +40,7 @@ ICE Cloud is where people keep and share files. When someone opens the details o
 - [Nearest frame: file details, File info tab](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77355)
 - [Nearest frame: file details, Activity tab](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77543)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.01</sub>

@@ -10,7 +10,9 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 
 > The pop-up is ready in ICE as you drew it. What opens it is not built yet.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - The pop-up over every step of the setup, not only the first
 - Phone layout of the drawn pop-up
@@ -37,7 +39,7 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 - [The note beside it](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34999)
 - [The setup page behind the pop-up](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.03, ICE-01.09.15, ICE-01.09.15.03</sub>

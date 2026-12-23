@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 
 > Open for the product owner: the example groups behind "See Examples" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - A search or filter found nothing. This is not the same as an empty list
 - Announcements: no current announcements, and no archived ones
@@ -40,7 +42,7 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 - ["No Groups Joined"](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-720416)
 - [Phone app: an empty group page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.06</sub>

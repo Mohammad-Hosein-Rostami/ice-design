@@ -10,7 +10,9 @@ The organiser changes or cancels a meeting while you use ICE. A short message te
 
 > The spelling "Canceled" or "Cancelled" is asked in the part about call results. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - "[meeting name] Was Updated"
 - "[meeting name] Was Canceled"
@@ -27,5 +29,5 @@ The organiser changes or cancels a meeting while you use ICE. A short message te
 
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

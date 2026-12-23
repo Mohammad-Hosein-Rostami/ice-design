@@ -25,7 +25,7 @@ The page of one pupil has four tabs. Personal Info and Attendance have content; 
 
 - [Pupil details](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8758-102507)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.46.02</sub>

@@ -27,7 +27,7 @@ Three possible pages for ICE staff. Nobody has decided that they are needed, so 
 
 - [Early concept: rules and plans](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

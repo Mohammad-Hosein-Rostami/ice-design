@@ -44,7 +44,7 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 - [Modules step, third frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282412)
 - [Modules step, fourth frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282627)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.05.03.01, ICE-01.09.05.03, ICE-01.09.05.03.02, ICE-01.09.05.03.03, ICE-01.09.05.03.04</sub>

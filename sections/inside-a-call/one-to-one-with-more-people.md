@@ -28,5 +28,5 @@ You talk with one person and invite a third. The call keeps its one-to-one look,
 
 - [Nearest frame, not this part itself: a one-to-one call with both cameras on](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5005-142716)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

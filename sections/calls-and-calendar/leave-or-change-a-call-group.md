@@ -31,7 +31,7 @@ A call group is a saved group of people you call together. A member can leave it
 
 - [Nearest frame, not this part itself: Create new group, with its list of people](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6850-242555)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.35</sub>

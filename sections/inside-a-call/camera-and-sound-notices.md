@@ -10,7 +10,9 @@ Notes during a call when the browser blocks the camera, the microphone or the so
 
 > The product owner chose this on purpose: no warning before a share stops, and no lasting notice for a lost microphone or camera. Figma has no frame for any of these. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Microphone Access Denied", "Camera Access Denied" and "Camera and Microphone Access Denied", each with "Allow camera and microphone access in your browser settings, then try again" and "Try Again"
 - "Your browser is blocking call audio" with "Enable audio"
@@ -29,7 +31,7 @@ Notes during a call when the browser blocks the camera, the microphone or the so
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.26, ICE-01.22.02</sub>

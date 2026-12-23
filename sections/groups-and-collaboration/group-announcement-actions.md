@@ -32,7 +32,7 @@ A Collab Group is a group of ICE users who work together. An announcement is a m
 - [Announcements tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-453650)
 - [Nearest frame: the same kind of question, for a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.25</sub>

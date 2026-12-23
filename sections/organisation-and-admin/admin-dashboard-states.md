@@ -34,7 +34,7 @@ The first page of Admin Control, with four number cards, the progress of the set
 
 - [The dashboard](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196907)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.20, ICE-01.60.01.01</sub>

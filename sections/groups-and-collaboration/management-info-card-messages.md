@@ -10,7 +10,9 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 
 > The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - "Your Request Cancelled"
 - "Your Request Resent"
@@ -38,7 +40,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [The question before deleting a card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14751-439603)
 - [Your note about sending a request again](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.49.10</sub>

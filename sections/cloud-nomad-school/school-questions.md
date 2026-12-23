@@ -10,7 +10,9 @@ A small window asks the person to confirm before something is deleted or changed
 
 > We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Delete a saved card, red: "Are You sure You want to delete Card?"
 - Make a card the default, orange: "Are you sure you want to set this as the default?"
@@ -31,7 +33,7 @@ A small window asks the person to confirm before something is deleted or changed
 
 - [Small window in Payments, perhaps one of these](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.46.03</sub>

@@ -32,7 +32,7 @@ A Nomad is a person who uses ICE without an organisation. A person who already h
 - [Start of the Nomad setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8254-224090)
 - [The setup has started, the membership is not active yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4288-23256)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.06</sub>

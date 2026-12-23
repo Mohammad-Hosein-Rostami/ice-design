@@ -10,7 +10,9 @@ You press "Share Screen" and it does not start. A short message says why.
 
 > No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Someone else is already sharing their screen. Ask them to stop first."
 - "Someone Else is Already Sharing": two people started at the same moment, and yours stopped
@@ -27,5 +29,5 @@ You press "Share Screen" and it does not start. A short message says why.
 
 - [Nearest frame, not this part itself: the call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

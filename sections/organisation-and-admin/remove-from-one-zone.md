@@ -38,7 +38,7 @@ A person who runs the organisation or a zone (Admin or Zone Controller) takes so
 
 - [Nearest frame, in a general style: Zone Controller, members](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74415)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.06, ICE-01.60.06.05, ICE-01.60.06.06, ICE-01.60.06.08, ICE-01.60.06.11, ICE-01.60.06.13</sub>

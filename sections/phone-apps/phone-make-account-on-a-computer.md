@@ -10,7 +10,9 @@ Both apps keep a text that sends people to the website to make an account. We fo
 
 > It is not decided yet whether this notice stays. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Please wait with drawing. After the decision, only if the notice stays: "Please go to our website on desktop devices to create an account"
 
@@ -19,5 +21,5 @@ Both apps keep a text that sends people to the website to make an account. We fo
 - The phone apps come after the web launch.
 - The apps have the sign-up form or this notice, never both.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

@@ -10,7 +10,9 @@ A Data Contact is a private record about somebody who may not use ICE. When a pe
 
 > The product owner chose this on purpose: company and role are required, and a duplicate gives a warning only. The plan changed: the warning comes on save, not while typing.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The window on save: it names the record that is already there, with "go back" and "save anyway"
 - Company and Role with the required mark, and the hint that a dash is fine for an unknown role
@@ -34,7 +36,7 @@ A Data Contact is a private record about somebody who may not use ICE. When a pe
 - [Duplicate window in the file check, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149)
 - [Duplicate note in the file check, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.01.04, ICE-01.52.01.05, ICE-01.52.01.06</sub>

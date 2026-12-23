@@ -10,7 +10,9 @@ Two short text messages with a code can go to a phone: one to sign in, and one t
 
 > The words are ready; sending real text messages comes after launch. No frame is needed, only a yes to the words.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Sign-in code: "Your ICE login code is [code]. It expires in 10 minutes. If you did not try to sign in, change your password."
 - Confirm a phone number: "Your ICE code to confirm this phone number is [code]. It expires in 10 minutes. If you did not ask for it, ignore this message."
@@ -21,7 +23,7 @@ Two short text messages with a code can go to a phone: one to sign in, and one t
 - The choice "Phone" at sign-in stays hidden until text messages can be sent.
 - A text message has no picture, no button and no colours.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.08.04</sub>

@@ -10,7 +10,9 @@ When a person clears their phone number, this window asks for their current pass
 
 > The product owner chose this on purpose: removing a number asks for the password. The window is ours; Figma has none.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Asks for the password: "Remove your phone number?", "You will no longer be able to sign in with this number. Enter your password to remove it.", field "Password", buttons "Cancel" and "Remove"
 - Wrong password: "This password is wrong, so your number was not removed. Check it and try again."

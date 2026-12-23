@@ -34,7 +34,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Figma has no frame for this page."
+   "note": "The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Figma has no frame for this page.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.49.12",
@@ -82,7 +84,9 @@
    "note": "The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.49.04"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.57.29",
@@ -132,7 +136,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet."
+   "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.57.30",
@@ -176,7 +182,8 @@
     "What should happen when the owner is the only member: offer to delete the group, or leave it empty? Deleting keeps the lists clean. It cannot be undone."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: handing over a group stays, and only the owner can do it. The texts are not written yet; please suggest them. The rule marked Planned still waits for a final yes. The Messages section has the same flow for a chat group; one design can serve both."
+   "note": "The product owner chose this on purpose: handing over a group stays, and only the owner can do it. The texts are not written yet; please suggest them. The rule marked Planned still waits for a final yes. The Messages section has the same flow for a chat group; one design can serve both.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.31",
@@ -215,7 +222,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The texts are not written yet; please suggest them. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The texts are not written yet; please suggest them. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.32",
@@ -262,7 +270,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours."
+   "note": "The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.57.02",
@@ -317,7 +327,9 @@
     "Two of your frames disagree about a closed group: one shows \"Group Locked\", the other \"Request to Join\". Which one is current? \"Group Locked\" means nobody can ask to join. \"Request to Join\" lets them ask."
    ],
    "pictures": [],
-   "note": "Built today: \"Join Group\", \"Request to Join\" and \"Joined\". A join button still shows on groups the person is already in, asked to join or is invited to; that is being changed. \"Request Sent\" and \"Group Locked\" are in Figma but do not show yet. \"View Group\" and \"View Invitation\" are our own words. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?"
+   "note": "Built today: \"Join Group\", \"Request to Join\" and \"Joined\". A join button still shows on groups the person is already in, asked to join or is invited to; that is being changed. \"Request Sent\" and \"Group Locked\" are in Figma but do not show yet. \"View Group\" and \"View Invitation\" are our own words. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "GROUP-NEW-01",
@@ -410,7 +422,9 @@
     "Please check our short words against yours. Are they fine as they are?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the person who makes a new group gets no notice about it in the bell. We found no frame for joining an open group, asking to join, or saying no to an invitation. \"Invitations Sent to the New Members\" does not show yet."
+   "note": "The product owner chose this on purpose: the person who makes a new group gets no notice about it in the bell. We found no frame for joining an open group, asking to join, or saying no to an invitation. \"Invitations Sent to the New Members\" does not show yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "GROUP-NEW-02",
@@ -454,7 +468,9 @@
    "note": "All of this is our own design; we found no frame for it. \"Something went wrong\" says little; please suggest better words.",
    "also": [
     "ICE-01.57.36"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.57.06",
@@ -526,7 +542,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link."
+   "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.57.07",
@@ -566,7 +584,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The switch itself is drawn. Only the row for a group is missing."
+   "note": "The switch itself is drawn. Only the row for a group is missing.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.57.35",
@@ -603,7 +623,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: a person outside the group sees the details, and the Members tab is hidden for them. Figma shows them the Members tab too. Today the panel says \"You do not have access to this Group\" in place of the details; that changes. Open for the product owner: may a person see who is in an open group before joining?"
+   "note": "Our choice so far: a person outside the group sees the details, and the Members tab is hidden for them. Figma shows them the Members tab too. Today the panel says \"You do not have access to this Group\" in place of the details; that changes. Open for the product owner: may a person see who is in an open group before joining?",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.19",
@@ -653,7 +674,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has a panel with recommended symbols, emoji and \"Choose a Symbol\", and opens it from the messages of the group. Ours is a list and a small window with four symbols. The question if a category is the same as a topic is in the part \"Groups: topics in a group chat\" of the Messages section."
+   "note": "Figma has a panel with recommended symbols, emoji and \"Choose a Symbol\", and opens it from the messages of the group. Ours is a list and a small window with four symbols. The question if a category is the same as a topic is in the part \"Groups: topics in a group chat\" of the Messages section.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.25",
@@ -690,7 +712,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We found no frame for the question or for the three short messages."
+   "note": "We found no frame for the question or for the three short messages.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.05",
@@ -752,7 +775,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has small pictures, readable sizes, a viewer and an upload window. Ours shows plain rows of text today and will follow Figma. Only the states above are missing there. Open for the product owner: may every member upload? The plan says yes."
+   "note": "Figma has small pictures, readable sizes, a viewer and an upload window. Ours shows plain rows of text today and will follow Figma. Only the states above are missing there. Open for the product owner: may every member upload? The plan says yes.",
+   "size": "full"
   },
   {
    "id": "GROUP-NEW-03",
@@ -787,7 +811,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: who can rename the group can change its picture, and the size is only advice. The Messages section has the same window for a chat group, in \"Messages: warnings while making a new group\". One drawing serves both."
+   "note": "The product owner chose this on purpose: who can rename the group can change its picture, and the size is only advice. The Messages section has the same window for a chat group, in \"Messages: warnings while making a new group\". One drawing serves both.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.03",
@@ -832,7 +857,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Still open for the product owner: may an admin also make other admins, or only the owner?"
+   "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Still open for the product owner: may an admin also make other admins, or only the owner?",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.10",
@@ -886,7 +912,8 @@
     "What is \"Re-Apply\" on a waiting card for, when the request has no answer yet? If it sends the request again, we add it. If not, we leave it out."
    ],
    "pictures": [],
-   "note": "Figma has \"Re-Apply\" on a waiting card. Ours has only \"Cancel Request\" there. The two planned times still wait for a final yes from the product owner."
+   "note": "Figma has \"Re-Apply\" on a waiting card. Ours has only \"Cancel Request\" there. The two planned times still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.49.05",
@@ -939,7 +966,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our page and your page are different. Figma has the tabs \"Statistics\" and \"Analytics\" and nine cards: Total, New and Deleted Data Contacts, My Card Holder, Accepted, Pending, New Requests, Declined and You Declined. Each has an eye that opens its list and a mark for up or down. Figma also has lists to pick the organisation, the menu section and the members. Our choice so far: plain counts at launch, with no trends and no Analytics. Open for the product owner: which page leads, ours or the one in Figma? Please wait for that answer before you draw."
+   "note": "Our page and your page are different. Figma has the tabs \"Statistics\" and \"Analytics\" and nine cards: Total, New and Deleted Data Contacts, My Card Holder, Accepted, Pending, New Requests, Declined and You Declined. Each has an eye that opens its list and a mark for up or down. Figma also has lists to pick the organisation, the menu section and the members. Our choice so far: plain counts at launch, with no trends and no Analytics. Open for the product owner: which page leads, ours or the one in Figma? Please wait for that answer before you draw.",
+   "size": "full"
   },
   {
    "id": "GROUP-NEW-04",
@@ -971,7 +999,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: managers see the records of their organisation, with the name of the owner on each. Figma has no frame for that."
+   "note": "Our choice so far: managers see the records of their organisation, with the name of the owner on each. Figma has no frame for that.",
+   "size": "full"
   },
   {
    "id": "ICE-01.49.03.01",
@@ -1008,7 +1037,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Your note says no report is needed in phase 1, so nothing needs a new design now. We hide the tab outside schools. The states without rows and while loading have no frame."
+   "note": "Your note says no report is needed in phase 1, so nothing needs a new design now. We hide the tab outside schools. The states without rows and while loading have no frame.",
+   "size": "full"
   },
   {
    "id": "GROUP-NEW-05",
@@ -1051,7 +1081,8 @@
     "Which words do you want for bringing a contact back? \"Change back to total\" is hard to understand. \"Restore\" is shorter and says what happens."
    ],
    "pictures": [],
-   "note": "Figma has three boxes with a count and a mark for up or down above the table. Ours has a plain list to choose from. The two questions and the two short messages have no frame."
+   "note": "Figma has three boxes with a count and a mark for up or down above the table. Ours has a plain list to choose from. The two questions and the two short messages have no frame.",
+   "size": "full"
   },
   {
    "id": "ICE-01.49.10",
@@ -1098,7 +1129,9 @@
     "What should an empty card list show, since M.I. has no empty state in Figma: a short sentence, or only the count 0 at the top? A sentence is clearer. The count keeps the page calm."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty."
+   "note": "The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.107",
@@ -1152,7 +1185,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: M.I. becomes a zone with all figures. The pages come later; first we build only what is behind them, so please wait with the drawing. Open for the product owner: which page leads, ours or the one in Figma, and do Sponsored members (outside people an organisation brings in) see their own figures or no M.I. at all? The pages for people who run one module belong to the section about organisation setup."
+   "note": "The product owner chose this on purpose: M.I. becomes a zone with all figures. The pages come later; first we build only what is behind them, so please wait with the drawing. Open for the product owner: which page leads, ours or the one in Figma, and do Sponsored members (outside people an organisation brings in) see their own figures or no M.I. at all? The pages for people who run one module belong to the section about organisation setup.",
+   "size": "full"
   },
   {
    "id": "GROUP-NEW-06",
@@ -1183,7 +1217,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: ICE works in a phone browser down to 360 pixels at launch. We have not checked these pages by eye on a phone. In M.I., the switch between grid and list goes away on screens under 1520 pixels."
+   "note": "The product owner chose this on purpose: ICE works in a phone browser down to 360 pixels at launch. We have not checked these pages by eye on a phone. In M.I., the switch between grid and list goes away on screens under 1520 pixels.",
+   "size": "full"
   }
  ]
 }

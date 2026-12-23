@@ -45,7 +45,7 @@ Each card in the call history has a small call icon and a line such as "Outgoing
 - [Nearest frame, not this part itself: the phone's call history card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37148-305678)
 - [The call history, with orange icons](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16500-385036)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.05, ICE-01.55.11, ICE-01.55.12, ICE-01.105.50</sub>

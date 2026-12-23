@@ -30,7 +30,7 @@ Staff look up one person who needs help, by email, name or request number. The p
 - Planned: there is no list of all people and no download. Staff must search first.
 - Planned: a phone number shows only its last digits.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

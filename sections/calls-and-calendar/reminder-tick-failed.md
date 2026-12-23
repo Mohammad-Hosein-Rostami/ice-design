@@ -10,7 +10,9 @@ You tick a reminder in the calendar and it cannot be saved. Now nothing happens 
 
 > Our choice so far: past reminders and tasks can still be finished; the product owner has not confirmed it. The message can use the same style as other calendar errors.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The message after a tick that failed; the general one is "Action failed. Please try again."
 - A reminder of someone else, done and not done: a tick that cannot be pressed

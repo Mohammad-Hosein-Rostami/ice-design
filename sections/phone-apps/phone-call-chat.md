@@ -32,5 +32,5 @@ The chat opens as a sheet over the call. The messages, the top and the field to 
 - [The chat in a call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21017-106206)
 - [Nearest frame: the chat in a call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28084-199313)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -39,7 +39,7 @@ ICE Cloud is where people keep and share files. The Storage page shows how much 
 - [Storage page](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479)
 - [Nearest frame: second storage frame. The list per member has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2659-98669)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.07, ICE-01.11.01</sub>

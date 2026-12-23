@@ -35,7 +35,7 @@ A person asks for a copy of everything ICE holds about them. ICE prepares one fi
 - [Nearest frame only: Delete Account card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40261-454782)
 - [Nearest frame only: Account Settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.18.06, ICE-01.07.20.01, ICE-01.07.20</sub>

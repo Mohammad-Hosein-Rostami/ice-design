@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 
 > The seven notices without the word Planned are built. The two about a deleted account are not.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - "Group Invitation": "Invitation to join [group]"
 - "New Group Join Request": "Someone asked to join [group]"
@@ -39,7 +41,7 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Written rules for group activity](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39</sub>

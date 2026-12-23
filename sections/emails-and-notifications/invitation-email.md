@@ -28,7 +28,7 @@ People who are invited to a planned call get an email. A file in it adds the mee
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.35</sub>

@@ -28,5 +28,5 @@ The inbox, one email, writing an email and adding a mailbox while they load or f
 - [The inbox and all folders](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559)
 - [Add an email account. We did not check for the server fields](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45643-304434)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

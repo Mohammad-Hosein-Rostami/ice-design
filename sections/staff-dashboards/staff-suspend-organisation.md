@@ -38,7 +38,7 @@ An ICE operator (a member of ICE's own staff) stops a whole organisation, or ope
 - Planned: the Admin Controllers are told, without the reason and without the staff member's name.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.90.01</sub>

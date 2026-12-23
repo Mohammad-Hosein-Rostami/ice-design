@@ -10,7 +10,9 @@ Short messages that show after a person changes, adds or chooses one of their ow
 
 > All are built. They may already be on the message sheet of the phone app; that is being checked.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - After an edit: "Changes Saved"
 - After a new card: "New Card Added"
@@ -24,7 +26,7 @@ Short messages that show after a person changes, adds or chooses one of their ow
 
 - [Message sheet of the phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.30, ICE-01.52.43</sub>

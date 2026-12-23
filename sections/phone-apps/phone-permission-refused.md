@@ -10,7 +10,9 @@ When a person did not allow the camera or microphone, a line before and during a
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Camera or microphone, before and during a call. Android: "Camera and microphone access is blocked. Allow it in Settings to be seen and heard." with "Open settings". iPhone: "We could not access your microphone or camera." with "Open Settings"
 - New, text not written: notifications are off, so calls will not ring on this phone. With the way to the settings, and a way to close it
@@ -26,5 +28,5 @@ When a person did not allow the camera or microphone, a line before and during a
 
 - Where should the note about notifications show: on the ICE Calls page, or after the first missed call?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

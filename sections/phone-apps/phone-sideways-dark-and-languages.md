@@ -35,5 +35,5 @@ Three looks for the whole app. Both apps stay upright when the phone turns, also
 
 - [Data Contacts in dark colours](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51426-362460)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

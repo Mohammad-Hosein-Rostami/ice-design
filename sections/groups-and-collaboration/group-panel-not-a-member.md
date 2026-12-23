@@ -29,7 +29,7 @@ A Collab Group is a group of ICE users who work together. A click on a card open
 - [Panel of an open group, with Details and Members](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23146-420808)
 - [Panel of a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.35, ICE-01.57.34</sub>

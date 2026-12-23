@@ -8,7 +8,9 @@ Security, Billings and Plans, Connections, Support requests and Support desk eac
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Refresh%20buttons%20in%20the%20page%20headers&part=ICE-01.18.02%20Refresh%20buttons%20in%20the%20page%20headers)
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - If it stays: page header with "Refresh", on a computer
 - If it stays: "Refresh" turning while the page is read again

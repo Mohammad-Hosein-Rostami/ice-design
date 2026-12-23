@@ -57,7 +57,7 @@ After setup, an admin can turn zones and modules on or off. Turning off a zone t
 - [Add a Zone Controller, first window; it is not a turn-off question](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-270703)
 - [Zone Controllers of one zone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-273397)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.05, ICE-01.09.05.02, ICE-01.09.05.02.01, ICE-01.09.05.02.02, ICE-01.09.05.02.03</sub>

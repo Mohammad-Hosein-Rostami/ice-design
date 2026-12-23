@@ -38,5 +38,5 @@ Each person has a picture in the call. A menu on it can pin the person or make t
 
 - [The pictures in a group call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-267981)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

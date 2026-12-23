@@ -40,5 +40,5 @@ A button at the top right of the call opens a list of layouts. Each person choos
 - [The grid](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-387018)
 - [The written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

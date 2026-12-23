@@ -36,7 +36,7 @@ On the Organisation page, an Admin Controller (a person who runs the organisatio
 - [Sending a nomination again](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=993-49663)
 - [Map where removing is marked "not designed"](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8637-184178)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.09, ICE-01.09.04, ICE-01.84.03</sub>

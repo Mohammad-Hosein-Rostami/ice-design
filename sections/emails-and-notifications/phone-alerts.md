@@ -10,7 +10,9 @@ After launch, the ICE phone apps can show an alert on a locked phone: a new mess
 
 > Nothing of this is built, and no frame was found.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - New message: Planned: "[name]": "Sent you a message"
 - Missed call: Planned: "Missed ICE Call": "You missed an ICE Call from [name]"
@@ -26,7 +28,7 @@ After launch, the ICE phone apps can show an alert on a locked phone: a new mess
 
 - How much of a message should show on a locked phone: the text, only the name, or only "New message"? The text is quicker to read; less is more private.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.08.05, ICE-01.08.02</sub>

@@ -30,7 +30,7 @@ Switches in the call settings. You choose if calls make a sound, if you want to 
 
 - [Nearest frame, not this part itself: the call settings drawer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.23</sub>

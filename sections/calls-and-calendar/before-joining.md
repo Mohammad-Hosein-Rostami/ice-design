@@ -45,7 +45,7 @@ The steps before you enter a call. You set your camera and microphone and press 
 - [Ready to Join?](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412571)
 - [Ready to Join?, with the button at rest](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24303-451246)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.08</sub>

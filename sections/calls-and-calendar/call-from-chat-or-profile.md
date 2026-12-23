@@ -27,7 +27,7 @@ A call button in a chat, on a profile and in every other place where Figma shows
 
 - In which places should a call button be? We follow the frames that show one, but have not listed them all yet.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.39</sub>

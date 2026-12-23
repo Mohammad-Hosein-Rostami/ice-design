@@ -36,7 +36,7 @@ A Nomad is a person who uses ICE without an organisation, so they pay for themse
 - [Nearest frame for the layout: subscription page of an organisation](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 - [Early concept: credit balance. Do not copy the credits](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138306)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23.07, ICE-01.11.05</sub>

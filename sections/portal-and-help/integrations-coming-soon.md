@@ -10,7 +10,9 @@ A page that will list the outside services an account can connect to. For now it
 
 > After launch. No picture of this page was found.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The coming-soon page
 - Later: the list of services, each marked "coming soon" until it works
@@ -29,7 +31,7 @@ A page that will list the outside services an account can connect to. For now it
 - [Early idea for a connections page, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596)
 - [Early idea for customisation and connections, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.05, ICE-01.47</sub>

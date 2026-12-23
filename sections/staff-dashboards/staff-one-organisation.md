@@ -33,7 +33,7 @@ The page of one organisation. The first tab shows its main facts and the actions
 - Planned: the facts and columns as listed above.
 - Planned: no message counts per person, and no names of files or groups.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

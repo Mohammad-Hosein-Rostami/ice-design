@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. This is the question b
 
 > The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - The question: "Are you sure you want to Delete this Group?" with the buttons "Cancel" and "Delete"
 - Deleting: the button waits
@@ -33,7 +35,7 @@ A Collab Group is a group of ICE users who work together. This is the question b
 - [Phone app: the short message "The 'MMI Group' has been Deleted Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149835)
 - [Nearest frame: the question before leaving a group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.32</sub>

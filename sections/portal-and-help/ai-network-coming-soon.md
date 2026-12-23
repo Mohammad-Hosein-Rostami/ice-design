@@ -10,7 +10,9 @@ A page behind the AI Network tile in the apps menu. For now it only says it is c
 
 > After launch. No picture of this page was found.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The coming-soon page
 - Texts today: "AI Network is coming soon"; "We're working on it. You'll find it here when it's ready."
@@ -30,7 +32,7 @@ A page behind the AI Network tile in the apps menu. For now it only says it is c
 - [The AI Network tile in the apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591359)
 - [The whole apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.06, ICE-01.48</sub>

@@ -10,7 +10,9 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 > No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Empty: "No members have been uploaded yet"
 - Nothing found: "No members match your search"
@@ -35,7 +37,7 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 - [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 - [Newer Fix Errors pages: Bulk Edit. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: SETUP-NEW-04</sub>

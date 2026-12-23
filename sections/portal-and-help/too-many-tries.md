@@ -10,7 +10,9 @@ When a person does the same thing too often in a short time, ICE asks them to wa
 
 > Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The message as a short notice
 - The message inside a pop-up or form
@@ -28,7 +30,7 @@ When a person does the same thing too often in a short time, ICE asks them to wa
 
 - [Nearest frame: short notices drawn for the phone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.35.01</sub>

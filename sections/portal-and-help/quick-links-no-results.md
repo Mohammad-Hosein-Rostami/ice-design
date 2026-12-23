@@ -10,7 +10,9 @@ Quick Links are a person's own shortcuts. In the window that adds them, a search
 
 > The product owner chose this on purpose: the words are "No results found".
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - Search with no match
 

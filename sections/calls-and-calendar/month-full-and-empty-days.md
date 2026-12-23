@@ -10,7 +10,9 @@ In the month view a day has room for only a few items. A full day says how many 
 
 > Figma cuts the third item off; we show "+2 more" in its place. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - A full day with "+2 more" under its items
 - The side list of a day with nothing in it: "No events on this day"
@@ -30,5 +32,5 @@ In the month view a day has room for only a few items. A full day says how many 
 - [The month view, where the third item is cut off](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [The side list of a day with events](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=590-115592)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

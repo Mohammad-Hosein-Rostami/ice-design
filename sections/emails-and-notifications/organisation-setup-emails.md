@@ -8,7 +8,9 @@ Setting up an organisation needs a computer or a tablet, so a person can send th
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%20while%20an%20organisation%20is%20set%20up&part=MSG-NEW-06%20Emails%20while%20an%20organisation%20is%20set%20up)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Registration link: subject "Register your organisation on ICE"; text "Open this link on a computer or tablet to register your organisation: [link] If you did not ask for it, ignore this email."; Planned: the link becomes a button "Register your Organisation"
 - Continue the set-up: subject "Continue setting up [organisation] on a computer or tablet"; text "Hello [name], open this link on a computer or tablet to continue setting up [organisation]: [link] The link works once and expires in 10 minutes. If you did not ask for it, ignore this email."; Planned: the link becomes a button "Continue Setup"
@@ -28,7 +30,7 @@ Setting up an organisation needs a computer or a tablet, so a person can send th
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-06</sub>

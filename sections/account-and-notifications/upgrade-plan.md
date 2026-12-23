@@ -28,7 +28,7 @@ The window where an organisation picks a bigger plan. Figma has only the buttons
 
 - [Billings and Plans: only the buttons that open the window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.18.12</sub>

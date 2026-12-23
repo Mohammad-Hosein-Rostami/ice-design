@@ -32,7 +32,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The layout follows the Collaboration Zone's own frame. Only the mark under the name is built."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The layout follows the Collaboration Zone's own frame. Only the mark under the name is built.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -64,7 +65,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Two points wait for the product owner: whether the authenticator app is a must for all staff, and whether one account may be both staff and customer. The \"Where do you want to go?\" page may not be needed."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Two points wait for the product owner: whether the authenticator app is a must for all staff, and whether one account may be both staff and customer. The \"Where do you want to go?\" page may not be needed.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -96,7 +98,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, this page also gets a card for what waits for them."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, this page also gets a card for what waits for them.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -135,7 +138,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -168,7 +172,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The nearest screens are the two-step sign-in windows in Account Settings, Security. The product owner has not confirmed these steps yet."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. The nearest screens are the two-step sign-in windows in Account Settings, Security. The product owner has not confirmed these steps yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.22",
@@ -255,7 +260,8 @@
      "device": "phone"
     }
    ],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The desk is built with our own simple look. Files, search, the Category filter, \"Waiting since\" and the three links are not built. The message for people who are not ICE staff still has an older text today."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The desk is built with our own simple look. Files, search, the Category filter, \"Waiting since\" and the three links are not built. The message for people who are not ICE staff still has an older text today.",
+   "size": "full"
   },
   {
    "id": "ICE-01.61.07",
@@ -293,7 +299,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. It is temporary. Waits for the product owner: whether ICE staff keep helping organisations to finish their setup, and where. There is no picture yet."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. It is temporary. Waits for the product owner: whether ICE staff keep helping organisations to finish their setup, and where. There is no picture yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -326,7 +333,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -360,7 +368,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a person's email and last sign-in count as basic facts that staff may see. We plan to show both."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a person's email and last sign-in count as basic facts that staff may see. We plan to show both.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.06",
@@ -417,7 +426,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No current frame exists. This page used to be one part together with stopping an organisation and naming an Admin Controller; those now have their own parts in this section."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No current frame exists. This page used to be one part together with stopping an organisation and naming an Admin Controller; those now have their own parts in this section.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.23",
@@ -452,7 +462,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. Our defaults; the product owner has not confirmed them yet."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. No frame exists. Our defaults; the product owner has not confirmed them yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.90.01",
@@ -491,7 +502,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. What the people of a stopped organisation see is in the section about billing, in the part about a blocked organisation. Waits for the product owner: whether ICE tells the Admin Controllers, and whether it gives the reason."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. What the people of a stopped organisation see is in the section about billing, in the part about a blocked organisation. Waits for the product owner: whether ICE tells the Admin Controllers, and whether it gives the reason.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.13",
@@ -542,7 +554,8 @@
    "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether ICE may also name someone while an Admin Controller is active, whether the person must already be a member of the organisation, and where ICE raises the number.",
    "also": [
     "ICE-01.83.04"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.60.27",
@@ -568,7 +581,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which higher account ends the role. If it is not an ICE operator, this window moves to another place, so it is built late."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which higher account ends the role. If it is not an ICE operator, this window moves to another place, so it is built late.",
+   "size": "full"
   },
   {
    "id": "",
@@ -593,7 +607,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: what \"deleted\" means, for how many days it can be undone, whether the customer must have asked for it, and whether this is needed at launch."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: what \"deleted\" means, for how many days it can be undone, whether the customer must have asked for it, and whether this is needed at launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -624,7 +639,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which facts staff may see, for example the last sign-in and the phone number."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: which facts staff may see, for example the last sign-in and the phone number.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -664,7 +680,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether restoring an account belongs on this page. The unlock button may not be needed, because the pause ends by itself after a while."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether restoring an account belongs on this page. The unlock button may not be needed, because the pause ends by itself after a while.",
+   "size": "full"
   },
   {
    "id": "ICE-01.61.09.01",
@@ -728,7 +745,8 @@
      "device": "phone"
     }
    ],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not.",
+   "size": "full"
   },
   {
    "id": "ICE-01.61.09",
@@ -762,7 +780,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "This is a screen for customers, so it needs your design. No frame exists. Waits for the product owner: what happens when the person who lost the sign-in is the only Admin Controller."
+   "note": "This is a screen for customers, so it needs your design. No frame exists. Waits for the product owner: what happens when the person who lost the sign-in is the only Admin Controller.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -795,7 +814,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether staff may ever write, and what to do when the customer cannot name the thing."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether staff may ever write, and what to do when the customer cannot name the thing.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -828,7 +848,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, a request gets one more step before the customer is asked."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. If yes, a request gets one more step before the customer is asked.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.14",
@@ -880,7 +901,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "This is a screen for customers, so it needs your design. The page \"ICE staff access\" is one page with all these states. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether the customer can end the access early, and whether the member is told. Waits for the lawyer: what the other people in a shared conversation must be told."
+   "note": "This is a screen for customers, so it needs your design. The page \"ICE staff access\" is one page with all these states. Open, waits for the product owner: whether a second staff member must also agree. ICE has one staff role now, the ICE operator, so this is asked again. Also open: the choices of time, whether the customer can end the access early, and whether the member is told. Waits for the lawyer: what the other people in a shared conversation must be told.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -911,7 +933,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner and the lawyer: whether there is ever access without the customer's yes, for example in danger or on a legal order."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner and the lawyer: whether there is ever access without the customer's yes, for example in danger or on a legal order.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.22",
@@ -951,7 +974,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong.",
+   "size": "full"
   },
   {
    "id": "ICE-01.03.15",
@@ -994,7 +1018,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a page is needed at launch or an export is enough."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether a page is needed at launch or an export is enough.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.06",
@@ -1036,7 +1061,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether organisations get new limits at once or at their next renewal. The words of the confirm window depend on it."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether organisations get new limits at once or at their next renewal. The words of the confirm window depend on it.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1061,7 +1087,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong.",
+   "size": "full"
   },
   {
    "id": "ICE-01.13.12",
@@ -1092,7 +1119,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The banner and the full page that customers see are the part \"Maintenance notice\" in the section about billing, support and system emails."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The banner and the full page that customers see are the part \"Maintenance notice\" in the section about billing, support and system emails.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -1121,7 +1149,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. All three wait for the product owner. There are no texts yet."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. All three wait for the product owner. There are no texts yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.106",
@@ -1169,7 +1198,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether ICE gives discounts at all, whether an operator may make a trial longer and by how long at most, and whether this tab must be ready at launch or when payments start. The refund page of the School area is something else."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Waits for the product owner: whether ICE gives discounts at all, whether an operator may make a trial longer and by how long at most, and whether this tab must be ready at launch or when payments start. The refund page of the School area is something else.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.07",
@@ -1207,7 +1237,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. This comes after launch. Which figures the page shows is not decided yet, so it can wait."
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. This comes after launch. Which figures the page shows is not decided yet, so it can wait.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.21",
@@ -1294,7 +1325,8 @@
    "note": "This is a screen for customers, so it needs your design. The new designs of these screens belong to the parts in the section \"Billing, support and system emails\".",
    "also": [
     "ICE-01.99.15.03"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.11.17",
@@ -1335,7 +1367,8 @@
    "note": "This is a screen for customers, so it needs your design. The frame exists but needs the changes named in the rules. The windows for billing contacts have no frame. Waits for the product owner: whether admins also keep the billing page in Account Settings.",
    "also": [
     "ICE-01.11.20"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.11",
@@ -1364,7 +1397,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "This is a screen for customers, so it needs your design. Needed when payments start on 15 February 2027. The buying of seats itself is in the part about payment and plan windows, in the section \"Billing, support and system emails\"."
+   "note": "This is a screen for customers, so it needs your design. Needed when payments start on 15 February 2027. The buying of seats itself is in the part about payment and plan windows, in the section \"Billing, support and system emails\".",
+   "size": "full"
   }
  ]
 }

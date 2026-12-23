@@ -10,7 +10,9 @@ Small messages and notes while an admin chooses, adds, renames or deletes roles 
 
 > No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Under the field: "This Role is already in the List"
 - Under the field: "A Role with this name already exists in the other Members list. Choose a different name."
@@ -37,7 +39,7 @@ Small messages and notes while an admin chooses, adds, renames or deletes roles 
 - [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 - [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: SETUP-NEW-03</sub>

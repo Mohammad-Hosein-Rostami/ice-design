@@ -10,7 +10,9 @@ You press "Go To" on a notice about a call. The calls page opens with the detail
 
 > Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The calls page with the call details open
 - The call could not load: "Could not load your calls. Check your connection and try again." with "Retry"

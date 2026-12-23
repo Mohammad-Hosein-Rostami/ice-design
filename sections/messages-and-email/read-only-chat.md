@@ -10,7 +10,9 @@ When someone leaves an organisation, some of their old chats stay readable but t
 
 > The text of the line is not written yet. Please suggest one.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Open chat with the line in place of the writing field
 - The three-dot menu and the message menu when only reading is possible
@@ -27,7 +29,7 @@ When someone leaves an organisation, some of their old chats stay readable but t
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.11.01</sub>

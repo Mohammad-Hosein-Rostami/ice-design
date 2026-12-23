@@ -10,7 +10,9 @@ Figma has more than one version of the notification list that opens from the bel
 
 > Our bell matches version 1. No picture exists.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Mark one version as current
 
@@ -28,7 +30,7 @@ Figma has more than one version of the notification list that opens from the bel
 - [Version 2: Delete and Mute have moved](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254)
 - [Version 2, another state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.08</sub>

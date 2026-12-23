@@ -10,7 +10,9 @@ Changing or removing the profile picture first shows a warning, because the pict
 
 > The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Menu: "Change Image", with "Upload New Photo" and "Remove Photo"
 - Confirm: "Any changes you make here will affect your Primary Card", buttons "Cancel" and "Continue"
@@ -37,7 +39,7 @@ Changing or removing the profile picture first shows a warning, because the pict
 - [The picture menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42531-477339)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.61.10</sub>

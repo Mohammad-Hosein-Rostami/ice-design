@@ -10,7 +10,9 @@ The calls page has two lists: Scheduled and History. Each shows a few calls, and
 
 > The product owner chose this on purpose: both lists have "Load more", and the Calendar button beside it is gone. Figma draws that button. Our choice so far: 5 rows at a time, and 3 on a phone; the product owner has not confirmed the numbers. Today the button reads "Show more" and brings more rows, so the words and the numbers still change.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The button "Load more" under the Scheduled list and under the History list
 - Loading more: the rows stay and the button turns
@@ -33,7 +35,7 @@ The calls page has two lists: Scheduled and History. Each shows a few calls, and
 
 - [The lists with "Load more" and a Calendar button beside it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-269169)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.23</sub>

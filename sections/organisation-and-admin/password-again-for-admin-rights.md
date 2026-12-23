@@ -40,7 +40,7 @@ In an organisation that is live, an admin names someone to run a zone or a modul
 
 - [Nearest frame: the Zones step, where a controller is named](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.32, ICE-01.09.35</sub>

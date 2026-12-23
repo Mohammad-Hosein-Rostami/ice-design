@@ -29,5 +29,5 @@ A Collab Group is a group of ICE users who work together. Management Information
 
 - [M.I. on a phone. We did not check for a chart with no numbers](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26946-176405)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

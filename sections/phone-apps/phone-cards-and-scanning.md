@@ -30,5 +30,5 @@ A person scans someone's QR code to add them to Data Contacts, and opens their o
 - [The card holder](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18758-96179)
 - [My Card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18333-11120)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

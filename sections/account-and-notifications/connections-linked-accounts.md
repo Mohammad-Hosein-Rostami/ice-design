@@ -10,7 +10,9 @@ On Connections a person links other services, such as a calendar service, and th
 
 > Hidden at launch, so it can wait. No picture of these windows exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Toast: "Finish connecting [service] in the new tab"
 - Toast: "[service] Connected"
@@ -37,7 +39,7 @@ On Connections a person links other services, such as a calendar service, and th
 - [Tiles of the providers](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19053-509406)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.07.02</sub>

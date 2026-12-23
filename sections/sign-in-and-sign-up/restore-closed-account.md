@@ -26,7 +26,7 @@ An idea: a person who closed their account signs in within 30 days and brings it
 - [Nearest frame only: delete account window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)
 - [Written list of sign-in errors, no screens](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.63.04</sub>

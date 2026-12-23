@@ -37,7 +37,7 @@ ICE Cloud is where people keep and share files. One list has the files other peo
 - [Shared with me, with larger cards](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-309012)
 - [Shared by me](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-58079)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-03</sub>

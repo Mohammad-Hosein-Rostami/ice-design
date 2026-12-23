@@ -38,7 +38,7 @@ The first page of the Android app when nobody is signed in. The person goes on w
 
 - [Nearest frame: the drawn sign-in form. It has no page to choose how to sign in](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.14.01</sub>

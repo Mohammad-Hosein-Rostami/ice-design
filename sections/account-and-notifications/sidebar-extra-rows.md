@@ -10,7 +10,9 @@ Three rows we added to the account menu: Support requests, Support desk and Ente
 
 > The door icon and the calm message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page. There is one kind of ICE staff account, so one menu shows both staff rows. The product owner chose this on purpose: support requests moved from the Help page to their own row and page. Figma has no such page.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Menu for a normal person: with "Support requests"
 - Menu for an ICE operator: with "Support desk" and "Enter an organisation" too

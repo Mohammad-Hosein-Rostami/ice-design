@@ -24,5 +24,5 @@ One page that tells an ICE operator (a member of ICE's own staff) whether each p
 - Planned: these six parts.
 - Plain words only: no technical words and no technical error texts.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

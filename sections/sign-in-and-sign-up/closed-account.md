@@ -10,7 +10,9 @@ Someone tries to sign in to an account that was closed. ICE can bring it back un
 
 > The product owner chose this on purpose: the message shows right after the password step.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - With the last date: "This account is closed; contact support before [date]."
 - When there is no date: "This account is closed; contact support."

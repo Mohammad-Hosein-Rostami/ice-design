@@ -41,7 +41,7 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 - [Live captioning in the More menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146692)
 - [Nearest frame, not this part itself: the call settings drawer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.01.05</sub>

@@ -10,7 +10,9 @@ The owner deletes an event. For a repeating one, ICE asks if only this date goes
 
 > The product owner chose this on purpose: one date is deleted by way of the whole series, there is no Delete while you change one date, and past dates always stay. Figma has no frame for it. The plain question is built, and so is deleting a whole call series. Deleting one date, and deleting an in-person meeting, are not. The words for the question and the messages are not final. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The plain question for a single event: "Are you sure you want to Delete this Meeting?" with "Delete" and "Cancel"; also for a Task and a Reminder
 - The question for a repeating event: this date (chosen), or the whole series

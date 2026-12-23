@@ -33,7 +33,7 @@ When ICE helps someone who lost their sign-in, the Admin Controller (the person 
 - Planned: the link to stop works without signing in, until the waiting time ends.
 - English only at launch.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.61.09</sub>

@@ -43,7 +43,7 @@ When a new organisation sets up ICE, one step lets it choose a plan and add a ca
 - [Early concept: payment confirmation](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138879)
 - [Early concept: failed purchase](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137617)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.02</sub>

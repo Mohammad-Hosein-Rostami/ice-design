@@ -10,7 +10,9 @@ The bar at the bottom has microphone, camera, share screen, reactions, people, c
 
 > The product owner chose this on purpose: the microphone button is white when it is on and gray when it is off, as in Figma. An open point for the product owner: the camera button is white in both states now. Should it follow the same rule as the microphone, white for on and gray for off?
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - Microphone: on (white) and off (gray)
 - Camera: on, and off
@@ -30,5 +32,5 @@ The bar at the bottom has microphone, camera, share screen, reactions, people, c
 - [The microphone and camera buttons, white and gray](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16228-392920)
 - [The bar on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268196)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

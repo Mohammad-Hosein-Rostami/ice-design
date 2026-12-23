@@ -33,5 +33,5 @@ My Hub is the first page after signing in. My Sidebar and Quick Links are a pers
 - [My Sidebar at first use. We did not check for an empty one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42888-282271)
 - [Nearest frame: My Hub on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46238-305546)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

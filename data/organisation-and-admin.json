@@ -97,7 +97,8 @@
    "note": "The pictures are of the Security step only; the other steps share its look. The product owner chose this on purpose: every step has the same grey footer with a 1 px line; cards are as tall as their content, two in a row are equal, and the page does not scroll; a button spins and switches off while it works. The \"no access\" page is one shared page: it is also in the section \"Portal shell, My Hub and Help\", so draw it once. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
    "also": [
     "ICE-01.22.01"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "SETUP-NEW-01",
@@ -137,7 +138,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.09.10",
@@ -184,7 +187,8 @@
    "also": [
     "ICE-01.09.10.01",
     "ICE-01.83.08"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "SETUP-NEW-02",
@@ -222,7 +226,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "SETUP-NEW-03",
@@ -270,7 +276,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.09.31",
@@ -317,7 +325,9 @@
     "Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found."
+   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "SETUP-NEW-04",
@@ -363,7 +373,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.09.22",
@@ -406,7 +418,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.09.13",
@@ -479,7 +493,8 @@
     "Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it."
    ],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link."
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.24",
@@ -518,7 +533,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found."
+   "note": "No picture was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.05.03.01",
@@ -579,7 +595,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes."
+   "note": "The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.25",
@@ -637,7 +654,8 @@
    "note": "Open for the product owner: today an admin sees only how many invitations failed. Should they also see for whom? Leave room for a list. No picture was found.",
    "also": [
     "ICE-01.09.02.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.02",
@@ -720,7 +738,8 @@
      "device": "phone"
     }
    ],
-   "note": "The ready state was built from Figma; only the other states are ours. The pictures are older than the newest rules about the switches. The product owner chose this on purpose: the Admin Controller's own switches stay on and dimmed, and Figma's look of the switches is used in this step only."
+   "note": "The ready state was built from Figma; only the other states are ours. The pictures are older than the newest rules about the switches. The product owner chose this on purpose: the Admin Controller's own switches stay on and dimmed, and Figma's look of the switches is used in this step only.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.03",
@@ -767,7 +786,9 @@
     "The only button is \"Log Out\". Is that all, or may the second person also look at the setup or take it over?"
    ],
    "pictures": [],
-   "note": "The pop-up is ready in ICE as you drew it. What opens it is not built yet."
+   "note": "The pop-up is ready in ICE as you drew it. What opens it is not built yet.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.09.08",
@@ -815,7 +836,8 @@
    "also": [
     "ICE-01.09.08.01",
     "ICE-01.09.08.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.12.09",
@@ -852,7 +874,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the text on Go Live is \"All Steps Completed, Click Go Live to activate your NOMAD Membership\". No picture was found."
+   "note": "The product owner chose this on purpose: the text on Go Live is \"All Steps Completed, Click Go Live to activate your NOMAD Membership\". No picture was found.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.12.04",
@@ -892,7 +916,9 @@
     "Do you have a page in mind behind \"Subscription Details\" and \"Security\" for a Nomad? If yes, we build it. If no, both names leave the row until payments start."
    ],
    "pictures": [],
-   "note": "Open for the product owner: the plan is to hide both steps until there is a page and payments have started. This waits for a final yes."
+   "note": "Open for the product owner: the plan is to hide both steps until there is a page and payments have started. This waits for a final yes.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.09.09",
@@ -928,7 +954,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Do not draw this yet. Open for the product owner: the plan is to drop this kind of organisation and take away the first page too; it waits for a final yes. The product owner chose this on purpose: \"Choose a Symbol\" uses the picker we have, without \"Add New Type\"."
+   "note": "Do not draw this yet. Open for the product owner: the plan is to drop this kind of organisation and take away the first page too; it waits for a final yes. The product owner chose this on purpose: \"Choose a Symbol\" uses the picker we have, without \"Add New Type\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.20",
@@ -967,7 +994,8 @@
    "note": "The words of these states are not written yet. The card with the logo has its own part, \"Admin dashboard: organisation card and logo\". No picture was found.",
    "also": [
     "ICE-01.60.01.01"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.05",
@@ -1020,7 +1048,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. The rest of the dashboard is the part \"Admin dashboard: number cards and progress\"."
+   "note": "No picture was found. The rest of the dashboard is the part \"Admin dashboard: number cards and progress\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.21",
@@ -1068,7 +1097,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: the rules per role are our working rules and still wait for a final yes. No picture was found."
+   "note": "Open for the product owner: the rules per role are our working rules and still wait for a final yes. No picture was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.03",
@@ -1126,7 +1156,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet."
+   "note": "The words are not written yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.22.01.06",
@@ -1206,7 +1238,8 @@
     "Your two windows say \"Deactivate\" and \"Activate\", and their grey text is marked \"(Change It)\". Which words are final: yours, or our \"Suspend\" and \"Reinstate\"? The same words then go in the menu, the messages and the notices."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab will become a page of its own: see \"Admin: the Invitations page, with its groups\". A link takes its place here. No picture was found."
+   "note": "The product owner chose this on purpose: the actions suspend, reinstate and remove, the reason that the person sees, and Figma's status words in place of ours. Open for the product owner: the drawn Deactivate text also promises that billing stops for this person. Is that promise true? Not certain: an older rule says this page opens only after Go Live; today it opens before, with the line above. The Invitations tab will become a page of its own: see \"Admin: the Invitations page, with its groups\". A link takes its place here. No picture was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.04",
@@ -1297,7 +1330,8 @@
     "Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?"
    ],
    "pictures": [],
-   "note": "Two points wait for the product owner: may an admin type in a new person here (we plan yes), and when does ICE ask for the password again before sending. The words are not final: better ones are welcome. If a frame of yours already draws one of these moments, yours wins. When all seats are taken, a window of its own shows: it is in the section \"ICE staff dashboard\"."
+   "note": "Two points wait for the product owner: may an admin type in a new person here (we plan yes), and when does ICE ask for the password again before sending. The words are not final: better ones are welcome. If a frame of yours already draws one of these moments, yours wins. When all seats are taken, a window of its own shows: it is in the section \"ICE staff dashboard\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.02",
@@ -1380,7 +1414,8 @@
     "ICE-01.09.02.07",
     "ICE-01.09.02.08",
     "ICE-01.09.02.09"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.07",
@@ -1461,7 +1496,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words \"Name not available\" and \"Invited person\" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found."
+   "note": "The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words \"Name not available\" and \"Invited person\" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.06",
@@ -1508,7 +1544,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet. Today the question reads \"Remove [name]?\", \"[name] will leave the organisation. You can invite them again later.\"; this changes, so do not draw those words. The bell notice is in the section \"Emails and notifications\"."
+   "note": "The words are not written yet. Today the question reads \"Remove [name]?\", \"[name] will leave the organisation. You can invite them again later.\"; this changes, so do not draw those words. The bell notice is in the section \"Emails and notifications\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.08",
@@ -1557,7 +1594,8 @@
     "What may a Zone Observer do: only read, or also write messages and join calls?"
    ],
    "pictures": [],
-   "note": "Figma has the three names, not what they mean. Open for the product owner: before or after launch? The plan was after; the newest decision brings admin extras forward."
+   "note": "Figma has the three names, not what they mean. Open for the product owner: before or after launch? The plan was after; the newest decision brings admin extras forward.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.05",
@@ -1645,7 +1683,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The members page of this set is also the part \"Zone members and inviting to a zone\". Open for the product owner: may a Zone Controller see the Activity page that this set draws? For now the answer is no: the Activity Log is for the Admin Controller only. Draw it last."
+   "note": "The members page of this set is also the part \"Zone members and inviting to a zone\". Open for the product owner: may a Zone Controller see the Activity page that this set draws? For now the answer is no: the Activity Log is for the Admin Controller only. Draw it last.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.04",
@@ -1686,7 +1725,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "After launch: at launch people join by invitation only. The words of this page are not written yet. The bell row \"New Join Request\" and the answers to the person are in the section \"Emails and notifications\". Open for the product owner: is a person told that their request was declined, and is there a field for a reason?"
+   "note": "After launch: at launch people join by invitation only. The words of this page are not written yet. The bell row \"New Join Request\" and the answers to the person are in the section \"Emails and notifications\". Open for the product owner: is a person told that their request was declined, and is there a field for a reason?",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.08",
@@ -1738,7 +1778,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The bell texts are the ones in ICE today; the other texts are not written yet. The look of a bell row and the old chat also have their own parts, in the sections \"Emails and notifications\" and \"Messages and Email\": draw each once. It is not certain that a screen for the last days of the files is wanted."
+   "note": "The bell texts are the ones in ICE today; the other texts are not written yet. The look of a bell row and the old chat also have their own parts, in the sections \"Emails and notifications\" and \"Messages and Email\": draw each once. It is not certain that a screen for the last days of the files is wanted.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.12",
@@ -1774,7 +1815,8 @@
     "For each kind of notice, which page should open: My Memberships, or a page of its own?"
    ],
    "pictures": [],
-   "note": "The two pages after sign-in exist in a plain look; what a click in the bell opens is not built. The product owner chose this on purpose: a suspended or removed person gets a page of their own, and the organisation stays in My Memberships, marked Suspended."
+   "note": "The two pages after sign-in exist in a plain look; what a click in the bell opens is not built. The product owner chose this on purpose: a suspended or removed person gets a page of their own, and the organisation stays in My Memberships, marked Suspended.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.09",
@@ -1831,7 +1873,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Removing an admin is not built. What \"Contact us\" opens is the part \"Contact us window\" in the section \"Billing, support and system emails\": draw it once, there. The product owner chose this on purpose: Admin Controllers cannot remove each other. Open for the product owner: which higher account removes an Admin Controller, the Authorised Person or an ICE operator (staff who look after organisations)? It decides who sees the button, so draw Remove last. The operator's own window for this is in the section \"ICE staff dashboard\"."
+   "note": "Removing an admin is not built. What \"Contact us\" opens is the part \"Contact us window\" in the section \"Billing, support and system emails\": draw it once, there. The product owner chose this on purpose: Admin Controllers cannot remove each other. Open for the product owner: which higher account removes an Admin Controller, the Authorised Person or an ICE operator (staff who look after organisations)? It decides who sees the button, so draw Remove last. The operator's own window for this is in the section \"ICE staff dashboard\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.09",
@@ -1868,7 +1911,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. The rule today is that an invitation cannot be taken back; the person who sent it can correct it. The product owner decides whether that changes. The words are not written yet."
+   "note": "Please wait with this one. The rule today is that an invitation cannot be taken back; the person who sent it can correct it. The product owner decides whether that changes. The words are not written yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.34",
@@ -1907,7 +1951,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We found no frame for this page. The texts are not written yet; please suggest them."
+   "note": "We found no frame for this page. The texts are not written yet; please suggest them.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.32",
@@ -1952,7 +1997,8 @@
    "note": "The words for this place are not written yet. The product owner chose this on purpose: the password is asked again.",
    "also": [
     "ICE-01.09.35"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.11",
@@ -1995,7 +2041,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "An older plan put this after launch; the newest decision is before launch."
+   "note": "An older plan put this after launch; the newest decision is before launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.05.01.02",
@@ -2058,7 +2105,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The page has frames. The states here, the reason field and the \"wins and loses\" window have none. A standard role that was renamed gets no \"(custom)\" mark at launch, although the design text has one."
+   "note": "The page has frames. The states here, the reason field and the \"wins and loses\" window have none. A standard role that was renamed gets no \"(custom)\" mark at launch, although the design text has one.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.05",
@@ -2148,7 +2196,8 @@
     "ICE-01.09.05.02.01",
     "ICE-01.09.05.02.02",
     "ICE-01.09.05.02.03"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.60.10",
@@ -2254,7 +2303,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?"
+   "note": "The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.06",
@@ -2325,7 +2375,8 @@
     "ICE-01.09.06.08",
     "ICE-01.09.33.02",
     "ICE-01.09.33.03"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.09.18",
@@ -2365,7 +2416,8 @@
     "What may an organisation change: only the logo and colours, or also the theme of every page?"
    ],
    "pictures": [],
-   "note": "An older plan put this after launch; the newest decision is that all admin extras without a frame come before launch."
+   "note": "An older plan put this after launch; the newest decision is that all admin extras without a frame come before launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.19",
@@ -2401,7 +2453,8 @@
     "Can a person keep using ICE before they agree to the new version?"
    ],
    "pictures": [],
-   "note": "Not certain: one plan says only the texts are needed at launch and this comes later; the newest decision puts all admin extras without a frame before launch."
+   "note": "Not certain: one plan says only the texts are needed at launch and this comes later; the newest decision puts all admin extras without a frame before launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.20",
@@ -2436,7 +2489,8 @@
     "Which switches belong on this page? No source lists them."
    ],
    "pictures": [],
-   "note": "Planned for after launch. A newer decision to bring admin extras forward may cover this page too; that is not certain."
+   "note": "Planned for after launch. A newer decision to bring admin extras forward may cover this page too; that is not certain.",
+   "size": "full"
   },
   {
    "id": "SETUP-NEW-05",
@@ -2466,7 +2520,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". No picture was found."
+   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". No picture was found.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.09.37",
@@ -2490,7 +2546,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "There is no frame. It follows the look of the pop-up's own rows."
+   "note": "There is no frame. It follows the look of the pop-up's own rows.",
+   "size": "small",
+   "kind": "detail"
   }
  ]
 }

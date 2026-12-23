@@ -32,7 +32,7 @@ A new organisation starts with a 30-day trial. A banner shows how many days are 
 
 - [Nearest frame: subscription page with a renewal banner. The trial has no frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23.04, ICE-01.11.13</sub>

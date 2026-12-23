@@ -10,7 +10,9 @@ You press "Decline Call" on an incoming call. A small question asks if you are s
 
 > Figma draws no question here. The capital letters in the question look wrong; please write it as a normal sentence. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The question "Are You sure You want to decline the call?" with "Cancel" and "Decline", inside the small call window
 - The same question when the card shows inside the page
@@ -28,5 +30,5 @@ You press "Decline Call" on an incoming call. A small question asks if you are s
 - [Nearest frame, not this part itself: the incoming call card, with no question](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120)
 - [Nearest frame, not this part itself: the question when you leave a call, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

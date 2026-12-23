@@ -47,7 +47,7 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 - [Roles and access](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-63282)
 - [The look to follow: the admin pages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.05</sub>

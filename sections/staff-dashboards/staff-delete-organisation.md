@@ -24,5 +24,5 @@ An ICE operator (a member of ICE's own staff) deletes an organisation. The custo
 - Planned: all Admin Controllers (the people who run the organisation) are told, and the data stays for 90 days, the same as for an unpaid organisation.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

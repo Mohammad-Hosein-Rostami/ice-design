@@ -40,7 +40,7 @@ The billing page lists the invoices of an organisation. The person who handles b
 - [Billing page copied from a template](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630)
 - [Billing page with the invoices card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.11</sub>

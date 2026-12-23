@@ -38,5 +38,5 @@ After ringing someone, a full page says what happened and lets the person call a
 - [Nearest frame: calling someone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22665-142521)
 - [Nearest frame: invite someone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20188-44616)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

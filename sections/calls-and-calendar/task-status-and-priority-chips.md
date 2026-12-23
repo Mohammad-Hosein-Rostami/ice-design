@@ -10,7 +10,9 @@ Small coloured chips on a task in the calendar and in its details. One says how 
 
 > "New", "Done", "Overdue" and "Medium" are in the frames. We found none for "In Progress", "On Hold", "Low" and "High". Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - Status: "New", "In Progress", "On Hold", "Done", "Overdue"
 - Priority: "Low", "Medium", "High"
@@ -24,5 +26,5 @@ Small coloured chips on a task in the calendar and in its details. One says how 
 
 - [The month view with chips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -51,7 +51,9 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam."
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.54.16",
@@ -100,7 +102,9 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message."
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.54.17",
@@ -127,7 +131,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma."
+   "note": "The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.54.18",
@@ -170,7 +176,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The texts are the ones people see today. You may suggest better ones."
+   "note": "The texts are the ones people see today. You may suggest better ones.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.54.19",
@@ -217,7 +225,8 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.20",
@@ -263,7 +272,9 @@
     "The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma."
    ],
    "pictures": [],
-   "note": "The question on closing needs no new drawing. Our version still uses other words and will follow your frame."
+   "note": "The question on closing needs no new drawing. Our version still uses other words and will follow your frame.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.54.21",
@@ -315,7 +326,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today a draft can only be thrown away from inside the writing page, with \"Discard Draft\". After that \"Draft discarded\" shows. The texts for the list are not written yet."
+   "note": "Today a draft can only be thrown away from inside the writing page, with \"Discard Draft\". After that \"Draft discarded\" shows. The texts for the list are not written yet.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.54.22",
@@ -357,7 +370,8 @@
      "device": "computer"
     }
    ],
-   "note": "On a phone the filters take half of the screen today. The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The phone app frames show the folders, swipe, select and writing. They do not show search, labels, signature or errors."
+   "note": "On a phone the filters take half of the screen today. The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The phone app frames show the folders, swipe, select and writing. They do not show search, labels, signature or errors.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.01",
@@ -393,7 +407,9 @@
     "Is the empty email page in Figma final, and is it for every folder?"
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.54.14",
@@ -428,7 +444,9 @@
     "Should the text change when several mails are moved or deleted, for example with a number?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: flagging a mail shows no short message."
+   "note": "The product owner chose this on purpose: flagging a mail shows no short message.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.54.09",
@@ -458,7 +476,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.04.05",
@@ -499,7 +518,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The three states of the check are not in Figma. The text for the 11th file is not built or written yet; please suggest one."
+   "note": "The three states of the check are not in Figma. The text for the 11th file is not built or written yet; please suggest one.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.25",
@@ -550,7 +570,8 @@
     "Which 8 colours fit the ICE style?"
    ],
    "pictures": [],
-   "note": "The product owner decided that labels ship at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner decided that labels ship at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.27",
@@ -588,7 +609,8 @@
     "Where should the signature sit: in Account Settings, or in Email itself?"
    ],
    "pictures": [],
-   "note": "The product owner decided that the signature ships at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner decided that the signature ships at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.24",
@@ -636,7 +658,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the website are not written yet."
+   "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the website are not written yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.54.07",
@@ -667,7 +690,9 @@
     "When a button is grey, should a short text say why?"
    ],
    "pictures": [],
-   "note": "One look for this in Email and in Messages would be best."
+   "note": "One look for this in Email and in Messages would be best.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "EMAIL-NEW-01",
@@ -694,7 +719,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "CHAT-NEW-01",
@@ -724,7 +751,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.55.21",
@@ -768,7 +797,8 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.22",
@@ -813,7 +843,9 @@
     "What should the two buttons in the bar say? We suggest \"Try again\" and \"Sign in\"."
    ],
    "pictures": [],
-   "note": "The texts are the ones people see today. You may suggest better ones."
+   "note": "The texts are the ones people see today. You may suggest better ones.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.55.23",
@@ -842,7 +874,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "CHAT-NEW-02",
@@ -872,7 +905,9 @@
     "When a button is grey, should a short text say why?"
    ],
    "pictures": [],
-   "note": "One look for this in Messages and in Email would be best."
+   "note": "One look for this in Messages and in Email would be best.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "CHAT-NEW-03",
@@ -907,7 +942,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "CHAT-NEW-04",
@@ -945,7 +981,9 @@
     "For a person without contacts, should the empty list have a button that leads to finding contacts?"
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "CHAT-NEW-05",
@@ -990,7 +1028,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The texts for a blocked or missing microphone are not built or written yet. Calls has similar texts: \"Microphone Access Denied\" and \"No microphone found\"."
+   "note": "The texts for a blocked or missing microphone are not built or written yet. Calls has similar texts: \"Microphone Access Denied\" and \"No microphone found\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.15",
@@ -1034,7 +1073,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The progress is not built yet. Today the writing field only turns grey during the check."
+   "note": "The progress is not built yet. Today the writing field only turns grey during the check.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.34",
@@ -1080,7 +1120,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Print is not built yet."
+   "note": "Print is not built yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.03",
@@ -1111,7 +1152,9 @@
     "Should an empty row show a text such as \"Not set\", or should the row be hidden?"
    ],
    "pictures": [],
-   "note": "The drawer itself is drawn. Only the empty row is missing. Open for the product owner: whether the phone number may show here at all."
+   "note": "The drawer itself is drawn. Only the empty row is missing. Open for the product owner: whether the phone number may show here at all.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "CHAT-NEW-06",
@@ -1143,7 +1186,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a person who closed the account is called \"Deleted user\" everywhere."
+   "note": "The product owner chose this on purpose: a person who closed the account is called \"Deleted user\" everywhere.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.55.26.04",
@@ -1186,7 +1231,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: previews are on for everyone, with text and picture. There is no switch to turn them off."
+   "note": "The product owner chose this on purpose: previews are on for everyone, with text and picture. There is no switch to turn them off.",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.09.02",
@@ -1226,7 +1272,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them."
+   "note": "The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.55.06.02",
@@ -1270,7 +1318,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message."
+   "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message.",
+   "size": "full"
   },
   {
    "id": "ICE-01.57.04",
@@ -1300,7 +1349,8 @@
     "We call the drawer \"New Group Messages\". Your frame says \"Message Groups\". Which name should show?"
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.24",
@@ -1337,7 +1387,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The state with the refused picture is not built, and its text is not written yet."
+   "note": "The state with the refused picture is not built, and its text is not written yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.55.19",
@@ -1386,7 +1438,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Already drawn, no new design needed: \"Are You Sure You Want to Leave Group?\", \"Are you sure you want to Delete this Group?\", \"You Left the 'Researchers'\" and \"The 'Researchers' Deleted\". Open for the product owner: what members see after the group is deleted. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Already drawn, no new design needed: \"Are You Sure You Want to Leave Group?\", \"Are you sure you want to Delete this Group?\", \"You Left the 'Researchers'\" and \"The 'Researchers' Deleted\". Open for the product owner: what members see after the group is deleted. The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "CHAT-NEW-07",
@@ -1422,7 +1475,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. The product owner has not decided yet whether these lines come, and which kinds. The kinds above are our suggestion. Nothing of this shows today."
+   "note": "Please wait with this one. The product owner has not decided yet whether these lines come, and which kinds. The kinds above are our suggestion. Nothing of this shows today.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.57.04.01",
@@ -1478,7 +1533,8 @@
     "Is a \"Category\" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for."
    ],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "full"
   },
   {
    "id": "ICE-01.60.11.01",
@@ -1507,7 +1563,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The text of the line is not written yet. Please suggest one."
+   "note": "The text of the line is not written yet. Please suggest one.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.55.02",
@@ -1538,7 +1596,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The rules marked Planned still wait for a final yes from the product owner.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.55.05",
@@ -1575,7 +1635,8 @@
     "Is the frame with all states of a chat row final? The caption state in it is marked as a guess."
    ],
    "pictures": [],
-   "note": "A plain placeholder shows today. Open for the product owner: whether the caption shows in the row."
+   "note": "A plain placeholder shows today. Open for the product owner: whether the caption shows in the row.",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.08",
@@ -1623,7 +1684,8 @@
     "Your note says more explanation will follow. Is anything missing from the list of states above?"
    ],
    "pictures": [],
-   "note": "The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account."
+   "note": "The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account.",
+   "size": "full"
   },
   {
    "id": "ICE-01.55.07",
@@ -1654,7 +1716,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. Who can set it, and the final texts, are not decided."
+   "note": "Please wait with this one. Who can set it, and the final texts, are not decided.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.63.10",
@@ -1687,7 +1751,8 @@
     "Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer."
    ],
    "pictures": [],
-   "note": "The texts are not written yet; please suggest them. Open for the product owner: does a report go to the organisation's Admin Controller, to ICE, or to both?"
+   "note": "The texts are not written yet; please suggest them. Open for the product owner: does a report go to the organisation's Admin Controller, to ICE, or to both?",
+   "size": "full"
   }
  ]
 }

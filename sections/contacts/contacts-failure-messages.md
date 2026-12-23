@@ -10,7 +10,9 @@ A short message shows when something a person did in ICE Contacts could not be d
 
 > The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Could not save
 - Could not delete
@@ -31,7 +33,7 @@ A short message shows when something a person did in ICE Contacts could not be d
 
 - [Message for a sent card, for the look only](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.48, ICE-01.52.46</sub>

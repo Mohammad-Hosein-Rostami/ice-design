@@ -10,7 +10,9 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 
 > Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - On the calls page: "Could not load your calls. Check your connection and try again." with "Retry"
 - The same block in the "Individual Call" drawer
@@ -28,7 +30,7 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 - [Nearest frame, not this part itself: the calls page with its lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 - [Nearest frame, not this part itself: the empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.04</sub>

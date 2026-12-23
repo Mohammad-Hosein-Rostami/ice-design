@@ -34,7 +34,7 @@ Someone invited to a meeting answers yes or no. The organiser sees each person's
 - [Nearest frame, not this part itself: the notice "Meeting invitation", with no buttons](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254)
 - [Nearest frame, not this part itself: the drawer of a meeting with its people](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.40</sub>

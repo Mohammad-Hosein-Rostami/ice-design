@@ -10,7 +10,9 @@ When a person has done nothing for a while, ICE signs them out. Back on the sign
 
 > The words of this notice are not written yet.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - Sign-in page with the notice: signed out after a quiet time
 - Sign-in page with the notice: the sign-in reached its time limit
@@ -29,7 +31,7 @@ When a person has done nothing for a while, ICE signs them out. Back on the sign
 - [Nearest frame: start of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Admin Security page, where the time is set](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.03.32, ICE-01.03.07</sub>

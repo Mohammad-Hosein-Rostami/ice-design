@@ -10,7 +10,9 @@ A public page with ICE's Terms and Privacy Policy. It opens with or without sign
 
 > On a phone the logo and the title overlap: the new drawing should fix this. The page also appears in the "Sign-in and sign-up" section: draw it once.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The page on a computer
 - The page on a phone

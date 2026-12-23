@@ -10,7 +10,9 @@ ICE Cloud is where people keep and share files. When ICE cannot do what the pers
 
 > We found no frame for any of these.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - "An item with this name is already in this folder"
 - "This file or folder no longer exists or you can't open it"
@@ -40,7 +42,7 @@ ICE Cloud is where people keep and share files. When ICE cannot do what the pers
 
 - [Nearest frame: the message after an upload. A refusal has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78483)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.59.17</sub>

@@ -10,7 +10,9 @@ A zone is one of the big areas of ICE, opened from the top bar. The Communicatio
 
 > If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The coming-soon page inside the normal header and side menu
 - The same page on a phone
@@ -25,7 +27,7 @@ A zone is one of the big areas of ICE, opened from the top bar. The Communicatio
 
 - [Nearest frame: the empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.50.03</sub>

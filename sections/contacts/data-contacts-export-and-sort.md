@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > The export button is built. Sorting, and an export that follows the filters, are not built yet. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Export button "Export CSV": ready, working
 - Export failed: "Unable to connect. Check your connection and try again"

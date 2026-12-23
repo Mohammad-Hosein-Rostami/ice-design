@@ -10,7 +10,9 @@ An ICE operator is our own staff. They can enter a customer's organisation to he
 
 > There is no frame. It follows the look of the pop-up's own rows.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - The organisation pop-up with "Enter an organisation" at the end
 - The same for an operator with no organisation of their own
@@ -22,7 +24,7 @@ An ICE operator is our own staff. They can enter a customer's organisation to he
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.37</sub>

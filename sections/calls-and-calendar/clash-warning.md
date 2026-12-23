@@ -10,7 +10,9 @@ You save something at a time when you already have something else. ICE warns you
 
 > The product owner chose this on purpose: ICE warns and then lets people go on, and all-day items do not count. Our plan is to use Figma's window for all four kinds. Today only calls and in-person meetings are checked, with our own red line and question.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The window from Figma, with a tick box; the button to go on works only after the tick
 - More than one item clashes
@@ -35,7 +37,7 @@ You save something at a time when you already have something else. ICE warns you
 - [A clash in the meeting form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27144-459351)
 - [The clash on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45146-306879)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.08, ICE-01.53.49</sub>

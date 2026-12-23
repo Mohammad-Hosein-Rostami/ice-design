@@ -43,7 +43,7 @@ ICE Cloud is where people keep and share files. A person makes a new folder, or 
 - [Short message after a folder was made](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75794)
 - [New folder inside the move window](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2552-43226)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.59.04.01.09, ICE-01.19.05</sub>

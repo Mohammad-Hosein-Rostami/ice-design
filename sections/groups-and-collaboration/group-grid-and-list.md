@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. A switch at the top ri
 
 > The switch itself is drawn. Only the row for a group is missing.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - A group as one row in the list: picture, name, mark, members and button
 - The row in all groups, My Groups, My Group Holder and invitations
@@ -29,7 +31,7 @@ A Collab Group is a group of ICE users who work together. A switch at the top ri
 - [Invitations with the switch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802)
 - [Nearest frame: a list row for a request. A row for a group has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427989)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.07</sub>

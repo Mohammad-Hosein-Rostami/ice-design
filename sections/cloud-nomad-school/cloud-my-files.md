@@ -34,7 +34,7 @@ ICE Cloud is where people keep and share files. My Files is the first page. A pe
 - [Menus of the home page: upload and filters](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78632)
 - [Filters with the date picker](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78917)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.59.04, ICE-01.59.04.01.05, ICE-01.59.03</sub>

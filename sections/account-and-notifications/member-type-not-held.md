@@ -8,7 +8,9 @@ The Member button in the mini sidebar opens a small menu with the member types: 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Mini%20sidebar%3A%20a%20member%20type%20you%20do%20not%20have&part=ICE-01.18.25%20Mini%20sidebar%3A%20a%20member%20type%20you%20do%20not%20have)
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Menu with one type held and two grey
 - The short hint on a grey type

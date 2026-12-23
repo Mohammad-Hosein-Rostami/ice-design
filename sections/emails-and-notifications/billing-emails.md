@@ -41,7 +41,7 @@ Emails that ICE sends about money: receipts, trial reminders, plan changes and p
 - [Nearest frame: general email template](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Subscription page with the list of people who receive billing emails](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23.06, ICE-01.11.12</sub>

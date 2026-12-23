@@ -10,7 +10,9 @@ A person picks their time zone here. It is a list like Language, on its own row 
 
 > Some names appear more than once in the list today; that will be cleaned up.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Row "Time Zone" closed
 - List open on a computer

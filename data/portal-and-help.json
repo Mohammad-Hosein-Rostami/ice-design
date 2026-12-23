@@ -43,7 +43,9 @@
    "note": "After launch. No picture of this page was found.",
    "also": [
     "ICE-01.47"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.22.06",
@@ -79,7 +81,9 @@
    "note": "After launch. No picture of this page was found.",
    "also": [
     "ICE-01.48"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.50.03",
@@ -106,7 +110,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet."
+   "note": "If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.22.07",
@@ -210,7 +216,8 @@
      "device": "phone"
     }
    ],
-   "note": "An older note in Figma says this page may be deleted. The page is kept."
+   "note": "An older note in Figma says this page may be deleted. The page is kept.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.08",
@@ -268,7 +275,8 @@
      "device": "computer"
     }
    ],
-   "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found. The product owner chose this on purpose: a page a person may not open has a page of its own."
+   "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found. The product owner chose this on purpose: a page a person may not open has a page of its own.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.18",
@@ -300,7 +308,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words still wait for a final yes. The maintenance banner and page are a part of the billing and support section; this page shares its look."
+   "note": "The words still wait for a final yes. The maintenance banner and page are a part of the billing and support section; this page shares its look.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.62.11",
@@ -333,7 +343,9 @@
     "Should this look the same as the crash page, with other words, or calmer, because only the connection failed?"
    ],
    "pictures": [],
-   "note": "No picture was found."
+   "note": "No picture was found.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.22.09",
@@ -420,7 +432,8 @@
      "device": "phone"
     }
    ],
-   "note": "The sign-out pages also appear in the \"Sign-in and sign-up\" section: draw them once. No picture of the loading screen was found."
+   "note": "The sign-out pages also appear in the \"Sign-in and sign-up\" section: draw them once. No picture of the loading screen was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.03.32",
@@ -457,7 +470,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words of this notice are not written yet."
+   "note": "The words of this notice are not written yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.10",
@@ -529,7 +544,8 @@
      "device": "computer"
     }
    ],
-   "note": "No clean picture of the profile picker, the language window or Enter organisation was found. The product owner chose this on purpose: the member menu in the left bar becomes the way to change organisation, and it asks which one when a person has several."
+   "note": "No clean picture of the profile picker, the language window or Enter organisation was found. The product owner chose this on purpose: the member menu in the left bar becomes the way to change organisation, and it asks which one when a person has several.",
+   "size": "full"
   },
   {
    "id": "",
@@ -571,7 +587,8 @@
     "When the person has no other profile, what should be the main button: write to support, or sign out?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a suspended or removed person gets a page of their own, and a suspended organisation stays in My Memberships. No picture was found."
+   "note": "The product owner chose this on purpose: a suspended or removed person gets a page of their own, and a suspended organisation stays in My Memberships. No picture was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.11",
@@ -711,7 +728,8 @@
      "device": "computer"
     }
    ],
-   "note": "The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins. The product owner chose this on purpose: this header instead of the older one, zone tiles of 128 px, no dimmed zone on My Hub, the logo hidden when the side menu is folded, and nothing yet behind the organisation's own tile. A new thin scrollbar of 4 px, from Figma, is used in all of ICE."
+   "note": "The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins. The product owner chose this on purpose: this header instead of the older one, zone tiles of 128 px, no dimmed zone on My Hub, the logo hidden when the side menu is folded, and nothing yet behind the organisation's own tile. A new thin scrollbar of 4 px, from Figma, is used in all of ICE.",
+   "size": "full"
   },
   {
    "id": "ICE-01.99.45",
@@ -760,7 +778,9 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: My Sidebar, Quick Links and Calendar stay locked until setup and the My Hub steps end."
+   "note": "The product owner chose this on purpose: My Sidebar, Quick Links and Calendar stay locked until setup and the My Hub steps end.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.62.03",
@@ -827,7 +847,9 @@
      "device": "computer"
     }
    ],
-   "note": "Built for the menu tiles and the minus button. The profile button and the My Sidebar switch are still to do."
+   "note": "Built for the menu tiles and the minus button. The profile button and the My Sidebar switch are still to do.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.12",
@@ -872,7 +894,8 @@
    "note": "No picture of this page was found.",
    "also": [
     "ICE-01.62.06"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.14",
@@ -990,7 +1013,8 @@
      "device": "phone"
     }
    ],
-   "note": "The states Figma draws were built from it. Only the states listed here are ours."
+   "note": "The states Figma draws were built from it. Only the states listed here are ours.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.15",
@@ -1015,7 +1039,9 @@
     "Should the choose-a-picture panel stay? If not, it needs no frame."
    ],
    "pictures": [],
-   "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section \"ICE Contacts and Data Contacts\"."
+   "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section \"ICE Contacts and Data Contacts\".",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.16",
@@ -1087,7 +1113,8 @@
    "note": "",
    "also": [
     "ICE-01.62.06"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.62.19",
@@ -1140,7 +1167,8 @@
     "Which parts of each new section are worth a box? Please mark them on the page frames, five or fewer a page."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons \"Video\" and \"Image\", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email, ICE Cloud and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found."
+   "note": "The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons \"Video\" and \"Image\", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email, ICE Cloud and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.17",
@@ -1186,7 +1214,9 @@
      "device": "phone"
     }
    ],
-   "note": "On a phone the logo and the title overlap: the new drawing should fix this. The page also appears in the \"Sign-in and sign-up\" section: draw it once."
+   "note": "On a phone the logo and the title overlap: the new drawing should fix this. The page also appears in the \"Sign-in and sign-up\" section: draw it once.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.99.08.01",
@@ -1241,7 +1271,9 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the words are \"No results found\"."
+   "note": "The product owner chose this on purpose: the words are \"No results found\".",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.99.29",
@@ -1298,7 +1330,9 @@
      "device": "computer"
     }
    ],
-   "note": "Our choice so far: the delete question, and the error inside the window."
+   "note": "Our choice so far: the delete question, and the error inside the window.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.62.04",
@@ -1374,7 +1408,9 @@
      "device": "computer"
     }
    ],
-   "note": "The limits and the hidden-link rule still wait for a final yes. The words for loading and for \"could not load\" are not written yet."
+   "note": "The limits and the hidden-link rule still wait for a final yes. The words for loading and for \"could not load\" are not written yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.21.02",
@@ -1426,7 +1462,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: dark mode is there at launch with our own colours first."
+   "note": "The product owner chose this on purpose: dark mode is there at launch with our own colours first.",
+   "size": "full"
   },
   {
    "id": "ICE-01.52.13",
@@ -1490,7 +1527,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "This part sets the general way small screens work. Single screens of contacts, calls, email and Cloud are in their own sections. Some pages already fit a small screen; which ones are left is not fully checked."
+   "note": "This part sets the general way small screens work. Single screens of contacts, calls, email and Cloud are in their own sections. Some pages already fit a small screen; which ones are left is not fully checked.",
+   "size": "full"
   },
   {
    "id": "ICE-06.05",
@@ -1558,7 +1596,8 @@
      "device": "phone"
     }
    ],
-   "note": "A first try exists on some pages, but no Arabic frame exists. The people and details in the pictures are made up."
+   "note": "A first try exists on some pages, but no Arabic frame exists. The people and details in the pictures are made up.",
+   "size": "full"
   },
   {
    "id": "ICE-01.35.01",
@@ -1588,7 +1627,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned."
+   "note": "Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned.",
+   "size": "small",
+   "kind": "message"
   }
  ]
 }

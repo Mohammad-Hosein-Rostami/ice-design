@@ -1,11 +1,36 @@
 # ICE design
 
-Every part of ICE that has no Figma design: what we designed ourselves, and what we will design next. Each part has
-its own page with what it does, the screens to draw, the rules, Figma links, and pictures where we have them.
-
-**Every screen, dialog and message of ICE without a Figma design is in, for the web and for the phone apps. New ones are added as we design them.**
+This is where the ICE team and the design team work together. It holds every part of ICE that has no Figma design:
+what we designed ourselves, what we will design next, and everything we want to ask you.
 
 [راهنمای فارسی](README.fa.md) · [What is new](NEWS.md)
+
+## Start here
+
+| | What it is | How many |
+|---|---|---|
+| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->203<!-- /n --> |
+| 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->216<!-- /n --> |
+| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->304<!-- /n --> |
+| 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->350<!-- /n --> |
+
+Little time? Do 1 and 2: they unblock the most.
+
+## How to answer
+
+1. Press the **Answer** link on any page. A short form opens.
+2. Approve it, write a change, paste a Figma link, tell us a rule we missed, or ask us something. Any language is fine.
+3. We read it here, change ICE, and write back under your answer. An answered part leaves the lists above.
+
+Nothing waits for you: we build with our own design first and change it when yours arrives.
+
+**New design that is not in the list?** [Send it here](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml).
+
+**Want a message when something changes?** Press **Watch** at the top of this page, then **All Activity**.
+
+## All sections
+
+Every part has its own page with what it does, the screens, the rules, Figma links and pictures.
 
 <!-- table -->
 | Section | Parts | Need you | Needed for launch | With pictures |
@@ -27,19 +52,6 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
 | **All** | **520** | **520** | **414** | **107** |
 <!-- /table -->
-
-## How it works
-
-1. Open a section, then a part.
-2. Press **Answer about this part**. Approve it, paste a Figma link, tell us a rule we missed, or ask something.
-3. We read your answers from here, change ICE, and write back under your answer. Then the part's page shows the result.
-
-Nothing waits for you: we build with our own design first and change it when yours arrives. Start with the parts
-marked for launch.
-
-**New design that is not in the list?** [Send it here](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml).
-
-**Want a message when something changes?** Press **Watch** at the top of this page, then **All Activity**.
 
 ## Working with your AI
 

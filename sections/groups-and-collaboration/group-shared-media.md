@@ -39,7 +39,7 @@ A Collab Group is a group of ICE users who work together. The Shared Media tab h
 - [The question before deleting a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)
 - [The upload window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25960-477030)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.05</sub>

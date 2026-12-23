@@ -31,7 +31,7 @@ In an ICE chat, a person can edit a message or delete it for everyone only for 2
 - [Delete question, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26346-474485)
 - [Phone app: the 24-hour rule](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31367-201970)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.06.02, ICE-01.55.06.01, ICE-01.55.06.03, ICE-01.55.06.04</sub>

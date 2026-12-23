@@ -10,7 +10,9 @@ A card holder is the place where a person keeps the cards other people shared wi
 
 > Removing with the two windows is built, with the old text. The new text and the notice are not built. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - First window: what will happen, with the new text
 - Second window: the last question, with the new text
@@ -40,7 +42,7 @@ A card holder is the place where a person keeps the cards other people shared wi
 - [Second question, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-134058)
 - [Question before removing your own card from someone, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.02.01, ICE-01.52.02</sub>

@@ -10,7 +10,9 @@ The top of the call shows who you talk to, the buttons for layout, minimize and 
 
 > The product owner chose this on purpose: nothing about encryption is visible in a call. Figma still shows "Secured with End-To-End encryption" at the top; that line goes away in the product. Our choice so far: no connection signs at the top either.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The top bar in a one-to-one call and in a group call
 - The middle with nobody sharing: no line and no padlock
@@ -34,7 +36,7 @@ The top of the call shows who you talk to, the buttons for layout, minimize and 
 - [The call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
 - [The line on a phone while someone shares](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268622)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.21</sub>

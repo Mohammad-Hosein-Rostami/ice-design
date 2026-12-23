@@ -10,7 +10,9 @@ Three small parts around the contact card on My Hub: a side panel to choose a pr
 
 > No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section "ICE Contacts and Data Contacts".
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - Choose-a-picture side panel
 - Card edit permissions
@@ -26,7 +28,7 @@ Three small parts around the contact card on My Hub: a side panel to choose a pr
 
 - Should the choose-a-picture panel stay? If not, it needs no frame.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.15</sub>

@@ -10,7 +10,9 @@ Two things must be added to the sign-up forms: a check that the visitor is not a
 
 > Not built yet. These are today’s forms, so you can choose where both should go. The bot-check tool and the exact age wording are not decided yet.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - Nomad sign-up with both additions
 - Organisation sign-up with both additions

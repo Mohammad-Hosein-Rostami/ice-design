@@ -10,7 +10,9 @@ A small grey line in the middle of a group chat that says what happened. Figma h
 
 > Please wait with this one. The product owner has not decided yet whether these lines come, and which kinds. The kinds above are our suggestion. Nothing of this shows today.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Group created. This one is drawn
 - A person was added
@@ -31,7 +33,7 @@ A small grey line in the middle of a group chat that says what happened. Figma h
 - [Group created, with the line](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379)
 - [Rule for divider lines](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20886-415857)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: CHAT-NEW-07</sub>

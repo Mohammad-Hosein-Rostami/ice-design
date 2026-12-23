@@ -27,5 +27,5 @@ The info button opens a panel about the person or the group you talk to. It also
 - [The panel about a person, with its files](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271)
 - [The panel about a group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

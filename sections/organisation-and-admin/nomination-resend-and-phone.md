@@ -35,7 +35,7 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 - [Contact us side panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=1382-68325)
 - [All frames of this page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=206-9209)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.10, ICE-01.09.10.01, ICE-01.83.08</sub>

@@ -32,5 +32,5 @@ Only one person shares a screen at a time. This part is what people see when the
 - [The question before sharing](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22978-143674)
 - [The bar while sharing](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22722-165627)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

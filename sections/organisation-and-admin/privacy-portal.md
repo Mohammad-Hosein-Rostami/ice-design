@@ -32,7 +32,7 @@ A page where an admin sets the organisation's data protection choices and handle
 - [Map of the admin pages, which only names this](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967)
 - [Nearest frame: admin Security page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.20</sub>

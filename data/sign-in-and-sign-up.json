@@ -50,7 +50,8 @@
      "device": "phone"
     }
    ],
-   "note": "Lower priority: needed at launch only if the phone apps launch at the same time."
+   "note": "Lower priority: needed at launch only if the phone apps launch at the same time.",
+   "size": "full"
   },
   {
    "id": "ICE-01.63.25",
@@ -186,7 +187,9 @@
      "device": "phone"
     }
    ],
-   "note": "Please draw one frame for each case. The product owner chose this on purpose: the wait of 5 minutes."
+   "note": "Please draw one frame for each case. The product owner chose this on purpose: the wait of 5 minutes.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -220,7 +223,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists."
+   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.63.33",
@@ -267,7 +272,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists."
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.105.74",
@@ -299,7 +306,9 @@
     "Does the box stand above or under the button?"
    ],
    "pictures": [],
-   "note": "We found no frame for it. The product owner chose 30 days on purpose. Suggested words: \"Trust this device for 30 days\". When the trust ends early is our plan, not confirmed yet."
+   "note": "We found no frame for it. The product owner chose 30 days on purpose. Suggested words: \"Trust this device for 30 days\". When the trust ends early is our plan, not confirmed yet.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -348,7 +357,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists."
+   "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -382,7 +393,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists."
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -418,7 +431,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too. No picture exists."
+   "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too. No picture exists.",
+   "size": "full"
   },
   {
    "id": "",
@@ -456,7 +470,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists."
+   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists.",
+   "size": "full"
   },
   {
    "id": "",
@@ -483,7 +498,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws only the step after this one. No picture exists."
+   "note": "Figma draws only the step after this one. No picture exists.",
+   "size": "full"
   },
   {
    "id": "ICE-01.04.14",
@@ -527,7 +543,9 @@
      "device": "computer"
     }
    ],
-   "note": "The language list inside ICE is in the section Portal shell, My Hub and Help. No picture of the open list yet."
+   "note": "The language list inside ICE is in the section Portal shell, My Hub and Help. No picture of the open list yet.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -578,7 +596,8 @@
      "device": "phone"
     }
    ],
-   "note": "The pages work on a phone today, but nobody has designed them for it. The pictures show the two sign-up forms."
+   "note": "The pages work on a phone today, but nobody has designed them for it. The pictures show the two sign-up forms.",
+   "size": "full"
   },
   {
    "id": "ICE-01.63.26",
@@ -647,7 +666,8 @@
      "device": "phone"
     }
    ],
-   "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person."
+   "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person.",
+   "size": "full"
   },
   {
    "id": "ICE-01.63.27",
@@ -765,7 +785,8 @@
    "note": "Two small screens have no picture here. The hand-off to sign-in or sign-up shows only the ICE loading animation. The website’s own sign-out screen shows only “Logging Out...” and then “You Logged Out” in the middle of an empty page. The product owner chose this on purpose: these pages have their own headings in place of \"Welcome Back\".",
    "also": [
     "ICE-01.22.03"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.63.28",
@@ -814,7 +835,9 @@
    "note": "The product owner chose this on purpose: the message shows right after the password step.",
    "also": [
     "ICE-01.22.03"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.63.29",
@@ -888,7 +911,8 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "ICE-01.63.30",
@@ -927,7 +951,9 @@
      "device": "phone"
     }
    ],
-   "note": "Not built yet. These are today’s forms, so you can choose where both should go. The bot-check tool and the exact age wording are not decided yet."
+   "note": "Not built yet. These are today’s forms, so you can choose where both should go. The bot-check tool and the exact age wording are not decided yet.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.63.31",
@@ -977,7 +1003,8 @@
    "note": "The legal text is a placeholder; the final text will be longer. The Terms pop-up also needs a phone version. The product owner chose this on purpose: the pop-up from Figma at sign-up, plus one public page in the same style.",
    "also": [
     "ICE-01.26"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.63.32",
@@ -1052,7 +1079,8 @@
      "device": "phone"
     }
    ],
-   "note": "Please check first whether these are already drawn somewhere in Figma. If they are, just send the link."
+   "note": "Please check first whether these are already drawn somewhere in Figma. If they are, just send the link.",
+   "size": "full"
   },
   {
    "id": "ICE-01.63.04",
@@ -1086,7 +1114,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Most likely nothing to draw: a newer decision leaves this to ICE."
+   "note": "Most likely nothing to draw: a newer decision leaves this to ICE.",
+   "size": "full"
   },
   {
    "id": "ICE-01.12.07",
@@ -1120,7 +1149,9 @@
     "Which copy is current? Copy 1 means no change to our plan; copy 2 means we follow that one instead."
    ],
    "pictures": [],
-   "note": "Whether this is part of the launch is not written down."
+   "note": "Whether this is part of the launch is not written down.",
+   "size": "small",
+   "kind": "message"
   }
  ]
 }

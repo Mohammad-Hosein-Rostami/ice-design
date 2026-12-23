@@ -27,7 +27,7 @@ The notification list on a phone screen, in the browser.
 - [Nearest frame only: phone app, an old first version](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-125379)
 - [Nearest frame only: bell on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.18.28</sub>

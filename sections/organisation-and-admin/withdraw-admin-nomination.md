@@ -32,7 +32,7 @@ On the Organisation page a person who was named Admin Controller (to run the org
 - [Organisation page, with the card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969)
 - [Naming an Admin Controller during setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=206-9209)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.09</sub>

@@ -31,7 +31,7 @@ The space where ICE's own staff work. There is one staff role, the ICE operator 
 - Planned: the menu words and their order, as listed above.
 - English only at launch.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

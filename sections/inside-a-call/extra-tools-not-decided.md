@@ -26,7 +26,7 @@ Some tools for bigger meetings were made in a simple form, but nobody can open t
 
 - These never come back: signs for the connection, the kind of connection and technical names, and a switch for encryption.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.64.01, ICE-01.51.04</sub>

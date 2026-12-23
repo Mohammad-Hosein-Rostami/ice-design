@@ -10,7 +10,9 @@ What My Memberships shows while it loads, when there is nothing to show, and whe
 
 > The message shown today says "Support is not available", which does not fit this page. The wording needs a check.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Loading: grey cards in the shape of the tree
 - Nothing to show

@@ -32,7 +32,7 @@ A person asks to join an organisation. The people who run it see the waiting req
 - [Nearest frame: members page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8873-188476)
 - [Nearest frame: invitations page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305701)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.04, ICE-01.09.03.02, ICE-01.09.03</sub>

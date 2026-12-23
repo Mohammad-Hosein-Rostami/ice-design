@@ -10,7 +10,9 @@ What a list shows when it has nothing in it, and when a search or a filter finds
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Empty lists, Android, as drawn: "Your Messages is Empty!", "Your Emails is Empty!", "Your ICE Contacts is Empty!", "Your Card Holder is Empty!", "Your Card Requests is Empty!", "Your Data Contacts is Empty!"
 - Empty lists, iPhone, not as drawn: "No Messages Found!", "No email accounts added yet", "No Card Requests Yet!" / "You don't have any pending card requests at the moment", "No Data Contacts Yet!", "No Cards Yet" / "Add your first card to get started", "No Groups Found!", "No Group Invitation Yet!", "No Content Yet"
@@ -33,5 +35,5 @@ What a list shows when it has nothing in it, and when a search or a filter finds
 
 - [One of the empty pages; the others are beside it](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45653-310230)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

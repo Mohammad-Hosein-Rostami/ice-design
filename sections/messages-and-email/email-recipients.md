@@ -26,7 +26,7 @@ In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from
 
 - [To, Cc and Bcc fields. The list with help line is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26740-441634)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.09</sub>

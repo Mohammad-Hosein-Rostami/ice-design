@@ -32,7 +32,7 @@ During a call you can raise your hand or send a quick reaction. Everyone sees it
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.12, ICE-01.22.02</sub>

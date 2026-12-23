@@ -46,7 +46,7 @@ Data Contacts are private records about people who may not use ICE. People can a
 - [Delete the whole file, nearest frame for deleting a row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505412)
 - [Unsaved changes, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505414)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.03.03, ICE-01.56.01.02</sub>

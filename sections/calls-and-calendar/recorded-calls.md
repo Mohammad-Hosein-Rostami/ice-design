@@ -37,7 +37,7 @@ Finished recordings are in the call history. You can play, download and share th
 - [The phone's call cards, with a recorded one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37150-266587)
 - [The history with recordings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16573-388540)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.01.04</sub>

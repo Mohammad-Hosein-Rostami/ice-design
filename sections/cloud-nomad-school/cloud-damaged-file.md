@@ -10,7 +10,9 @@ ICE Cloud is where people keep and share files. In rare cases the content of a s
 
 > Our own design; we found no frame.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - The mark "Damaged" on a row and on a card
 - In Details: "This file's stored content is damaged and cannot be downloaded. Restore an older version or upload a new one."
@@ -29,7 +31,7 @@ ICE Cloud is where people keep and share files. In rare cases the content of a s
 - [Nearest frame: file info. A damaged file has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77355)
 - [Nearest frame: Storage page](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-05</sub>

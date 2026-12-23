@@ -10,7 +10,9 @@ You choose people for a new group call and close the drawer before the group exi
 
 > Nobody chose "No" and "Yes" on purpose; they are the usual buttons of our question windows.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The question as built: "If you Close all the process will be Removed ; Are you sure You want to close ?" with "No" and "Yes"
 - The question as in Figma, with "Continue Editing" and "Delete Group"
@@ -29,5 +31,5 @@ You choose people for a new group call and close the drawer before the group exi
 
 - [This question, with "Continue Editing" and "Delete Group"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439046)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

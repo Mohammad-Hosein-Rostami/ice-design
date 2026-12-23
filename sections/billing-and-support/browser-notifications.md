@@ -10,7 +10,9 @@ ICE can show a notification on the computer even when its page is not in front. 
 
 > This comes after launch. The settings page has frames; the question and the blocked state do not.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/billing-and-support.md) of this section.
+
+## Texts and states to check
 
 - ICE's own question before the question of the browser
 - The browser needs a yes: "We need Permission from your Browser to Show Notifications"
@@ -29,7 +31,7 @@ ICE can show a notification on the computer even when its page is not in front. 
 - [Notification settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947)
 - [Notification settings: areas and devices](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.08.06</sub>

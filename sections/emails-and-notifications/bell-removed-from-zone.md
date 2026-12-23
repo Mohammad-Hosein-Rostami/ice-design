@@ -10,7 +10,9 @@ A zone is one area of ICE inside an organisation. An admin can take a person out
 
 > The words are our stand-ins.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - With a reason: Planned: "Zone Access Removed": "You no longer have access to [zone] in [organisation]. Reason: [reason]"
 - Without a reason: Planned: "Zone Access Removed": "You no longer have access to [zone] in [organisation]."
@@ -27,7 +29,7 @@ A zone is one area of ICE inside an organisation. An admin can take a person out
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.06.10</sub>

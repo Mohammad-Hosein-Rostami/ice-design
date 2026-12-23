@@ -10,7 +10,9 @@ A search box above the calendar finds calls, meetings, tasks and reminders.
 
 > Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The box, empty and with text
 - Results

@@ -10,7 +10,9 @@ On the first sign-in, My Hub (the home page) leads a person through setting up t
 
 > Figma has no frame for these. The message for a failed step has no fixed words yet.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading: the page is blank today and needs a loading look
 - Could not load: a notice in place of the page, with "Try again"
@@ -21,5 +23,5 @@ On the first sign-in, My Hub (the home page) leads a person through setting up t
 
 - Other areas of ICE stay closed until the setup is finished, so "Try again" is the way on.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

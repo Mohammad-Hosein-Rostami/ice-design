@@ -8,7 +8,9 @@ When a person leaves the organisation, the calls they planned are cancelled. The
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notice%3A%20calls%20cancelled%20because%20someone%20left&part=ICE-01.22.02.36%20Notice%3A%20calls%20cancelled%20because%20someone%20left)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The notice for invited people
 - The cancelled calls in the list and the history
@@ -27,7 +29,7 @@ When a person leaves the organisation, the calls they planned are cancelled. The
 
 - [Nearest frame, not this part itself: the Scheduled and History lists with their status chips](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.36</sub>

@@ -39,5 +39,5 @@ The page before a meeting lets a person check the camera, microphone and sound. 
 - [Nearest frame: the page before joining](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47986-325897)
 - [Waiting for the host](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-267324)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

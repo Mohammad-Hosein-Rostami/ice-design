@@ -10,7 +10,9 @@ Someone who forgot their password asks for a link by email and then chooses a ne
 
 > The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - After asking: "Check your email", "If an account uses this address, we sent a link to set a new password. It works for one hour.", button "Go to Login"
 - Asked too often: "Too many requests. Please try again in [time]."
@@ -29,5 +31,5 @@ Someone who forgot their password asks for a link by email and then chooses a ne
 - [Ask for the link](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-223988)
 - [Choose the new password](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224168)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

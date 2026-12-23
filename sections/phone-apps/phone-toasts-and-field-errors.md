@@ -10,7 +10,9 @@ A toast is a short message at the top after an action. Your toast sheet has most
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - iPhone, groups: "Request Sent to join the [group]", "You have Joined the Group", "You have Re-Applied", "New Group Created & Invitations Sent Successfully", "New category created successfully"
 - iPhone, red today although nothing failed: "You have Declined to Join the Group", "Your request has been Cancelled". Your sheet has "Your request has been Canceled" in green
@@ -37,5 +39,5 @@ A toast is a short message at the top after an action. Your toast sheet has most
 
 - [Your toast sheet, about 150 toasts. We could not read every one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

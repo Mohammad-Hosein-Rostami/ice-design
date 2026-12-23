@@ -10,7 +10,9 @@ The host closes the meeting to new people, from the menu at the top of the peopl
 
 > Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, "Lock Meeting" with a password and "This meeting requires a password", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Lock the meeting" and "Unlock the meeting" in the menu of the people list
 - The switch "Lock the meeting" in the call settings, off and on
@@ -28,7 +30,7 @@ The host closes the meeting to new people, from the menu at the top of the peopl
 - [Nearest frame, not this part itself: an older guest page with a password, not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234)
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.18</sub>

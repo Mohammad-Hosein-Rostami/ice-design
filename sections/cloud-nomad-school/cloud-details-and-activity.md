@@ -42,7 +42,7 @@ ICE Cloud is where people keep and share files. A click on "Details" opens a pan
 - [Activity tab](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77543)
 - [Activity of a folder](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-87005)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-04</sub>

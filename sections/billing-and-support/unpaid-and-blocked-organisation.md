@@ -39,7 +39,7 @@ When a payment fails, ICE warns the person who pays and tries again. If it stays
 - [Early concept: card has expired](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137658)
 - [Nearest frame for the banner: subscription page with a renewal banner](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23.03, ICE-01.11.10, ICE-01.22.01.10</sub>

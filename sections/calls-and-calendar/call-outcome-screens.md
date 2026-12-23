@@ -34,7 +34,7 @@ After you call someone, a dark full screen tells you why the call did not start.
 
 - [Nearest frame, not this part itself: the screen "Calling James Baker"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-148099)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.06, ICE-01.28.16, ICE-01.53.06.04</sub>

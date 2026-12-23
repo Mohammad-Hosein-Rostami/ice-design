@@ -43,5 +43,5 @@ The page has the lists of scheduled, past and recorded calls. This part has the 
 - [Report a problem](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22863-175733)
 - [Help Center](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21027-126909)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > The product owner chose this on purpose: Sponsored members have no Data Contacts. Please do not draw the first-use empty list again: it is in Figma. The button here says "Retry", while ICE Contacts says "Try again"; one word for both would be better.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading
 - Could not load: "Unable to load Data Contacts. Try again", with the button "Retry"

@@ -10,7 +10,9 @@ What people see when something goes wrong. Figma has these only as a written lis
 
 > Please draw one frame for each case. The product owner chose this on purpose: the wait of 5 minutes.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - Wrong email or password: "The details you entered are not correct."
 - Too many tries, wait: "Too many attempts. Please try again in [time]."

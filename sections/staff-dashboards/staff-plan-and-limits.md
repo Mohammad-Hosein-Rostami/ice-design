@@ -52,7 +52,7 @@ A tab on the page of one organisation. It shows the plan and every limit with it
 - [Early concept: rules and plans](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799)
 - [Nearest frame for tables: activity log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.06</sub>

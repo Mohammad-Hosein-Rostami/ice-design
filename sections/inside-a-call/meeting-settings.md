@@ -37,7 +37,7 @@ A Settings tab in the call's people panel, only for the owner of the call. The s
 
 - [Nearest frame, not this part itself: the personal settings panel, "Advanced Setting"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5463-198922)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.19, ICE-01.53.38</sub>

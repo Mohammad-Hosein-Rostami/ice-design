@@ -38,7 +38,7 @@ A Collab Group is a group of ICE users who work together. Its owner can give the
 - [Collaboration Groups, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 - [Leave group, for ordinary members](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.57.30, ICE-01.57</sub>

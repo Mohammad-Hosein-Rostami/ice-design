@@ -10,7 +10,9 @@ Small lines and cards over the picture during a call. They say that the connecti
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Connection lost. Android: "Reconnecting…". iPhone: "Reconnecting to Call…". Both have "Retry", also on the small call window
 - The screen share stopped meanwhile, iPhone: "Your screen share stopped while reconnecting." with "Resume sharing" and "Dismiss"
@@ -35,5 +37,5 @@ Small lines and cards over the picture during a call. They say that the connecti
 - [Nearest frame: an incoming call as a full page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237)
 - [Your toast sheet, with "Call ended successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

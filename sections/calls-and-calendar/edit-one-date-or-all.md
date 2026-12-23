@@ -10,7 +10,9 @@ When you open a repeating event to change it, ICE asks if you mean only this dat
 
 > The product owner chose this on purpose: ICE asks this one or all when you open the event, as Google and Outlook do, and "This occurrence" is chosen first. Figma has no frame for it. Ships as built; the new design can come after launch. The line "Changes apply to ... only" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The question "Edit repeating event": "This occurrence" (chosen) and "All occurrences", with "Continue" and "Cancel"
 - The form for one date, with the line "Changes apply to [date] only"

@@ -10,7 +10,9 @@ Sometimes nobody can start a call for a short time, for example during work on I
 
 > The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and "Rejoin" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - Work on ICE is going on: the New Call button, "Call" and "Go To Call" are gray
 - We cannot check what the person may do: "We can't check your access right now, so actions are paused. Try again in a moment."
@@ -22,5 +24,5 @@ Sometimes nobody can start a call for a short time, for example during work on I
 - The text about access is only a sentence: no box, no "Try again" button and no full page.
 - The buttons come back by themselves.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

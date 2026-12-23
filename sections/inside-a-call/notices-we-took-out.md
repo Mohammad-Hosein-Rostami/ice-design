@@ -10,7 +10,9 @@ Some notices were made for the call screen and then taken out on purpose. This l
 
 > The product owner chose this on purpose: these notices were taken out of the call. Figma draws none of them, except the encryption line at the top. The last line, about connection signs, is our choice so far.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - Nothing to draw. Please check that none of these is in your frames
 
@@ -29,5 +31,5 @@ Some notices were made for the call screen and then taken out on purpose. This l
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

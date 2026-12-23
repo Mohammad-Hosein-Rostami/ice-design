@@ -10,7 +10,9 @@ The person works in another program or browser tab. Windows or macOS then shows 
 
 > The question that asks for permission is in the section Billing, support and system emails. The ring window inside ICE and the banner that turns call alerts on are in ICE Calls and calendar.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - New item: the title and text of its bell row, with the sender's photo as the picture
 - New item from no person: which picture shows
@@ -34,7 +36,7 @@ The person works in another program or browser tab. Windows or macOS then shows 
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-13</sub>

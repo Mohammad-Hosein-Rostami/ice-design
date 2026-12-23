@@ -10,7 +10,9 @@ ICE Email is the mail page inside ICE. A search field above the mail list finds 
 
 > The picture still shows the folder names Trash and Junk. They become Deleted and Spam.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Search field empty, with "Search mail" in it
 - Search field with text, and a way to clear it

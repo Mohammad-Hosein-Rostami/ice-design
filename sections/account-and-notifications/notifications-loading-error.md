@@ -10,7 +10,9 @@ What the Notifications tab shows while it loads and when it could not load.
 
 > The message shown today says "Support is not available", which does not fit this page.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Loading: grey bars in the shape of the list
 - Could not load: "Something went wrong. Please try again later." with the button "Try again"

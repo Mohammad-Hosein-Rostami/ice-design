@@ -10,7 +10,9 @@ A Nomad (a person with no organisation) has a short setup of their own: choose z
 
 > The product owner chose this on purpose: the text on Go Live is "All Steps Completed, Click Go Live to activate your NOMAD Membership". No picture was found.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Loading: a loader, no text
 - Failed: the reason and "Try again"
@@ -32,7 +34,7 @@ A Nomad (a person with no organisation) has a short setup of their own: choose z
 
 - [Nomad setup: choosing zones](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296190)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.12.09, ICE-01.12.11</sub>

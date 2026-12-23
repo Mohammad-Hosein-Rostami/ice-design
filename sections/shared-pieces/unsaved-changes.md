@@ -39,5 +39,5 @@ A question that comes when a person closes a form, a panel or a page before savi
 
 - ["Do You want to Save Changes?", drawn for a scanned card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

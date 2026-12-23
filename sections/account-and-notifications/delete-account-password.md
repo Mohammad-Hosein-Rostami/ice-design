@@ -10,7 +10,9 @@ The last window before an account is closed now also asks for the current passwo
 
 > The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision. The product owner chose this on purpose: closing asks for the password first, and the account is erased after 30 days. The words with the exact date are not written yet. Today the refusal shows twice, in the window and as a toast; once is enough.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Window with the password field: "Are You Sure You Want to Delete Your ICE Account?", "Your account closes at once. ICE support can restore it within 30 days; after that, all your data is permanently removed.", field "Password", buttons "Cancel" and "Delete Account"
 - Wrong password: "This password is wrong, so your account was not deleted. Check it and try again."

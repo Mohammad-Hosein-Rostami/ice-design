@@ -41,5 +41,5 @@ What a person sees when their internet connection drops, and when it comes back.
 
 - [Nearest frame: short notices drawn for the phone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

@@ -52,7 +52,7 @@ The part of ICE for schools: staff, teachers, parents and pupils each get their 
 - [Documents, third section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=12067-282386)
 - [Events, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=13658-235302)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.46.06, ICE-01.46, ICE-01.46.01, ICE-01.46.02, ICE-01.46.03</sub>

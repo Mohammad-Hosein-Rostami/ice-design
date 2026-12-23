@@ -39,7 +39,7 @@ When someone calls you, a small separate window opens at the bottom right of you
 - [The note about calls that come while you are in another section](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-527878)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.09, ICE-01.53.06</sub>

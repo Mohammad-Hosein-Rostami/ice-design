@@ -39,7 +39,7 @@ The last setup step. The Admin Controller (the person who runs the organisation 
 - [The summary for a Nomad (a person with no organisation); follow this one](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10365-110898)
 - [The success page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10365-109660)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.08, ICE-01.09.08.01, ICE-01.09.08.02</sub>

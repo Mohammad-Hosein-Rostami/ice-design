@@ -33,7 +33,7 @@ Someone who was not invited, also someone without an ICE account, opens a call l
 - [The password note, not used for now](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=888-130382)
 - ["Welcome to ICE Call!", the guest's page on a computer, with an email and a password field](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.02</sub>

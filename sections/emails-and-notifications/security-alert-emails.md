@@ -10,7 +10,9 @@ Three emails that warn a person about their own account: two-step sign-in was tu
 
 > They first go out as plain text; the designed look comes later.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Email: two-step sign-in was turned off
 - Email: a backup code was used
@@ -29,7 +31,7 @@ Three emails that warn a person about their own account: two-step sign-in was tu
 
 - [Email template that ICE's designed emails share](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.07.48</sub>

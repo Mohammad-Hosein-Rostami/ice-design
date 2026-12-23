@@ -10,7 +10,9 @@ What people read under the fields when something is missing or wrong at sign-up,
 
 > The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - Top of the form: "Please check the highlighted fields."
 - Top of the form, too many tries: "Too many attempts. Please try again in [time]." Also on "Send a Registration Link".
@@ -44,5 +46,5 @@ What people read under the fields when something is missing or wrong at sign-up,
 - [A written list of errors](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 - [The sign-up form](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-221276)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

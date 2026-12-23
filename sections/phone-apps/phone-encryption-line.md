@@ -10,7 +10,9 @@ Today a line about end-to-end encryption stands at the top of a chat on iPhone, 
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Top of a chat on iPhone, without the line
 - The calls pages of both apps, without the line
@@ -30,5 +32,5 @@ Today a line about end-to-end encryption stands at the top of a chat on iPhone, 
 
 - [Nearest frame: the section with the phone's calls. We did not check which frame has the line](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=19591-34629)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

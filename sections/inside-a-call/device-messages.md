@@ -10,7 +10,9 @@ You plug in a headset, pull it out, or another program takes the camera. A short
 
 > The product owner chose this on purpose: there is no lasting notice for a lost microphone or camera. These short messages stayed. No frame found. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Microphone Switched", "Camera Switched", "Speaker Switched"
 - "Microphone Disconnected", "Camera Disconnected", "Speaker Disconnected"
@@ -23,5 +25,5 @@ You plug in a headset, pull it out, or another program takes the camera. A short
 
 - These are short messages that go away by themselves. They never stay on the screen.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

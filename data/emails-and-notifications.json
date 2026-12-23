@@ -47,7 +47,8 @@
     "Should a code be large and stand alone, or stay inside the sentence? Large is easier to read and copy."
    ],
    "pictures": [],
-   "note": "Some emails are part of a bigger piece and stay in their own section, but they use this card too: your data is ready (Download my data), both emails about a new sign-in address (Change the email you sign in with), your membership has ended (When a membership ends), and the two warnings before data is deleted (Failed payment and blocked organisation)."
+   "note": "Some emails are part of a bigger piece and stay in their own section, but they use this card too: your data is ready (Download my data), both emails about a new sign-in address (Change the email you sign in with), your membership has ended (When a membership ends), and the two warnings before data is deleted (Failed payment and blocked organisation).",
+   "size": "full"
   },
   {
    "id": "MSG-NEW-02",
@@ -89,7 +90,9 @@
     "Which invitation title do you want: Figma's, or ours with the role? Ours tells the person what they will be."
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-03",
@@ -123,7 +126,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-04",
@@ -159,7 +164,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-05",
@@ -190,7 +197,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-06",
@@ -222,7 +231,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.08.07",
@@ -256,7 +267,8 @@
     "Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private."
    ],
    "pictures": [],
-   "note": "The words are our stand-ins; change them freely. The product owner has not confirmed these four emails yet. The plain emails that were in this part now have their own parts in this section: emails with a code, password changed and account closed, and emails while an organisation is set up."
+   "note": "The words are our stand-ins; change them freely. The product owner has not confirmed these four emails yet. The plain emails that were in this part now have their own parts in this section: emails with a code, password changed and account closed, and emails while an organisation is set up.",
+   "size": "full"
   },
   {
    "id": "ICE-01.07.48",
@@ -287,7 +299,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "They first go out as plain text; the designed look comes later."
+   "note": "They first go out as plain text; the designed look comes later.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.23.06",
@@ -336,7 +350,8 @@
    "note": "Needed when payments start, not at launch. Use placeholder amounts, because prices are not final.",
    "also": [
     "ICE-01.11.12"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.35",
@@ -366,7 +381,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The answer yes or no inside ICE has its own part, in the section ICE Calls and calendar. The words are our stand-ins."
+   "note": "The answer yes or no inside ICE has its own part, in the section ICE Calls and calendar. The words are our stand-ins.",
+   "size": "full"
   },
   {
    "id": "MSG-NEW-07",
@@ -394,7 +410,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please draw the first email. The second one waits for the product owner: should a reply from support also go out by email? An email reaches people who are not in ICE; without it they may miss the answer. The screens where ICE answers are in the section ICE staff dashboard."
+   "note": "Please draw the first email. The second one waits for the product owner: should a reply from support also go out by email? An email reaches people who are not in ICE; without it they may miss the answer. The screens where ICE answers are in the section ICE staff dashboard.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.08.09",
@@ -421,7 +439,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. The product owner decides first if ICE sends it at all: yes means people away from ICE hear of it; no means only the bell tells them."
+   "note": "Please wait with this one. The product owner decides first if ICE sends it at all: yes means people away from ICE hear of it; no means only the bell tells them.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.08.04",
@@ -443,7 +463,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The words are ready; sending real text messages comes after launch. No frame is needed, only a yes to the words."
+   "note": "The words are ready; sending real text messages comes after launch. No frame is needed, only a yes to the words.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.62.01",
@@ -488,7 +510,8 @@
     "Some drawn titles end with an emoji (🤝 🎉 👋🏻), most of ours do not. Should every kind have one, or only the drawn ones?"
    ],
    "pictures": [],
-   "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner."
+   "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner.",
+   "size": "full"
   },
   {
    "id": "MSG-NEW-08",
@@ -522,7 +545,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Where a click leads is its own part, \"Where a membership notice leads\", in the section Organisation setup and Admin Control. Today these rows open no page."
+   "note": "Where a click leads is its own part, \"Where a membership notice leads\", in the section Organisation setup and Admin Control. Today these rows open no page.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.60.06.10",
@@ -551,7 +576,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are our stand-ins."
+   "note": "The words are our stand-ins.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.09.03.01",
@@ -585,7 +612,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: is a person told that their request was declined, and with a reason? \"Join Request Accepted\" exists already, in the part \"Bell: your membership\". The pages for the application are in the section ICE Cloud, Nomad, School and Time Table."
+   "note": "Open for the product owner: is a person told that their request was declined, and with a reason? \"Join Request Accepted\" exists already, in the part \"Bell: your membership\". The pages for the application are in the section ICE Cloud, Nomad, School and Time Table.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-09",
@@ -622,7 +651,9 @@
     "Should the rows for an email and a shared file say who sent it? Today they do not."
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-10",
@@ -656,7 +687,9 @@
     "\"Reciprocal Card Sharing Declined\" is long and stiff. Is there a friendlier title?"
    ],
    "pictures": [],
-   "note": "The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts."
+   "note": "The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.57.09",
@@ -702,7 +735,9 @@
     "Should \"Group Deleted\" say the name of the group? Today it does not."
    ],
    "pictures": [],
-   "note": "The seven notices without the word Planned are built. The two about a deleted account are not."
+   "note": "The seven notices without the word Planned are built. The two about a deleted account are not.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-11",
@@ -732,7 +767,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The notes that show on the call screen itself are in the section ICE Calls and calendar."
+   "note": "The notes that show on the call screen itself are in the section ICE Calls and calendar.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.53.24",
@@ -774,7 +811,9 @@
     "Should the rows show the name and the time of the call? Today they do not, so a person must open them to know which call it is."
    ],
    "pictures": [],
-   "note": "The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet."
+   "note": "The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-12",
@@ -800,7 +839,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. The product owner decides first if ICE gives this warning, and at which level. Yes: admins can act before uploads stop. No: they learn it only when storage is full. \"Storage is full\" has its own part, in the section ICE Cloud, Nomad, School and Time Table."
+   "note": "Please wait with this one. The product owner decides first if ICE gives this warning, and at which level. Yes: admins can act before uploads stop. No: they learn it only when storage is full. \"Storage is full\" has its own part, in the section ICE Cloud, Nomad, School and Time Table.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "MSG-NEW-13",
@@ -834,7 +875,9 @@
     "Which picture should an alert show when there is no photo: the ICE logo, or an icon for each kind?"
    ],
    "pictures": [],
-   "note": "The question that asks for permission is in the section Billing, support and system emails. The ring window inside ICE and the banner that turns call alerts on are in ICE Calls and calendar."
+   "note": "The question that asks for permission is in the section Billing, support and system emails. The ring window inside ICE and the banner that turns call alerts on are in ICE Calls and calendar.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.08.05",
@@ -862,7 +905,9 @@
     "How much of a message should show on a locked phone: the text, only the name, or only \"New message\"? The text is quicker to read; less is more private."
    ],
    "pictures": [],
-   "note": "Nothing of this is built, and no frame was found."
+   "note": "Nothing of this is built, and no frame was found.",
+   "size": "small",
+   "kind": "message"
   }
  ]
 }

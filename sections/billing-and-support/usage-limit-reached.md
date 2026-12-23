@@ -33,7 +33,7 @@ Plans include a set amount of use, such as call minutes or storage. When it runs
 - [Early concept: usage message for staff](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137207)
 - [Early concept: usage message for a Sponsored member (an outside person an organisation brings in)](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137167)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23</sub>

@@ -23,5 +23,5 @@ People can install the iPhone app on an iPad and the Android app on any tablet. 
 
 - Do you want to draw a tablet layout, or should the first version be for phones only? A layout is much more to draw; phones only means no design for tablets for now.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 

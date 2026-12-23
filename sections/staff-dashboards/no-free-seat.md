@@ -28,7 +28,7 @@ A paid plan has a number of seats, one for each staff member. When all are taken
 - Only an Admin Controller (the person who runs an organisation in ICE) can buy seats.
 - Planned: the invited person sees no numbers.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11</sub>

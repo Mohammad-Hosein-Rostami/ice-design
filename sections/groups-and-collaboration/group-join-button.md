@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. On the card of a group
 
 > Built today: "Join Group", "Request to Join" and "Joined". A join button still shows on groups the person is already in, asked to join or is invited to; that is being changed. "Request Sent" and "Group Locked" are in Figma but do not show yet. "View Group" and "View Invitation" are our own words. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - Open group: "Join Group"
 - Closed group: "Request to Join"
@@ -40,7 +42,7 @@ A Collab Group is a group of ICE users who work together. On the card of a group
 - [The panel that opens from a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 - [Your rule for closed groups](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23923-449059)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.02, ICE-01.57.22</sub>

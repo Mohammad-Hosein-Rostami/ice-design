@@ -10,7 +10,9 @@ You speak but your microphone is off, or your microphone sends a lot of noise. A
 
 > No frame found. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - You talk while muted. The text is now "Your Talking in Muted State" and needs correct English, for example "You are muted"
 - "Noisy Microphone Detected"
@@ -19,5 +21,5 @@ You speak but your microphone is off, or your microphone sends a lot of noise. A
 
 - What should the two texts be, and should the first one have an "Unmute" button?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

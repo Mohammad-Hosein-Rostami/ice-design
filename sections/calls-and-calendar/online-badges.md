@@ -10,7 +10,9 @@ A small dot on a person's picture shows if they can be reached. It is used in co
 
 > The product owner chose this on purpose: green for online, red for in a call, gray for offline, no orange, and no dot when it is not known. We found no frame for the red and the gray dot. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - Green: online
 - Red: in a call

@@ -35,7 +35,7 @@ ICE Cloud is where people keep and share files. The menu on the left leads to ea
 - [The whole ICE Cloud section](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2565-264029)
 - [Home, with the menu](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.59.04.01.01</sub>

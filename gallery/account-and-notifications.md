@@ -1,0 +1,401 @@
+# Pictures: Account settings, bell and mini sidebar
+
+[Start](../README.md) › [All pictures](README.md)
+
+## [Extra rows in the account menu](../sections/account-and-notifications/sidebar-extra-rows.md)
+
+**Account menu of an ICE operator, with both support rows** (computer)
+
+<img src="../pictures/account-and-notifications/sidebar-extra-rows-01-computer.png" alt="Account menu of an ICE operator, with both support rows">
+
+**Account menu of a normal person, with Support requests** (computer)
+
+<img src="../pictures/account-and-notifications/sidebar-extra-rows-02-computer.png" alt="Account menu of a normal person, with Support requests">
+
+## [Refresh buttons in the page headers](../sections/account-and-notifications/header-refresh-buttons.md)
+
+**Connections with Refresh at the top right** (computer)
+
+<img src="../pictures/account-and-notifications/header-refresh-buttons-01-computer.png" alt="Connections with Refresh at the top right">
+
+**Support requests with Refresh** (computer)
+
+<img src="../pictures/account-and-notifications/header-refresh-buttons-02-computer.png" alt="Support requests with Refresh">
+
+**On a phone Refresh takes the full width** (phone)
+
+<img src="../pictures/account-and-notifications/header-refresh-buttons-03-phone.png" alt="On a phone Refresh takes the full width" width="300">
+
+## [Change your phone number: the code window](../sections/account-and-notifications/phone-change-code.md)
+
+**Code window over the edit drawer** (computer)
+
+<img src="../pictures/account-and-notifications/phone-change-code-01-computer.png" alt="Code window over the edit drawer">
+
+**Code window in Arabic, mirrored** (computer)
+
+<img src="../pictures/account-and-notifications/phone-change-code-02-computer.png" alt="Code window in Arabic, mirrored">
+
+**Phone field with a number in the wrong form** (computer)
+
+<img src="../pictures/account-and-notifications/phone-change-code-03-computer.png" alt="Phone field with a number in the wrong form">
+
+## [Remove your phone number](../sections/account-and-notifications/phone-remove.md)
+
+**The window that removes the phone number** (computer)
+
+<img src="../pictures/account-and-notifications/phone-remove-01-computer.png" alt="The window that removes the phone number">
+
+**Wrong password in the window** (computer)
+
+<img src="../pictures/account-and-notifications/phone-remove-02-computer.png" alt="Wrong password in the window">
+
+## [Time zone in Account Settings](../sections/account-and-notifications/time-zone.md)
+
+**The row in Account Settings** (computer)
+
+<img src="../pictures/account-and-notifications/time-zone-01-computer.png" alt="The row in Account Settings">
+
+**The list open** (computer)
+
+<img src="../pictures/account-and-notifications/time-zone-02-computer.png" alt="The list open">
+
+**Account Settings on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/time-zone-03-phone.png" alt="Account Settings on a phone" width="300">
+
+**The list open on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/time-zone-04-phone.png" alt="The list open on a phone" width="300">
+
+## [Delete your account: the password field](../sections/account-and-notifications/delete-account-password.md)
+
+**Wrong password in the delete window** (computer)
+
+<img src="../pictures/account-and-notifications/delete-account-password-01-computer.png" alt="Wrong password in the delete window">
+
+**Too many tries** (computer)
+
+<img src="../pictures/account-and-notifications/delete-account-password-02-computer.png" alt="Too many tries">
+
+**The window on a phone; the button text is cut** (phone)
+
+<img src="../pictures/account-and-notifications/delete-account-password-03-phone.png" alt="The window on a phone; the button text is cut" width="300">
+
+**Refused: the last person with this role** (computer)
+
+<img src="../pictures/account-and-notifications/delete-account-password-04-computer.png" alt="Refused: the last person with this role">
+
+**Refused, on a phone; the button text is cut** (phone)
+
+<img src="../pictures/account-and-notifications/delete-account-password-05-phone.png" alt="Refused, on a phone; the button text is cut" width="300">
+
+## [My Memberships: several organisations side by side](../sections/account-and-notifications/memberships-many-organisations.md)
+
+**Several organisations with different roles** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-many-organisations-01-computer.png" alt="Several organisations with different roles">
+
+**Three organisations, all as Admin Controller** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-many-organisations-02-computer.png" alt="Three organisations, all as Admin Controller">
+
+**One organisation, as Figma draws it** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-many-organisations-03-computer.png" alt="One organisation, as Figma draws it">
+
+**On a phone; names run over the card** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-many-organisations-04-phone.png" alt="On a phone; names run over the card" width="300">
+
+**Three organisations on a phone; names are cut** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-many-organisations-05-phone.png" alt="Three organisations on a phone; names are cut" width="300">
+
+## [My Memberships: loading, empty and could not load](../sections/account-and-notifications/memberships-loading-empty-error.md)
+
+**Could not load** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-loading-empty-error-01-computer.png" alt="Could not load">
+
+**Could not load, on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-loading-empty-error-02-phone.png" alt="Could not load, on a phone" width="300">
+
+**After Try again, on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png" alt="After Try again, on a phone" width="300">
+
+## [Notifications tab: the Mute row](../sections/account-and-notifications/notifications-mute.md)
+
+**Notifications tab with the Mute row** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-mute-01-computer.png" alt="Notifications tab with the Mute row">
+
+**On a phone; button texts are cut** (phone)
+
+<img src="../pictures/account-and-notifications/notifications-mute-02-phone.png" alt="On a phone; button texts are cut" width="300">
+
+## [Notifications tab: loading and could not load](../sections/account-and-notifications/notifications-loading-error.md)
+
+**Could not load** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-loading-error-01-computer.png" alt="Could not load">
+
+**Could not load, on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/notifications-loading-error-02-phone.png" alt="Could not load, on a phone" width="300">
+
+## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
+
+**Connections page** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-01-computer.png" alt="Connections page">
+
+**Connections page on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
+
+## [Reset your password while signed in](../sections/account-and-notifications/reset-password-signed-in.md)
+
+**Enter the code** (computer)
+
+<img src="../pictures/account-and-notifications/reset-password-signed-in-01-computer.png" alt="Enter the code">
+
+**Wrong code** (computer)
+
+<img src="../pictures/account-and-notifications/reset-password-signed-in-02-computer.png" alt="Wrong code">
+
+**Choose a new password (caught while opening, so slightly see-through)** (computer)
+
+<img src="../pictures/account-and-notifications/reset-password-signed-in-03-computer.png" alt="Choose a new password (caught while opening, so slightly see-through)">
+
+**After saving** (computer)
+
+<img src="../pictures/account-and-notifications/reset-password-signed-in-04-computer.png" alt="After saving">
+
+**The password rules on the Security page** (computer)
+
+<img src="../pictures/account-and-notifications/reset-password-signed-in-05-computer.png" alt="The password rules on the Security page">
+
+## [Security: the Sign-in card](../sections/account-and-notifications/security-sign-in-card.md)
+
+**Sign-in card with codes by email** (computer)
+
+<img src="../pictures/account-and-notifications/security-sign-in-card-01-computer.png" alt="Sign-in card with codes by email">
+
+**Sign-in card with an authenticator app on** (computer)
+
+<img src="../pictures/account-and-notifications/security-sign-in-card-02-computer.png" alt="Sign-in card with an authenticator app on">
+
+**Security page on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/security-sign-in-card-03-phone.png" alt="Security page on a phone" width="300">
+
+## [Security: password fields and their messages](../sections/account-and-notifications/password-fields-on-security.md)
+
+**Before typing** (computer)
+
+<img src="../pictures/account-and-notifications/password-fields-on-security-01-computer.png" alt="Before typing">
+
+**The new password typed** (computer)
+
+<img src="../pictures/account-and-notifications/password-fields-on-security-02-computer.png" alt="The new password typed">
+
+**The second field half typed** (computer)
+
+<img src="../pictures/account-and-notifications/password-fields-on-security-03-computer.png" alt="The second field half typed">
+
+**All rules met** (computer)
+
+<img src="../pictures/account-and-notifications/password-fields-on-security-04-computer.png" alt="All rules met">
+
+**On a narrow phone** (phone)
+
+<img src="../pictures/account-and-notifications/password-fields-on-security-05-phone.png" alt="On a narrow phone" width="300">
+
+## [Two-step sign-in: set up and turn off](../sections/account-and-notifications/two-step-sign-in.md)
+
+**Two-step sign-in is off** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-01-computer.png" alt="Two-step sign-in is off">
+
+**Two-step sign-in is on** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-02-computer.png" alt="Two-step sign-in is on">
+
+**Turn it off** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-03-computer.png" alt="Turn it off">
+
+**Turn it off: the code was not accepted** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-04-computer.png" alt="Turn it off: the code was not accepted">
+
+## [Recent Devices: sign out](../sections/account-and-notifications/recent-devices-actions.md)
+
+**Security page with Recent Devices** (computer)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-01-computer.png" alt="Security page with Recent Devices">
+
+**On a phone the table scrolls sideways** (phone)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-02-phone.png" alt="On a phone the table scrolls sideways" width="300">
+
+## [Sign-in history](../sections/account-and-notifications/sign-in-history.md)
+
+**Security page with the history** (computer)
+
+<img src="../pictures/account-and-notifications/sign-in-history-01-computer.png" alt="Security page with the history">
+
+**Security page on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/sign-in-history-02-phone.png" alt="Security page on a phone" width="300">
+
+## [Help: support requests](../sections/account-and-notifications/support-requests.md)
+
+**List could not load** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-01-computer.png" alt="List could not load">
+
+**Conversation could not load** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-02-computer.png" alt="Conversation could not load">
+
+**A closed conversation** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-03-computer.png" alt="A closed conversation">
+
+**List on a phone; the status is cut** (phone)
+
+<img src="../pictures/account-and-notifications/support-requests-04-phone.png" alt="List on a phone; the status is cut" width="300">
+
+**Conversation on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/support-requests-05-phone.png" alt="Conversation on a phone" width="300">
+
+## [Mini sidebar: a member type you do not have](../sections/account-and-notifications/member-type-not-held.md)
+
+**Menu of a staff member** (computer)
+
+<img src="../pictures/account-and-notifications/member-type-not-held-01-computer.png" alt="Menu of a staff member">
+
+**Menu of a Nomad** (computer)
+
+<img src="../pictures/account-and-notifications/member-type-not-held-02-computer.png" alt="Menu of a Nomad">
+
+## [My Sidebar could not load](../sections/account-and-notifications/my-sidebar-failed.md)
+
+**Today: it could not load and nothing says so** (computer)
+
+<img src="../pictures/account-and-notifications/my-sidebar-failed-01-computer.png" alt="Today: it could not load and nothing says so">
+
+**When it works** (computer)
+
+<img src="../pictures/account-and-notifications/my-sidebar-failed-02-computer.png" alt="When it works">
+
+## [Account pages and Help on a phone](../sections/account-and-notifications/account-and-help-on-phone.md)
+
+**Account Settings today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-01-phone.png" alt="Account Settings today" width="300">
+
+**My Memberships today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="My Memberships today" width="300">
+
+**Billings and Plans today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-03-phone.png" alt="Billings and Plans today" width="300">
+
+**Notifications today; button texts are cut** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-04-phone.png" alt="Notifications today; button texts are cut" width="300">
+
+**Connections today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-05-phone.png" alt="Connections today" width="300">
+
+**Security today; the tables scroll sideways** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-06-phone.png" alt="Security today; the tables scroll sideways" width="300">
+
+**Help today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-07-phone.png" alt="Help today" width="300">
+
+**Support requests today; the status is cut** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-08-phone.png" alt="Support requests today; the status is cut" width="300">
+
+## [My Memberships without School](../sections/account-and-notifications/memberships-without-school.md)
+
+**Today, with School still there** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-without-school-01-phone.png" alt="Today, with School still there" width="300">
+
+## [Phone number: the country code list](../sections/account-and-notifications/country-code-list.md)
+
+**Opens downward** (computer)
+
+<img src="../pictures/account-and-notifications/country-code-list-01-computer.png" alt="Opens downward">
+
+**Opens upward** (computer)
+
+<img src="../pictures/account-and-notifications/country-code-list-02-computer.png" alt="Opens upward">
+
+**Opens upward, in Arabic** (computer)
+
+<img src="../pictures/account-and-notifications/country-code-list-03-computer.png" alt="Opens upward, in Arabic">
+
+**Error under the phone field in Account Settings** (computer)
+
+<img src="../pictures/account-and-notifications/country-code-list-04-computer.png" alt="Error under the phone field in Account Settings">
+
+**The same error in the billing form, on a narrow phone** (phone)
+
+<img src="../pictures/account-and-notifications/country-code-list-05-phone.png" alt="The same error in the billing form, on a narrow phone" width="300">
+
+## [Account Settings: saved, half saved and city messages](../sections/account-and-notifications/account-settings-saved-and-city.md)
+
+**One field was not saved** (computer)
+
+<img src="../pictures/account-and-notifications/account-settings-saved-and-city-01-computer.png" alt="One field was not saved">
+
+**One field was not saved, on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/account-settings-saved-and-city-02-phone.png" alt="One field was not saved, on a phone" width="300">
+
+**A city without a country** (computer)
+
+<img src="../pictures/account-and-notifications/account-settings-saved-and-city-03-computer.png" alt="A city without a country">
+
+## [Account cards that are not ready yet](../sections/account-and-notifications/account-cards-not-ready.md)
+
+**Billings and Plans today** (computer)
+
+<img src="../pictures/account-and-notifications/account-cards-not-ready-01-computer.png" alt="Billings and Plans today">
+
+**Connections today** (computer)
+
+<img src="../pictures/account-and-notifications/account-cards-not-ready-02-computer.png" alt="Connections today">
+
+**Security today** (computer)
+
+<img src="../pictures/account-and-notifications/account-cards-not-ready-03-computer.png" alt="Security today">
+
+## [Connections: messages of email accounts](../sections/account-and-notifications/connections-email-accounts.md)
+
+**Connections page while these cards are not ready** (computer)
+
+<img src="../pictures/account-and-notifications/connections-email-accounts-01-computer.png" alt="Connections page while these cards are not ready">
+
+**The same page on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/connections-email-accounts-02-phone.png" alt="The same page on a phone" width="300">
+
+## [Change the email you sign in with](../sections/account-and-notifications/change-sign-in-email.md)
+
+**Today the email field cannot be changed** (computer)
+
+<img src="../pictures/account-and-notifications/change-sign-in-email-01-computer.png" alt="Today the email field cannot be changed">

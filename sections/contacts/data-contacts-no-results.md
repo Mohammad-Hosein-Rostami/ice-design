@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > The first-use page is drawn already, so it needs no work here.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Search finds nothing: "No results for "<search>""
 - Filters match nothing: "No results found", with the button "Clear search and filters"
@@ -28,7 +30,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [First-use page, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
 - [First-use page, second frame, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.12, ICE-01.52.09.05</sub>

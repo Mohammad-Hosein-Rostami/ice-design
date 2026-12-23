@@ -32,7 +32,7 @@ Shows the files a person opened or changed last, so they can get back to them qu
 
 - [Nearest frame: ICE Cloud home, where Recents is a row. The full page has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.04</sub>

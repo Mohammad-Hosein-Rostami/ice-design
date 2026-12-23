@@ -37,5 +37,5 @@ On a narrow screen the call follows the phone design. Some screens and menus hav
 - [Share screen and stop, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147167)
 - [Participants, invite and add, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

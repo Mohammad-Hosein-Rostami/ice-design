@@ -32,5 +32,5 @@ The account pages are settings, security, two-step sign-in and My Memberships. T
 - [Another account page on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-109862)
 - [The notification list](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45282-310761)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

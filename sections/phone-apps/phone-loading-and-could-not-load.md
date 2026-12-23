@@ -10,7 +10,9 @@ What every list and page of the phone apps shows while it loads, when it cannot 
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Loading, both apps: the phone's plain round loader in the middle. iPhone also has a dark cover with the word "loading", and "Loading contacts..." and "Loading calendar". Android has "Loading calls" in ICE Calls
 - Could not load, iPhone: the phone's own window "Error" with one button "OK"
@@ -38,5 +40,5 @@ What every list and page of the phone apps shows while it loads, when it cannot 
 - [The loader while signing in](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45891-322043)
 - [The loader when the email list is pulled down](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-199528)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

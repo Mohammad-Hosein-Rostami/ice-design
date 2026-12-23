@@ -32,7 +32,7 @@ A shared place in ICE Cloud for the files of the whole organisation. It sits nex
 
 - [Nearest frame: ICE Cloud home. The organisation space has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.03</sub>

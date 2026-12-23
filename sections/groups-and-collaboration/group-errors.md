@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. When a page or an acti
 
 > All of this is our own design; we found no frame for it. "Something went wrong" says little; please suggest better words.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - Red box: no access. "You do not have access to this Group", without a button
 - Red box: gone. "This Group or item is no longer available", without a button
@@ -36,7 +38,7 @@ A Collab Group is a group of ICE users who work together. When a page or an acti
 - [Nearest frame: the card was sent. The failed state has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528)
 - [Nearest frame: the page where the red box shows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: GROUP-NEW-02, ICE-01.57.36</sub>

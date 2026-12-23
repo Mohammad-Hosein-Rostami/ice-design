@@ -26,7 +26,7 @@ A document card can say "3 versions". A click on it opens a window where the per
 - [Documents](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297)
 - [Documents, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.46.03</sub>

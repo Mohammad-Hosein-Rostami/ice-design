@@ -36,7 +36,7 @@ The page where an Admin Controller (the person who runs an organisation in ICE) 
 
 - [Subscription and billing page of an organisation. It differs from the newer rules below](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.17, ICE-01.11.20</sub>

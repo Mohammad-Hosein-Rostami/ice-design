@@ -32,7 +32,7 @@ The chat button opens the chat beside the call, so people can write while they t
 - [The chat panel](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5458-153359)
 - [The chat panel with files](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5458-153730)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.01.02</sub>

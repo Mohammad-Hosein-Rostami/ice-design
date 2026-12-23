@@ -32,5 +32,5 @@ On Android, a call can become a small window that stays on top of other apps. On
 
 - [Nearest frame: the small call inside the app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21017-105924)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

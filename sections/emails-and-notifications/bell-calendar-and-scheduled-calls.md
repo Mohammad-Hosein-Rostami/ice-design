@@ -10,7 +10,9 @@ The bell tells a person about a planned ICE Call: an invitation, a change, a rem
 
 > The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - "Meeting invitation": "[name] has invited you to a meeting"; with no name "You were invited to a meeting"
 - "Scheduled ICE Call Changed": "[name] changed the details of a scheduled ICE Call"
@@ -39,7 +41,7 @@ The bell tells a person about a planned ICE Call: an invitation, a change, a rem
 - [Bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Older bell rows: meeting invitation, card requests, new message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.24</sub>

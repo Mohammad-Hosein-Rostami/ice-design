@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > All are built.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading, in the view and in the edit panel
 - The record is gone: "This contact is no longer available"
@@ -32,7 +34,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [View panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2376-158378)
 - [Edit panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.11</sub>

@@ -34,7 +34,7 @@ A Collab Group is a group of ICE users who work together. People join after an i
 - [Collaboration Groups, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 - [Invitations list, for the invited person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.57.31</sub>

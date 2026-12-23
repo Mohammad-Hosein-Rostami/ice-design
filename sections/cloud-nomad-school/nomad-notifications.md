@@ -10,7 +10,9 @@ A Nomad is a person who uses ICE without an organisation. The bell at the top te
 
 > The bell itself exists. The entries for a Nomad are listed as not built because the pages they should open are not there yet for a Nomad.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Open bell panel with entries for a Nomad
 - Each kind of Collaboration entry, read and unread
@@ -31,7 +33,7 @@ A Nomad is a person who uses ICE without an organisation. The bell at the top te
 - [Nearest frame: bell panel, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254)
 - [Nearest frame: bell panel, third frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.14</sub>

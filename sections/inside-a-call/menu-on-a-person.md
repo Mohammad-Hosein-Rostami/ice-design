@@ -36,5 +36,5 @@ The host presses three dots beside a name and chooses what to do with this perso
 - [The menu in Figma: "Send Email", "Mute", "Remove from Meeting"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730)
 - [The people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

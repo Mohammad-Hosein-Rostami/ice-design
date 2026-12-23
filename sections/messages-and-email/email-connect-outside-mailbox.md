@@ -37,7 +37,7 @@ A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE
 - [Phone app: inbox of a connected account](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40538-295424)
 - [Phone app: rule for the message "Your Email Accounts Have Synced Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21942-140548)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.54.24</sub>

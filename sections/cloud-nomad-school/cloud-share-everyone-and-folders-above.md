@@ -35,7 +35,7 @@ ICE Cloud is where people keep and share files. A person can share with the whol
 
 - [Nearest frame: Manage access, with general access. The switch has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-39650)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-06</sub>

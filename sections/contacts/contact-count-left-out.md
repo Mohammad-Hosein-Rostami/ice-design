@@ -10,7 +10,9 @@ Figma shows a line such as "53 Contacts" in a person's card details. ICE does no
 
 > Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Card details without the line, with the space closed up
 - The same on My Card, which has the line too
@@ -29,7 +31,7 @@ Figma shows a line such as "53 Contacts" in a person's card details. ICE does no
 
 - [Card details with the number](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14940-421653)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.08, ICE-01.52.08.01</sub>

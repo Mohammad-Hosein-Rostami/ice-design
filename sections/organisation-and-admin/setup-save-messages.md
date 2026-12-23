@@ -10,7 +10,9 @@ In any setup step a person presses Save, Delete, Upload or Go Live. When it does
 
 > Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Red message, any step: "Action failed. Please try again."
 - Orange message, Zones: "Saving your changes. Try again in a moment."
@@ -38,7 +40,7 @@ In any setup step a person presses Save, Delete, Upload or Go Live. When it does
 
 - [Nearest frame: a message when something worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-285132)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: SETUP-NEW-01</sub>

@@ -10,7 +10,9 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 
 > The limits and the hidden-link rule still wait for a final yes. The words for loading and for "could not load" are not written yet.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - Quick Links loading
 - Quick Links could not load, with Try again

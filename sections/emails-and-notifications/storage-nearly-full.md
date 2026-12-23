@@ -10,7 +10,9 @@ ICE Cloud holds the files of an organisation up to a limit. This notice would wa
 
 > Please wait with this one. The product owner decides first if ICE gives this warning, and at which level. Yes: admins can act before uploads stop. No: they learn it only when storage is full. "Storage is full" has its own part, in the section ICE Cloud, Nomad, School and Time Table.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Bell row for the admin: Planned: "Storage Nearly Full": "[organisation] has used [number]% of its storage"
 - A line on the Storage page with the same message
@@ -24,7 +26,7 @@ ICE Cloud holds the files of an organisation up to a limit. This notice would wa
 
 - [Nearest frame: Storage page](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: MSG-NEW-12</sub>

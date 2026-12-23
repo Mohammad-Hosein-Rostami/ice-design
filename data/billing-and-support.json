@@ -72,7 +72,8 @@
    "note": "A billing page with plan and usage is built. The launch version, with the payment parts hidden and the notice added, is not. The product owner chose this on purpose: only plan, limits and usage at launch, no payments. Figma draws the full page with payments.",
    "also": [
     "ICE-01.18.11"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.23.05",
@@ -102,7 +103,8 @@
    "note": "No frame exists. The notice is needed at launch; the card request is needed when payments start. It is still open for the product owner whether these organisations then start a 30-day trial or pay at once. The words in the card request depend on that answer.",
    "also": [
     "ICE-01.11.15"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.23.02",
@@ -252,7 +254,8 @@
    "note": "The windows are built with sample data only and are hidden at launch. Prices are not final, so use placeholder amounts. It is still open whether Stripe's own page takes the card details, so it is best to wait for that before drawing the card windows. The exact words above are the ones in the windows we built; they may change if Stripe's own page takes the card details.",
    "also": [
     "ICE-01.11.09"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.23.03",
@@ -309,7 +312,8 @@
    "also": [
     "ICE-01.11.10",
     "ICE-01.22.01.10"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.23.04",
@@ -346,7 +350,8 @@
    "note": "Needed when payments start on 15 February 2027, not at launch.",
    "also": [
     "ICE-01.11.13"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.23.07",
@@ -405,7 +410,8 @@
    "note": "The right of a private person to cancel shortly after buying still needs a legal check. It may add a text or a step to the cancel window. Use placeholder amounts, because prices are not final.",
    "also": [
     "ICE-01.11.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.20.20",
@@ -438,7 +444,8 @@
    "note": "No frame exists.",
    "also": [
     "ICE-01.13.12"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.01.09",
@@ -476,7 +483,8 @@
    "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists.",
    "also": [
     "ICE-01.09.10.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.11.02",
@@ -542,7 +550,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The plan cards have frames; the checkout and the confirmation do not. Prices are not final, so use placeholder amounts. If Stripe, the outside payment service, takes the card on its own page, the checkout becomes smaller."
+   "note": "The plan cards have frames; the checkout and the confirmation do not. Prices are not final, so use placeholder amounts. If Stripe, the outside payment service, takes the card on its own page, the checkout becomes smaller.",
+   "size": "full"
   },
   {
    "id": "ICE-01.23",
@@ -583,7 +592,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Needed when payments start on 15 February 2027, not at launch. The early concept has other words for staff; \"ask your admin\" is newer."
+   "note": "Needed when payments start on 15 February 2027, not at launch. The early concept has other words for staff; \"ask your admin\" is newer.",
+   "size": "full"
   },
   {
    "id": "ICE-01.11.11",
@@ -640,7 +650,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "A list with sample data exists, but it has no real invoices and is hidden at launch. The page for one invoice does not exist. Use placeholder amounts, because prices are not final."
+   "note": "A list with sample data exists, but it has no real invoices and is hidden at launch. The page for one invoice does not exist. Use placeholder amounts, because prices are not final.",
+   "size": "full"
   },
   {
    "id": "ICE-01.09.17",
@@ -677,7 +688,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our plans disagree on the date: the older one says after launch, the newest one says before launch. What exactly the export contains is not decided yet."
+   "note": "Our plans disagree on the date: the older one says after launch, the newest one says before launch. What exactly the export contains is not decided yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.08.06",
@@ -714,7 +726,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "This comes after launch. The settings page has frames; the question and the blocked state do not."
+   "note": "This comes after launch. The settings page has frames; the question and the blocked state do not.",
+   "size": "small",
+   "kind": "message"
   }
  ]
 }

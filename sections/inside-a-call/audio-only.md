@@ -10,7 +10,9 @@ A choice in the call's More menu that stops all video, for a weak connection.
 
 > The product owner chose this on purpose: audio only is only in the More menu, and the note "Audio only: you are not sending or receiving video" was taken out. Please do not add it back. Figma's More menu does not have this line. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The menu entry, off: "Audio only (stop video)"
 - The menu entry, on: "Turn off audio only"
@@ -29,7 +31,7 @@ A choice in the call's More menu that stops all video, for a weak connection.
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.13, ICE-01.22.02</sub>

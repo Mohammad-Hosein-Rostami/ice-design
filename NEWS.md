@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-23**: easier to use. All our questions are on [one page](QUESTIONS.md). Small things, such as a text or a confirm window, are now separate [quick checks](quick-check/README.md) that you can answer a page at a time. [What needs your design](NEEDS-DESIGN.md) has only the bigger parts. [Pictures](gallery/README.md) are together by section; pictures of the remaining built parts follow.
 - **2026-12-23**: new for launch: the "Trust this device for 30 days" box at sign-in. "Password again" now also covers changes to roles and security settings.
 - **2026-12-23**: Phone apps checked: 41 parts for iPhone and Android, all for after the web launch.
 - **2026-12-23**: School checked: nine new parts, all for after launch. Also new for launch: the page for when nobody accepted to be the Admin Controller yet.

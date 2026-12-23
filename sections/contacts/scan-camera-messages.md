@@ -10,7 +10,9 @@ Messages over the camera while a person scans a QR code or a paper business card
 
 > All are built. The note in Figma may name the three hints, but no drawn screen for them was found.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Camera blocked, QR code: "Camera access is required to scan a QR code. Allow camera permission in your browser settings."
 - Camera blocked, business card: "Camera access is required to scan your business card. Allow camera permission in your browser settings."
@@ -33,7 +35,7 @@ Messages over the camera while a person scans a QR code or a paper business card
 - [Another warning over the camera, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-458916)
 - [List of scan errors, a note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31085-443510)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.03.04, ICE-01.52.03.02</sub>

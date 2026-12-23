@@ -10,7 +10,9 @@ The bell tells a person when something changes between them and an organisation:
 
 > Where a click leads is its own part, "Where a membership notice leads", in the section Organisation setup and Admin Control. Today these rows open no page.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - "Membership Invitation": "[organisation] has invited you to Join as Staff Member", the same with "Nomad" (a person with no organisation), and the form with no role; with no name "Invitation to join an organisation"; button "View Invitation"
 - "New Join Request": "Someone asked to join [organisation]"
@@ -32,7 +34,7 @@ The bell tells a person when something changes between them and an organisation:
 
 - [The drawn row: invitation as Sponsored Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-08</sub>

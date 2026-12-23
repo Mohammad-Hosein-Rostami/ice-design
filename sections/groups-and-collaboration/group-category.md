@@ -33,7 +33,7 @@ A Collab Group is a group of ICE users who work together. In the About tab, a pe
 - [Choose a Symbol](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31050-442929)
 - [Choose a Symbol, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30979-442628)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.19</sub>

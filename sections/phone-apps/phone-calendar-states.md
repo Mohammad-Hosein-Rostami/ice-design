@@ -32,5 +32,5 @@ The calendar in ICE Calls shows a day, a week or a month. This part has it while
 - [The calendar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31832-239645)
 - [The window to join another calendar, without an error](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42615-308444)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -45,7 +45,7 @@ After setup, the Admin Controller (the person who runs the organisation) adds, r
 - [Edit a role, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9713-205992)
 - [Change permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9713-284235)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.05.01.02, ICE-01.09.05.01, ICE-01.09.05.01.01, ICE-01.09.05.01.03, ICE-01.09.05.01.04, ICE-01.09.05.01.05</sub>

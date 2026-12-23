@@ -8,7 +8,9 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Text%20editor%3A%20error%2C%20grey%20and%20narrow&part=EMAIL-NEW-01%20Text%20editor%3A%20error%2C%20grey%20and%20narrow)
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Empty box with "Write your message…"
 - Box with an error text under it
@@ -23,7 +25,7 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 
 - [Writing box in Email. The toolbar is drawn, these states are not](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=38132-645126)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: EMAIL-NEW-01</sub>

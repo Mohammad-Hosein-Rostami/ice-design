@@ -10,7 +10,9 @@ The "Contact Info" drawer of an ICE chat shows a person's details. The phone num
 
 > The drawer itself is drawn. Only the empty row is missing. Open for the product owner: whether the phone number may show here at all.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - A row without a value, such as the phone number. We suggest "Not set"
 - The drawer when most details are missing
@@ -28,7 +30,7 @@ The "Contact Info" drawer of an ICE chat shows a person's details. The phone num
 - [Contact Info](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3133-186025)
 - [Contact Info, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=951-139165)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.55.03</sub>

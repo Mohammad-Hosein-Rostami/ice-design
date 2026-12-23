@@ -10,7 +10,9 @@ The form for a new or changed task. Figma has a tick box "Add sub-tasks" on the 
 
 > Our choice so far: sub-tasks stay out until after launch. The product owner has not confirmed it.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The "Assign" tab with "Assign to Me" and the people, without "Add sub-tasks" and without an empty line in its place
 - The hint with a new text that speaks only of assigning people. Today: "If you Assign or Allocate a Task to above options, you can easily access these Tasks in the Workflow Zone"
@@ -31,7 +33,7 @@ The form for a new or changed task. Figma has a tick box "Add sub-tasks" on the 
 - [The task form](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92629)
 - [The task form, a second frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=773-117356)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.27</sub>

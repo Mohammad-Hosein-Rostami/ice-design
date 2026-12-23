@@ -30,7 +30,7 @@ After the customer has agreed, the staff member can read the one named thing unt
 - An Admin Controller is the person who runs an organisation in ICE. When there is none, one must be named first.
 - Planned: no access without the customer's yes at launch, also not in an emergency.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

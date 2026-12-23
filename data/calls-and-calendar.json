@@ -30,7 +30,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the number means calls missed since your last visit, not all missed calls. We found no frame for it. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the number means calls missed since your last visit, not all missed calls. We found no frame for it. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.02",
@@ -70,7 +72,8 @@
    "note": "The product owner chose this on purpose: an incoming call opens in its own small window, so people need this step to allow it. Figma shows an incoming call as a box inside the page, and has no frame for this banner. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.03",
@@ -124,7 +127,8 @@
    "note": "The product owner chose this on purpose: everyone who was in the call can see and download the attendance list, and it is ready at launch. Figma draws the list, but we found no frame for the rest of the drawer. The attendance list is not built yet; the words for its window are ready. The built drawer also shows a technical room code; the new design should leave it out. Ships as built; the new design can come after launch. The same download during a call is in the section \"Inside a call\".",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.99.11",
@@ -163,7 +167,9 @@
      "device": "computer"
     }
    ],
-   "note": "Ships as built; the new design can come after launch."
+   "note": "Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.04",
@@ -196,7 +202,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Ships as built; the new design can come after launch."
+   "note": "Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.53.23",
@@ -231,7 +239,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: both lists have \"Load more\", and the Calendar button beside it is gone. Figma draws that button. Our choice so far: 5 rows at a time, and 3 on a phone; the product owner has not confirmed the numbers. Today the button reads \"Show more\" and brings more rows, so the words and the numbers still change."
+   "note": "The product owner chose this on purpose: both lists have \"Load more\", and the Calendar button beside it is gone. Figma draws that button. Our choice so far: 5 rows at a time, and 3 on a phone; the product owner has not confirmed the numbers. Today the button reads \"Show more\" and brings more rows, so the words and the numbers still change.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -261,7 +271,9 @@
     "Should \"nothing found\" name what was searched, for example \"No calls found\"? The text now is the same as in many other lists."
    ],
    "pictures": [],
-   "note": "The empty page is drawn. The spinner and the \"nothing found\" text are ours. Ships as built; the new design can come after launch."
+   "note": "The empty page is drawn. The spinner and the \"nothing found\" text are ours. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.53.22",
@@ -311,7 +323,8 @@
      "device": "computer"
     }
    ],
-   "note": "Our choice so far: groups read \"70 Members\" and one person reads \"1 Member\". The product owner has not confirmed these words."
+   "note": "Our choice so far: groups read \"70 Members\" and one person reads \"1 Member\". The product owner has not confirmed these words.",
+   "size": "full"
   },
   {
    "id": "",
@@ -350,7 +363,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal."
+   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.05",
@@ -406,7 +420,8 @@
     "The website now writes \"Canceled\" for a call that was called off. Should we use \"Canceled\" or \"Cancelled\" everywhere?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for \"Missed\" and \"No Answer\", and he has not confirmed it. The other results are built; \"Removed\" and \"Cancelled\" are not complete yet."
+   "note": "The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for \"Missed\" and \"No Answer\", and he has not confirmed it. The other results are built; \"Removed\" and \"Cancelled\" are not complete yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.06",
@@ -446,7 +461,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: he also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full \"declined\" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text \"can't be called\" is no longer used. A do-not-disturb result and the small notice have their own part."
+   "note": "The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: he also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full \"declined\" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text \"can't be called\" is no longer used. A do-not-disturb result and the small notice have their own part.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.07",
@@ -485,7 +501,8 @@
    "note": "The product owner chose this on purpose: there is no \"Calling… Cancel call\" layer inside the call. The caller just waits in the call. Our own page is dark and Figma's is light. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.53.02",
@@ -515,7 +532,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The buttons keep their words and their look. Only the states above are new. The texts for too early and too late are in the section \"Inside a call\"."
+   "note": "The buttons keep their words and their look. Only the states above are new. The texts for too early and too late are in the section \"Inside a call\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.08",
@@ -568,7 +586,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch.",
+   "size": "full"
   },
   {
    "id": "",
@@ -596,7 +615,9 @@
     "A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it."
    ],
    "pictures": [],
-   "note": "The new sentences are not written yet. We found no frame for them. The texts for a call you could not enter (full, locked, not open yet, over) are in the section \"Inside a call\"."
+   "note": "The new sentences are not written yet. We found no frame for them. The texts for a call you could not enter (full, locked, not open yet, over) are in the section \"Inside a call\".",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.10",
@@ -625,7 +646,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Ships as built; the new design can come after launch. What happens after \"Join\" has its own part."
+   "note": "Ships as built; the new design can come after launch. What happens after \"Join\" has its own part.",
+   "size": "full"
   },
   {
    "id": "",
@@ -654,7 +676,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The spelling \"Canceled\" or \"Cancelled\" is asked in the part about call results. Ships as built; the new design can come after launch."
+   "note": "The spelling \"Canceled\" or \"Cancelled\" is asked in the part about call results. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.21",
@@ -699,7 +723,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: green for online, red for in a call, gray for offline, no orange, and no dot when it is not known. We found no frame for the red and the gray dot. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: green for online, red for in a call, gray for offline, no orange, and no dot when it is not known. We found no frame for the red and the gray dot. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.06.01.04",
@@ -750,7 +776,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The transcript drawer and the \"Recorded\" mark are built, but hidden by a switch until recording works in the real call service. We found no frame for the transcript drawer."
+   "note": "The transcript drawer and the \"Recorded\" mark are built, but hidden by a switch until recording works in the real call service. We found no frame for the transcript drawer.",
+   "size": "full"
   },
   {
    "id": "ICE-01.06.02",
@@ -797,7 +824,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: guest links come right after launch. The words for the refused and the waiting page are not written yet; they can follow the waiting room for people with an account."
+   "note": "The product owner chose this on purpose: guest links come right after launch. The words for the refused and the waiting page are not written yet; they can follow the waiting room for people with an account.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.16",
@@ -834,7 +862,8 @@
     "Search box, \"Load more\", or both? A search is quicker for a known name. \"Load more\" is what the calls list already uses."
    ],
    "pictures": [],
-   "note": "The loading rows are built in both drawers. The \"could not load\" block is built only in the drawer for one person; the group drawer needs one too."
+   "note": "The loading rows are built in both drawers. The \"could not load\" block is built only in the drawer for one person; the group drawer needs one too.",
+   "size": "full"
   },
   {
    "id": "",
@@ -863,7 +892,9 @@
     "The text is hard to read. We have a clearer one: \"If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?\" May we use it?"
    ],
    "pictures": [],
-   "note": "Nobody chose \"No\" and \"Yes\" on purpose; they are the usual buttons of our question windows."
+   "note": "Nobody chose \"No\" and \"Yes\" on purpose; they are the usual buttons of our question windows.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "",
@@ -895,7 +926,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and \"Meeting Type\" has no star. The drawer itself is drawn; that it opens by itself is ours."
+   "note": "The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and \"Meeting Type\" has no star. The drawer itself is drawn; that it opens by itself is ours.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.53.35",
@@ -928,7 +961,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: leaving and changing a group both come before launch. We found no frame, and the words are not written yet. One open point for the product owner: who runs the group after its owner leaves? The group's panel during a call is in the section \"Inside a call\"."
+   "note": "The product owner chose this on purpose: leaving and changing a group both come before launch. We found no frame, and the words are not written yet. One open point for the product owner: who runs the group after its owner leaves? The group's panel during a call is in the section \"Inside a call\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.39",
@@ -954,7 +988,8 @@
     "In which places should a call button be? We follow the frames that show one, but have not listed them all yet."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: people can call from a chat and from every place Figma shows, at launch, and such a call gets no new chat. We have no frame links for the single places here."
+   "note": "The product owner chose this on purpose: people can call from a chat and from every place Figma shows, at launch, and such a call gets no new chat. We have no frame links for the single places here.",
+   "size": "full"
   },
   {
    "id": "",
@@ -977,7 +1012,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch."
+   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.28",
@@ -1026,7 +1063,9 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -1059,7 +1098,9 @@
     "\"+2 more\" is only text now. Should a press on it open the day's full list?"
    ],
    "pictures": [],
-   "note": "Figma cuts the third item off; we show \"+2 more\" in its place. Ships as built; the new design can come after launch."
+   "note": "Figma cuts the third item off; we show \"+2 more\" in its place. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.28.29",
@@ -1099,7 +1140,8 @@
      "device": "computer"
     }
    ],
-   "note": "The day view ships as built until you choose. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The day view ships as built until you choose. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1125,7 +1167,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "\"New\", \"Done\", \"Overdue\" and \"Medium\" are in the frames. We found none for \"In Progress\", \"On Hold\", \"Low\" and \"High\". Ships as built; the new design can come after launch."
+   "note": "\"New\", \"Done\", \"Overdue\" and \"Medium\" are in the frames. We found none for \"In Progress\", \"On Hold\", \"Low\" and \"High\". Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.53.20",
@@ -1167,7 +1211,8 @@
      "device": "computer"
     }
    ],
-   "note": "The list is drawn; the note and the icons are ours. Our choice so far: holidays follow the country in each person's profile, and they come after launch. The product owner has not confirmed it. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The list is drawn; the note and the icons are ours. Our choice so far: holidays follow the country in each person's profile, and they come after launch. The product owner has not confirmed it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.28.30",
@@ -1217,7 +1262,8 @@
      "device": "computer"
     }
    ],
-   "note": "Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.29",
@@ -1257,7 +1303,9 @@
    "note": "Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.53.29"
-   ]
+   ],
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.22.02.30",
@@ -1343,7 +1391,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: at launch only the ICE calendar shows; connecting others comes later. Figma shows the other calendars. The window and the list are drawn; the three messages are ours."
+   "note": "The product owner chose this on purpose: at launch only the ICE calendar shows; connecting others comes later. Figma shows the other calendars. The window and the list are drawn; the three messages are ours.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.31",
@@ -1402,7 +1451,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: ICE asks this one or all when you open the event, as Google and Outlook do, and \"This occurrence\" is chosen first. Figma has no frame for it. Ships as built; the new design can come after launch. The line \"Changes apply to ... only\" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The product owner chose this on purpose: ICE asks this one or all when you open the event, as Google and Outlook do, and \"This occurrence\" is chosen first. Figma has no frame for it. Ships as built; the new design can come after launch. The line \"Changes apply to ... only\" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.22.02.32",
@@ -1443,7 +1494,8 @@
      "device": "computer"
     }
    ],
-   "note": "Ships as built; the new design can come after launch. \"From today on\" has its own part. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "Ships as built; the new design can come after launch. \"From today on\" has its own part. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.22.02.33",
@@ -1506,7 +1558,9 @@
    "also": [
     "ICE-01.53.09",
     "ICE-01.53.52"
-   ]
+   ],
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.22.02.34",
@@ -1548,7 +1602,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the message for a new in-person meeting is word for word as in Figma, a changed one says \"Updated\", the others are short, and all sit 118 pixels from the top. Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The product owner chose this on purpose: the message for a new in-person meeting is word for word as in Figma, a changed one says \"Updated\", the others are short, and all sit 118 pixels from the top. Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.22.02.36",
@@ -1577,7 +1633,9 @@
     "Should the notice say why the call is cancelled, or only that it is?"
    ],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.36",
@@ -1613,7 +1671,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: people can be added to just one date. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The product owner chose this on purpose: people can be added to just one date. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.40",
@@ -1646,7 +1705,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: a new time counts from today on. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "The product owner chose this on purpose: a new time counts from today on. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.04",
@@ -1691,7 +1751,9 @@
    "also": [
     "ICE-01.53.43",
     "ICE-01.53.25"
-   ]
+   ],
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.53.40",
@@ -1728,7 +1790,8 @@
     "After a \"No\": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: people answer yes or no, and this comes before launch. Figma has no design for this. We searched all three files."
+   "note": "The product owner chose this on purpose: people answer yes or no, and this comes before launch. Figma has no design for this. We searched all three files.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.44",
@@ -1771,7 +1834,9 @@
    "also": [
     "ICE-01.53.45",
     "ICE-01.53.51"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.53.08",
@@ -1823,7 +1888,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: ICE warns and then lets people go on, and all-day items do not count. Our plan is to use Figma's window for all four kinds. Today only calls and in-person meetings are checked, with our own red line and question."
+   "note": "The product owner chose this on purpose: ICE warns and then lets people go on, and all-day items do not count. Our plan is to use Figma's window for all four kinds. Today only calls and in-person meetings are checked, with our own red line and question.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.53.48",
@@ -1854,7 +1921,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: nothing can start in the past. The new texts are not written yet; the product owner has not seen them."
+   "note": "The product owner chose this on purpose: nothing can start in the past. The new texts are not written yet; the product owner has not seen them.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.53.10",
@@ -1892,7 +1961,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: someone else's item opens read only, with the owner's name. Figma has no frame for it. The words for the owner's line are not written yet. Answering yes or no has its own part."
+   "note": "The product owner chose this on purpose: someone else's item opens read only, with the owner's name. Figma has no frame for it. The words for the owner's line are not written yet. Answering yes or no has its own part.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.27",
@@ -1929,7 +1999,9 @@
     "What should the hint say? For example: \"People you assign find this Task in the Workflow Zone\"."
    ],
    "pictures": [],
-   "note": "Our choice so far: sub-tasks stay out until after launch. The product owner has not confirmed it."
+   "note": "Our choice so far: sub-tasks stay out until after launch. The product owner has not confirmed it.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.07.52",
@@ -1974,7 +2046,9 @@
      "device": "computer"
     }
    ],
-   "note": "The picker is drawn; these cases are ours. Ships as built; the new design can come after launch."
+   "note": "The picker is drawn; these cases are ours. Ships as built; the new design can come after launch.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.53.46",
@@ -2015,7 +2089,8 @@
      "device": "computer"
     }
    ],
-   "note": "Figma has no words for this. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "Figma has no words for this. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.54",
@@ -2080,7 +2155,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: an all-day item is no clash. The rest is our own plan."
+   "note": "The product owner chose this on purpose: an all-day item is no clash. The rest is our own plan.",
+   "size": "full"
   },
   {
    "id": "ICE-01.53.55",
@@ -2123,7 +2199,8 @@
      "device": "computer"
     }
    ],
-   "note": "These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+   "note": "These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
+   "size": "full"
   }
  ]
 }

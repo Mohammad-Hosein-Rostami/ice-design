@@ -31,7 +31,7 @@ While a call connects, ICE checks the camera and microphone. When one does not w
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: "Calling James Baker", an older light page with round coloured buttons](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-148099)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.07, ICE-01.22.02</sub>

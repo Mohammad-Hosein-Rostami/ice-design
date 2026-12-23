@@ -10,7 +10,9 @@ Press "?" during a call. A small window lists the keys.
 
 > No frame found. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The window "Keyboard shortcuts" with "Close"
 - Its lines: "Mute / unmute" (M), "Camera on / off" (V), "Raise / lower hand" (H), "Open chat" (C), "Open participants" (P), "Show this help" (?)
@@ -24,5 +26,5 @@ Press "?" during a call. A small window lists the keys.
 
 - People find this window only by pressing "?". Should the More menu also have a line for it?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

@@ -48,7 +48,7 @@ A person makes labels, such as "Work", and puts them on mails to sort them. Each
 
 - [Email page, nearest frame. The labels would sit in the folder column](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.54.25, ICE-01.54.26</sub>

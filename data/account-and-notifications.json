@@ -45,7 +45,9 @@
      "device": "computer"
     }
    ],
-   "note": "The door icon and the calm message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page. There is one kind of ICE staff account, so one menu shows both staff rows. The product owner chose this on purpose: support requests moved from the Help page to their own row and page. Figma has no such page."
+   "note": "The door icon and the calm message are planned, not built yet. A staff dashboard will replace the Enter an organisation page later, so keep it small. There is no picture of that page. There is one kind of ICE staff account, so one menu shows both staff rows. The product owner chose this on purpose: support requests moved from the Help page to their own row and page. Figma has no such page.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.18.02",
@@ -97,7 +99,9 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.07.23",
@@ -134,7 +138,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The message at the Country field is planned, not built. No picture exists."
+   "note": "The message at the Country field is planned, not built. No picture exists.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.18.03",
@@ -199,7 +205,8 @@
      "device": "computer"
     }
    ],
-   "note": "The hand-kept list has one line for both phone windows; the window that removes a number is its own part here. The product owner chose this on purpose: the code comes by email until text messages work. This window is ours; Figma has none."
+   "note": "The hand-kept list has one line for both phone windows; the window that removes a number is its own part here. The product owner chose this on purpose: the code comes by email until text messages work. This window is ours; Figma has none.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.04",
@@ -238,7 +245,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: removing a number asks for the password. The window is ours; Figma has none."
+   "note": "The product owner chose this on purpose: removing a number asks for the password. The window is ours; Figma has none.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.18.05",
@@ -291,7 +300,9 @@
      "device": "phone"
     }
    ],
-   "note": "Some names appear more than once in the list today; that will be cleaned up."
+   "note": "Some names appear more than once in the list today; that will be cleaned up.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.18.06",
@@ -335,7 +346,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture: the part does not exist yet. The \"could not be prepared\" state is our suggestion."
+   "note": "No picture: the part does not exist yet. The \"could not be prepared\" state is our suggestion.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.07",
@@ -411,7 +423,9 @@
      "device": "phone"
     }
    ],
-   "note": "The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision. The product owner chose this on purpose: closing asks for the password first, and the account is erased after 30 days. The words with the exact date are not written yet. Today the refusal shows twice, in the window and as a toast; once is enough."
+   "note": "The erase date is decided, but it may not show on the screen yet; the pictures are from before that decision. The product owner chose this on purpose: closing asks for the password first, and the account is erased after 30 days. The words with the exact date are not written yet. Today the refusal shows twice, in the window and as a toast; once is enough.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.18.08",
@@ -473,7 +487,8 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: all organisations stand side by side, and long names are cut after two lines. Figma shows only the style of the lines."
+   "note": "The product owner chose this on purpose: all organisations stand side by side, and long names are cut after two lines. Figma shows only the style of the lines.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.09",
@@ -503,7 +518,8 @@
     "Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one."
    ],
    "pictures": [],
-   "note": "No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended."
+   "note": "No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.10",
@@ -548,7 +564,9 @@
      "device": "phone"
     }
    ],
-   "note": "The message shown today says \"Support is not available\", which does not fit this page. The wording needs a check."
+   "note": "The message shown today says \"Support is not available\", which does not fit this page. The wording needs a check.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.18.12",
@@ -578,7 +596,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists."
+   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.13",
@@ -641,7 +660,9 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: Mute stops pop-ups, sound and the number, and notices stay in the list. Figma draws Mute without a rule."
+   "note": "The product owner chose this on purpose: Mute stops pop-ups, sound and the number, and notices stay in the list. Figma draws Mute without a rule.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.18.14",
@@ -679,7 +700,9 @@
      "device": "phone"
     }
    ],
-   "note": "The message shown today says \"Support is not available\", which does not fit this page."
+   "note": "The message shown today says \"Support is not available\", which does not fit this page.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -715,7 +738,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists."
+   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.18.15",
@@ -767,7 +792,8 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card."
+   "note": "The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.16",
@@ -843,7 +869,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: \"Can't access this email?\" leads to the support page, and the text-message way stays hidden until text messages work."
+   "note": "The product owner chose this on purpose: \"Can't access this email?\" leads to the support page, and the text-message way stays hidden until text messages work.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.17",
@@ -895,7 +922,8 @@
      "device": "phone"
     }
    ],
-   "note": "The pictures may still show the text-message line; leave it out."
+   "note": "The pictures may still show the text-message line; leave it out.",
+   "size": "full"
   },
   {
    "id": "ICE-01.99.23",
@@ -964,7 +992,8 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters and asks for a small letter. There is no picture of the Caps Lock line."
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters and asks for a small letter. There is no picture of the Caps Lock line.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.18",
@@ -1046,7 +1075,8 @@
      "device": "computer"
     }
    ],
-   "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned. The product owner chose this on purpose: it is optional for each person, has our own windows and starts with the current password. Figma draws only the card. For the copy message we use Figma's words."
+   "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned. The product owner chose this on purpose: it is optional for each person, has our own windows and starts with the current password. Figma draws only the card. For the copy message we use Figma's words.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.19",
@@ -1098,7 +1128,8 @@
      "device": "phone"
     }
    ],
-   "note": "The heading on our page is \"Where you are signed in\"."
+   "note": "The heading on our page is \"Where you are signed in\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.20",
@@ -1145,7 +1176,8 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: anything without its own name reads \"Other account activity\"."
+   "note": "The product owner chose this on purpose: anything without its own name reads \"Other account activity\".",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.21",
@@ -1237,7 +1269,8 @@
      "device": "phone"
     }
    ],
-   "note": "Attaching files is not built. The product owner chose this on purpose: requests moved from Help to their own page, and requests get files only if your designs show them."
+   "note": "Attaching files is not built. The product owner chose this on purpose: requests moved from Help to their own page, and requests get files only if your designs show them.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.23",
@@ -1291,7 +1324,8 @@
     "Should a row name the organisation? We plan to show it only for people in several organisations."
    ],
    "pictures": [],
-   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several."
+   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.24",
@@ -1334,7 +1368,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture: the page does not exist yet."
+   "note": "No picture: the page does not exist yet.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.25",
@@ -1381,7 +1416,9 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.18.26",
@@ -1421,7 +1458,9 @@
      "device": "computer"
     }
    ],
-   "note": "Only the fall back to the normal menu is built. The message with Try again is planned."
+   "note": "Only the fall back to the normal menu is built. The message with Try again is planned.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.18.27",
@@ -1524,7 +1563,8 @@
      "device": "phone"
     }
    ],
-   "note": "The pages open on a phone today, but nobody has designed them for it. All links are the phone app, so nearest frames only."
+   "note": "The pages open on a phone today, but nobody has designed them for it. All links are the phone app, so nearest frames only.",
+   "size": "full"
   },
   {
    "id": "ICE-01.18.28",
@@ -1556,7 +1596,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The phone app frame has parts we no longer use, such as Go To and Clear. No picture exists."
+   "note": "The phone app frame has parts we no longer use, such as Go To and Clear. No picture exists.",
+   "size": "full"
   },
   {
    "id": "ICE-01.45.04",
@@ -1590,7 +1631,9 @@
      "device": "phone"
     }
    ],
-   "note": "Built: the row leaves School out by itself. Tell us if the row with two cards looks wrong."
+   "note": "Built: the row leaves School out by itself. Tell us if the row with two cards looks wrong.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.08",
@@ -1624,7 +1667,9 @@
     "Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute."
    ],
    "pictures": [],
-   "note": "Our bell matches version 1. No picture exists."
+   "note": "Our bell matches version 1. No picture exists.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.07.46",
@@ -1682,7 +1727,9 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: a full list of countries and one format everywhere."
+   "note": "The product owner chose this on purpose: a full list of countries and one format everywhere.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "ICE-01.99.10",
@@ -1737,7 +1784,9 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the email is read-only, and new cities can be added."
+   "note": "The product owner chose this on purpose: the email is read-only, and new cities can be added.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.61.10",
@@ -1782,7 +1831,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why."
+   "note": "The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.07.02",
@@ -1834,7 +1885,8 @@
      "device": "computer"
     }
    ],
-   "note": "Today some of these cards show an error message."
+   "note": "Today some of these cards show an error message.",
+   "size": "full"
   },
   {
    "id": "ICE-01.07.10.05",
@@ -1891,7 +1943,9 @@
      "device": "phone"
     }
    ],
-   "note": "Figma draws the first four toasts, and we use its words; today ICE shows shorter ones. The two about \"Your Card\" have no step in ICE yet. \"Email Account Removed\" is not drawn. Our choice so far: every row in the Non-Default tab has a Remove link."
+   "note": "Figma draws the first four toasts, and we use its words; today ICE shows shorter ones. The two about \"Your Card\" have no step in ICE yet. \"Email Account Removed\" is not drawn. Our choice so far: every row in the Non-Default tab has a Remove link.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.07.02",
@@ -1939,7 +1993,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Hidden at launch, so it can wait. No picture of these windows exists."
+   "note": "Hidden at launch, so it can wait. No picture of these windows exists.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.07.06",
@@ -1992,7 +2048,8 @@
      "device": "computer"
     }
    ],
-   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided. The words are not written yet; the lines above are our suggestion."
+   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided. The words are not written yet; the lines above are our suggestion.",
+   "size": "full"
   },
   {
    "id": "ICE-01.07.08",
@@ -2040,7 +2097,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Not needed for launch, so it can wait. The product owner chose this on purpose: the card is hidden at launch. The screens exist, but nothing works behind them yet. Figma has only an old placeholder."
+   "note": "Not needed for launch, so it can wait. The product owner chose this on purpose: the card is hidden at launch. The screens exist, but nothing works behind them yet. Figma has only an old placeholder.",
+   "size": "full"
   }
  ]
 }

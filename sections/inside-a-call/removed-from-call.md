@@ -26,7 +26,7 @@ A dark full screen for someone who cannot be in the call: a host took them out, 
 
 - [Nearest frame, not this part itself: Waiting to Join](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.22</sub>

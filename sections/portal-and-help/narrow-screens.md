@@ -38,7 +38,7 @@ How the bigger parts of ICE look on a phone or tablet: contacts, calls and calen
 - [Staff setup, computer](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-21200)
 - [Admin pages, computer](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.13, ICE-01.53.19, ICE-01.54.06, ICE-01.59.07, ICE-01.60.07</sub>

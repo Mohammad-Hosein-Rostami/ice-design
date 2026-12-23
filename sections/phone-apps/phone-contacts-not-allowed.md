@@ -10,7 +10,9 @@ In ICE Contacts, the list "Mobile Contacts" shows the people saved in the phone.
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - After "no": why the list is empty, with a button "Open settings". Today it says "Your Mobile Contacts is Empty!"
 - The person allowed it, but the phone has no contacts
@@ -26,5 +28,5 @@ In ICE Contacts, the list "Mobile Contacts" shows the people saved in the phone.
 
 - [Nearest frame: the contacts list](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

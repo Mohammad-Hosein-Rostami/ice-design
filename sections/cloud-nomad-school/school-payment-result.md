@@ -10,7 +10,9 @@ A parent pays for their child: they open a waiting payment, choose a card and pr
 
 > We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - Built: "Payment Confirmed" with a green tick
 - Planned: paying, please wait
@@ -30,7 +32,7 @@ A parent pays for their child: they open a waiting payment, choose a card and pr
 - [Payment panels](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650)
 - [Small window in Payments](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.46.03</sub>

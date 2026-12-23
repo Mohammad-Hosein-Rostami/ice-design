@@ -8,7 +8,9 @@ The calendar page and the calendar drawer show that they are loading, or that so
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calendar%3A%20loading%2C%20could%20not%20load%2C%20Today&part=ICE-01.22.02.28%20Calendar%3A%20loading%2C%20could%20not%20load%2C%20Today)
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - Loading, in day, week, month and list
 - Could not load, with "Try again"

@@ -10,7 +10,9 @@ The question that comes up before a person deletes one of their own cards.
 
 > We built our own dialog. The Figma link is only the nearest frame.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The question: "Are you sure you want to Delete this Card?" with "Delete" and "Cancel"
 - Deleting: the button works and cannot be pressed again
@@ -26,7 +28,7 @@ The question that comes up before a person deletes one of their own cards.
 - [Delete card question, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716)
 - [Card form with the Delete button](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-244409)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.40</sub>

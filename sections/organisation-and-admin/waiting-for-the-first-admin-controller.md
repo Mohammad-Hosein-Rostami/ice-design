@@ -37,7 +37,7 @@ An Admin Controller is the person who runs an organisation in ICE. The Authorise
 
 - [Resend email window, on the page where the first Admin Controller is named](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=993-49663)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.34</sub>

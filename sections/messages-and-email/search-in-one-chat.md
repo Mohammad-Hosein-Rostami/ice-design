@@ -25,7 +25,7 @@ The magnifier at the top of an open ICE chat finds words in that chat. The searc
 - [Rule for the height of the results](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)
 - [Phone app: search in a chat](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28049-196967)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CHAT-NEW-03</sub>

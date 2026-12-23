@@ -10,7 +10,9 @@ After the password, a person chooses where the sign-in code goes and types it. T
 
 > The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - The code step: "We’ve sent a Code to your Email [email]", "Resend Code in [n] seconds", then "Resend Code"
 - Nothing chosen: "Choose where to send your code."
@@ -36,7 +38,7 @@ After the password, a person chooses where the sign-in code goes and types it. T
 - [Choose where the code goes](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219146)
 - [Enter the code](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.63.33, ICE-01.07.74</sub>

@@ -50,7 +50,7 @@ ICE Cloud is where people keep and share files. A person ticks several files and
 - [Short message after Restore](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71889)
 - [Short message after an item went for good](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71417)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.05</sub>

@@ -10,7 +10,9 @@ In the card holder (the cards other people shared with you), a click on a person
 
 > Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading
 - Could not load: "Unable to load contacts — try again", with "Try again"
@@ -25,7 +27,7 @@ In the card holder (the cards other people shared with you), a click on a person
 
 - [The window with cards, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.33</sub>

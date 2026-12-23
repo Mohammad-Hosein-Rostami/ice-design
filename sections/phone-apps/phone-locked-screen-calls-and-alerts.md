@@ -32,5 +32,5 @@ What a person sees when the phone is locked or another app is open. iPhone uses 
 
 - [ICE's own page for an incoming call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

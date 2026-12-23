@@ -40,7 +40,7 @@ A person is removed from an organisation or leaves it. They get an email and a b
 - [Email card to follow](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame for the old chat: Messages](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.08, ICE-01.60.12, ICE-01.60.11, ICE-01.60.12.01, ICE-01.60.12.02, ICE-01.60.12.03</sub>

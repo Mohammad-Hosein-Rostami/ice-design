@@ -46,7 +46,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Location rule](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437649)
 - [The list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.05.01, ICE-01.56.05.02, ICE-01.56.05.05, ICE-01.56.01.05</sub>

@@ -31,7 +31,7 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 - [Filter row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2633-201820)
 - [Filter row with the old type filter, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=741-109725)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.36</sub>

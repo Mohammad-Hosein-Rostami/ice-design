@@ -10,7 +10,9 @@ On My Card, a message points a person to their card in School, a separate part o
 
 > The message is on the page today, but its link and its X do not work yet. The small window to choose an organisation has no frame. The new texts are ours; please correct them.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The message with a working link
 - The message without a link, for a person with no School profile
@@ -31,7 +33,7 @@ On My Card, a message points a person to their card in School, a separate part o
 - [Marketing switch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835)
 - [Marketing switch, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.50.01</sub>

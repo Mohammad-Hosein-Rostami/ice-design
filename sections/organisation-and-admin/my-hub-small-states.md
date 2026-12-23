@@ -10,7 +10,9 @@ Two small moments on My Hub, the first page after sign-in: a zone card with noth
 
 > Loading and failed cards of My Hub are in the section "ICE Contacts and Data Contacts". The picture panel and the view that sets who may edit the card are in the section "Portal shell, My Hub and Help". No picture was found.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Zone card with nothing in it: "Empty!"
 - Message "Your Contact Card Set up Successfully"
@@ -28,7 +30,7 @@ Two small moments on My Hub, the first page after sign-in: a zone card with noth
 
 - [My Hub](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: SETUP-NEW-05</sub>

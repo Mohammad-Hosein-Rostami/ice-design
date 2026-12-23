@@ -10,7 +10,9 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 
 > The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Deleted folder with the notice. Text today: "Messages in Trash are automatically deleted after 30 days"
 - Empty Deleted folder
@@ -25,7 +27,7 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 
 - [Deleted folder, nearest frame. It has no notice](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.17</sub>

@@ -30,7 +30,7 @@ A staff member signs in and lands on their own dashboard. If the authenticator a
 
 - [Nearest frame: account side menu. The set-up windows belong to its Security page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

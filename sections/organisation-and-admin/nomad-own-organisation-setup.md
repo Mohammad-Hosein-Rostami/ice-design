@@ -28,7 +28,7 @@ A Nomad (a person with no organisation) can start a small organisation of their 
 - [The first page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10017-261408)
 - [The next steps](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296805)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.09, ICE-01.09.09.01</sub>

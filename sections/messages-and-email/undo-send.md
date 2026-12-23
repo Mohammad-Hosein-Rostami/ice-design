@@ -10,7 +10,9 @@ For 2 minutes after sending, a person can take an ICE chat message back. The und
 
 > The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Undo pressed too late: the 2 minutes are over and the message stays
 - A reply whose original message was taken back: the quote is empty
@@ -29,7 +31,7 @@ For 2 minutes after sending, a person can take an ICE chat message back. The und
 - [Undo send, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31136-455713)
 - [Rule for undo send](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31302-572267)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.09.02, ICE-01.55.09</sub>

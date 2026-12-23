@@ -41,7 +41,7 @@ A card on the admin dashboard with the title "Organisation", the organisation's 
 - [Nearest frame for the logo: the Organisation step in setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118)
 - [Style for the question: a drawn delete window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.01.05, ICE-01.60.01, ICE-01.22.01</sub>

@@ -39,7 +39,7 @@ A zone is one large area of ICE, like Collaboration. In the Communication zone a
 - [Older file: control panel](https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8195-412556)
 - [Older file: inbox](https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7480-426322)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.50.01</sub>

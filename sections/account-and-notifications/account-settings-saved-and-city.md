@@ -10,7 +10,9 @@ The messages after a person saves Account Settings. When one field could not be 
 
 > The product owner chose this on purpose: the email is read-only, and new cities can be added.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Toast: "Changes Saved"
 - Half saved: red field with "Not saved: select Save Changes to try again", and the toast "Something went wrong. Try again."

@@ -34,7 +34,7 @@ A tab on the page of one organisation. An ICE operator (a member of ICE's own st
 - Planned: people see the change after about 12 seconds.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.11.23</sub>

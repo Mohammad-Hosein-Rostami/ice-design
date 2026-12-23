@@ -1,0 +1,49 @@
+# Pictures: Messages and Email
+
+[Start](../README.md) › [All pictures](README.md)
+
+## [Email: search field](../sections/messages-and-email/email-search.md)
+
+**Search field at the top of the mail list** (computer)
+
+<img src="../pictures/messages-and-email/email-search-01-computer.png" alt="Search field at the top of the mail list">
+
+**Search field on a phone** (phone)
+
+<img src="../pictures/messages-and-email/email-search-02-phone.png" alt="Search field on a phone" width="300">
+
+## [Email: "Flagged only" box](../sections/messages-and-email/email-flagged-only.md)
+
+**"Flagged only" box, and Flagged in the folder list** (computer)
+
+<img src="../pictures/messages-and-email/email-flagged-only-01-computer.png" alt="'Flagged only' box, and Flagged in the folder list">
+
+**The same on a phone** (phone)
+
+<img src="../pictures/messages-and-email/email-flagged-only-02-phone.png" alt="The same on a phone" width="300">
+
+## [Email: moving through a long list](../sections/messages-and-email/email-long-list.md)
+
+**Previous, page number and Next under the list** (computer)
+
+<img src="../pictures/messages-and-email/email-long-list-01-computer.png" alt="Previous, page number and Next under the list">
+
+**The same on a phone** (phone)
+
+<img src="../pictures/messages-and-email/email-long-list-02-phone.png" alt="The same on a phone" width="300">
+
+## [Email on phones and tablets](../sections/messages-and-email/email-on-phones.md)
+
+**Mail list on a phone** (phone)
+
+<img src="../pictures/messages-and-email/email-on-phones-01-phone.png" alt="Mail list on a phone" width="300">
+
+**Mail list at tablet width** (computer)
+
+<img src="../pictures/messages-and-email/email-on-phones-02-computer.png" alt="Mail list at tablet width">
+
+## [Messages: search bar above the chats](../sections/messages-and-email/messages-search-bar.md)
+
+**Search field above the chats** (computer)
+
+<img src="../pictures/messages-and-email/messages-search-bar-01-computer.png" alt="Search field above the chats">

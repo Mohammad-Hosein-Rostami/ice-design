@@ -10,7 +10,9 @@ You called someone and wait in the call. A small notice says that they declined 
 
 > The product owner chose this on purpose: declining only sends a small notice, with "Call again" in one-to-one calls, and the caller stays in the call. Figma has no frame for it. Our choice so far: no "Call again" for a group. An open point for the product owner: there is also a full screen "... declined the call" (in the section about calls and calendar). When should people see the full screen, and when the small notice? The results "busy" and "unavailable" are not connected yet. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - One-to-one: "... declined your call" with "Call again"
 - One-to-one: "... is on another call" with "Call again"
@@ -31,5 +33,5 @@ You called someone and wait in the call. A small notice says that they declined 
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

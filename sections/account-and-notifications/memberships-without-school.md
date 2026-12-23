@@ -10,7 +10,9 @@ Figma shows three cards: Innovation, School and Nomad (a person with no organisa
 
 > Built: the row leaves School out by itself. Tell us if the row with two cards looks wrong.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Row with two cards: Innovation and Nomad
 - Each of the two cards chosen

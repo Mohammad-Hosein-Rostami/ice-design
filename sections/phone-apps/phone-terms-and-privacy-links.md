@@ -10,7 +10,9 @@ The phone apps mention the terms and the privacy policy when someone creates an 
 
 > The phone apps show the text today without links. The line on the form is drawn; the look of a link inside it and the opened page are missing.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Create account form with the two links. The line today: "By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy"
 - Notice that a call is recorded, with the links
@@ -30,7 +32,7 @@ The phone apps mention the terms and the privacy policy when someone creates an 
 - [Early concept: recording notice on a phone. An old draft](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149809)
 - [Terms and privacy window on a computer](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.29</sub>

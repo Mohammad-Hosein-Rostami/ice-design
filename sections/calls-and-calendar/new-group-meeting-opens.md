@@ -10,7 +10,9 @@ You press "Create" for a new group. The drawer "New Group Meeting" opens at once
 
 > The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and "Meeting Type" has no star. The drawer itself is drawn; that it opens by itself is ours.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The message "New Group Created"
 - The drawer "New Group Meeting", filled in
@@ -27,5 +29,5 @@ You press "Create" for a new group. The drawer "New Group Meeting" opens at once
 - [New Group Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1903-153517)
 - [The same drawer, a second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447244)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

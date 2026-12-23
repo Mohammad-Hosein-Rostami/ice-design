@@ -37,7 +37,7 @@ For each zone, an admin chooses what one person may do: Zone Operator, Zone Obse
 - [Zone Controller: members](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74408)
 - [Roles & Permissions, with the zone list](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209337)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.08</sub>

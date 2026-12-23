@@ -10,7 +10,9 @@ A Collab Group is a group of ICE users who work together. A short message (toast
 
 > The product owner chose this on purpose: the person who makes a new group gets no notice about it in the bell. We found no frame for joining an open group, asking to join, or saying no to an invitation. "Invitations Sent to the New Members" does not show yet.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/groups-and-collaboration.md) of this section.
+
+## Texts and states to check
 
 - Joined an open group: "You Joined [group]"
 - Asked to join: "Request to Join [group] Sent"
@@ -54,7 +56,7 @@ A Collab Group is a group of ICE users who work together. A short message (toast
 - ["You have Joined the Group". Ours is the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-459389)
 - ["You have Re-Applied". Ours is almost the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478065)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: GROUP-NEW-01</sub>

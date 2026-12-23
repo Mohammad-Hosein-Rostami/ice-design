@@ -4,12 +4,15 @@ This repo is how the ICE build team and the design team share designs. People re
 
 ## Where things are
 - `data/<section>.json`: every part, its states to draw, rules, Figma links, pictures and answer. This is the source.
-- `sections/`: pages made from `data/`. Never edit them by hand.
+- Made from `data/` by `tools/build.py`, never edited by hand: `sections/` (a page per part), `QUESTIONS.md` (every open
+  question for the design team), `quick-check/` (small parts, one page per section), `NEEDS-DESIGN.md` (parts that need
+  a real design), `gallery/` (all pictures).
 - `pictures/<section>/`: what each part looks like today.
 - `NEWS.md`: what changed, newest first.
 - GitHub issues: the design team's answers. An open issue is an answer the build team has not used yet.
 
-Fields of a part: `state` (built, not-built, needs-decision), `need` (redraw, draw, approve, choose), `launch`
+Fields of a part: `size` (full = a page, panel or flow; small = only words, a confirm window or a small state) with
+`kind` for a small one (question, message, state, detail), `state` (built, not-built, needs-decision), `need` (redraw, draw, approve, choose), `launch`
 (true, false, null = not decided), `answer` (approved, designed, answered; missing = still waits for the design team).
 
 ## If you work for the design team
@@ -26,6 +29,10 @@ Fields of a part: `state` (built, not-built, needs-decision), `need` (redraw, dr
       ### Notes
       <details, any language>
 
+- One issue may answer a whole quick-check page or all questions of a section: use the page's title as the part, and
+  start each line of the notes with the number and the name of the part (numbers change when parts are answered).
+- Good order to work in with your person: `QUESTIONS.md`, then `quick-check/`, then the launch part of
+  `NEEDS-DESIGN.md`. Show them the picture and one part at a time.
 - Do not change files in `data/`: the build team updates them from your issues.
 
 ## If you work for the build team
@@ -34,5 +41,6 @@ Fields of a part: `state` (built, not-built, needs-decision), `need` (redraw, dr
   the owner first.
 - Used an answer: set the part's `answer` and `answer_note`, run `python3 tools/build.py`, add a line to `NEWS.md`,
   push, then comment on the issue what changed and close it. "I will redesign it later" stays open.
-- Designed or changed a part yourself: add it to `data/` with pictures, build, add a line to `NEWS.md`, push.
+- A question for the design team goes into `questions` of its part, never only into a chat.
+- Designed or changed a part yourself: add it to `data/` with its size, and with pictures once it is built, build, add a line to `NEWS.md`, push.
 - Never put in: passwords, keys, server addresses, real people's details, security weaknesses, prices or contracts.

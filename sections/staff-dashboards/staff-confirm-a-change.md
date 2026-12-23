@@ -32,7 +32,7 @@ Every change that staff make follows the same steps: fill in the form with a tic
 - Planned: typing the id is asked only for suspend, reinstate and delete. Pasting is allowed.
 - Planned: the organisation's name and status show above the field, so staff can check it is the right one.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

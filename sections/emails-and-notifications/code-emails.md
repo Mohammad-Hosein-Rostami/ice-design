@@ -8,7 +8,9 @@ A person asks for something that needs a check, and ICE sends a 6-digit code. Th
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%20with%20a%20code&part=MSG-NEW-04%20Emails%20with%20a%20code)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Sign-in code: subject "Your ICE login code"; text "Your ICE login code is [code]. It expires in 10 minutes. If you did not try to sign in, change your password."
 - New password code: subject "Your ICE password reset code"; text "Your code to reset your ICE password is [code]. It expires in 10 minutes. If you did not ask for it, ignore this email: your password stays as it is."
@@ -29,7 +31,7 @@ A person asks for something that needs a check, and ICE sends a 6-digit code. Th
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: new password email](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224023)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-04</sub>

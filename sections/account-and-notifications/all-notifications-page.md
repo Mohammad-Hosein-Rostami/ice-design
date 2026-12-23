@@ -35,7 +35,7 @@ See all in the bell opens a full page with every notification.
 - [Nearest frame only: bell](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Nearest frame only: notifications in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-126053)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.18.24, ICE-01.08.01</sub>

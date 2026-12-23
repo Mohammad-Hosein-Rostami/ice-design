@@ -10,7 +10,9 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 
 > The question on closing needs no new drawing. Our version still uses other words and will follow your frame.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Draft was changed somewhere else: "This draft changed in another session. Reload the latest version before saving or sending. Your edits are kept until you choose to reload." with the button "Reload Draft"
 - The question after "Reload Draft": "Reload the latest draft and replace your unsaved edits?"
@@ -37,7 +39,7 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 - [The question on closing a new mail. This one is drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25864-476791)
 - [The same question in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200401)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.20</sub>

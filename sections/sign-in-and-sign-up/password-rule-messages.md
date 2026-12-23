@@ -10,7 +10,9 @@ Wherever a person chooses a password before they are in ICE: sign-up, invitation
 
 > The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - The rules: "Password Requirements:", "12 to 128 characters", "One upper-case letter (A-Z)", "One number (0-9)", "One symbol (! @ # $ ...)"
 - A rule met, not met, and not checked yet
@@ -32,5 +34,5 @@ Wherever a person chooses a password before they are in ICE: sign-up, invitation
 
 - [The list of rules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-233179)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

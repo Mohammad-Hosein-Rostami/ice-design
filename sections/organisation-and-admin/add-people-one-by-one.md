@@ -10,7 +10,9 @@ Besides a file, an admin can type people in one by one, then give them roles and
 
 > No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Message "Staff Member Added"
 - Red message: "Staff Member could not be Added. Try again."
@@ -32,7 +34,7 @@ Besides a file, an admin can type people in one by one, then give them roles and
 - [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 - [Newer Fix Errors pages: Review Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.09.22</sub>

@@ -10,7 +10,9 @@ When a person moves through ICE with the Tab key, a clear outline shows which bu
 
 > Built for the menu tiles and the minus button. The profile button and the My Sidebar switch are still to do.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - The outline on a menu tile
 - The outline on the Quick Links minus button

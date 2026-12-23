@@ -10,7 +10,9 @@ A setting where a person says they do not want marketing messages. People who ch
 
 > Please wait with this one. Who can set it, and the final texts, are not decided.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - The setting in Account Settings, off and on
 - The alert at the top of a chat, at computer width: "This user has requested not to receive any Marketing Information." The phone app has it already
@@ -26,7 +28,7 @@ A setting where a person says they do not want marketing messages. People who ch
 - [The alert](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31286-204678)
 - [Account Settings, nearest frame for the setting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.07</sub>

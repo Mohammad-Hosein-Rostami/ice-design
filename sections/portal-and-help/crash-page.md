@@ -10,7 +10,9 @@ What a person sees when a page breaks. Today a break can leave a white screen.
 
 > The words still wait for a final yes. The maintenance banner and page are a part of the billing and support section; this page shares its look.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
+
+## Texts and states to check
 
 - A page broke: message, Reload and Go to home, with header and menu still there
 - The whole app broke: the same message on a bare page
@@ -30,7 +32,7 @@ What a person sees when a page breaks. Today a break can leave a white screen.
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.18</sub>

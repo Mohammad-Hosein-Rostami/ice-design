@@ -34,7 +34,7 @@ Four new emails tell people what happened in ICE while they were away: a message
 
 - [The designed email card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.08.07</sub>

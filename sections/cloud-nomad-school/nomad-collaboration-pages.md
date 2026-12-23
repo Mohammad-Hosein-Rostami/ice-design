@@ -54,7 +54,7 @@ A Nomad is a person who uses ICE without an organisation. In Collaboration they 
 - [ICE Calls for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-131660)
 - [Groups for a Nomad, empty](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-132550)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.03, ICE-01.12.03.13</sub>

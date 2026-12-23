@@ -33,7 +33,7 @@ You open a meeting, a task or a reminder that somebody else made. You see everyt
 
 - [Nearest frame, not this part itself: the drawer of a meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25618-480071)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.10, ICE-01.53.50</sub>

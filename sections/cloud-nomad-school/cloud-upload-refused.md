@@ -10,7 +10,9 @@ ICE Cloud is where people keep and share files. A file can be refused before or 
 
 > The product owner approved the text for the security scan word for word. Figma draws the upload card and the message for a good upload. A refused file has no frame.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - One file goes up today: "Uploading [name]" with a percentage
 - Done: "1 file uploaded" or "[number] files uploaded"
@@ -36,7 +38,7 @@ ICE Cloud is where people keep and share files. A file can be refused before or 
 - [Short message after the upload](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78483)
 - [Short message after a folder was made](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-75794)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.59.18</sub>

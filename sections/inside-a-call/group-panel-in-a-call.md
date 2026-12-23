@@ -33,7 +33,7 @@ The info button of a group call opens a panel about the group. It has an "Invite
 - [Nearest frame, not this part itself: Create new group, with its list of people](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6850-242555)
 - [Nearest frame, not this part itself: copy or share the link](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.97</sub>

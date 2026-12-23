@@ -30,5 +30,5 @@ Settings open during a call and from the ICE Calls page. Microphone, speaker, ca
 - [Settings on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21026-106356)
 - [Nearest frame: settings on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21027-114000)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

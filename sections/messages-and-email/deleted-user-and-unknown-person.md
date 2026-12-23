@@ -10,7 +10,9 @@ What people see in ICE chats and emails in place of a person who closed the acco
 
 > The product owner chose this on purpose: a person who closed the account is called "Deleted user" everywhere.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Chat row of a "Deleted user"
 - Open chat with a "Deleted user"
@@ -30,7 +32,7 @@ What people see in ICE chats and emails in place of a person who closed the acco
 
 - [All states of a chat row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CHAT-NEW-06</sub>

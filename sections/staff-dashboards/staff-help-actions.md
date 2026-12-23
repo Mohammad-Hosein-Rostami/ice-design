@@ -39,7 +39,7 @@ Four actions on a person's page for the ICE operator (a member of ICE's own staf
 - Customers are told today that ICE can restore a deleted account within 30 days.
 - Planned: the restore action is here. The person asks from their sign-in email and gets an email when the account is back.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.106</sub>

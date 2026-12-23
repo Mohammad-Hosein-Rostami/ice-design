@@ -47,7 +47,7 @@ An Admin Controller is a person who runs an organisation in ICE. When an organis
 - Planned: when the person says no, operators see it in this tab. They get no email.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.13, ICE-01.83.04</sub>

@@ -30,7 +30,7 @@ An ICE operator (a member of ICE's own staff) plans a message for everybody or f
 - English only at launch.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.13.12</sub>

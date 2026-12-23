@@ -27,7 +27,7 @@ Side panels on the Behaviour pages: one to add a note about a pupil, and a filte
 - [Add panel of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665)
 - [Filter of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9130-67682)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.46.02</sub>

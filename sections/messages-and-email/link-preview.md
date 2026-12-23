@@ -33,7 +33,7 @@ When someone sends a link in an ICE chat, a small card shows the site name, titl
 - [Message with a link card. This one is drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26375-477093)
 - [Phone app: message with a link card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28084-199701)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.55.26.04, ICE-01.55.26, ICE-01.55.26.05, ICE-01.55.26.06</sub>

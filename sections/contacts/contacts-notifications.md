@@ -29,7 +29,7 @@ A panel in ICE Contacts that lists news about cards, such as a new card request 
 - After a request is accepted, the button says "Go to Card Holder" (the cards other people shared with you).
 - "Reciprocal Card Sharing Declined" means: the other person took your card but did not send theirs. Plainer words are welcome.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.35</sub>

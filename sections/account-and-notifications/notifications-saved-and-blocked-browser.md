@@ -10,7 +10,9 @@ The small messages of the Notifications tab: after saving, after going back to t
 
 > The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Toast: "Changes Saved"
 - Toast: "Notifications Reset", after the button "Reset to Default"
@@ -31,5 +33,5 @@ The small messages of the Notifications tab: after saving, after going back to t
 - [The row that asks for permission](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

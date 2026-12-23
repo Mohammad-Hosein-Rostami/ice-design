@@ -10,7 +10,9 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 
 > The state with the refused picture is not built, and its text is not written yet.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Too few people: "To create a group, you must select at least two members"
 - Too many people, more than 100
@@ -29,7 +31,7 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 - [After success: "New Group Created Successfully"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379)
 - [Picture of the group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.55.24</sub>

@@ -10,7 +10,9 @@ Small changes on Data Contacts and My Card so that everybody can read the text a
 
 > We only change colours that are too weak to read. If the shared colours change in Figma, we follow Figma.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Data Contacts, light colours: small grey text one step darker
 - Blue and red numbers in the list summary one step darker
@@ -24,7 +26,7 @@ Small changes on Data Contacts and My Card so that everybody can read the text a
 - A link needs an area of at least 24 by 24 pixels.
 - A line with no address is not a link.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.56.19.01, ICE-01.56.19.02</sub>

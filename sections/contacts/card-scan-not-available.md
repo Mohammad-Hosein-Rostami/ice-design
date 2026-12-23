@@ -10,7 +10,9 @@ People can take a photo of a paper business card, and ICE reads the details from
 
 > The "could not be read" message is built. The "not available" state is not; today people see a general message. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The business card panel with only "Add manually" and one line that scanning is not available
 - The panel while ICE checks if scanning works: the buttons show as loading
@@ -36,7 +38,7 @@ People can take a photo of a paper business card, and ICE reads the details from
 - [Check the details after a scan](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25217-471816)
 - [Upload a photo of a card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25199-470855)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.04.03, ICE-01.52.04, ICE-01.52.04.04, ICE-01.52.04.05</sub>

@@ -34,7 +34,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [Older frame: Modules, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8827-259481)
 - [Older frame: Modules, third frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10356-109234)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.107, ICE-01.49.04</sub>

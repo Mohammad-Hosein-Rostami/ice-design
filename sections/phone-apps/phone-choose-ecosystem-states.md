@@ -10,7 +10,9 @@ After signing in, a person who belongs to more than one organisation picks one (
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Loading. iPhone: "Loading microsystems...", a word people do not know. Android: a round loader with no words
 - No organisation to show: no words in either app
@@ -28,5 +30,5 @@ After signing in, a person who belongs to more than one organisation picks one (
 
 - [Nearest frame: the section with sign-in on a phone. We did not check which frame has this list](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

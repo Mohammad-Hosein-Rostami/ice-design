@@ -10,7 +10,9 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 > The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Wrong kind of file: "Choose a .csv file", "This is not a CSV file. Export your sheet as CSV and try again"
 - Empty: "This file is empty. Choose a CSV with Members in it", "This file has a header but no Members. Add rows and upload it again"
@@ -44,7 +46,7 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 - [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
 - [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.09.31</sub>

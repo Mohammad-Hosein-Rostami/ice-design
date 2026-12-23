@@ -10,7 +10,9 @@ My Sidebar is the menu a person arranges themselves. When it cannot load, they g
 
 > Only the fall back to the normal menu is built. The message with Try again is planned.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Could not load, with Try again
 

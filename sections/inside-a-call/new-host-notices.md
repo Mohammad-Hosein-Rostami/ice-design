@@ -10,7 +10,9 @@ Short messages when a person's role in a call changes, for example when the host
 
 > The product owner chose this on purpose: the new host reads "You Are Now the Host", the others read "New Host Assigned", and the role goes to the co-host who joined first, or else to the person who joined first. Figma has no frame for these. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - The new host: "You Are Now the Host"
 - For the others: "New Host Assigned"
@@ -32,7 +34,7 @@ Short messages when a person's role in a call changes, for example when the host
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.20</sub>

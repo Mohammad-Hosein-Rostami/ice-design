@@ -28,7 +28,7 @@
 
 - [Scheduled cards with "Go To Call"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.02</sub>

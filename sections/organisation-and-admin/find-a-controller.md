@@ -34,7 +34,7 @@ In the Zones step an admin searches for the person who will run a zone or a modu
 - [Search for a Zone Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6840-171441)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.09.24</sub>

@@ -10,7 +10,9 @@ People can download an empty example file before they add many Data Contacts (pr
 
 > The card is built. It may already be on the message sheet of the phone app; that is being checked.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Download running: file name, a moving line without a percentage, and a close button
 - Download finished
@@ -28,7 +30,7 @@ People can download an empty example file before they add many Data Contacts (pr
 
 - [The button for the template, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.05.09</sub>

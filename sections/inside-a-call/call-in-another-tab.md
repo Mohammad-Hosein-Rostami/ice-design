@@ -10,7 +10,9 @@ You open the same call in a second browser tab. The call moves there, and the fi
 
 > No frame found. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - In the first tab: the short message "Call Continued In Another Tab"
 - What the first tab shows after that
@@ -19,5 +21,5 @@ You open the same call in a second browser tab. The call moves there, and the fi
 
 - One person is in a call in one tab only.
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

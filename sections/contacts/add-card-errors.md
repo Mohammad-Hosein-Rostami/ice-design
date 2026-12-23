@@ -10,7 +10,9 @@ What people see when the form for a new card has a mistake, or when the card cou
 
 > Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Field missing or too long, with the text under the field
 - Phone number hint: "International format: choose the country code, then type the number"
@@ -33,7 +35,7 @@ What people see when the form for a new card has a mistake, or when the card cou
 
 - [Card form, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26018-481937)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.37</sub>

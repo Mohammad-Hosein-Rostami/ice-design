@@ -50,7 +50,7 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 - [Empty rules strip for Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207269)
 - [Map of the admin pages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.06, ICE-01.09.06.02, ICE-01.09.33, ICE-01.09.06.08, ICE-01.09.33.02, ICE-01.09.33.03</sub>

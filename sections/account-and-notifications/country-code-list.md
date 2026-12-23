@@ -10,7 +10,9 @@ The list of country codes in the phone field. Near the bottom of the screen it o
 
 > The product owner chose this on purpose: a full list of countries and one format everywhere.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - List open downward
 - List open upward

@@ -35,7 +35,7 @@ A person who is setting up an organisation as Admin Controller (the person who r
 
 - [Contact us, a side panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=1382-68325)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.01.09, ICE-01.09.10.02</sub>

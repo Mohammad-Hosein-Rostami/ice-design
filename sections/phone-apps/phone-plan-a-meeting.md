@@ -38,5 +38,5 @@ The form "Schedule Call" plans a meeting. The basic form is drawn. The extra set
 - [The form](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20561-67438)
 - [Nearest frame: planning a call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32680-216653)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

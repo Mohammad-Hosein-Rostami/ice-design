@@ -10,7 +10,9 @@ When a person shares their card or accepts one, a short message says what happen
 
 > All are built. Some may already be on the message sheet of the phone app; that is being checked.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Could not be shared: "Your Contact Card was not shared"
 - Something else failed: "Something went wrong. Please try again later."
@@ -30,7 +32,7 @@ When a person shares their card or accepts one, a short message says what happen
 - [Message, second kind, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3357-382847)
 - [Question before sharing, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.22</sub>

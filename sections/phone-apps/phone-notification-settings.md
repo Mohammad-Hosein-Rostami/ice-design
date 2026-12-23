@@ -10,7 +10,9 @@ In the account, a person chooses which notifications they get and where. The pag
 
 > We read this in the apps; we have not looked at it on a phone.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Box, notifications not allowed, in words for a phone. Today: "We need Permission from your Browser to Show Notifications" with "Request Permission"
 - Notifications allowed: no box
@@ -33,5 +35,5 @@ In the account, a person chooses which notifications they get and where. The pag
 
 - [The page. Its text about the browser does not fit a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23466-158804)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

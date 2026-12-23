@@ -10,7 +10,9 @@ In the corner of every sign-in and sign-up page a person can choose the language
 
 > The language list inside ICE is in the section Portal shell, My Hub and Help. No picture of the open list yet.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
+
+## Texts and states to check
 
 - Closed: "Language: [name]"
 - Open: "Choose a Language", first "Suggested", then all languages in their own writing

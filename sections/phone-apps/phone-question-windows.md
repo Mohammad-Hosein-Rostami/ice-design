@@ -10,7 +10,9 @@ Before something is deleted, cleared or left without saving, the app asks first.
 
 > We read this in the apps; we have not looked at it on a phone.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - Leave without saving. iPhone: "Discard Changes?" / "Are you sure you want to discard all changes?" Android: "Discard Changes"
 - Clear a chat. iPhone: "Clear Chat" / "Are you sure you want to clear all messages in this chat?" Android: "Are You Sure You Want to Clear Chat?"
@@ -34,5 +36,5 @@ Before something is deleted, cleared or left without saving, the app asks first.
 - [Question before leaving without saving](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42047-295837)
 - [Question before deleting](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51171-329395)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

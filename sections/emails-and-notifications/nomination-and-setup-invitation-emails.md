@@ -8,7 +8,9 @@ When an organisation joins ICE, some people are named for a job. The Authorised 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomination%20and%20set-up%20invitation%20emails&part=MSG-NEW-03%20Nomination%20and%20set-up%20invitation%20emails)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Authorised Person: subject "You were nominated for [organisation]"; title "Welcome to the ICE Platform"; text "You were nominated as the Authorised Person for [organisation]."; button "Accept Nomination"
 - Admin Controller: subject "You were nominated as Admin Controller for [organisation]"; the same title; text "You were nominated as an Admin Controller for [organisation]."; button "Accept Nomination"
@@ -27,7 +29,7 @@ When an organisation joins ICE, some people are named for a job. The Authorised 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: the drawn invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-03</sub>

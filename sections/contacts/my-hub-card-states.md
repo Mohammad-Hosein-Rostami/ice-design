@@ -51,7 +51,7 @@ My Hub is the home page after sign-in. It shows a card for each zone (an area of
 - [Zone cards, nearest frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)
 - [My Hub with nothing to show](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.58.02, ICE-01.58.02.01, ICE-01.58.02.02, ICE-01.58.02.03, ICE-01.58.02.04, ICE-01.58.02.05</sub>

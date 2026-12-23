@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The line "Enquiry Status" without a value, in the view panel
 - The same line in the edit panel, where it cannot be changed
@@ -27,7 +29,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Enquiry Status in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30831-440336)
 - [Enquiry Status in Figma, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437879)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.56.16, ICE-01.56.16.01</sub>

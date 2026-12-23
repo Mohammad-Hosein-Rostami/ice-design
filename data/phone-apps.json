@@ -38,7 +38,8 @@
     "How should the page look with as few choices as possible, for example one \"Sign in\" button and one \"Create account\" button?"
    ],
    "pictures": [],
-   "note": "It is not confirmed yet that both apps use the browser. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "It is not confirmed yet that both apps use the browser. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "ICE-01.33",
@@ -80,7 +81,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "It is not confirmed yet whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait."
+   "note": "It is not confirmed yet whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait.",
+   "size": "full"
   },
   {
    "id": "ICE-01.29",
@@ -118,7 +120,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The phone apps show the text today without links. The line on the form is drawn; the look of a link inside it and the opened page are missing."
+   "note": "The phone apps show the text today without links. The line on the form is drawn; the look of a link inside it and the opened page are missing.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -158,7 +162,9 @@
     "What should a person see when their sign-in ends while they have unsaved work on the screen?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -178,7 +184,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "It is not decided yet whether this notice stays. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "It is not decided yet whether this notice stays. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -208,7 +216,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -246,7 +256,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -287,7 +298,9 @@
     "The website shows grey shapes in the form of the page while it loads. Should the phone apps do the same, or keep a round loader?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -324,7 +337,9 @@
     "May iPhone keep the phone's own window, or should both apps use the ICE window you drew? One window makes the apps look alike; the phone's own is what iPhone users know."
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "",
@@ -357,7 +372,9 @@
     "Should iPhone take your drawn words and pictures for every empty list? Then both apps read the same."
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -394,7 +411,9 @@
     "Your sheet has \"Canceled\" in green; the website uses orange for something declined or cancelled. Which colour should the phone apps use?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -422,7 +441,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "",
@@ -460,7 +481,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -491,7 +513,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -528,7 +551,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -556,7 +580,8 @@
     "Should sending a place come to Android too, or leave iPhone?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -586,7 +611,9 @@
     "Should the place stay empty, or should something else stand there?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -619,7 +646,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -652,7 +680,9 @@
     "Which words should the box and its button have on a phone?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "small",
+   "kind": "detail"
   },
   {
    "id": "",
@@ -692,7 +722,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -752,7 +783,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -786,7 +818,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -829,7 +862,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The website has no meeting password; both phone apps still have the field. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "The website has no meeting password; both phone apps still have the field. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -866,7 +900,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -907,7 +942,8 @@
     "Which should stay for a task and a reminder: the small window or your full page? The window is quicker; the page has room for more."
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -950,7 +986,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -997,7 +1034,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The website has no meeting password; both phone apps still ask for one. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "The website has no meeting password; both phone apps still ask for one. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1037,7 +1075,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -1074,7 +1114,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1112,7 +1153,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1150,7 +1192,8 @@
     "Should the menu open the same way in both apps: a tap or a long press?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1195,7 +1238,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The tools to wait with are not decided on the website either. There, locking has no password. We read this in the apps; we have not looked at it on a phone."
+   "note": "The tools to wait with are not decided on the website either. There, locking has no password. We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1232,7 +1276,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "It is not decided yet, also for the website, whether a call has private messages. We read this in the apps; we have not looked at it on a phone."
+   "note": "It is not decided yet, also for the website, whether a call has private messages. We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1260,7 +1305,8 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "It is not decided yet which of these tools stay. The connection numbers are too technical for most people. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "It is not decided yet which of these tools stay. The connection numbers are too technical for most people. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1295,7 +1341,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1327,7 +1374,9 @@
     "Which clear words should the camera, microphone and photos lines have?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "",
@@ -1352,7 +1401,9 @@
     "Where should the note about notifications show: on the ICE Calls page, or after the first missed call?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "",
@@ -1386,7 +1437,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "How much of a message may show on a locked phone is asked in \"Alerts on a locked phone\". We read this in the apps; we have not looked at it on a phone."
+   "note": "How much of a message may show on a locked phone is asked in \"Alerts on a locked phone\". We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1418,7 +1470,8 @@
     "Should iPhone get a small window over other apps too?"
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone."
+   "note": "We read this in the apps; we have not looked at it on a phone.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1440,7 +1493,8 @@
     "Do you want to draw a tablet layout, or should the first version be for phones only? A layout is much more to draw; phones only means no design for tablets for now."
    ],
    "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "",
@@ -1475,7 +1529,8 @@
     "Can the phone apps use the dark colours of the website, or do you want to draw them for the phone?"
    ],
    "pictures": [],
-   "note": "On Android, dark colours are ready but switched off. The sign-in and home pages on Android also have French. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "On Android, dark colours are ready but switched off. The sign-in and home pages on Android also have French. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   }
  ]
 }

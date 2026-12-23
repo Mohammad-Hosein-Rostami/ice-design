@@ -10,7 +10,9 @@ People in ICE share contact cards. The bell tells a person about new requests an
 
 > The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - "Card Request Sent Again": "[name] sent you their card request again"
 - "Card saved 🎉": "[name] saved your card"
@@ -34,7 +36,7 @@ People in ICE share contact cards. The bell tells a person about new requests an
 
 - [Older rows: new card request, request accepted, request declined](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-10</sub>

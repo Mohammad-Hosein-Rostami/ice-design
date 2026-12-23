@@ -35,5 +35,5 @@ In the calendar of ICE Calls, a tap on a meeting opens a sheet to join or edit i
 - [The drawn page for a task](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42549-302948)
 - [The drawn page for a reminder](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42550-310819)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

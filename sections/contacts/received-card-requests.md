@@ -32,7 +32,7 @@ A card request asks another ICE user for their card. This page lists the request
 - [Received requests, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=835-117827)
 - [One request, nearest frame for the answered states](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=850-127244)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.34, ICE-01.52.23</sub>

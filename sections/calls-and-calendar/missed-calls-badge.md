@@ -10,7 +10,9 @@ A red count beside "ICE Calls" in the side menu shows how many calls you missed.
 
 > The product owner chose this on purpose: the number means calls missed since your last visit, not all missed calls. We found no frame for it. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The count on the menu entry
 - The entry with no count

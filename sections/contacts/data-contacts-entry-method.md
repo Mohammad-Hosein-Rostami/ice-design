@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > The line is on the Add form today with other words. It is new on the other two forms, and there is no frame for them.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Add form: "Manual Entry", read-only
 - Edit form: the saved method, read-only
@@ -23,7 +25,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - The form and the saved record use the same words.
 - It shows in the person's own language.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.56.17.01</sub>

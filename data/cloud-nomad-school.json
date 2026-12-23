@@ -43,7 +43,8 @@
     "Should ICE ask before it restores an old version? The newer versions stay, so nothing is lost. Without a question it is quicker. With one, nobody restores by mistake."
    ],
    "pictures": [],
-   "note": "Figma draws two tabs in the file details. Versions is a third tab that we added in our own design, so it has no frame. The redraw can come after launch."
+   "note": "Figma draws two tabs in the file details. Versions is a third tab that we added in our own design, so it has no frame. The redraw can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.02",
@@ -79,7 +80,8 @@
    "note": "The redraw can come after launch.",
    "also": [
     "ICE-01.59.05"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.03",
@@ -113,7 +115,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The two planned rules still wait for a final yes from the product owner. The redraw can come after launch."
+   "note": "The two planned rules still wait for a final yes from the product owner. The redraw can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.04",
@@ -147,7 +150,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The page is built. The row on the home page is planned to follow your Figma. The redraw can come after launch."
+   "note": "The page is built. The row on the home page is planned to follow your Figma. The redraw can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.05",
@@ -229,7 +233,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: ICE asks before files move to Deleted and does not ask before Restore. Figma does draw a question before Restore. The question before a file goes for good is in Figma and is built. The bar, the switch, the two lines and the button for the whole page have no frame. The redraw can come after launch."
+   "note": "The product owner chose this on purpose: ICE asks before files move to Deleted and does not ask before Restore. Figma does draw a question before Restore. The question before a file goes for good is in Figma and is built. The bar, the switch, the two lines and the button for the whole page have no frame. The redraw can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.06",
@@ -276,7 +281,8 @@
     "\"Retention\" is a hard word. Is \"How long we keep things\" a better title? It is longer, but everyone understands it."
    ],
    "pictures": [],
-   "note": "All of this is our own design. Open for the product owner: today nothing asks \"are you sure?\" when a shorter time is saved, although it deletes things for good. We suggest a question first, so please draw it. The redraw can come after launch."
+   "note": "All of this is our own design. Open for the product owner: today nothing asks \"are you sure?\" when a shorter time is saved, although it deletes things for good. We suggest a question first, so please draw it. The redraw can come after launch.",
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.07",
@@ -323,7 +329,8 @@
    "note": "The product owner chose this on purpose: each person sees their own use, and an admin also sees the total. The admin page is built. The page for every person is agreed but not built yet; today only admins can open Storage. Open for the product owner: is there one limit for the whole organisation only, or may an admin also give a member their own limit? The redraw can come after launch.",
    "also": [
     "ICE-01.11.01"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.08",
@@ -369,7 +376,9 @@
    "also": [
     "ICE-01.19.01",
     "ICE-01.59.04.01"
-   ]
+   ],
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.19.01.09",
@@ -456,7 +465,8 @@
    "note": "The product owner chose this on purpose: the roles are \"Can view\", \"Can edit\" and \"Can manage\". Figma has Owner, Can View, Can Edit and No Access. ICE still shows Viewer, Editor and Manager today; that changes. End dates and the folder path are built. The upload card with progress and Cancel is planned; today files go up one at a time with a single line of text. The redraw can come after launch.",
    "also": [
     "ICE-01.59.04.02"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.19.01.10",
@@ -500,7 +510,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our notes disagree about this part. The newest ones say only a short error message exists today, so it is listed as not built. The side menu has a frame for full storage; the notice on the pages has none. The planned text still waits for a final yes."
+   "note": "Our notes disagree about this part. The newest ones say only a short error message exists today, so it is listed as not built. The side menu has a frame for full storage; the notice on the pages has none. The planned text still waits for a final yes.",
+   "size": "full"
   },
   {
    "id": "ICE-01.12.13",
@@ -572,7 +583,8 @@
      "device": "computer"
     }
    ],
-   "note": "The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations. The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Open for the product owner: does the admin page for a Nomad stay?"
+   "note": "The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations. The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Open for the product owner: does the admin page for a Nomad stay?",
+   "size": "full"
   },
   {
    "id": "ICE-01.12.14",
@@ -611,7 +623,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The bell itself exists. The entries for a Nomad are listed as not built because the pages they should open are not there yet for a Nomad."
+   "note": "The bell itself exists. The entries for a Nomad are listed as not built because the pages they should open are not there yet for a Nomad.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.46.06",
@@ -716,7 +730,8 @@
     "ICE-01.46.01",
     "ICE-01.46.02",
     "ICE-01.46.03"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.46.09",
@@ -747,7 +762,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We found no phone frame of a School page."
+   "note": "We found no phone frame of a School page.",
+   "size": "full"
   },
   {
    "id": "ICE-01.46.01",
@@ -778,7 +794,9 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "Only the texts are needed. They are not written yet; please suggest them."
+   "note": "Only the texts are needed. They are not written yet; please suggest them.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.46.03",
@@ -811,7 +829,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.46.02",
@@ -839,7 +859,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "question"
   },
   {
    "id": "ICE-01.46.02",
@@ -866,7 +888,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "ICE-01.46.02",
@@ -901,7 +924,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "ICE-01.46.03",
@@ -936,7 +960,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.46.03",
@@ -967,7 +993,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "size": "full"
   },
   {
    "id": "ICE-01.46.06",
@@ -994,7 +1021,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": ""
+   "note": "",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.12.03",
@@ -1086,7 +1115,8 @@
    "note": "Today these pages say \"This page is coming soon\" for a Nomad. The product owner chose that on purpose until they are ready. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section.",
    "also": [
     "ICE-01.12.03.13"
-   ]
+   ],
+   "size": "full"
   },
   {
    "id": "ICE-01.12.05",
@@ -1131,7 +1161,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: at launch a Nomad joins an organisation only by invitation, and applying comes later. Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss."
+   "note": "The product owner chose this on purpose: at launch a Nomad joins an organisation only by invitation, and applying comes later. Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss.",
+   "size": "full"
   },
   {
    "id": "ICE-01.12.08",
@@ -1166,7 +1197,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: this comes after launch, because at launch a Nomad joins only by invitation. There is no frame for a computer. Finding a whole ecosystem, a family of organisations, comes later."
+   "note": "The product owner chose this on purpose: this comes after launch, because at launch a Nomad joins only by invitation. There is no frame for a computer. Finding a whole ecosystem, a family of organisations, comes later.",
+   "size": "full"
   },
   {
    "id": "ICE-01.50.01",
@@ -1231,7 +1263,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: Communication is a zone of its own and says \"coming soon\" at launch. The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up."
+   "note": "The product owner chose this on purpose: Communication is a zone of its own and says \"coming soon\" at launch. The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up.",
+   "size": "full"
   },
   {
    "id": "ICE-01.59.04.01.01",
@@ -1274,7 +1307,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: we follow the menu in Figma and add Organisation and Settings, which have no frame. Today the menu says \"My Files\", \"Organisation\", \"Shared with me\", \"Shared by me\", \"Recent\", \"Starred\", \"Trash\", \"Storage\" and \"Settings\", and has no meter."
+   "note": "Our choice so far: we follow the menu in Figma and add Organisation and Settings, which have no frame. Today the menu says \"My Files\", \"Organisation\", \"Shared with me\", \"Shared by me\", \"Recent\", \"Starred\", \"Trash\", \"Storage\" and \"Settings\", and has no meter.",
+   "size": "full"
   },
   {
    "id": "ICE-01.59.04",
@@ -1326,7 +1360,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The page is simpler today than in Figma: only a table with name, date and size. It will follow Figma, so only the states above need a design."
+   "note": "The page is simpler today than in Figma: only a table with name, date and size. It will follow Figma, so only the states above need a design.",
+   "size": "full"
   },
   {
    "id": "ICE-01.59.18",
@@ -1370,7 +1405,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner approved the text for the security scan word for word. Figma draws the upload card and the message for a good upload. A refused file has no frame."
+   "note": "The product owner approved the text for the security scan word for word. Figma draws the upload card and the message for a good upload. A refused file has no frame.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.59.04.01.09",
@@ -1434,7 +1471,8 @@
     "The text about signs that are not allowed is hard to read. Can you suggest a shorter one, for example \"Please do not use / or \\ in a name\"?"
    ],
    "pictures": [],
-   "note": "Today both use a small window. The errors have no frame."
+   "note": "Today both use a small window. The errors have no frame.",
+   "size": "full"
   },
   {
    "id": "CLOUD-NEW-01",
@@ -1487,7 +1525,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: \"Copy to\" stays and \"Duplicate\" is added. Figma has only \"Duplicate\"."
+   "note": "Our choice so far: \"Copy to\" stays and \"Duplicate\" is added. Figma has only \"Duplicate\".",
+   "size": "full"
   },
   {
    "id": "CLOUD-NEW-02",
@@ -1557,7 +1596,9 @@
     "Which words should we use for many items at once, for a copy, and for \"some were refused\"?"
    ],
    "pictures": [],
-   "note": "Figma has a message for one item after most actions. We found no frame for many items at once, for a copy, or for \"some were refused\". Our words are shorter and leave out \"Successfully\"."
+   "note": "Figma has a message for one item after most actions. We found no frame for many items at once, for a copy, or for \"some were refused\". Our words are shorter and leave out \"Successfully\".",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "ICE-01.59.17",
@@ -1597,7 +1638,9 @@
     "Please suggest words for \"already shared with this person\" and for each of the three limits."
    ],
    "pictures": [],
-   "note": "We found no frame for any of these."
+   "note": "We found no frame for any of these.",
+   "size": "small",
+   "kind": "message"
   },
   {
    "id": "CLOUD-NEW-03",
@@ -1643,7 +1686,8 @@
     "Do the two lines that explain the lists stay? They help a new person. Without them there is more room for files."
    ],
    "pictures": [],
-   "note": "Today these are two pages. The lines that explain them are ours and have no frame."
+   "note": "Today these are two pages. The lines that explain them are ours and have no frame.",
+   "size": "full"
   },
   {
    "id": "CLOUD-NEW-04",
@@ -1694,7 +1738,8 @@
     "Should sharing be a tab in the panel, as we built it, or a window of its own, as in Figma? In the panel everything is in one place. A window has more room for people and links."
    ],
    "pictures": [],
-   "note": "Figma has two tabs and a window of its own for sharing. Ours has four tabs. The list of activity is drawn; most of the sentences are ours."
+   "note": "Figma has two tabs and a window of its own for sharing. Ours has four tabs. The list of activity is drawn; most of the sentences are ours.",
+   "size": "full"
   },
   {
    "id": "CLOUD-NEW-05",
@@ -1728,7 +1773,9 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our own design; we found no frame."
+   "note": "Our own design; we found no frame.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "CLOUD-NEW-06",
@@ -1763,7 +1810,8 @@
     "Is \"Pass down access from the folders above\" easy to understand? If you know a shorter name for the switch, please suggest it."
    ],
    "pictures": [],
-   "note": "Our own design; we found no frame for the switch."
+   "note": "Our own design; we found no frame for the switch.",
+   "size": "full"
   },
   {
    "id": "CLOUD-NEW-07",
@@ -1820,7 +1868,8 @@
     "Should ICE ask before a link is turned off? The link stops for everyone who has it. A question stops mistakes; without it, it is quicker."
    ],
    "pictures": [],
-   "note": "Figma has a window to share by message, email or link; that is planned. The list of links, \"shown only once\" and turning a link off have no frame."
+   "note": "Figma has a window to share by message, email or link; that is planned. The list of links, \"shown only once\" and turning a link off have no frame.",
+   "size": "full"
   },
   {
    "id": "ICE-01.12.06",
@@ -1866,7 +1915,8 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: at launch a person becomes a Nomad only by invitation. Figma draws the flow when all goes well; the states above are missing. Open for the product owner: when does this come, and can one account hold both memberships? Please wait for that answer."
+   "note": "The product owner chose this on purpose: at launch a person becomes a Nomad only by invitation. Figma draws the flow when all goes well; the states above are missing. Open for the product owner: when does this come, and can one account hold both memberships? Please wait for that answer.",
+   "size": "full"
   }
  ]
 }

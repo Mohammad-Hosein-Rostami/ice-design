@@ -10,7 +10,9 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 
 > The texts are the ones people see today. You may suggest better ones.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - The error bar above the mail list, above an open mail, and above the writing form
 - Mail not sent: "Email could not be sent. Check your draft and try again." with the button "Retry"
@@ -38,7 +40,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Loading, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.18</sub>

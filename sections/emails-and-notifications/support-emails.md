@@ -10,7 +10,9 @@ ICE support helps a person in two ways that may need an email. It answers their 
 
 > Please draw the first email. The second one waits for the product owner: should a reply from support also go out by email? An email reaches people who are not in ICE; without it they may miss the answer. The screens where ICE answers are in the section ICE staff dashboard.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Support changed how you sign in: Planned: subject "ICE support changed how you sign in"; text "On [date] ICE support changed [the second sign-in step or the sign-in email] of your ICE account, after a check that it was you. If this was not you, contact ICE support now."
 - Support answered your request: Planned: subject "ICE support replied to your request"; text "There is a new reply to your support request [number]. Open ICE to read it and answer."; button "Open my Request"
@@ -26,7 +28,7 @@ ICE support helps a person in two ways that may need an email. It answers their 
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: MSG-NEW-07</sub>

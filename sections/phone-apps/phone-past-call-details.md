@@ -32,5 +32,5 @@ A tap on a past or recorded call opens a sheet from the bottom. It shows the tim
 
 - [Nearest frame: share a recorded file](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=36383-286818)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

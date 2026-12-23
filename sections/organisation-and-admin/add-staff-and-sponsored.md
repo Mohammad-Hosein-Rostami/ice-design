@@ -61,7 +61,7 @@ After Go Live, an Admin Controller (a person who runs the organisation in ICE) i
 - [Sponsored list with a message](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-207880)
 - [Question about the invitation email](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9385-256889)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.04, ICE-01.60.04.05, ICE-01.60.04.06, ICE-01.60.04.07, ICE-01.60.04.08</sub>

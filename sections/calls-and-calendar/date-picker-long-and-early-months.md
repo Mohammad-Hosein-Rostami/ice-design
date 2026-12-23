@@ -10,7 +10,9 @@ The small calendar that opens from a date field. Some months need six rows, and 
 
 > The picker is drawn; these cases are ours. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - A month with six rows: the panel is one row (36 pixels) taller
 - Days that are too early, in gray

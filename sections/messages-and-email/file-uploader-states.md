@@ -8,7 +8,9 @@ A box where people drop or choose files. It is used for the picture of a new cha
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=File%20upload%20box%3A%20refused%20files%20and%20loading&part=CHAT-NEW-01%20File%20upload%20box%3A%20refused%20files%20and%20loading)
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - Empty box with the size line: "Max size 5 MB" (the number changes)
 - A file is dragged over the box
@@ -26,7 +28,7 @@ A box where people drop or choose files. It is used for the picture of a new cha
 
 - [Picture of a group, nearest frame. The red panel is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CHAT-NEW-01</sub>

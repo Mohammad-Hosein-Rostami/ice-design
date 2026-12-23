@@ -41,7 +41,7 @@ The host records a call. Figma shows what the host sees. It does not show what t
 - [The start notice on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147164)
 - [Stop recording on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-146907)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.01.03</sub>

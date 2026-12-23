@@ -10,7 +10,9 @@ You press the red button. A small question asks if you want to leave. The host o
 
 > The product owner chose this on purpose: a co-host cannot end the call for everyone, and switching profile leaves the call with an offer to rejoin. Our choice so far: the message before the start, and that only one date ends. The two questions are built from Figma. The message before the start is not built.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - Everyone: "Are you sure you want to leave the call?" with "Cancel" and "Leave"
 - The host of a group call: "How would you like to leave the meeting?" with "Leave" and "End for All"
@@ -35,7 +37,7 @@ You press the red button. A small question asks if you want to leave. The host o
 - [The question for everyone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690)
 - [The question for a host, with "End for All"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411849)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.53.37, ICE-01.105.18</sub>

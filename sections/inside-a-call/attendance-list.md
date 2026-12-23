@@ -30,7 +30,7 @@ A window lets you download who was in the call, and when. You open it from the m
 - [The window "Download Attendance List"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415)
 - [The people list it opens from](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.06.01.01</sub>

@@ -10,7 +10,9 @@ My Card shows the person's own cards on the left and the chosen card on the righ
 
 > Figma has no frame for this state.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading: three grey cards on the left, grey lines on the right
 - Could not load: a red box in place of the whole page, "Unable to load contacts — try again", with "Try again"
@@ -28,7 +30,7 @@ My Card shows the person's own cards on the left and the chosen card on the righ
 
 - [My Card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.39</sub>

@@ -10,7 +10,9 @@ A question that comes up when a person closes a card or a record before saving. 
 
 > The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Close the card form: "If you Close this now, before Saving, your Edits will be Lost. Are you sure you want to Close?"
 - Leave any other form in Contacts or Data Contacts
@@ -38,7 +40,7 @@ A question that comes up when a person closes a card or a record before saving. 
 - [Phone app: unsaved Notes, second frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23371-154734)
 - [Older draft](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43448-772071)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.17, ICE-01.52.17.02</sub>

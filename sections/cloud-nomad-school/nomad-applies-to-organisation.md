@@ -37,7 +37,7 @@ A Nomad is a person who uses ICE without an organisation. They send a request wi
 - [Apply to an organisation, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4571-283066)
 - [Apply to an organisation, third frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4558-278835)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.05</sub>

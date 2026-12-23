@@ -10,7 +10,9 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 > One look for this in Messages and in Email would be best.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - The plan is used up: "You have reached your plan's limit for this. See Billing in your account."
 - An action is refused: "This action is not allowed"
@@ -30,7 +32,7 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CHAT-NEW-02</sub>

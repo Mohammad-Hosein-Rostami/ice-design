@@ -10,7 +10,9 @@ You start a group call. One line tells how many invited people still ring, joine
 
 > No frame found. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Invited: 2 ringing, 1 joined, 1 declined, 0 missed"
 - The line with only some of the four numbers
@@ -29,5 +31,5 @@ You start a group call. One line tells how many invited people still ring, joine
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

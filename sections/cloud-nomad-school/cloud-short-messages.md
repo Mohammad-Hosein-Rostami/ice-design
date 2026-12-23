@@ -10,7 +10,9 @@ ICE Cloud is where people keep and share files. A short message (toast) says tha
 
 > Figma has a message for one item after most actions. We found no frame for many items at once, for a copy, or for "some were refused". Our words are shorter and leave out "Successfully".
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
+
+## Texts and states to check
 
 - "Copied"
 - "Moved" and "[number] items moved"
@@ -43,7 +45,7 @@ ICE Cloud is where people keep and share files. A short message (toast) says tha
 - [After sharing](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-42248)
 - [After copying a link](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78001)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-02</sub>

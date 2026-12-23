@@ -37,7 +37,7 @@ An API key lets other software use ICE for a person. On the Security page they m
 - [Nearest frame only: window style](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338)
 - [The copy message, short notices of the phone app](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.07.08</sub>

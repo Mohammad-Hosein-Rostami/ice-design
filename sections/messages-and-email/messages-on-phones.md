@@ -25,7 +25,7 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27506-191796)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.55.23</sub>

@@ -44,7 +44,7 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 - [Tips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931)
 - [Tour of My Hub](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-19765)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.62.19</sub>

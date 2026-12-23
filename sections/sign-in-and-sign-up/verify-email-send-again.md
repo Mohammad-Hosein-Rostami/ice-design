@@ -33,5 +33,5 @@ After sign-up a page tells the person to check their inbox. They can ask for the
 - [Sending again, drawn for a phone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076)
 - [The written rule for sending again](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222661)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

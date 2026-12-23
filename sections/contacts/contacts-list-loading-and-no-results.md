@@ -10,7 +10,9 @@ ICE Contacts is where people find other ICE users and keep the cards they shared
 
 > Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: "There isn't any data to show". Loading and error are built.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Loading: grey card shapes
 - More rows loading: a small spinner under the list
@@ -41,7 +43,7 @@ ICE Contacts is where people find other ICE users and keep the cards they shared
 - [Card requests all handled, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 - [Card holder tabs switched off, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475443)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.09.02, ICE-01.52.09, ICE-01.52.09.04</sub>

@@ -26,7 +26,7 @@ During the free period, a notice in ICE says that it is free for now and when th
 - Every organisation that joined during the free period is asked for a card.
 - At first only customers in the UK can buy, and they pay in pounds.
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.23.05, ICE-01.11.15</sub>

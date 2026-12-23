@@ -38,7 +38,7 @@ A person writes their own closing text once. ICE puts it into every new mail.
 
 - [Note about ready-made signatures for outside mailboxes. It is not this screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26185-474814)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.54.27</sub>

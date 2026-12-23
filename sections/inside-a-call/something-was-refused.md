@@ -10,7 +10,9 @@ You press something in a call and it is refused. A short message says so.
 
 > No frame found. "That contact is busy on another call" and "Upload Checksum Mismatch" go away, so please do not design them. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "Something Went Wrong. Please Try Again."
 - "Invalid Request. Please Try Again."
@@ -29,7 +31,7 @@ You press something in a call and it is refused. A short message says so.
 
 - "Invalid Request", "Call Conflict" and "Request Already Processed" are technical. Which plain words should replace them?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.53.47</sub>

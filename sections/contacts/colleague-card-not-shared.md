@@ -29,7 +29,7 @@ ICE Contacts will also list people from a person's own organisations who have no
 
 - What should the line say? For example: "More details show once they share their card with you."
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.52.01.09, ICE-01.52.01.02, ICE-01.52.01.08</sub>

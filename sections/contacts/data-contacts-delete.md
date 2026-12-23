@@ -10,7 +10,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 > Figma has the messages "Contact Deleted" and "Contact Restored", so they need no new drawing. The question, and an Undo that fails, are ours.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - The question: "Are You sure You want to delete This Contact?" with "Delete" and "Cancel"
 - Could not be deleted
@@ -28,7 +30,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Message with Undo](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-181871)
 - [Message with Undo, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-183184)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.56.13</sub>

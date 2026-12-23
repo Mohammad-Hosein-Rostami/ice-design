@@ -10,7 +10,9 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 > The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a "Read status" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - The box "Flagged only", off and on, if it stays
 - The folder entry for flagged mails

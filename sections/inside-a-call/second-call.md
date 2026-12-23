@@ -10,7 +10,9 @@ You are in a call and another person calls you. A small notice lets you decline,
 
 > The product owner chose this on purpose: there is a small notice for a second call, and a do-not-disturb setting. Figma has neither. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
+
+## Texts and states to check
 
 - "... is calling" and "Leave this call to answer, or decline", with "Decline" and "Keep ringing"
 - The short form, because the notice must be small
@@ -25,5 +27,5 @@ You are in a call and another person calls you. A small notice lets you decline,
 
 - [Nearest frame, not this part itself: the incoming call card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

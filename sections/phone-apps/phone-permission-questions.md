@@ -10,7 +10,9 @@ The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth
 
 > We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
+
+## Texts and states to check
 
 - A short ICE page or line before the question, if you want one
 - Camera, iPhone: "We need access to your camera to enable video calls with your team members." It leaves out scanning and photos
@@ -33,5 +35,5 @@ The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth
 - Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.
 - Which clear words should the camera, microphone and photos lines have?
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

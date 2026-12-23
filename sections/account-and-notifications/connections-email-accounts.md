@@ -10,7 +10,9 @@ On Connections a person adds their own email accounts to ICE and picks a default
 
 > Figma draws the first four toasts, and we use its words; today ICE shows shorter ones. The two about "Your Card" have no step in ICE yet. "Email Account Removed" is not drawn. Our choice so far: every row in the Non-Default tab has a Remove link.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Toast: "Your New Email Account has been Added Successfully"
 - Toast: "Your New Email Account has been Set as Default"

@@ -36,7 +36,7 @@ ICE Cloud is where people keep and share files. A person moves or copies files. 
 - [Short message after Duplicate](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-47917)
 - [Duplicate a folder](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76271)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: CLOUD-NEW-01</sub>

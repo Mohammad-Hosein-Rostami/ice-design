@@ -10,7 +10,9 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 
 > The words are not written yet.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Organisation: loading, failed, saved, no second Admin Controller yet
 - One member: loading, failed, no longer in the organisation, no roles yet, a suspended member
@@ -37,7 +39,7 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 - [Edit a staff member](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9573-196837)
 - [Edit a sponsored member](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9573-314661)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.03</sub>

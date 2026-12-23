@@ -10,7 +10,9 @@ What Account Settings and Billings and Plans show while they load, and when they
 
 > The message at the Country field is planned, not built. No picture exists.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Loading: grey bars in the shape of the form
 - Could not load: "Something went wrong. Please try again later." with the button "Try again"
@@ -29,7 +31,7 @@ What Account Settings and Billings and Plans show while they load, and when they
 - [Account Settings, the filled form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 - [Billing page, filled](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.07.23, ICE-01.99.55</sub>

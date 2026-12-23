@@ -30,7 +30,7 @@ A Nomad is a person who uses ICE without an organisation. On Explore they look t
 - [Nearest frame: Explore on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=48432-320944)
 - [Nearest frame: "Become a Nomad too" flow, where the first step explores organisations](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4146-158170)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.08</sub>

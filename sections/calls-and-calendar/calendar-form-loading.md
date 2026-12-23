@@ -10,7 +10,9 @@ When you open a call, an in-person meeting, a task or a reminder to edit it, the
 
 > Figma has no loading or error state for these forms. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - The form while it loads, with Save and Delete switched off
 - Could not load, with "Try again" and no form

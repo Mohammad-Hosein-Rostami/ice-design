@@ -58,7 +58,7 @@ The page where an Admin Controller (a person who runs the organisation in ICE) s
 - [To-do list for the admin pages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9457-190635)
 - [Style for the short messages: after a role change](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-207880)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.01.06, ICE-01.60.02, ICE-01.22.01</sub>

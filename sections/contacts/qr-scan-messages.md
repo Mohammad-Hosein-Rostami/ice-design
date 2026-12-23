@@ -10,7 +10,9 @@ People can scan each other's QR code to add a card to their card holder (the car
 
 > The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The "your own code" and "make a card first" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - You scanned your own code, planned text: "This is your own QR code."
 - You have no card yet, planned text: "Create your own card first, then scan again." with a link to My Card
@@ -41,7 +43,7 @@ People can scan each other's QR code to add a card to their card holder (the car
 - [Code too old, the warning itself](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961)
 - [Share back after a scan, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.03.03, ICE-01.52.03, ICE-01.52.07.01</sub>

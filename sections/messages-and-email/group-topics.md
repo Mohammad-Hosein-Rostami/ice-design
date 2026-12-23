@@ -47,7 +47,7 @@ A Collab Group is a group of ICE users who work together. Inside its chat, peopl
 - [New Category](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-471458)
 - [Messages tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-452613)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.57.04.01</sub>

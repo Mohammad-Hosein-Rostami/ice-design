@@ -29,7 +29,7 @@ The host puts one person's video in the big place on everybody's screen.
 - [The layout with two big speakers](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16586-386793)
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.22.02.16, ICE-01.06.05</sub>

@@ -10,7 +10,9 @@ Sponsored members (outside people an organisation brings in) see a shorter scan 
 
 > The product owner chose this on purpose: Sponsored members have no Data Contacts at launch. Built, but not released yet.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Scan page with two panels, on a computer
 - The same on a phone

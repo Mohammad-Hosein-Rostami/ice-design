@@ -37,7 +37,7 @@ The panel "Setting" in the More menu. It has more rows for sound and picture tha
 - [The picture settings, with the rows that are drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 - [The settings panel with the tab "Caption"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-217116)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.22.02.24</sub>

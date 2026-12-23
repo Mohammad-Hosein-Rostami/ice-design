@@ -8,7 +8,9 @@ Two emails tell a person that something important happened to their own account.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%3A%20password%20changed%20and%20account%20closed&part=MSG-NEW-05%20Emails%3A%20password%20changed%20and%20account%20closed)
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Password changed: subject "Your ICE password was changed"; text "Your ICE password was changed on [date]. If this was not you, reset your password now."
 - Password changed, planned addition: Planned: button "Set a New Password"
@@ -27,7 +29,7 @@ Two emails tell a person that something important happened to their own account.
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: MSG-NEW-05</sub>

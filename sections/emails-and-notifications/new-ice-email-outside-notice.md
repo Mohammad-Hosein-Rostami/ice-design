@@ -10,7 +10,9 @@ ICE has its own email inside. This would be a short email to the person's normal
 
 > Please wait with this one. The product owner decides first if ICE sends it at all: yes means people away from ICE hear of it; no means only the bell tells them.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
+
+## Texts and states to check
 
 - Planned: subject "You have a new email in ICE"; text "[name] sent you an email in ICE."; button "Open ICE Email"
 - The same on a phone
@@ -25,7 +27,7 @@ ICE has its own email inside. This would be a short email to the person's normal
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.08.09</sub>

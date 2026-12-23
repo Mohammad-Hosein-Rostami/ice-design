@@ -63,7 +63,7 @@ The menu entry "Modules" opens a list of the modules a person runs or may see. F
 - [Zone Controllers of one zone; follow this for naming a controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-273397)
 - [Activity Log; follow this for a module's activity and its download](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.60.10, ICE-01.60.10.01, ICE-01.60.10.02, ICE-01.60.10.03, ICE-01.60.10.04, ICE-01.60.10.05, ICE-01.60.10.06, ICE-01.60.10.07, ICE-01.60.10.09, ICE-01.60.10.10, ICE-01.60.10.11, ICE-01.60.10.12, ICE-01.60.10.13</sub>

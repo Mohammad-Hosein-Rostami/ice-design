@@ -33,7 +33,7 @@ A person who gets unpleasant or unwanted messages, calls or card requests can re
 
 - [Toast "Problem Reported Successfully". It is about a problem, not a person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.63.10</sub>

@@ -10,7 +10,9 @@ What the calls page shows while its lists load, when a search or filter finds no
 
 > The empty page is drawn. The spinner and the "nothing found" text are ours. Ships as built; the new design can come after launch.
 
-## Screens and states to draw
+Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - Loading: a round spinner in the place of each list, with no text
 - Nothing found in one list: a small picture and "There isn't any data to show"
@@ -30,5 +32,5 @@ What the calls page shows while its lists load, when a search or filter finds no
 
 - [The empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

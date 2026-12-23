@@ -35,5 +35,5 @@ In a chat a person holds the microphone to record, and attaches files and pictur
 
 - [Nearest frame: the field where people write, with the microphone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28089-211841)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

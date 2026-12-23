@@ -10,7 +10,9 @@ A short message (toast) in ICE Email that says an action worked.
 
 > The product owner chose this on purpose: flagging a mail shows no short message.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
+
+## Texts and states to check
 
 - "Email sent"
 - "Draft saved"
@@ -35,7 +37,7 @@ A short message (toast) in ICE Email that says an action worked.
 
 - [Short message in Email, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.54.14</sub>

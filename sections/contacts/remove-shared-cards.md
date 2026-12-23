@@ -10,7 +10,9 @@ After somebody accepted your card, you can take it back out of their card holder
 
 > Built with our own words.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
+
+## Texts and states to check
 
 - Button "Remove Shared Cards" on an accepted request
 - The question before it
@@ -31,7 +33,7 @@ After somebody accepted your card, you can take it back out of their card holder
 
 - [The question in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.52.24</sub>

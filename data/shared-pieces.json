@@ -89,7 +89,8 @@
      "device": "phone"
     }
    ],
-   "note": "Figma draws this window for some questions. The other questions use the same look with our own words."
+   "note": "Figma draws this window for some questions. The other questions use the same look with our own words.",
+   "size": "full"
   },
   {
    "id": "",
@@ -128,7 +129,8 @@
     "Which form should every screen use: \"Save Changes\" and \"Discard Changes\", or \"Cancel\" and \"Discard\"? The first lets a person save on the way out; the second is shorter."
    ],
    "pictures": [],
-   "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found."
+   "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found.",
+   "size": "full"
   },
   {
    "id": "",
@@ -236,7 +238,8 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, \"New In Person Meeting has been Set Successfully\" keeps Figma's words, and an edited meeting says \"In-person Meeting Updated\". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one?"
+   "note": "The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, \"New In Person Meeting has been Set Successfully\" keeps Figma's words, and an edited meeting says \"In-person Meeting Updated\". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one?",
+   "size": "full"
   },
   {
    "id": "",
@@ -310,7 +313,8 @@
      "device": "computer"
     }
    ],
-   "note": "Our choice so far: the general robot and one line wherever Figma has no empty page."
+   "note": "Our choice so far: the general robot and one line wherever Figma has no empty page.",
+   "size": "full"
   },
   {
    "id": "",
@@ -373,7 +377,8 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "",
@@ -438,7 +443,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the \"Save & Next\" button in setup turns while the cards load, with no text."
+   "note": "The product owner chose this on purpose: the \"Save & Next\" button in setup turns while the cards load, with no text.",
+   "size": "full"
   },
   {
    "id": "ICE-01.99.17",
@@ -505,7 +511,8 @@
      "device": "phone"
     }
    ],
-   "note": "Today some small panels in ICE Cloud and the admin pages use the full-page form; they will get the card form."
+   "note": "Today some small panels in ICE Cloud and the admin pages use the full-page form; they will get the card form.",
+   "size": "full"
   },
   {
    "id": "",
@@ -563,7 +570,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: a page a person may not open has its own page."
+   "note": "The product owner chose this on purpose: a page a person may not open has its own page.",
+   "size": "full"
   },
   {
    "id": "",
@@ -604,7 +612,8 @@
     "Should all of ICE show a banner when the connection is lost, or is a line at the failed action enough? A banner explains many failures at once, but it takes space on a phone."
    ],
    "pictures": [],
-   "note": "The banner for all of ICE is an idea that nobody has decided yet. For the product owner: do we want it at launch? The lines and the call banner exist today. No picture was found."
+   "note": "The banner for all of ICE is an idea that nobody has decided yet. For the product owner: do we want it at launch? The lines and the call banner exist today. No picture was found.",
+   "size": "full"
   },
   {
    "id": "",
@@ -678,7 +687,8 @@
      "device": "computer"
     }
    ],
-   "note": ""
+   "note": "",
+   "size": "full"
   },
   {
    "id": "",
@@ -726,7 +736,8 @@
      "device": "computer"
     }
    ],
-   "note": "Our choice so far: a toast with short words that name what was copied."
+   "note": "Our choice so far: a toast with short words that name what was copied.",
+   "size": "full"
   },
   {
    "id": "ICE-01.61.10",
@@ -780,7 +791,8 @@
     "Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: 1000 x 1000 pixels is advice, not a limit. For the product owner: the crop window says that a picture may be 2 MB, but ICE accepts more. Which size should people read? No picture of these pieces was found."
+   "note": "The product owner chose this on purpose: 1000 x 1000 pixels is advice, not a limit. For the product owner: the crop window says that a picture may be 2 MB, but ICE accepts more. Which size should people read? No picture of these pieces was found.",
+   "size": "full"
   },
   {
    "id": "",
@@ -823,7 +835,8 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: every zone a person may use is in the top bar, and one that is not made yet says \"coming soon\"."
+   "note": "The product owner chose this on purpose: every zone a person may use is in the top bar, and one that is not made yet says \"coming soon\".",
+   "size": "full"
   },
   {
    "id": "",
@@ -882,7 +895,8 @@
    "note": "The lines for a wrong code and for sign-up are built. The notice after a quiet time is not. The warning before the end is an idea; for the product owner: do we want it at launch?",
    "also": [
     "ICE-01.09.35"
-   ]
+   ],
+   "size": "full"
   }
  ]
 }

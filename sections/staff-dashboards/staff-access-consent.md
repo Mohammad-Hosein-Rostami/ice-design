@@ -50,7 +50,7 @@ ICE staff cannot read a customer's chats, emails, files or recordings on their o
 
 - [Nearest frame: admin Security page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.09.14</sub>

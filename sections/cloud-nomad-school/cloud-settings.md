@@ -47,7 +47,7 @@ ICE Cloud is where people keep and share files. Here the organisation decides ho
 
 - [Nearest frame: Storage page. Settings has no frame](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.19.01.06</sub>

@@ -38,7 +38,7 @@ Two more tabs beside the change log, only for ICE staff. "Visits" lists what sta
 - [Nearest frame: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 - [Early idea for audit and activity logs](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.03.15</sub>

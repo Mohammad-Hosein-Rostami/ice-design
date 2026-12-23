@@ -10,7 +10,9 @@ In the Staff step an admin deletes a role that uploaded people already have. ICE
 
 > Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
 
-## Screens and states to draw
+Small: small windows that ask something. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - Window for one role: "Are you sure you want to Delete this Role?", "Members hold this Role. Choose the Role they move to, then Delete."
 - Window for several roles: "Are you sure you want to Delete these Roles?", "Members hold these Roles. Choose the Role they all move to, then Delete."
@@ -33,7 +35,7 @@ In the Staff step an admin deletes a role that uploaded people already have. ICE
 - [The plain question, drawn, with No and Delete](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 - [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: SETUP-NEW-02</sub>

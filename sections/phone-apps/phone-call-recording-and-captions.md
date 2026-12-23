@@ -33,5 +33,5 @@ Everyone in a call is told when it is recorded. Captions show what people say as
 - [Recording a call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22741-144565)
 - [The caption lines](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42360-300885)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 

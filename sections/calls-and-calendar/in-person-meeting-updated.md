@@ -10,7 +10,9 @@ A short green message at the top after you make, change or delete something in t
 
 > The product owner chose this on purpose: the message for a new in-person meeting is word for word as in Figma, a changed one says "Updated", the others are short, and all sit 118 pixels from the top. Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
-## Screens and states to draw
+Small: short messages and texts. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
+
+## Texts and states to check
 
 - In-person meeting: "New In Person Meeting has been Set Successfully" (drawn), "In-person Meeting Updated"
 - ICE call: "Event Created", "Event Updated", "Event Deleted"

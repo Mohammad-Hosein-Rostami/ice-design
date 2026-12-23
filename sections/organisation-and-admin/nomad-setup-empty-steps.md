@@ -10,7 +10,9 @@ The row of steps in the setup of a Nomad (a person with no organisation) names t
 
 > Open for the product owner: the plan is to hide both steps until there is a page and payments have started. This waits for a final yes.
 
-## Screens and states to draw
+Small: small details on a page. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
+
+## Texts and states to check
 
 - The row with two steps, "Zone Selection" and "Go Live", each taking half of the width
 - Or: a Security page for a Nomad
@@ -34,7 +36,7 @@ The row of steps in the setup of a Nomad (a person with no organisation) names t
 - [Subscription Details: the name only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296572)
 - [Security: the name only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296574)
 
-*No picture yet.*
+*Not built yet, so there is no picture.*
 
 ---
 <sub>Our list number: ICE-01.12.04</sub>

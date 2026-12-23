@@ -36,7 +36,7 @@ Today ICE staff pick an organisation here and open it to help with its setup. Th
 
 - [Nearest frame: the profile picker next to it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 
-*No picture yet.*
+*Built. The picture is still to come.*
 
 ---
 <sub>Our list number: ICE-01.61.07</sub>
