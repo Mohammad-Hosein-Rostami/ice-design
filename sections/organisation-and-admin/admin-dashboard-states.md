@@ -13,10 +13,11 @@ The first page of Admin Control, with four number cards, the progress of the set
 ## Screens and states to draw
 
 - Number cards while loading
-- Number cards of a new organisation: all zero
-- One card could not be loaded, with "Try again", while the others work
+- Number cards of a new organisation: one active staff member, one administrator, the rest zero
+- The figures could not be loaded: one message with "Try again" for all of them, while the organisation card keeps working
 - Setup progress: not started, on the way, finished
-- Active administrators: only one person, and one who still has to accept
+- Active administrators: only one person, and one without a picture (initials)
+- The card with the last administrator activity when there is none: "no activity yet"
 - Quick actions for a person who may only look
 - The whole page could not be loaded
 - Phone layout
@@ -24,7 +25,8 @@ The first page of Admin Control, with four number cards, the progress of the set
 ## Rules the design must follow
 
 - The billing progress is hidden until payments start; this still waits for a final yes.
-- One card that fails does not stop the others.
+- All figures load together, so they fail together. The organisation card loads by itself.
+- An administrator who has not accepted yet is not in the list.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
@@ -35,4 +37,4 @@ The first page of Admin Control, with four number cards, the progress of the set
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.60.20</sub>
+<sub>Our list number: ICE-01.60.20, ICE-01.60.01.01</sub>

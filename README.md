@@ -14,7 +14,7 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 21 | 17 | 11 |
 | [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 27 |
 | [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 27 | 27 | 23 | 15 |
-| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 43 | 43 | 39 | 2 |
+| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 45 | 45 | 41 | 2 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 47 | 47 | 46 | 6 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 24 |
 | [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 0 |
@@ -25,7 +25,7 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 0 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
-| **All** | **516** | **516** | **410** | **107** |
+| **All** | **518** | **518** | **412** | **107** |
 <!-- /table -->
 
 ## How it works

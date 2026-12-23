@@ -37,12 +37,14 @@
 | [Waiting for the first Admin Controller: a page of its own](waiting-for-the-first-admin-controller.md) | Please draw | Not built yet | yes |  |
 | [Password again before giving admin rights or changing roles](password-again-for-admin-rights.md) | Please draw | Not built yet | yes |  |
 | [Hand over Admin Control](transfer-admin-control.md) | Please draw | Not built yet | yes |  |
-| [Admin: roles, zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |
+| [Admin: Roles & Permissions](roles-and-permissions.md) | Please draw | Not built yet | yes |  |
+| [Admin: zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |
 | [A module's own page, ICE Cloud first](module-page.md) | Please draw | Not built yet | yes |  |
 | [Admin: Security page and Activity Log](admin-security-and-activity.md) | Please draw | Not built yet | yes |  |
 | [Admin: the organisation's own look](customisation.md) | Please draw | Not built yet | yes |  |
 | [New versions of the Terms, and asking people to agree again](terms-versions.md) | Please draw | Not built yet | yes |  |
 | [My Hub: empty zone card, and contact card saved](my-hub-small-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [ICE operator: "Enter an organisation" in the side rail](operator-entry-in-the-rail.md) | Please draw | Not built yet | yes |  |
 | [Nomad with an organisation of their own: setup after the first step](nomad-own-organisation-setup.md) | Please draw | Waits for a decision | ? |  |
 | [Access of one person in one zone: Operator, Observer, No access](zone-access-levels.md) | Please draw | Not built yet | ? |  |
 | [Requests to join an organisation](join-requests.md) | Please draw | Not built yet | later |  |

@@ -900,17 +900,19 @@
    "launch": true,
    "draw": [
     "Number cards while loading",
-    "Number cards of a new organisation: all zero",
-    "One card could not be loaded, with \"Try again\", while the others work",
+    "Number cards of a new organisation: one active staff member, one administrator, the rest zero",
+    "The figures could not be loaded: one message with \"Try again\" for all of them, while the organisation card keeps working",
     "Setup progress: not started, on the way, finished",
-    "Active administrators: only one person, and one who still has to accept",
+    "Active administrators: only one person, and one without a picture (initials)",
+    "The card with the last administrator activity when there is none: \"no activity yet\"",
     "Quick actions for a person who may only look",
     "The whole page could not be loaded",
     "Phone layout"
    ],
    "rules": [
     "The billing progress is hidden until payments start; this still waits for a final yes.",
-    "One card that fails does not stop the others.",
+    "All figures load together, so they fail together. The organisation card loads by itself.",
+    "An administrator who has not accepted yet is not in the list.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
@@ -922,7 +924,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words of these states are not written yet. The card with the logo has its own part, \"Admin dashboard: organisation card and logo\". No picture was found."
+   "note": "The words of these states are not written yet. The card with the logo has its own part, \"Admin dashboard: organisation card and logo\". No picture was found.",
+   "also": [
+    "ICE-01.60.01.01"
+   ]
   },
   {
    "id": "ICE-01.22.01.05",
@@ -995,6 +1000,8 @@
     "For the Administration role: no Setup",
     "For a person who only takes care of bills",
     "An entry that is not ready yet, or hidden before Go Live",
+    "The entries \"Setup\" (after Dashboard) and \"Zone members\" (after Members), which the frame does not have",
+    "The admin entries in the window \"Edit My Sidebar\"",
     "The menu closed, and on a phone"
    ],
    "rules": [
@@ -1003,6 +1010,9 @@
     "Only the Admin Controller sees the Activity Log.",
     "Billing: the Admin Controller does everything; a billing contact only views and downloads invoices.",
     "Billing is hidden until payments start; this still waits for a final yes.",
+    "\"Admin Hub\" is renamed to \"Dashboard\".",
+    "An entry shows only when its page is ready and the person may open it.",
+    "Roles & Permissions, Zones and Activity Log are hidden before Go Live (our plan, not confirmed yet).",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
@@ -1010,6 +1020,10 @@
     {
      "label": "The side menu",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196904"
+    },
+    {
+     "label": "The menu itself",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463"
     }
    ],
    "questions": [],
@@ -1839,30 +1853,43 @@
    "note": "An older plan put this after launch; the newest decision is before launch."
   },
   {
-   "id": "ICE-01.09.05",
-   "slug": "roles-zones-modules",
-   "title": "Admin: roles, zones and modules, and turning a zone off",
-   "what": "After setup, an admin can change what each role may do, and turn zones and modules on or off. Turning off a zone that people use needs a clear warning first.",
+   "id": "ICE-01.09.05.01.02",
+   "also": [
+    "ICE-01.09.05.01",
+    "ICE-01.09.05.01.01",
+    "ICE-01.09.05.01.03",
+    "ICE-01.09.05.01.04",
+    "ICE-01.09.05.01.05"
+   ],
+   "slug": "roles-and-permissions",
+   "title": "Admin: Roles & Permissions",
+   "what": "After setup, the Admin Controller (the person who runs the organisation) adds, renames and deletes roles here, and decides what each role may do.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Turn off a zone: what members lose",
-    "Turn off a zone: confirm",
-    "The zone is off, with a way to turn it on again",
-    "Turn a zone on again: confirm, and the message that everything is back",
-    "Roles & Permissions: a change of a role shows what people win or lose",
-    "Roles & Permissions: loading, failed, saved",
-    "Zones: loading, failed, saved",
-    "Modules: loading, failed, saved",
+    "Role lists: loading, saved, and one list failed with \"Try again\" while the other works",
+    "Delete a role that people hold: \"Move Members to\" another role",
+    "Another admin renamed the role meanwhile: show the new name, save nothing",
+    "What a role may do: loading, and failed with \"Try again\"",
+    "A permission that follows the default looks different from a fixed yes or no",
+    "A person who may look but not change: no reason field, no Save",
+    "Change permissions: a field for the reason",
+    "A change that ICE refuses: the row is marked with its reason, the rest stays as typed",
+    "Before saving: what people win and what they lose through this role",
+    "Another admin changed the same role meanwhile: their changes are marked, then confirm again",
+    "Leave with unsaved changes: ask first",
+    "A role that nobody holds yet",
     "Phone layouts"
    ],
    "rules": [
-    "Turning a zone off hides it; its data is kept.",
-    "Turning a zone on again brings everything back.",
-    "The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).",
-    "Only the Admin Controller (the person who runs the organisation) uses these pages.",
-    "Module Controllers (people who run one module) are part of the launch.",
+    "Every staff role can be renamed and deleted, the standard ones too.",
+    "The four sponsored roles (Affiliate, Associate, Consultant, Partner) are fixed.",
+    "A role name is used once, in staff and sponsored roles together.",
+    "Rights add up: a person with two roles may keep a right that one role loses.",
+    "A change of permissions always needs a reason.",
+    "Changing a role asks for the password again.",
+    "The page is hidden before Go Live (our plan, not confirmed yet).",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
@@ -1871,6 +1898,60 @@
      "label": "Roles & Permissions",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209337"
     },
+    {
+     "label": "What a role may do",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9032-311832"
+    },
+    {
+     "label": "Edit a role, nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9713-205992"
+    },
+    {
+     "label": "Change permissions",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9713-284235"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The page has frames. The states here, the reason field and the \"wins and loses\" window have none. A standard role that was renamed gets no \"(custom)\" mark at launch, although the design text has one."
+  },
+  {
+   "id": "ICE-01.09.05",
+   "slug": "roles-zones-modules",
+   "title": "Admin: zones and modules, and turning a zone off",
+   "what": "After setup, an admin can turn zones and modules on or off. Turning off a zone that people use needs a clear warning first. Roles have their own part, \"Admin: Roles & Permissions\".",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Turn off a zone: what members lose",
+    "Turn off a zone: confirm",
+    "The zone is off, with a way to turn it on again",
+    "Turn a zone on again: confirm, and the message that everything is back",
+    "Zones: loading, failed, saved",
+    "Modules: loading, failed, saved",
+    "Start a zone that was never on: confirm, with the features that will be on",
+    "After the start: \"nobody runs this zone yet\"",
+    "A zone that must stay on: no switch, and a short reason",
+    "One zone: no Zone Controller found, and the zone is off",
+    "One zone: confirm before removing a Zone Controller",
+    "The Microsystem Zone: its module controllers, only to read",
+    "Phone layouts"
+   ],
+   "rules": [
+    "Turning a zone off hides it; its data is kept.",
+    "Turning a zone on again brings everything back.",
+    "The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).",
+    "Only the Admin Controller (the person who runs the organisation) uses these pages.",
+    "Module Controllers (people who run one module) are part of the launch.",
+    "Collaboration and the Microsystem Zone cannot be turned off.",
+    "A feature that was off before stays off when the zone comes back.",
+    "The features of one zone are shown there, not changed (our plan, not confirmed yet).",
+    "An Admin Controller cannot also be a Zone Controller.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
     {
      "label": "Zones",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8951-211602"
@@ -1906,6 +1987,10 @@
     {
      "label": "Add a Zone Controller, first window; it is not a turn-off question",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-270703"
+    },
+    {
+     "label": "Zone Controllers of one zone",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-273397"
     }
    ],
    "questions": [
@@ -1914,7 +1999,10 @@
    "pictures": [],
    "note": "The pages have frames; the warning has none. That data is kept, and what a new or renamed role can do, still wait for a final yes.",
    "also": [
-    "ICE-01.09.05.02"
+    "ICE-01.09.05.02",
+    "ICE-01.09.05.02.01",
+    "ICE-01.09.05.02.02",
+    "ICE-01.09.05.02.03"
    ]
   },
   {
@@ -2015,7 +2103,7 @@
     "Activity Log: loading, failed",
     "Activity Log: empty, and nothing found with these filters",
     "Activity Log: details of one event",
-    "Activity Log: export running, ready, failed",
+    "Activity Log: export running, ready, failed, too many events (choose a shorter time), and nothing to export",
     "Phone layouts"
    ],
    "rules": [
@@ -2028,6 +2116,9 @@
     "A trusted device skips two-step sign-in for 30 days.",
     "Changing a security setting and exporting data ask for the password again.",
     "The log can be filtered by category and date, and exported as a CSV file. The search box and the result filter of the design come after launch: today the log keeps only changes that worked, and it cannot be searched (our plan, not confirmed yet).",
+    "Each event is one plain sentence that names what it was about: \"turned off the Content zone\".",
+    "A person who left is shown as \"former member\".",
+    "On a phone each event is a card.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
@@ -2058,7 +2149,8 @@
    "note": "The three screens behind the Security page's buttons have no frame; we make simple ones first. The words are not written yet. The product owner chose this on purpose: every security switch of the design, and the admin extras that have no frame, come before launch.",
    "also": [
     "ICE-01.09.06.02",
-    "ICE-01.09.33"
+    "ICE-01.09.33",
+    "ICE-01.09.06.08"
    ]
   },
   {
@@ -2201,6 +2293,30 @@
    "questions": [],
    "pictures": [],
    "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". No picture was found."
+  },
+  {
+   "id": "ICE-01.09.37",
+   "also": [],
+   "slug": "operator-entry-in-the-rail",
+   "title": "ICE operator: \"Enter an organisation\" in the side rail",
+   "what": "An ICE operator is our own staff. They can enter a customer's organisation to help. The entry is in the account menu today; this adds it to the organisation pop-up in the side rail.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The organisation pop-up with \"Enter an organisation\" at the end",
+    "The same for an operator with no organisation of their own"
+   ],
+   "rules": [
+    "Only an ICE operator sees it.",
+    "It has the same words and icon as in the account menu.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "There is no frame. It follows the look of the pop-up's own rows."
   }
  ]
 }

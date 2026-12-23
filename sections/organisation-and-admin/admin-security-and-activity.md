@@ -20,7 +20,7 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 - Activity Log: loading, failed
 - Activity Log: empty, and nothing found with these filters
 - Activity Log: details of one event
-- Activity Log: export running, ready, failed
+- Activity Log: export running, ready, failed, too many events (choose a shorter time), and nothing to export
 - Phone layouts
 
 ## Rules the design must follow
@@ -34,6 +34,9 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 - A trusted device skips two-step sign-in for 30 days.
 - Changing a security setting and exporting data ask for the password again.
 - The log can be filtered by category and date, and exported as a CSV file. The search box and the result filter of the design come after launch: today the log keeps only changes that worked, and it cannot be searched (our plan, not confirmed yet).
+- Each event is one plain sentence that names what it was about: "turned off the Content zone".
+- A person who left is shown as "former member".
+- On a phone each event is a card.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
@@ -48,4 +51,4 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.06, ICE-01.09.06.02, ICE-01.09.33</sub>
+<sub>Our list number: ICE-01.09.06, ICE-01.09.06.02, ICE-01.09.33, ICE-01.09.06.08</sub>

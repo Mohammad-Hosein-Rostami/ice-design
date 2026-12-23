@@ -18,6 +18,8 @@ The menu at the left of every admin page. Figma draws it with ten entries and "A
 - For the Administration role: no Setup
 - For a person who only takes care of bills
 - An entry that is not ready yet, or hidden before Go Live
+- The entries "Setup" (after Dashboard) and "Zone members" (after Members), which the frame does not have
+- The admin entries in the window "Edit My Sidebar"
 - The menu closed, and on a phone
 
 ## Rules the design must follow
@@ -27,12 +29,16 @@ The menu at the left of every admin page. Figma draws it with ten entries and "A
 - Only the Admin Controller sees the Activity Log.
 - Billing: the Admin Controller does everything; a billing contact only views and downloads invoices.
 - Billing is hidden until payments start; this still waits for a final yes.
+- "Admin Hub" is renamed to "Dashboard".
+- An entry shows only when its page is ready and the person may open it.
+- Roles & Permissions, Zones and Activity Log are hidden before Go Live (our plan, not confirmed yet).
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
 ## In Figma
 
 - [The side menu](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196904)
+- [The menu itself](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463)
 
 *No picture yet.*
 
