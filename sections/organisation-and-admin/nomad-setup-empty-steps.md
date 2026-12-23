@@ -12,13 +12,14 @@ The row of steps in the setup of a Nomad (a person with no organisation) names t
 
 ## Screens and states to draw
 
-- The row of steps without these two names
+- The row with two steps, "Zone Selection" and "Go Live", each taking half of the width
 - Or: a Security page for a Nomad
 - Or: a Subscription Details page for a Nomad, later, when payments start
 
 ## Rules the design must follow
 
 - A step in the row always opens a page.
+- Planned: shapes, colours and height of the row stay as in Figma. Only the number of steps changes.
 - ICE is free for Nomads at launch.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
