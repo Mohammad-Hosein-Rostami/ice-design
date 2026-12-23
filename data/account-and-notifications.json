@@ -1559,7 +1559,7 @@
    "note": "The phone app frame has parts we no longer use, such as Go To and Clear. No picture exists."
   },
   {
-   "id": "ICE-01.45.05",
+   "id": "ICE-01.45.04",
    "slug": "memberships-without-school",
    "title": "My Memberships without School",
    "what": "Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.",

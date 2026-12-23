@@ -6,7 +6,7 @@
 
 Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%20without%20School&part=ICE-01.45.05%20My%20Memberships%20without%20School)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%20without%20School&part=ICE-01.45.04%20My%20Memberships%20without%20School)
 
 ## Screens and states to draw
 
@@ -34,4 +34,4 @@ Figma shows three cards: Innovation, School and Nomad (a person with no organisa
 <img src="../../pictures/account-and-notifications/memberships-without-school-01-phone.png" alt="Today, with School still there" width="300">
 
 ---
-<sub>Our list number: ICE-01.45.05</sub>
+<sub>Our list number: ICE-01.45.04</sub>

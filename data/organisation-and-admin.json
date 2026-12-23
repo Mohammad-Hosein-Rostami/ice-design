@@ -2057,7 +2057,6 @@
    "pictures": [],
    "note": "The three screens behind the Security page's buttons have no frame; we make simple ones first. The words are not written yet. The product owner chose this on purpose: every security switch of the design, and the admin extras that have no frame, come before launch.",
    "also": [
-    "ICE-01.09.06.01",
     "ICE-01.09.06.02",
     "ICE-01.09.33"
    ]

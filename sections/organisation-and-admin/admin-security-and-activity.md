@@ -48,4 +48,4 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.06, ICE-01.09.06.01, ICE-01.09.06.02, ICE-01.09.33</sub>
+<sub>Our list number: ICE-01.09.06, ICE-01.09.06.02, ICE-01.09.33</sub>
