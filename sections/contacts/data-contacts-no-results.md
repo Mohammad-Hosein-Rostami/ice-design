@@ -13,7 +13,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 ## Screens and states to draw
 
 - Search finds nothing: "No results for "<search>""
-- Filters match nothing: "No results found", with a way to clear them
+- Filters match nothing: "No results found", with the button "Clear search and filters"
 - Both on a phone
 
 ## Rules the design must follow
@@ -31,4 +31,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.12</sub>
+<sub>Our list number: ICE-01.56.12, ICE-01.52.09.05</sub>

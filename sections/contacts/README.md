@@ -7,8 +7,9 @@
 | [My Card: what other people can see](my-card-sharing-settings.md) | Please draw | Built with our own simple design | yes |  |
 | [Remove a card from your holder, and the notice to its owner](card-removed-notice.md) | Please draw | Not built yet | yes |  |
 | [QR code messages, and "saved your card" in the bell](qr-scan-messages.md) | Please draw | Built with our own simple design | yes |  |
-| [Business card scan is not available](card-scan-not-available.md) | Please choose | Not built yet | yes |  |
+| [Business card scan is not available](card-scan-not-available.md) | Please draw | Not built yet | yes |  |
 | [ICE Contacts lists: loading, error and nothing found](contacts-list-loading-and-no-results.md) | Please redesign | Built with our own simple design | yes |  |
+| [A colleague's card before they share it](colleague-card-not-shared.md) | Please draw | Not built yet | yes |  |
 | [Data Contacts: the Role field](data-contacts-role-field.md) | Please choose | Built with our own simple design | yes |  |
 | [Data Contacts: filter panel](data-contacts-filters.md) | Please redesign | Built with our own simple design | yes |  |
 | [Data Contacts: export button and sorting](data-contacts-export-and-sort.md) | Please draw | Built with our own simple design | yes | 1 |
@@ -32,11 +33,11 @@
 | [Page tips: the first pop-up](page-tips-welcome.md) | Please redesign | Built with our own simple design | yes |  |
 | [Share a card: short messages](share-card-messages.md) | Please redesign | Built with our own simple design | yes |  |
 | [ICE Contacts: when an action fails](contacts-failure-messages.md) | Please draw | Built with our own simple design | yes |  |
-| [Card details without the number of contacts](contact-count-left-out.md) | Please check and approve | Built with our own simple design | yes |  |
+| [Card details: Message, ICE Calls, and no number of contacts](contact-count-left-out.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Card requests I got: switch, loading and answered](received-card-requests.md) | Please redesign | Built with our own simple design | yes |  |
 | [Take back a card you shared](remove-shared-cards.md) | Please choose | Built with our own simple design | yes |  |
 | [My Card: short success messages](my-card-success-messages.md) | Please check and approve | Built with our own simple design | yes |  |
-| ["This may be a duplicate" while typing](duplicate-warning-while-typing.md) | Please draw | Not built yet | yes |  |
+| [Data Contacts: "this may be a duplicate" before saving](duplicate-warning-while-typing.md) | Please draw | Not built yet | yes |  |
 | [Card holder: one person's cards are loading](holder-card-loading.md) | Please redesign | Built with our own simple design | yes |  |
 | [Scanning: camera blocked, no picture, and hints](scan-camera-messages.md) | Please redesign | Built with our own simple design | yes |  |
 | [Scanning: short messages](scan-short-messages.md) | Please check and approve | Built with our own simple design | yes |  |

@@ -21,12 +21,13 @@ A card request asks another ICE user for their card. This window lists the reque
 - Loading, more rows loading, and could not load
 - "Previous" and "Next" under a long list
 - The same on a phone
+- No sent requests: its own text, without "Previous" and "Next"
 
 ## Rules the design must follow
 
 - A request can be sent again once, after 14 days.
 - Before that, the Resend button is switched off and shows the date it opens.
-- "No card requests yet" is for people who never had one. "No current card requests outstanding" is for people who had some.
+- Planned, for the page with requests a person got: "No card requests yet" shows when the person holds no card yet. "No current card requests outstanding" shows in all other cases. ICE does not remember if there ever was a request.
 
 ## In Figma
 
@@ -38,4 +39,4 @@ A card request asks another ICE user for their card. This window lists the reque
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.42, ICE-01.52.18</sub>
+<sub>Our list number: ICE-01.52.42, ICE-01.52.18, ICE-01.52.09.04</sub>

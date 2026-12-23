@@ -20,13 +20,14 @@ ICE Contacts is where people find other ICE users and keep the cards they shared
 - Too many requests: "Too many requests — wait before trying again"
 - Search finds nobody in the people list
 - Search finds nobody in the card holder
+- Search or filter with no result, in every list: "No results for "<search>"" with "Clear search and filters"
 - All of these on a phone
 
 ## Rules the design must follow
 
 - "Nothing found" after a search looks different from an empty list nobody has filled yet.
 - The dropdowns above the people list stay usable, also when the list is empty.
-- When the card holder is empty, its tabs are switched off.
+- When the card holder is empty, its two dropdowns are switched off. With a filter set they stay on, so the person can undo it.
 - The people list shows people from the person's own organisations only.
 
 ## In Figma
@@ -43,4 +44,4 @@ ICE Contacts is where people find other ICE users and keep the cards they shared
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.09.02, ICE-01.52.09</sub>
+<sub>Our list number: ICE-01.52.09.02, ICE-01.52.09, ICE-01.52.09.04</sub>

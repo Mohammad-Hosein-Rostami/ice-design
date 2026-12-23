@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
-**Please choose** · Not built yet · Needed for launch
+**Please draw** · Not built yet · Needed for launch
 
 People can take a photo of a paper business card, and ICE reads the details from it. This part is what they see when that service is not ready.
 
@@ -12,21 +12,22 @@ People can take a photo of a paper business card, and ICE reads the details from
 
 ## Screens and states to draw
 
-- The scan page without the business card option
-- Or: the option with a calm "not available right now" note
+- The business card panel with only "Add manually" and one line that scanning is not available
+- The panel while ICE checks if scanning works: the buttons show as loading
+- Scanning stops while the person takes the photos: the same line, with "Add manually"
 - Photo could not be read: "Could not read that image. Try another photo of the business card."
 - The same on a phone
 
 ## Rules the design must follow
 
-- Planned: the Scan button is hidden when scanning is not ready.
+- Planned: "Scan" and "Upload from gallery" are hidden when scanning is not ready.
 - A photo can be up to 10 MB.
 - When the text on the photo cannot be read, the scan stops and says so.
 - People can always add the details by hand instead.
 
 ## Questions for you
 
-- Hide the button, or show it with a note? Hiding is the plan and keeps the page clean. A note tells people the feature exists and will come back.
+- Is one line in the panel enough, or do you want a small picture with it?
 
 ## In Figma
 
@@ -38,4 +39,4 @@ People can take a photo of a paper business card, and ICE reads the details from
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.04.03, ICE-01.52.04</sub>
+<sub>Our list number: ICE-01.52.04.03, ICE-01.52.04, ICE-01.52.04.04, ICE-01.52.04.05</sub>

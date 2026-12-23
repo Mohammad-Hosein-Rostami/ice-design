@@ -32,4 +32,4 @@ The panel "Share My QR Code" on the scan page shows a person's own code, so othe
 <img src="../../pictures/contacts/my-qr-code-states-01-computer.png" alt="The panel on the left while the code loads">
 
 ---
-<sub>Our list number: ICE-01.52.03.05</sub>
+<sub>Our list number: ICE-01.52.03.05, ICE-01.52.03.06</sub>

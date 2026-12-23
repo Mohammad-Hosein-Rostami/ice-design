@@ -171,16 +171,17 @@
    "title": "Business card scan is not available",
    "what": "People can take a photo of a paper business card, and ICE reads the details from it. This part is what they see when that service is not ready.",
    "state": "not-built",
-   "need": "choose",
+   "need": "draw",
    "launch": true,
    "draw": [
-    "The scan page without the business card option",
-    "Or: the option with a calm \"not available right now\" note",
+    "The business card panel with only \"Add manually\" and one line that scanning is not available",
+    "The panel while ICE checks if scanning works: the buttons show as loading",
+    "Scanning stops while the person takes the photos: the same line, with \"Add manually\"",
     "Photo could not be read: \"Could not read that image. Try another photo of the business card.\"",
     "The same on a phone"
    ],
    "rules": [
-    "Planned: the Scan button is hidden when scanning is not ready.",
+    "Planned: \"Scan\" and \"Upload from gallery\" are hidden when scanning is not ready.",
     "A photo can be up to 10 MB.",
     "When the text on the photo cannot be read, the scan stops and says so.",
     "People can always add the details by hand instead."
@@ -204,18 +205,21 @@
     }
    ],
    "questions": [
-    "Hide the button, or show it with a note? Hiding is the plan and keeps the page clean. A note tells people the feature exists and will come back."
+    "Is one line in the panel enough, or do you want a small picture with it?"
    ],
    "pictures": [],
    "note": "The \"could not be read\" message is built. The \"not available\" state is not; today people see a general message. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
-    "ICE-01.52.04"
+    "ICE-01.52.04",
+    "ICE-01.52.04.04",
+    "ICE-01.52.04.05"
    ]
   },
   {
    "id": "ICE-01.52.09.02",
    "also": [
-    "ICE-01.52.09"
+    "ICE-01.52.09",
+    "ICE-01.52.09.04"
    ],
    "slug": "contacts-list-loading-and-no-results",
    "title": "ICE Contacts lists: loading, error and nothing found",
@@ -232,12 +236,13 @@
     "Too many requests: \"Too many requests — wait before trying again\"",
     "Search finds nobody in the people list",
     "Search finds nobody in the card holder",
+    "Search or filter with no result, in every list: \"No results for \"<search>\"\" with \"Clear search and filters\"",
     "All of these on a phone"
    ],
    "rules": [
     "\"Nothing found\" after a search looks different from an empty list nobody has filled yet.",
     "The dropdowns above the people list stay usable, also when the list is empty.",
-    "When the card holder is empty, its tabs are switched off.",
+    "When the card holder is empty, its two dropdowns are switched off. With a filter set they stay on, so the person can undo it.",
     "The people list shows people from the person's own organisations only."
    ],
    "figma": [
@@ -277,6 +282,38 @@
    "questions": [],
    "pictures": [],
    "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built."
+  },
+  {
+   "id": "ICE-01.52.01.09",
+   "also": [
+    "ICE-01.52.01.02",
+    "ICE-01.52.01.08"
+   ],
+   "slug": "colleague-card-not-shared",
+   "title": "A colleague's card before they share it",
+   "what": "ICE Contacts will also list people from a person's own organisations who have not shared their card yet. This part is the row in the list and the window that opens from it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The person in the list: picture, name, role and company",
+    "The window: the same few details, a line that says more shows once they share, and the button to share a card",
+    "After sending: the request waits for an answer",
+    "They accepted: the full card shows",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Only people from the person's own organisations show. Nobody else is listed.",
+    "No email, number, website or Bio shows before they share.",
+    "No Message and no ICE Calls in this window yet.",
+    "No rows with a dash for the hidden details."
+   ],
+   "figma": [],
+   "questions": [
+    "What should the line say? For example: \"More details show once they share their card with you.\""
+   ],
+   "pictures": [],
+   "note": "The product owner chose who is listed. We have no frame for this window; if you already drew it, tell us where."
   },
   {
    "id": "ICE-01.56.01.01",
@@ -905,12 +942,13 @@
     "Could not resend, and could not cancel",
     "Loading, more rows loading, and could not load",
     "\"Previous\" and \"Next\" under a long list",
-    "The same on a phone"
+    "The same on a phone",
+    "No sent requests: its own text, without \"Previous\" and \"Next\""
    ],
    "rules": [
     "A request can be sent again once, after 14 days.",
     "Before that, the Resend button is switched off and shows the date it opens.",
-    "\"No card requests yet\" is for people who never had one. \"No current card requests outstanding\" is for people who had some."
+    "Planned, for the page with requests a person got: \"No card requests yet\" shows when the person holds no card yet. \"No current card requests outstanding\" shows in all other cases. ICE does not remember if there ever was a request."
    ],
    "figma": [
     {
@@ -934,7 +972,8 @@
    "pictures": [],
    "note": "The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures.",
    "also": [
-    "ICE-01.52.18"
+    "ICE-01.52.18",
+    "ICE-01.52.09.04"
    ]
   },
   {
@@ -1028,7 +1067,7 @@
    "launch": true,
    "draw": [
     "Search finds nothing: \"No results for \"<search>\"\"",
-    "Filters match nothing: \"No results found\", with a way to clear them",
+    "Filters match nothing: \"No results found\", with the button \"Clear search and filters\"",
     "Both on a phone"
    ],
    "rules": [
@@ -1052,7 +1091,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The first-use page is drawn already, so it needs no work here."
+   "note": "The first-use page is drawn already, so it needs no work here.",
+   "also": [
+    "ICE-01.52.09.05"
+   ]
   },
   {
    "id": "ICE-01.56.13",
@@ -1334,18 +1376,23 @@
   {
    "id": "ICE-01.52.08",
    "slug": "contact-count-left-out",
-   "title": "Card details without the number of contacts",
-   "what": "Figma shows a line such as \"53 Contacts\" in a person's card details. ICE does not have this number, so the line shows only a dash today.",
+   "title": "Card details: Message, ICE Calls, and no number of contacts",
+   "what": "Figma shows a line such as \"53 Contacts\" in a person's card details. ICE does not have this number, so the line shows only a dash today. The same window gets working Message and ICE Calls rows.",
    "state": "built",
    "need": "approve",
    "launch": true,
    "draw": [
     "Card details without the line, with the space closed up",
-    "The same on My Card, which has the line too"
+    "The same on My Card, which has the line too",
+    "Message and ICE Calls as rows to press, when the person allowed them",
+    "The same two rows as plain text, when they are not allowed, and on a person's own card",
+    "A card with several phone numbers, emails and websites: all of them show, and the card scrolls"
    ],
    "rules": [
     "Planned: the line is left out at launch.",
-    "No made-up number and no dash."
+    "No made-up number and no dash.",
+    "Planned: a call from a card starts with sound only.",
+    "A kind of detail with nothing in it keeps one row with a dash."
    ],
    "figma": [
     {
@@ -1355,7 +1402,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.52.08.01"
+   ]
   },
   {
    "id": "ICE-01.52.34",
@@ -1516,20 +1566,22 @@
   {
    "id": "ICE-01.52.01.04",
    "slug": "duplicate-warning-while-typing",
-   "title": "\"This may be a duplicate\" while typing",
-   "what": "When a person types a card or a Data Contact (a private record about somebody who may not use ICE) that looks like one they already have, a notice tells them.",
+   "title": "Data Contacts: \"this may be a duplicate\" before saving",
+   "what": "A Data Contact is a private record about somebody who may not use ICE. When a person saves one that looks like a record they already have, a window tells them first.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "The notice in the card form",
-    "The notice in the form after a scan",
-    "The notice in the form for a new Data Contact",
+    "The window on save: it names the record that is already there, with \"go back\" and \"save anyway\"",
+    "Company and Role with the required mark, and the hint that a dash is fine for an unknown role",
+    "A scan that found no company or role: both fields are marked",
     "The same on a phone"
    ],
    "rules": [
-    "The notice only warns. The person can always save.",
-    "Company and role are required. A dash is allowed when there is no role.",
+    "The window only warns. The person can always save.",
+    "Planned: a duplicate has the same email or the same mobile number.",
+    "Company and role are required. A dash is allowed for the role, not for the company.",
+    "The same window is used in every form: add, edit, one upload, a card by hand, and after a scan.",
     "The file check already says \"This Data Contact may be a Duplicate\". The same words can be used here."
    ],
    "figma": [
@@ -1543,10 +1595,14 @@
     }
    ],
    "questions": [
-    "Should the notice link to the record that is already there? It helps people compare, but it takes them away from the form."
+    "Should the window link to the record that is already there? It helps people compare, but it takes them away from the form."
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: company and role are required, and a duplicate gives a warning only."
+   "note": "The product owner chose this on purpose: company and role are required, and a duplicate gives a warning only. The plan changed: the warning comes on save, not while typing.",
+   "also": [
+    "ICE-01.52.01.05",
+    "ICE-01.52.01.06"
+   ]
   },
   {
    "id": "ICE-01.52.33",
@@ -1680,7 +1736,10 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: a code ends after 24 hours. Loading and could not load are built; the too old state is not. Still open for the product owner: is there also a button to make a new code at any time, or does the code only change after 24 hours?"
+   "note": "The product owner chose this on purpose: a code ends after 24 hours. Loading and could not load are built; the too old state is not. Still open for the product owner: is there also a button to make a new code at any time, or does the code only change after 24 hours?",
+   "also": [
+    "ICE-01.52.03.06"
+   ]
   },
   {
    "id": "ICE-01.56.18",
