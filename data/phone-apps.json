@@ -1373,8 +1373,14 @@
     "Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.",
     "Which clear words should the camera, microphone and photos lines have?"
    ],
-   "pictures": [],
-   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.",
+   "pictures": [
+    {
+     "src": "pictures/phone-apps/phone-permission-questions-01-phone.png",
+     "caption": "The first question on an iPhone: \"ICE\" Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why.",
+     "device": "phone"
+    }
+   ],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where. More pictures of this part are coming.",
    "size": "small",
    "kind": "question"
   },

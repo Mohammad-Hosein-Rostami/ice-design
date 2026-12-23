@@ -33,13 +33,13 @@
 | [Page tips: the first pop-up](page-tips-welcome.md) | Please redesign | Built with our own simple design | yes |  |
 | [Share a card: short messages](share-card-messages.md) | Please redesign | Built with our own simple design | yes |  |
 | [ICE Contacts: when an action fails](contacts-failure-messages.md) | Please draw | Built with our own simple design | yes |  |
-| [Card details: Message, ICE Calls, and no number of contacts](contact-count-left-out.md) | Please check and approve | Built with our own simple design | yes |  |
+| [Card details: Message, ICE Calls, and no number of contacts](contact-count-left-out.md) | Please check and approve | Built with our own simple design | yes | 2 |
 | [Card requests I got: switch, loading and answered](received-card-requests.md) | Please redesign | Built with our own simple design | yes |  |
 | [Take back a card you shared](remove-shared-cards.md) | Please choose | Built with our own simple design | yes |  |
 | [My Card: short success messages](my-card-success-messages.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Data Contacts: "this may be a duplicate" before saving](duplicate-warning-while-typing.md) | Please draw | Not built yet | yes |  |
 | [Card holder: one person's cards are loading](holder-card-loading.md) | Please redesign | Built with our own simple design | yes |  |
-| [Scanning: camera blocked, no picture, and hints](scan-camera-messages.md) | Please redesign | Built with our own simple design | yes |  |
+| [Scanning: camera blocked, no picture, and hints](scan-camera-messages.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Scanning: short messages](scan-short-messages.md) | Please check and approve | Built with our own simple design | yes |  |
 | [My QR code: loading, failed and too old](my-qr-code-states.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Scan page for Sponsored members](scan-page-sponsored-members.md) | Please check and approve | Built with our own simple design | yes | 1 |

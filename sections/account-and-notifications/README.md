@@ -6,18 +6,18 @@
 |---|---|---|---|---|
 | [Extra rows in the account menu](sidebar-extra-rows.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Refresh buttons in the page headers](header-refresh-buttons.md) | Please choose | Built with our own simple design | yes | 3 |
-| [Account Settings and Billing: loading and could not load](account-pages-loading-error.md) | Please redesign | Built with our own simple design | yes |  |
+| [Account Settings and Billing: loading and could not load](account-pages-loading-error.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Change your phone number: the code window](phone-change-code.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [Remove your phone number](phone-remove.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Time zone in Account Settings](time-zone.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Download my data](download-my-data.md) | Please draw | Not built yet | yes |  |
 | [Delete your account: the password field](delete-account-password.md) | Please redesign | Built with our own simple design | yes | 5 |
 | [My Memberships: several organisations side by side](memberships-many-organisations.md) | Please redesign | Built with our own simple design | yes | 5 |
-| [My Memberships: suspended card and Zone Control card](memberships-suspended-and-zone.md) | Please redesign | Built with our own simple design | yes |  |
+| [My Memberships: suspended card and Zone Control card](memberships-suspended-and-zone.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [My Memberships: loading, empty and could not load](memberships-loading-empty-error.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [Notifications tab: the Mute row](notifications-mute.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Notifications tab: loading and could not load](notifications-loading-error.md) | Please redesign | Built with our own simple design | yes | 2 |
-| [Notifications tab: saved, reset and blocked browser](notifications-saved-and-blocked-browser.md) | Please redesign | Built with our own simple design | yes |  |
+| [Notifications tab: saved, reset and blocked browser](notifications-saved-and-blocked-browser.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Connections: apps with access](apps-with-access.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Reset your password while signed in](reset-password-signed-in.md) | Please redesign | Built with our own simple design | yes | 5 |
 | [Security: the Sign-in card](security-sign-in-card.md) | Please redesign | Built with our own simple design | yes | 3 |

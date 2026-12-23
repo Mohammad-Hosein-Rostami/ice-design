@@ -39,7 +39,7 @@
 | [Inside a call on a phone: the chat when empty, failed, and with files](phone-call-chat.md) | Please redesign | Built with our own simple design | later |  |
 | [Inside a call on a phone: polls, breakout rooms and connection numbers](phone-call-tools-not-decided.md) | Please draw | Waits for a decision | later |  |
 | [Inside a call on a phone: the settings nobody drew](phone-call-settings.md) | Please redesign | Built with our own simple design | later |  |
-| [Questions the phone asks: camera, microphone, contacts, photos and more](phone-permission-questions.md) | Please draw | Built with our own simple design | later |  |
+| [Questions the phone asks: camera, microphone, contacts, photos and more](phone-permission-questions.md) | Please draw | Built with our own simple design | later | 1 |
 | [The person said no to camera, microphone or notifications](phone-permission-refused.md) | Please draw | Built with our own simple design | later |  |
 | [Outside the app: incoming, running and missed calls, and alerts](phone-locked-screen-calls-and-alerts.md) | Please redesign | Built with our own simple design | later |  |
 | [Small call window over other apps](phone-small-call-window.md) | Please draw | Built with our own simple design | later |  |

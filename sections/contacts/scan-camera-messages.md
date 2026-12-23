@@ -8,7 +8,7 @@ Messages over the camera while a person scans a QR code or a paper business card
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Scanning%3A%20camera%20blocked%2C%20no%20picture%2C%20and%20hints&part=ICE-01.52.03.04%20Scanning%3A%20camera%20blocked%2C%20no%20picture%2C%20and%20hints)
 
-> All are built. The note in Figma may name the three hints, but no drawn screen for them was found.
+> All are built. The note in Figma may name the three hints, but no drawn screen for them was found. More pictures of this part are coming.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 
@@ -35,7 +35,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Another warning over the camera, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-458916)
 - [List of scan errors, a note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31085-443510)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Scanning a business card with the camera blocked. Both frames, front and reverse side, say "Camera access is required to scan your business card. Allow camera permission in your browser settings."** (computer)
+
+<img src="../../pictures/contacts/scan-camera-messages-01-computer.png" alt="Scanning a business card with the camera blocked. Both frames, front and reverse side, say 'Camera access is required to scan your business card. Allow camera permission in your browser settings.'">
 
 ---
 <sub>Our list number: ICE-01.52.03.04, ICE-01.52.03.02</sub>

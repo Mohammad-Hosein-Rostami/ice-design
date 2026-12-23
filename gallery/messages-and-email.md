@@ -42,6 +42,12 @@
 
 <img src="../pictures/messages-and-email/email-on-phones-02-computer.png" alt="Mail list at tablet width">
 
+## [Email: empty and loading](../sections/messages-and-email/email-empty-and-loading.md)
+
+**ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-01-computer.png" alt="ICE Email with no mail chosen yet: the list of mails, and on the right side 'Select a conversation to read its messages'.">
+
 ## [Messages: search bar above the chats](../sections/messages-and-email/messages-search-bar.md)
 
 **Search field above the chats** (computer)

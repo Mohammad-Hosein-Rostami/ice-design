@@ -38,6 +38,22 @@
 
 <img src="../pictures/contacts/add-card-by-hand-01-computer.png" alt="One of the two: the card form">
 
+## [Card details: Message, ICE Calls, and no number of contacts](../sections/contacts/contact-count-left-out.md)
+
+**My Card today: "Message" and "ICE Calls" are plain text on the person's own card, and the line for the number of contacts still shows only a dash.** (computer)
+
+<img src="../pictures/contacts/contact-count-left-out-01-computer.png" alt="My Card today: 'Message' and 'ICE Calls' are plain text on the person's own card, and the line for the number of contacts still shows only a dash.">
+
+**My Card today for a sponsored member: the same plain "Message" and "ICE Calls" rows, and the dash in place of the number of contacts.** (computer)
+
+<img src="../pictures/contacts/contact-count-left-out-02-computer.png" alt="My Card today for a sponsored member: the same plain 'Message' and 'ICE Calls' rows, and the dash in place of the number of contacts.">
+
+## [Scanning: camera blocked, no picture, and hints](../sections/contacts/scan-camera-messages.md)
+
+**Scanning a business card with the camera blocked. Both frames, front and reverse side, say "Camera access is required to scan your business card. Allow camera permission in your browser settings."** (computer)
+
+<img src="../pictures/contacts/scan-camera-messages-01-computer.png" alt="Scanning a business card with the camera blocked. Both frames, front and reverse side, say 'Camera access is required to scan your business card. Allow camera permission in your browser settings.'">
+
 ## [My QR code: loading, failed and too old](../sections/contacts/my-qr-code-states.md)
 
 **The panel on the left while the code loads** (computer)

@@ -252,7 +252,9 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 - Is the empty email page in Figma final, and is it for every folder?
 
-*Built. The picture is still to come.*
+**ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-01-computer.png" alt="ICE Email with no mail chosen yet: the list of mails, and on the right side 'Select a conversation to read its messages'.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-empty-and-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)</sub>
 

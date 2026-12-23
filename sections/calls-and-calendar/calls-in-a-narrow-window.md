@@ -8,7 +8,7 @@ The website's calls page, calendar, drawers and forms in a small window or in a 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20page%20and%20its%20drawers%20on%20a%20narrow%20screen&part=Calls%20page%20and%20its%20drawers%20on%20a%20narrow%20screen)
 
-> The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal.
+> The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -31,5 +31,21 @@ The website's calls page, calendar, drawers and forms in a small window or in a 
 - [Nearest frame, not this part itself: the phone's calendar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=39752-274751)
 - [Nearest frame, not this part itself: the phone's call history card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37148-305678)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The New Call menu open in a phone browser: "Individual Call", "Group Call", "Schedule Meeting" and "Calendar" (October build).** (phone)
+
+<img src="../../pictures/calls-and-calendar/calls-in-a-narrow-window-01-phone.png" alt="The New Call menu open in a phone browser: 'Individual Call', 'Group Call', 'Schedule Meeting' and 'Calendar' (October build)." width="300">
+
+**The calendar in a phone browser, day view: the filters are stacked above the hours, with a red line at the time now (October build).** (phone)
+
+<img src="../../pictures/calls-and-calendar/calls-in-a-narrow-window-02-phone.png" alt="The calendar in a phone browser, day view: the filters are stacked above the hours, with a red line at the time now (October build)." width="300">
+
+**The calendar in a phone browser, week view: only part of the week fits beside the hours (October build).** (phone)
+
+<img src="../../pictures/calls-and-calendar/calls-in-a-narrow-window-03-phone.png" alt="The calendar in a phone browser, week view: only part of the week fits beside the hours (October build)." width="300">
+
+**The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build).** (phone)
+
+<img src="../../pictures/calls-and-calendar/calls-in-a-narrow-window-04-phone.png" alt="The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build)." width="300">
 

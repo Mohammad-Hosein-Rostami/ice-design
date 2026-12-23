@@ -45,3 +45,9 @@
 **Phone** (phone)
 
 <img src="../pictures/organisation-and-admin/setup-security-step-06-phone.png" alt="Phone" width="300">
+
+## [My Hub: empty zone card, and contact card saved](../sections/organisation-and-admin/my-hub-small-states.md)
+
+**My Hub with the window "Setting Up My Contact Card" open. Fields that are switched off say "Only Admin Control can edit disabled fields".** (computer)
+
+<img src="../pictures/organisation-and-admin/my-hub-small-states-01-computer.png" alt="My Hub with the window 'Setting Up My Contact Card' open. Fields that are switched off say 'Only Admin Control can edit disabled fields'.">

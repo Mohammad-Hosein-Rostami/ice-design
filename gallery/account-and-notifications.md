@@ -26,6 +26,16 @@
 
 <img src="../pictures/account-and-notifications/header-refresh-buttons-03-phone.png" alt="On a phone Refresh takes the full width" width="300">
 
+## [Account Settings and Billing: loading and could not load](../sections/account-and-notifications/account-pages-loading-error.md)
+
+**Account Settings on a computer when two parts could not load: "Support is not available right now. Try again later." with "Try again", and two red messages at the top.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-01-computer.png" alt="Account Settings on a computer when two parts could not load: 'Support is not available right now. Try again later.' with 'Try again', and two red messages at the top.">
+
+**The same Account Settings page on a phone: two parts could not load, with "Try again" and red messages at the top.** (phone)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
+
 ## [Change your phone number: the code window](../sections/account-and-notifications/phone-change-code.md)
 
 **Code window over the edit drawer** (computer)
@@ -112,6 +122,20 @@
 
 <img src="../pictures/account-and-notifications/memberships-many-organisations-05-phone.png" alt="Three organisations on a phone; names are cut" width="300">
 
+## [My Memberships: suspended card and Zone Control card](../sections/account-and-notifications/memberships-suspended-and-zone.md)
+
+**My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its "Admin Control" card.** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-suspended-and-zone-01-computer.png" alt="My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its 'Admin Control' card.">
+
+**The same membership cards on a phone, one below the other, with the "Admin Control" cards.** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-suspended-and-zone-02-phone.png" alt="The same membership cards on a phone, one below the other, with the 'Admin Control' cards." width="300">
+
+**My Memberships on a phone for a person with one Innovation ECOSystem and its "Admin Control" card.** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png" alt="My Memberships on a phone for a person with one Innovation ECOSystem and its 'Admin Control' card." width="300">
+
 ## [My Memberships: loading, empty and could not load](../sections/account-and-notifications/memberships-loading-empty-error.md)
 
 **Could not load** (computer)
@@ -145,6 +169,12 @@
 **Could not load, on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/notifications-loading-error-02-phone.png" alt="Could not load, on a phone" width="300">
+
+## [Notifications tab: saved, reset and blocked browser](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md)
+
+**Notifications tab on a phone: "We need Permission from your Browser to Show Notifications" with "Request Permission", and "All Enabled" beside each zone.** (phone)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png" alt="Notifications tab on a phone: 'We need Permission from your Browser to Show Notifications' with 'Request Permission', and 'All Enabled' beside each zone." width="300">
 
 ## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
 

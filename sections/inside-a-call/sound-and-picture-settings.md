@@ -8,7 +8,7 @@ The panel "Setting" in the More menu. It has more rows for sound and picture tha
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Settings%3A%20sound%20and%20picture&part=ICE-01.22.02.24%20Settings%3A%20sound%20and%20picture)
 
-> The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -37,7 +37,11 @@ The panel "Setting" in the More menu. It has more rows for sound and picture tha
 - [The picture settings, with the rows that are drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 - [The settings panel with the tab "Caption"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-217116)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The sound part of the call settings on a phone: microphone, volume, speaker, the "Microphone level" bar and "Test speaker". The "Caption" tab is no longer there (October build).** (phone)
+
+<img src="../../pictures/inside-a-call/sound-and-picture-settings-01-phone.png" alt="The sound part of the call settings on a phone: microphone, volume, speaker, the 'Microphone level' bar and 'Test speaker'. The 'Caption' tab is no longer there (October build)." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.24</sub>

@@ -12,7 +12,7 @@
 | [Email: dialogs while writing](email-writing-dialogs.md) | Please redesign | Built with our own simple design | yes |  |
 | [Email: delete a draft](email-delete-draft.md) | Please draw | Not built yet | yes |  |
 | [Email on phones and tablets](email-on-phones.md) | Please redesign | Built with our own simple design | yes | 2 |
-| [Email: empty and loading](email-empty-and-loading.md) | Please redesign | Built with our own simple design | yes |  |
+| [Email: empty and loading](email-empty-and-loading.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Email: short messages after an action](email-success-messages.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Email: choosing the receivers](email-recipients.md) | Please redesign | Built with our own simple design | yes |  |
 | [Email: attached files](email-attachments.md) | Please redesign | Built with our own simple design | yes |  |

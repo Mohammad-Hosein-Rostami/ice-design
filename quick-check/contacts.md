@@ -231,7 +231,9 @@ Messages over the camera while a person scans a QR code or a paper business card
 - Hint, part of the code is hidden: "Part of the QR code is covered or damaged. Uncover it or use an intact code."
 - All of these on a phone
 
-*Built. The picture is still to come.*
+**Scanning a business card with the camera blocked. Both frames, front and reverse side, say "Camera access is required to scan your business card. Allow camera permission in your browser settings."** (computer)
+
+<img src="../pictures/contacts/scan-camera-messages-01-computer.png" alt="Scanning a business card with the camera blocked. Both frames, front and reverse side, say 'Camera access is required to scan your business card. Allow camera permission in your browser settings.'">
 
 <sub>[Rules and Figma links](../sections/contacts/scan-camera-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Scanning%3A%20camera%20blocked%2C%20no%20picture%2C%20and%20hints&part=ICE-01.52.03.04%20Scanning%3A%20camera%20blocked%2C%20no%20picture%2C%20and%20hints)</sub>
 
@@ -485,7 +487,13 @@ Figma shows a line such as "53 Contacts" in a person's card details. ICE does no
 - The same two rows as plain text, when they are not allowed, and on a person's own card
 - A card with several phone numbers, emails and websites: all of them show, and the card scrolls
 
-*Built. The picture is still to come.*
+**My Card today: "Message" and "ICE Calls" are plain text on the person's own card, and the line for the number of contacts still shows only a dash.** (computer)
+
+<img src="../pictures/contacts/contact-count-left-out-01-computer.png" alt="My Card today: 'Message' and 'ICE Calls' are plain text on the person's own card, and the line for the number of contacts still shows only a dash.">
+
+**My Card today for a sponsored member: the same plain "Message" and "ICE Calls" rows, and the dash in place of the number of contacts.** (computer)
+
+<img src="../pictures/contacts/contact-count-left-out-02-computer.png" alt="My Card today for a sponsored member: the same plain 'Message' and 'ICE Calls' rows, and the dash in place of the number of contacts.">
 
 <sub>[Rules and Figma links](../sections/contacts/contact-count-left-out.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts&part=ICE-01.52.08%20Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts)</sub>
 

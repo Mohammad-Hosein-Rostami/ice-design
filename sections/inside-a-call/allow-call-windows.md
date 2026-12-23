@@ -8,7 +8,7 @@ The browser must allow small windows before an incoming call can open in one. Th
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Allow%20call%20windows%3A%20the%20pop-up%20permission%20step&part=Allow%20call%20windows%3A%20the%20pop-up%20permission%20step)
 
-> The product owner chose this on purpose: there is a step "Enable call windows" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: there is a step "Enable call windows" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -30,5 +30,9 @@ The browser must allow small windows before an incoming call can open in one. Th
 
 - [Nearest frame, not this part itself: the calls page, where the offer stands at the top](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The step that asks for call windows, blocked by the browser: "Pop-ups are blocked for this site" in red, how to allow them, and "Check again" (phone browser, October build).** (phone)
+
+<img src="../../pictures/inside-a-call/allow-call-windows-01-phone.png" alt="The step that asks for call windows, blocked by the browser: 'Pop-ups are blocked for this site' in red, how to allow them, and 'Check again' (phone browser, October build)." width="300">
 

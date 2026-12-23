@@ -36,6 +36,34 @@
 
 <img src="../pictures/calls-and-calendar/call-cards-people-and-buttons-01-computer.png" alt="The calls page as built, with two scheduled cards. The count still reads 'Contacts'">
 
+## [Calls page and its drawers on a narrow screen](../sections/calls-and-calendar/calls-in-a-narrow-window.md)
+
+**The New Call menu open in a phone browser: "Individual Call", "Group Call", "Schedule Meeting" and "Calendar" (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-01-phone.png" alt="The New Call menu open in a phone browser: 'Individual Call', 'Group Call', 'Schedule Meeting' and 'Calendar' (October build)." width="300">
+
+**The calendar in a phone browser, day view: the filters are stacked above the hours, with a red line at the time now (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-02-phone.png" alt="The calendar in a phone browser, day view: the filters are stacked above the hours, with a red line at the time now (October build)." width="300">
+
+**The calendar in a phone browser, week view: only part of the week fits beside the hours (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-03-phone.png" alt="The calendar in a phone browser, week view: only part of the week fits beside the hours (October build)." width="300">
+
+**The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-04-phone.png" alt="The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build)." width="300">
+
+## [Before joining: get ready, wait to be let in](../sections/calls-and-calendar/before-joining.md)
+
+**"Join Request Denied" on a phone: a host said no, "You can ask again in 26 s." counts down, with "Return to ICE Calls" (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/before-joining-01-phone.png" alt="'Join Request Denied' on a phone: a host said no, 'You can ask again in 26 s.' counts down, with 'Return to ICE Calls' (October build)." width="300">
+
+**"You Cannot Join" on a phone: a host blocked the person from joining this call, with "Return to ICE Calls" (October build).** (phone)
+
+<img src="../pictures/calls-and-calendar/before-joining-02-phone.png" alt="'You Cannot Join' on a phone: a host blocked the person from joining this call, with 'Return to ICE Calls' (October build)." width="300">
+
 ## [Badge on a picture: online, in a call, offline](../sections/calls-and-calendar/online-badges.md)
 
 **Gray dots on the call list, and the green dot on your own picture at the top right** (computer)

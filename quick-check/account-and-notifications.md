@@ -80,7 +80,9 @@ The small messages of the Notifications tab: after saving, after going back to t
 - Switches locked while they are being saved
 - The same on a phone
 
-*Built. The picture is still to come.*
+**Notifications tab on a phone: "We need Permission from your Browser to Show Notifications" with "Request Permission", and "All Enabled" beside each zone.** (phone)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png" alt="Notifications tab on a phone: 'We need Permission from your Browser to Show Notifications' with 'Request Permission', and 'All Enabled' beside each zone." width="300">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser&part=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser)</sub>
 
@@ -190,7 +192,13 @@ What Account Settings and Billings and Plans show while they load, and when they
 - The country list could not load: the message stands at the Country field, and the rest of the form still works
 - The same on a phone
 
-*Built. The picture is still to come.*
+**Account Settings on a computer when two parts could not load: "Support is not available right now. Try again later." with "Try again", and two red messages at the top.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-01-computer.png" alt="Account Settings on a computer when two parts could not load: 'Support is not available right now. Try again later.' with 'Try again', and two red messages at the top.">
+
+**The same Account Settings page on a phone: two parts could not load, with "Try again" and red messages at the top.** (phone)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/account-pages-loading-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)</sub>
 

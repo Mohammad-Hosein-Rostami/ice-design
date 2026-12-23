@@ -48,7 +48,9 @@ The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth
 - Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.
 - Which clear words should the camera, microphone and photos lines have?
 
-*Built. The picture is still to come.*
+**The first question on an iPhone: "ICE" Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why.** (phone)
+
+<img src="../pictures/phone-apps/phone-permission-questions-01-phone.png" alt="The first question on an iPhone: 'ICE' Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why." width="300">
 
 <sub>[Rules and Figma links](../sections/phone-apps/phone-permission-questions.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%20the%20phone%20asks%3A%20camera%2C%20microphone%2C%20contacts%2C%20photos%20and%20more&part=Questions%20the%20phone%20asks%3A%20camera%2C%20microphone%2C%20contacts%2C%20photos%20and%20more)</sub>
 

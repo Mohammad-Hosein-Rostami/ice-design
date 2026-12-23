@@ -49,8 +49,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/incoming-call-window-01-phone.png",
+     "caption": "An incoming call when the browser does not allow a separate window: the card shows inside the page, with \"is calling you\", \"Accept with video\", \"Accept with audio\" and \"Decline Call\" (phone browser, October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -115,8 +121,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/allow-call-windows-01-phone.png",
+     "caption": "The step that asks for call windows, blocked by the browser: \"Pop-ups are blocked for this site\" in red, how to allow them, and \"Check again\" (phone browser, October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -155,8 +167,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/minimized-call-01-phone.png",
+     "caption": "A minimized call that stays inside the page: a small card \"Meeting with Adam Hanks\" with two people, cameras off, and buttons for microphone, camera, share and end (phone browser, October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -1148,8 +1166,19 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "No frame shows these three screens. Blocking itself has its own part. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/removed-from-call-01-phone.png",
+     "caption": "The dark full screen \"Removed from Meeting\" on a phone: \"A host removed you from this call.\" with \"Return to ICE Calls\" (October build).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/inside-a-call/removed-from-call-02-phone.png",
+     "caption": "The dark full screen \"You Cannot Join\" on a phone: \"A host blocked you from joining this call.\" with \"Return to ICE Calls\" (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "No frame shows these three screens. Blocking itself has its own part. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -1481,8 +1510,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/call-sounds-and-alerts-settings-01-phone.png",
+     "caption": "Call settings on a phone: the switches \"Call sounds\" and \"Do not disturb\", and \"Desktop call alerts\" with red lines because the browser blocks alerts and pop-ups. The \"Caption\" tab is no longer there (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -1527,8 +1562,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/sound-and-picture-settings-01-phone.png",
+     "caption": "The sound part of the call settings on a phone: microphone, volume, speaker, the \"Microphone level\" bar and \"Test speaker\". The \"Caption\" tab is no longer there (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -1953,8 +1994,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/call-on-a-phone-01-phone.png",
+     "caption": "A dark full screen on a phone: \"Removed from Meeting\", with \"Return to ICE Calls\" (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {

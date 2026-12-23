@@ -8,7 +8,7 @@ What Account Settings and Billings and Plans show while they load, and when they
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)
 
-> The message at the Country field is planned, not built. No picture exists.
+> The message at the Country field is planned, not built. No picture exists. More pictures of this part are coming.
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
 
@@ -31,7 +31,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Account Settings, the filled form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 - [Billing page, filled](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Account Settings on a computer when two parts could not load: "Support is not available right now. Try again later." with "Try again", and two red messages at the top.** (computer)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-01-computer.png" alt="Account Settings on a computer when two parts could not load: 'Support is not available right now. Try again later.' with 'Try again', and two red messages at the top.">
+
+**The same Account Settings page on a phone: two parts could not load, with "Try again" and red messages at the top.** (phone)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
 
 ---
 <sub>Our list number: ICE-01.07.23, ICE-01.99.55</sub>

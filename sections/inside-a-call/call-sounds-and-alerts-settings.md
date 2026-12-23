@@ -8,7 +8,7 @@ Switches in the call settings. You choose if calls make a sound, if you want to 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Settings%3A%20call%20sounds%2C%20do%20not%20disturb%2C%20call%20alerts&part=ICE-01.22.02.23%20Settings%3A%20call%20sounds%2C%20do%20not%20disturb%2C%20call%20alerts)
 
-> The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: there is a do-not-disturb setting and a switch for call alerts, and muting a chat never silences a call. Figma has none of these rows. Ships as built; the new design can come after launch. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -30,7 +30,11 @@ Switches in the call settings. You choose if calls make a sound, if you want to 
 
 - [Nearest frame, not this part itself: the call settings drawer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Call settings on a phone: the switches "Call sounds" and "Do not disturb", and "Desktop call alerts" with red lines because the browser blocks alerts and pop-ups. The "Caption" tab is no longer there (October build).** (phone)
+
+<img src="../../pictures/inside-a-call/call-sounds-and-alerts-settings-01-phone.png" alt="Call settings on a phone: the switches 'Call sounds' and 'Do not disturb', and 'Desktop call alerts' with red lines because the browser blocks alerts and pop-ups. The 'Caption' tab is no longer there (October build)." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.23</sub>

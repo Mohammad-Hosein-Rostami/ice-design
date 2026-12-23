@@ -8,7 +8,7 @@ On a narrow screen the call follows the phone design. Some screens and menus hav
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20call%20on%20a%20phone%3A%20what%20the%20phone%20frames%20do%20not%20show&part=A%20call%20on%20a%20phone%3A%20what%20the%20phone%20frames%20do%20not%20show)
 
-> The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -37,5 +37,9 @@ On a narrow screen the call follows the phone design. Some screens and menus hav
 - [Share screen and stop, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147167)
 - [Participants, invite and add, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A dark full screen on a phone: "Removed from Meeting", with "Return to ICE Calls" (October build).** (phone)
+
+<img src="../../pictures/inside-a-call/call-on-a-phone-01-phone.png" alt="A dark full screen on a phone: 'Removed from Meeting', with 'Return to ICE Calls' (October build)." width="300">
 

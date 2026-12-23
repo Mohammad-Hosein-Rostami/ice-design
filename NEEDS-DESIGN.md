@@ -46,7 +46,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Change your phone number: the code window](sections/account-and-notifications/phone-change-code.md) | Please redesign | Built with our own simple design | 3 |
 | [Download my data](sections/account-and-notifications/download-my-data.md) | Please draw | Not built yet |  |
 | [My Memberships: several organisations side by side](sections/account-and-notifications/memberships-many-organisations.md) | Please redesign | Built with our own simple design | 5 |
-| [My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md) | Please redesign | Built with our own simple design |  |
+| [My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md) | Please redesign | Built with our own simple design | 3 |
 | [Connections: apps with access](sections/account-and-notifications/apps-with-access.md) | Please redesign | Built with our own simple design | 2 |
 | [Reset your password while signed in](sections/account-and-notifications/reset-password-signed-in.md) | Please redesign | Built with our own simple design | 5 |
 | [Security: the Sign-in card](sections/account-and-notifications/security-sign-in-card.md) | Please redesign | Built with our own simple design | 3 |
@@ -140,12 +140,12 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Banner: turn on call alerts](sections/calls-and-calendar/call-alerts-banner.md) | Please redesign | Built with our own simple design | 1 |
 | [Call details drawer](sections/calls-and-calendar/call-details-drawer.md) | Please redesign | Built with our own simple design | 1 |
 | [Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md) | Please check and approve | Not built yet | 1 |
-| [Calls page and its drawers on a narrow screen](sections/calls-and-calendar/calls-in-a-narrow-window.md) | Please redesign | Built with our own simple design |  |
+| [Calls page and its drawers on a narrow screen](sections/calls-and-calendar/calls-in-a-narrow-window.md) | Please redesign | Built with our own simple design | 4 |
 | [Call history: every result, with its icon and colour](sections/calls-and-calendar/history-removed-and-cancelled.md) | Please draw | Not built yet |  |
 | [Your call did not go through: busy, unavailable, declined, no answer](sections/calls-and-calendar/call-outcome-screens.md) | Please draw | Not built yet |  |
 | [Connecting, with the camera and microphone check](sections/calls-and-calendar/camera-and-microphone-check.md) | Please redesign | Built with our own simple design |  |
 | [Go to a planned meeting: from its card, the banner or Rejoin](sections/calls-and-calendar/start-a-planned-meeting.md) | Please draw | Not built yet |  |
-| [Before joining: get ready, wait to be let in](sections/calls-and-calendar/before-joining.md) | Please redesign | Built with our own simple design |  |
+| [Before joining: get ready, wait to be let in](sections/calls-and-calendar/before-joining.md) | Please redesign | Built with our own simple design | 2 |
 | [Banner: your meeting is starting](sections/calls-and-calendar/meeting-is-starting-banner.md) | Please redesign | Built with our own simple design |  |
 | [Recorded calls: play and delete](sections/calls-and-calendar/recorded-calls.md) | Please draw | Not built yet |  |
 | [Call someone: loading, could not load, and more than 100 contacts](sections/calls-and-calendar/find-a-contact-in-a-long-list.md) | Please choose | Not built yet |  |
@@ -166,9 +166,9 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [Incoming call in its own small window](sections/inside-a-call/incoming-call-window.md) | Please check and approve | Built with our own simple design |  |
-| [Allow call windows: the pop-up permission step](sections/inside-a-call/allow-call-windows.md) | Please redesign | Built with our own simple design |  |
-| [Minimized call in its own small window](sections/inside-a-call/minimized-call.md) | Please check and approve | Built with our own simple design |  |
+| [Incoming call in its own small window](sections/inside-a-call/incoming-call-window.md) | Please check and approve | Built with our own simple design | 1 |
+| [Allow call windows: the pop-up permission step](sections/inside-a-call/allow-call-windows.md) | Please redesign | Built with our own simple design | 1 |
+| [Minimized call in its own small window](sections/inside-a-call/minimized-call.md) | Please check and approve | Built with our own simple design | 1 |
 | [Change the layout of a call](sections/inside-a-call/call-layouts.md) | Please redesign | Built with our own simple design |  |
 | [A one-to-one call that others join, and a group call with nobody else](sections/inside-a-call/one-to-one-with-more-people.md) | Please redesign | Built with our own simple design |  |
 | [Pages in big calls](sections/inside-a-call/pages-in-big-calls.md) | Please redesign | Built with our own simple design |  |
@@ -177,20 +177,20 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Raise hand and reactions](sections/inside-a-call/raise-hand-and-reactions.md) | Please redesign | Built with our own simple design |  |
 | [The place and look of notices during a call](sections/inside-a-call/place-for-notices.md) | Please redesign | Built with our own simple design |  |
 | [Ask someone to unmute](sections/inside-a-call/ask-to-unmute.md) | Please draw | Not built yet |  |
-| [You cannot be in this call: removed, blocked, ended](sections/inside-a-call/removed-from-call.md) | Please redesign | Built with our own simple design |  |
+| [You cannot be in this call: removed, blocked, ended](sections/inside-a-call/removed-from-call.md) | Please redesign | Built with our own simple design | 2 |
 | [People list in a call](sections/inside-a-call/people-list.md) | Please redesign | Built with our own simple design |  |
 | [Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md) | Please redesign | Built with our own simple design |  |
 | [Block a person from a call](sections/inside-a-call/block-a-person.md) | Please redesign | Built with our own simple design |  |
 | [Call settings for the host, with start muted](sections/inside-a-call/meeting-settings.md) | Please draw | Not built yet |  |
-| [Settings: call sounds, do not disturb, call alerts](sections/inside-a-call/call-sounds-and-alerts-settings.md) | Please redesign | Built with our own simple design |  |
-| [Settings: sound and picture](sections/inside-a-call/sound-and-picture-settings.md) | Please redesign | Built with our own simple design |  |
+| [Settings: call sounds, do not disturb, call alerts](sections/inside-a-call/call-sounds-and-alerts-settings.md) | Please redesign | Built with our own simple design | 1 |
+| [Settings: sound and picture](sections/inside-a-call/sound-and-picture-settings.md) | Please redesign | Built with our own simple design | 1 |
 | [Group panel in a call: invite members](sections/inside-a-call/group-panel-in-a-call.md) | Please draw | Not built yet |  |
 | [Info panel in a call: shared files](sections/inside-a-call/shared-files-in-the-info-panel.md) | Please draw | Not built yet |  |
 | [Chat in a call: the states Figma does not show](sections/inside-a-call/chat-in-a-call.md) | Please draw | Not built yet |  |
 | [Download the attendance list](sections/inside-a-call/attendance-list.md) | Please draw | Not built yet |  |
 | [Record a call](sections/inside-a-call/call-recording.md) | Please draw | Not built yet |  |
 | [Captions and live transcript](sections/inside-a-call/captions-and-transcript.md) | Please draw | Not built yet |  |
-| [A call on a phone: what the phone frames do not show](sections/inside-a-call/call-on-a-phone.md) | Please redesign | Built with our own simple design |  |
+| [A call on a phone: what the phone frames do not show](sections/inside-a-call/call-on-a-phone.md) | Please redesign | Built with our own simple design | 1 |
 
 ### Messages and Email
 

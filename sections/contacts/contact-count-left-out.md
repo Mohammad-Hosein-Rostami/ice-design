@@ -8,7 +8,7 @@ Figma shows a line such as "53 Contacts" in a person's card details. ICE does no
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts&part=ICE-01.52.08%20Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts)
 
-> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner.
+> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 
@@ -31,7 +31,15 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Card details with the number](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14940-421653)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**My Card today: "Message" and "ICE Calls" are plain text on the person's own card, and the line for the number of contacts still shows only a dash.** (computer)
+
+<img src="../../pictures/contacts/contact-count-left-out-01-computer.png" alt="My Card today: 'Message' and 'ICE Calls' are plain text on the person's own card, and the line for the number of contacts still shows only a dash.">
+
+**My Card today for a sponsored member: the same plain "Message" and "ICE Calls" rows, and the dash in place of the number of contacts.** (computer)
+
+<img src="../../pictures/contacts/contact-count-left-out-02-computer.png" alt="My Card today for a sponsored member: the same plain 'Message' and 'ICE Calls' rows, and the dash in place of the number of contacts.">
 
 ---
 <sub>Our list number: ICE-01.52.08, ICE-01.52.08.01</sub>

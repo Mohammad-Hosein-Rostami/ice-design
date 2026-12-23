@@ -137,8 +137,19 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The message at the Country field is planned, not built. No picture exists.",
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-01-computer.png",
+     "caption": "Account Settings on a computer when two parts could not load: \"Support is not available right now. Try again later.\" with \"Try again\", and two red messages at the top.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-02-phone.png",
+     "caption": "The same Account Settings page on a phone: two parts could not load, with \"Try again\" and red messages at the top.",
+     "device": "phone"
+    }
+   ],
+   "note": "The message at the Country field is planned, not built. No picture exists. More pictures of this part are coming.",
    "size": "small",
    "kind": "state"
   },
@@ -517,8 +528,24 @@
    "questions": [
     "Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one."
    ],
-   "pictures": [],
-   "note": "No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended.",
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/memberships-suspended-and-zone-01-computer.png",
+     "caption": "My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its \"Admin Control\" card.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-suspended-and-zone-02-phone.png",
+     "caption": "The same membership cards on a phone, one below the other, with the \"Admin Control\" cards.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png",
+     "caption": "My Memberships on a phone for a person with one Innovation ECOSystem and its \"Admin Control\" card.",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet.",
    "size": "full"
   },
   {
@@ -737,8 +764,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists.",
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png",
+     "caption": "Notifications tab on a phone: \"We need Permission from your Browser to Show Notifications\" with \"Request Permission\", and \"All Enabled\" beside each zone.",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists. More pictures of this part are coming.",
    "size": "small",
    "kind": "message"
   },

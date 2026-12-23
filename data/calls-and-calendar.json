@@ -363,8 +363,29 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal.",
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-01-phone.png",
+     "caption": "The New Call menu open in a phone browser: \"Individual Call\", \"Group Call\", \"Schedule Meeting\" and \"Calendar\" (October build).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-02-phone.png",
+     "caption": "The calendar in a phone browser, day view: the filters are stacked above the hours, with a red line at the time now (October build).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-03-phone.png",
+     "caption": "The calendar in a phone browser, week view: only part of the week fits beside the hours (October build).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-04-phone.png",
+     "caption": "The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal. More pictures of this part are coming.",
    "size": "full"
   },
   {
@@ -586,8 +607,19 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch.",
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/before-joining-01-phone.png",
+     "caption": "\"Join Request Denied\" on a phone: a host said no, \"You can ask again in 26 s.\" counts down, with \"Return to ICE Calls\" (October build).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/before-joining-02-phone.png",
+     "caption": "\"You Cannot Join\" on a phone: a host blocked the person from joining this call, with \"Return to ICE Calls\" (October build).",
+     "device": "phone"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch. More pictures of this part are coming.",
    "size": "full"
   },
   {

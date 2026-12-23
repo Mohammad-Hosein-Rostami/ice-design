@@ -8,7 +8,7 @@ During a call you press "Minimize call" or Back. The call goes on in a small sep
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Minimized%20call%20in%20its%20own%20small%20window&part=Minimized%20call%20in%20its%20own%20small%20window)
 
-> The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch. More pictures of this part are coming.
 
 ## Screens and states to draw
 
@@ -34,5 +34,9 @@ During a call you press "Minimize call" or Back. The call goes on in a small sep
 - [The minimized call card. Figma draws it inside the page, at the top right](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658)
 - [The note about the minimized call](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9198-265809)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A minimized call that stays inside the page: a small card "Meeting with Adam Hanks" with two people, cameras off, and buttons for microphone, camera, share and end (phone browser, October build).** (phone)
+
+<img src="../../pictures/inside-a-call/minimized-call-01-phone.png" alt="A minimized call that stays inside the page: a small card 'Meeting with Adam Hanks' with two people, cameras off, and buttons for microphone, camera, share and end (phone browser, October build)." width="300">
 

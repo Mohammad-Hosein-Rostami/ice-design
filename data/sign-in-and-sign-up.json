@@ -271,8 +271,19 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists.",
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-01-computer.png",
+     "caption": "After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked \"Unavailable\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-02-computer.png",
+     "caption": "The code step of sign-in: six empty boxes for the code and a line that counts down to \"Resend Code\".",
+     "device": "computer"
+    }
+   ],
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. More pictures of this part are coming.",
    "size": "small",
    "kind": "message"
   },

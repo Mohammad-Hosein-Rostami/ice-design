@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | [Error messages: sign-in, sign-up, new password, invitations](error-messages.md) | Please redesign | Built with our own simple design | yes | 20 |
 | [New password: after asking, and when it is refused](new-password-asked-and-refused.md) | Please redesign | Built with our own simple design | yes |  |
-| [Sign-in: problems with choosing or asking for a code](sign-in-code-problems.md) | Please redesign | Built with our own simple design | yes |  |
+| [Sign-in: problems with choosing or asking for a code](sign-in-code-problems.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Sign-in code step: "Trust this device for 30 days"](trust-this-device.md) | Please draw | Not built yet | yes |  |
 | [Sign-up: messages on the forms](sign-up-form-messages.md) | Please redesign | Built with our own simple design | yes |  |
 | [Choosing a password: messages when it is refused](password-rule-messages.md) | Please redesign | Built with our own simple design | yes |  |

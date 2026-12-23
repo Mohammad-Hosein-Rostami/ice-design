@@ -196,7 +196,9 @@ Two small moments on My Hub, the first page after sign-in: a zone card with noth
 - In the card window, fields that are off: "Only Admin Control can edit disabled fields"
 - Phone layout
 
-*Built. The picture is still to come.*
+**My Hub with the window "Setting Up My Contact Card" open. Fields that are switched off say "Only Admin Control can edit disabled fields".** (computer)
+
+<img src="../pictures/organisation-and-admin/my-hub-small-states-01-computer.png" alt="My Hub with the window 'Setting Up My Contact Card' open. Fields that are switched off say 'Only Admin Control can edit disabled fields'.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/my-hub-small-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved&part=SETUP-NEW-05%20My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved)</sub>
 

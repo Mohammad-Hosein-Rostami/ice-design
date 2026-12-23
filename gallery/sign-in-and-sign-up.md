@@ -84,6 +84,16 @@
 
 <img src="../pictures/sign-in-and-sign-up/error-messages-20-phone.png" alt="General error" width="300">
 
+## [Sign-in: problems with choosing or asking for a code](../sections/sign-in-and-sign-up/sign-in-code-problems.md)
+
+**After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked "Unavailable".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-01-computer.png" alt="After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked 'Unavailable'.">
+
+**The code step of sign-in: six empty boxes for the code and a line that counts down to "Resend Code".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-02-computer.png" alt="The code step of sign-in: six empty boxes for the code and a line that counts down to 'Resend Code'.">
+
 ## [The main sign-in and sign-up pages on a phone](../sections/sign-in-and-sign-up/sign-in-pages-on-phone.md)
 
 **Sign up as a Nomad** (phone)

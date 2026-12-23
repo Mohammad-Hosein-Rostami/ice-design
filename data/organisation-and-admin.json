@@ -2527,8 +2527,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". No picture was found.",
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/my-hub-small-states-01-computer.png",
+     "caption": "My Hub with the window \"Setting Up My Contact Card\" open. Fields that are switched off say \"Only Admin Control can edit disabled fields\".",
+     "device": "computer"
+    }
+   ],
+   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". More pictures of this part are coming.",
    "size": "small",
    "kind": "state"
   },

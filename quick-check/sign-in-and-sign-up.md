@@ -138,7 +138,13 @@ After the password, a person chooses where the sign-in code goes and types it. T
 - Choose where the code goes, with only Email
 - Each case on a phone too
 
-*Built. The picture is still to come.*
+**After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked "Unavailable".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-01-computer.png" alt="After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked 'Unavailable'.">
+
+**The code step of sign-in: six empty boxes for the code and a line that counts down to "Resend Code".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-02-computer.png" alt="The code step of sign-in: six empty boxes for the code and a line that counts down to 'Resend Code'.">
 
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/sign-in-code-problems.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code&part=ICE-01.63.33%20Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code)</sub>
 

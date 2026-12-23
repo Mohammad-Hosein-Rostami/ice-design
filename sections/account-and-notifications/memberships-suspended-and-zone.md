@@ -8,7 +8,7 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card&part=ICE-01.18.09%20My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card)
 
-> No picture exists yet. The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended.
+> The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet.
 
 ## Screens and states to draw
 
@@ -30,7 +30,19 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 - [Nearest frame only: My Memberships, tree opened](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its "Admin Control" card.** (computer)
+
+<img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-01-computer.png" alt="My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its 'Admin Control' card.">
+
+**The same membership cards on a phone, one below the other, with the "Admin Control" cards.** (phone)
+
+<img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-02-phone.png" alt="The same membership cards on a phone, one below the other, with the 'Admin Control' cards." width="300">
+
+**My Memberships on a phone for a person with one Innovation ECOSystem and its "Admin Control" card.** (phone)
+
+<img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png" alt="My Memberships on a phone for a person with one Innovation ECOSystem and its 'Admin Control' card." width="300">
 
 ---
 <sub>Our list number: ICE-01.18.09</sub>

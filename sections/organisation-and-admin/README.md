@@ -44,7 +44,7 @@
 | [Admin: Security page and Activity Log](admin-security-and-activity.md) | Please draw | Not built yet | yes |  |
 | [Admin: the organisation's own look](customisation.md) | Please draw | Not built yet | yes |  |
 | [New versions of the Terms, and asking people to agree again](terms-versions.md) | Please draw | Not built yet | yes |  |
-| [My Hub: empty zone card, and contact card saved](my-hub-small-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [My Hub: empty zone card, and contact card saved](my-hub-small-states.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [ICE operator: "Enter an organisation" in the side rail](operator-entry-in-the-rail.md) | Please draw | Not built yet | yes |  |
 | [Nomad with an organisation of their own: setup after the first step](nomad-own-organisation-setup.md) | Please draw | Waits for a decision | ? |  |
 | [Access of one person in one zone: Operator, Observer, No access](zone-access-levels.md) | Please draw | Not built yet | ? |  |

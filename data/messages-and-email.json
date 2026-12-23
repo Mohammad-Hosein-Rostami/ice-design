@@ -406,8 +406,14 @@
    "questions": [
     "Is the empty email page in Figma final, and is it for every folder?"
    ],
-   "pictures": [],
-   "note": "",
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-empty-and-loading-01-computer.png",
+     "caption": "ICE Email with no mail chosen yet: the list of mails, and on the right side \"Select a conversation to read its messages\".",
+     "device": "computer"
+    }
+   ],
+   "note": "More pictures of this part are coming.",
    "size": "small",
    "kind": "state"
   },

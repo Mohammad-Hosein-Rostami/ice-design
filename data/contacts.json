@@ -1464,8 +1464,19 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner.",
+   "pictures": [
+    {
+     "src": "pictures/contacts/contact-count-left-out-01-computer.png",
+     "caption": "My Card today: \"Message\" and \"ICE Calls\" are plain text on the person's own card, and the line for the number of contacts still shows only a dash.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contact-count-left-out-02-computer.png",
+     "caption": "My Card today for a sponsored member: the same plain \"Message\" and \"ICE Calls\" rows, and the dash in place of the number of contacts.",
+     "device": "computer"
+    }
+   ],
+   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming.",
    "also": [
     "ICE-01.52.08.01"
    ],
@@ -1748,8 +1759,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found.",
+   "pictures": [
+    {
+     "src": "pictures/contacts/scan-camera-messages-01-computer.png",
+     "caption": "Scanning a business card with the camera blocked. Both frames, front and reverse side, say \"Camera access is required to scan your business card. Allow camera permission in your browser settings.\"",
+     "device": "computer"
+    }
+   ],
+   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found. More pictures of this part are coming.",
    "size": "small",
    "kind": "message"
   },

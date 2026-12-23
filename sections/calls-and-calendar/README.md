@@ -12,12 +12,12 @@
 | [Calls lists: load more, and the New Call menu](load-more-calls.md) | Please check and approve | Not built yet | yes |  |
 | [Calls lists: loading, nothing found, no calls yet](calls-lists-loading-and-empty.md) | Please redesign | Built with our own simple design | yes |  |
 | [Calls cards: number of people and buttons](call-cards-people-and-buttons.md) | Please check and approve | Not built yet | yes | 1 |
-| [Calls page and its drawers on a narrow screen](calls-in-a-narrow-window.md) | Please redesign | Built with our own simple design | yes |  |
+| [Calls page and its drawers on a narrow screen](calls-in-a-narrow-window.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Call history: every result, with its icon and colour](history-removed-and-cancelled.md) | Please draw | Not built yet | yes |  |
 | [Your call did not go through: busy, unavailable, declined, no answer](call-outcome-screens.md) | Please draw | Not built yet | yes |  |
 | [Connecting, with the camera and microphone check](camera-and-microphone-check.md) | Please redesign | Built with our own simple design | yes |  |
 | [Go to a planned meeting: from its card, the banner or Rejoin](start-a-planned-meeting.md) | Please draw | Not built yet | yes |  |
-| [Before joining: get ready, wait to be let in](before-joining.md) | Please redesign | Built with our own simple design | yes |  |
+| [Before joining: get ready, wait to be let in](before-joining.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Calendar: a plain text for every "no"](calendar-text-for-every-no.md) | Please draw | Not built yet | yes |  |
 | [Banner: your meeting is starting](meeting-is-starting-banner.md) | Please redesign | Built with our own simple design | yes |  |
 | [Messages: a meeting you are invited to changed or was cancelled](meeting-changed-or-cancelled.md) | Please redesign | Built with our own simple design | yes |  |

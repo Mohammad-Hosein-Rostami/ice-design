@@ -8,7 +8,7 @@ The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%20the%20phone%20asks%3A%20camera%2C%20microphone%2C%20contacts%2C%20photos%20and%20more&part=Questions%20the%20phone%20asks%3A%20camera%2C%20microphone%2C%20contacts%2C%20photos%20and%20more)
 
-> We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
+> We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where. More pictures of this part are coming.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
 
@@ -35,5 +35,9 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.
 - Which clear words should the camera, microphone and photos lines have?
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The first question on an iPhone: "ICE" Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why.** (phone)
+
+<img src="../../pictures/phone-apps/phone-permission-questions-01-phone.png" alt="The first question on an iPhone: 'ICE' Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why." width="300">
 
