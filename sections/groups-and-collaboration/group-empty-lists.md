@@ -8,7 +8,7 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20empty%20lists%20and%20nothing%20found&part=ICE-01.57.06%20Groups%3A%20empty%20lists%20and%20nothing%20found)
 
-> We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.
+> Open for the product owner: the example groups behind "See Examples" show the names of real organisations. We plan the same examples with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.
 
 ## Screens and states to draw
 
@@ -22,7 +22,7 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 
 ## Rules the design must follow
 
-- Each list has its own sentence, as you drew it, with the button "See Examples".
+- Each list has its own sentence, as you drew it. The button "See Examples" is only on an empty My Groups, as in the frames we could read.
 - A search with no result has different words from a list that is really empty.
 - Uses the shared look of the section Shared pieces.
 
