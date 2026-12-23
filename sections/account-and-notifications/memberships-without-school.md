@@ -2,11 +2,13 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
-**Please draw** · Not built yet · Needed for launch
+**Please check and approve** · Built with our own simple design · Needed for launch
 
 Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%20without%20School&part=ICE-01.45.04%20My%20Memberships%20without%20School)
+
+> Built: the row leaves School out by itself. Tell us if the row with two cards looks wrong.
 
 ## Screens and states to draw
 
@@ -17,11 +19,8 @@ Figma shows three cards: Innovation, School and Nomad (a person with no organisa
 ## Rules the design must follow
 
 - School is hidden at launch and comes back later.
-- The chosen card moves to the middle.
-
-## Questions for you
-
-- Show two cards, or keep School in grey? We plan two cards. With two there is no middle card, so where does the chosen one go?
+- A card shows only for an area the person has a profile in.
+- The chosen card stands in the middle.
 
 ## In Figma
 

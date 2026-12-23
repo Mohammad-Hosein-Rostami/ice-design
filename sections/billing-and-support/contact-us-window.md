@@ -25,6 +25,7 @@ A person who is setting up an organisation as Admin Controller (the person who r
 - The mobile number is optional.
 - Planned: Contact us opens the same form as a support request, so people learn one form.
 - Uses the shared look of the section Shared pieces.
+- Planned: on My Hub, before the organisation is set up, the button opens the window "New request" of Help & Support. Name, email and phone are not asked again. After sending, a message shows the number of the request.
 
 ## Questions for you
 
@@ -37,4 +38,4 @@ A person who is setting up an organisation as Admin Controller (the person who r
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.01.09</sub>
+<sub>Our list number: ICE-01.22.01.09, ICE-01.09.10.02</sub>

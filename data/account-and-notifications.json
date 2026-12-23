@@ -1563,8 +1563,8 @@
    "slug": "memberships-without-school",
    "title": "My Memberships without School",
    "what": "Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.",
-   "state": "not-built",
-   "need": "draw",
+   "state": "built",
+   "need": "approve",
    "launch": true,
    "draw": [
     "Row with two cards: Innovation and Nomad",
@@ -1573,7 +1573,8 @@
    ],
    "rules": [
     "School is hidden at launch and comes back later.",
-    "The chosen card moves to the middle."
+    "A card shows only for an area the person has a profile in.",
+    "The chosen card stands in the middle."
    ],
    "figma": [
     {
@@ -1581,9 +1582,7 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
     }
    ],
-   "questions": [
-    "Show two cards, or keep School in grey? We plan two cards. With two there is no middle card, so where does the chosen one go?"
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/account-and-notifications/memberships-without-school-01-phone.png",
@@ -1591,7 +1590,7 @@
      "device": "phone"
     }
    ],
-   "note": ""
+   "note": "Built: the row leaves School out by itself. Tell us if the row with two cards looks wrong."
   },
   {
    "id": "ICE-01.08",

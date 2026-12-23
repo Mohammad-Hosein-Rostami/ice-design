@@ -153,13 +153,16 @@
     "Could not be sent",
     "Too soon: the button waits and shows the seconds left",
     "The page on a tablet and on a phone: the cards stack, one footer at the bottom",
-    "The side panels of this page on a phone"
+    "The side panels of this page on a phone",
+    "All places taken: \"add another\" goes away, and one line says \"Your organisation can have up to 2 Admin Controllers. Contact ICE if you need more.\"",
+    "A saved draft with more people than places: all stay visible, and sending waits until enough are removed"
    ],
    "rules": [
     "The email can be sent again after 60 seconds.",
     "The link for the Authorised Person (who is legally responsible for the organisation) lasts 14 days and works once.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "An organisation has two Admin Controllers at first. ICE can allow more."
    ],
    "figma": [
     {
@@ -177,7 +180,11 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The new words are not written yet. No phone frame was found for this page. What \"Contact us\" opens on this page is the part \"Contact us window\" in the section \"Billing, support and system emails\"."
+   "note": "The new words are not written yet. No phone frame was found for this page. What \"Contact us\" opens on this page is the part \"Contact us window\" in the section \"Billing, support and system emails\". Please wait with \"send again\" and \"edit\" on this page: the product owner still decides if they stand here or only on the page \"Waiting for the first Admin Controller\".",
+   "also": [
+    "ICE-01.09.10.01",
+    "ICE-01.83.08"
+   ]
   },
   {
    "id": "SETUP-NEW-02",
@@ -1684,7 +1691,10 @@
    "id": "ICE-01.22.01.08",
    "also": [
     "ICE-01.60.12",
-    "ICE-01.60.11"
+    "ICE-01.60.11",
+    "ICE-01.60.12.01",
+    "ICE-01.60.12.02",
+    "ICE-01.60.12.03"
    ],
    "slug": "membership-ends",
    "title": "When a membership ends",
@@ -1711,7 +1721,9 @@
     "Their planned calls are cancelled and the guests are told.",
     "The email uses ICE's email card.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Planned: a suspended person's files are not hidden. Only leaving hides them.",
+    "Planned: the person also leaves the organisation's groups that they do not run."
    ],
    "figma": [
     {
@@ -2252,11 +2264,11 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Security: what the button \"Methods\" opens",
-    "Security: what the button \"Edit Policy\" opens",
-    "Security: what the button \"Manage Admins\" opens",
-    "Security: loading, failed, saved",
-    "Security: password again before a change is saved",
+    "Security, three cards: sign-in rules, two-step sign-in (\"Always on\", with the methods), and sessions",
+    "Security: the button \"Methods\" opens a window with one sentence for each method and a link to the person's own security page",
+    "Security: the button \"Edit Policy\" becomes \"View policy\" and opens the full list of rules",
+    "Security: the button \"Manage Admins\" goes to the Members page. The box says who helps when no admin can sign in",
+    "Security: loading, no access, and could not load with \"Try again\"",
     "Activity Log: loading, failed",
     "Activity Log: empty, and nothing found with these filters",
     "Activity Log: details of one event",
@@ -2265,13 +2277,15 @@
    ],
    "rules": [
     "Only the Admin Controller (the person who runs the organisation) sees both pages.",
+    "Planned: the Security page only shows the rules. They are the same for every organisation, so there is nothing to switch.",
+    "No sample numbers from the frame, such as \"12 Active Terminals\": ICE does not have them.",
     "Every switch the design shows really works, or is hidden.",
     "Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.",
     "Two-step sign-in is on by default for admins.",
     "A password has at least 12 characters.",
     "Admins are signed out after 15 quiet minutes.",
     "A trusted device skips two-step sign-in for 30 days.",
-    "Changing a security setting and exporting data ask for the password again.",
+    "Exporting data asks for the password again.",
     "The log can be filtered by category and date, and exported as a CSV file. The search box and the result filter of the design come after launch: today the log keeps only changes that worked, and it cannot be searched (our plan, not confirmed yet).",
     "Each event is one plain sentence that names what it was about: \"turned off the Content zone\".",
     "A person who left is shown as \"former member\".",
@@ -2307,7 +2321,9 @@
    "also": [
     "ICE-01.09.06.02",
     "ICE-01.09.33",
-    "ICE-01.09.06.08"
+    "ICE-01.09.06.08",
+    "ICE-01.09.33.02",
+    "ICE-01.09.33.03"
    ]
   },
   {

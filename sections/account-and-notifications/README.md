@@ -32,7 +32,7 @@
 | [My Sidebar could not load](my-sidebar-failed.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Account pages and Help on a phone](account-and-help-on-phone.md) | Please draw | Not built yet | yes | 8 |
 | [Bell on a phone](bell-on-phone.md) | Please draw | Not built yet | yes |  |
-| [My Memberships without School](memberships-without-school.md) | Please draw | Not built yet | yes | 1 |
+| [My Memberships without School](memberships-without-school.md) | Please check and approve | Built with our own simple design | yes | 1 |
 | [Bell: which version is current](bell-which-version.md) | Please choose | Built with our own simple design | yes |  |
 | [Phone number: the country code list](country-code-list.md) | Please check and approve | Built with our own simple design | yes | 5 |
 | [Account Settings: saved, half saved and city messages](account-settings-saved-and-city.md) | Please redesign | Built with our own simple design | yes | 3 |

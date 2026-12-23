@@ -8,7 +8,7 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Naming%20the%20first%20Admin%20Controller%3A%20resend%20the%20email%2C%20and%20the%20page%20on%20a%20phone&part=ICE-01.09.10%20Naming%20the%20first%20Admin%20Controller%3A%20resend%20the%20email%2C%20and%20the%20page%20on%20a%20phone)
 
-> The new words are not written yet. No phone frame was found for this page. What "Contact us" opens on this page is the part "Contact us window" in the section "Billing, support and system emails".
+> The new words are not written yet. No phone frame was found for this page. What "Contact us" opens on this page is the part "Contact us window" in the section "Billing, support and system emails". Please wait with "send again" and "edit" on this page: the product owner still decides if they stand here or only on the page "Waiting for the first Admin Controller".
 
 ## Screens and states to draw
 
@@ -18,6 +18,8 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 - Too soon: the button waits and shows the seconds left
 - The page on a tablet and on a phone: the cards stack, one footer at the bottom
 - The side panels of this page on a phone
+- All places taken: "add another" goes away, and one line says "Your organisation can have up to 2 Admin Controllers. Contact ICE if you need more."
+- A saved draft with more people than places: all stay visible, and sending waits until enough are removed
 
 ## Rules the design must follow
 
@@ -25,6 +27,7 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 - The link for the Authorised Person (who is legally responsible for the organisation) lasts 14 days and works once.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- An organisation has two Admin Controllers at first. ICE can allow more.
 
 ## In Figma
 
@@ -35,4 +38,4 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.10</sub>
+<sub>Our list number: ICE-01.09.10, ICE-01.09.10.01, ICE-01.83.08</sub>

@@ -32,6 +32,8 @@ A person is removed from an organisation or leaves it. They get an email and a b
 - The email uses ICE's email card.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- Planned: a suspended person's files are not hidden. Only leaving hides them.
+- Planned: the person also leaves the organisation's groups that they do not run.
 
 ## In Figma
 
@@ -41,4 +43,4 @@ A person is removed from an organisation or leaves it. They get an email and a b
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.01.08, ICE-01.60.12, ICE-01.60.11</sub>
+<sub>Our list number: ICE-01.22.01.08, ICE-01.60.12, ICE-01.60.11, ICE-01.60.12.01, ICE-01.60.12.02, ICE-01.60.12.03</sub>

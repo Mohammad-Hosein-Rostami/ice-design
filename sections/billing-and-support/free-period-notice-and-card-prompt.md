@@ -12,7 +12,8 @@ During the free period, a notice in ICE says that it is free for now and when th
 
 ## Screens and states to draw
 
-- Free-period notice
+- Free-period notice above the plan cards, planned text: "ICE is free until 15 February 2027. After that you need a paid plan. At first, plans are sold in the United Kingdom only, in pounds."
+- The same notice when payments start later than planned: "ICE is still free for now. We will tell you before that changes."
 - Notice when the end is near
 - Request to add a card, for the person who runs the organisation
 - What an ordinary member sees when payments start
@@ -28,4 +29,4 @@ During the free period, a notice in ICE says that it is free for now and when th
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.23.05</sub>
+<sub>Our list number: ICE-01.23.05, ICE-01.11.15</sub>
