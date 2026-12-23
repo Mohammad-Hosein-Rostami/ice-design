@@ -14,6 +14,7 @@ In the card holder (the cards other people shared with you), a person can change
 
 - The window "Edit Your Permissions" while it saves
 - The same window when nothing could be saved, with the reason
+- The window when its choices could not load, with the button "Retry"
 - Saved: the short message "Changes Saved"
 - The same on a phone
 
@@ -21,6 +22,9 @@ In the card holder (the cards other people shared with you), a person can change
 
 - A save changes everything or nothing.
 - The message says plainly that nothing was changed.
+- After a failed save the window stays open and keeps the choices.
+- Save with nothing changed simply closes the window.
+- A person with several cards: choices made on one card stay while moving to another, until Save or close.
 
 ## In Figma
 
@@ -32,4 +36,4 @@ In the card holder (the cards other people shared with you), a person can change
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.10.01, ICE-01.52.10</sub>
+<sub>Our list number: ICE-01.52.10.01, ICE-01.52.10, ICE-01.52.10.03</sub>

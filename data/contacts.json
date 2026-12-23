@@ -100,7 +100,8 @@
   {
    "id": "ICE-01.52.03.03",
    "also": [
-    "ICE-01.52.03"
+    "ICE-01.52.03",
+    "ICE-01.52.07.01"
    ],
    "slug": "qr-scan-messages",
    "title": "QR code messages, and \"saved your card\" in the bell",
@@ -112,7 +113,9 @@
     "You scanned your own code",
     "You have no card yet, so make one first",
     "Line in the bell of the person whose code was scanned: \"<Name> saved your card\"",
-    "All scan messages on a phone, with the drawn ones: already have it, too old, not found"
+    "All scan messages on a phone, with the drawn ones: already have it, too old, not found",
+    "The question \"Do you want to share your contact card with <Name>?\": Accept while the person's own cards load",
+    "The same question when the cards could not load, with the button \"Retry\"; Decline still works"
    ],
    "rules": [
     "A QR code works for 24 hours.",
@@ -152,6 +155,10 @@
     {
      "label": "Code too old, the warning itself",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961"
+    },
+    {
+     "label": "Share back after a scan, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499"
     }
    ],
    "questions": [],
@@ -484,7 +491,8 @@
   {
    "id": "ICE-01.52.10.01",
    "also": [
-    "ICE-01.52.10"
+    "ICE-01.52.10",
+    "ICE-01.52.10.03"
    ],
    "slug": "card-permission-save-error",
    "title": "Card holder: a sharing change was not saved",
@@ -495,12 +503,16 @@
    "draw": [
     "The window \"Edit Your Permissions\" while it saves",
     "The same window when nothing could be saved, with the reason",
+    "The window when its choices could not load, with the button \"Retry\"",
     "Saved: the short message \"Changes Saved\"",
     "The same on a phone"
    ],
    "rules": [
     "A save changes everything or nothing.",
-    "The message says plainly that nothing was changed."
+    "The message says plainly that nothing was changed.",
+    "After a failed save the window stays open and keeps the choices.",
+    "Save with nothing changed simply closes the window.",
+    "A person with several cards: choices made on one card stay while moving to another, until Save or close."
    ],
    "figma": [
     {
@@ -1404,12 +1416,15 @@
     "Close the card form: \"If you Close this now, before Saving, your Edits will be Lost. Are you sure you want to Close?\"",
     "Leave any other form in Contacts or Data Contacts",
     "Reminder: only the Notes are not saved",
-    "The same on a phone"
+    "The same on a phone",
+    "Edit My Card, saved one tab while another tab still has changes: a short message, and the window stays open on the next changed tab"
    ],
    "rules": [
     "The question comes only when something was changed.",
     "Planned: the same question and the same buttons on every form.",
-    "The scan form has it already: \"Do You want to Save Changes?\" with \"Save Changes\" and \"Discard Changes\"."
+    "The scan form has it already: \"Do You want to Save Changes?\" with \"Save Changes\" and \"Discard Changes\".",
+    "On Edit My Card a change on any tab counts, the picture too.",
+    "Save never throws away changes made on another tab."
    ],
    "figma": [
     {
@@ -1437,7 +1452,10 @@
     "Which buttons should every form use: \"Save Changes\" and \"Discard Changes\", or \"Continue editing\" and \"Delete Selection\"? Figma has both. The first pair lets people save on the way out."
    ],
    "pictures": [],
-   "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.52.17.02"
+   ]
   },
   {
    "id": "ICE-01.52.01.04",
@@ -1802,6 +1820,94 @@
    "questions": [],
    "pictures": [],
    "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.50.01",
+   "slug": "my-card-parent-card-message",
+   "title": "My Card: the message about the School card, and the Marketing text",
+   "what": "On My Card, a message points a person to their card in School, a separate part of ICE for schools. This is its link, its close button and the small window that asks which organisation to open. The part also holds the text of the Marketing switch, which says whether a contact may send marketing.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The message with a working link",
+    "The message without a link, for a person with no School profile",
+    "A small window at the link: choose one of several organisations",
+    "Marketing switch on: a text that says this person may send you marketing",
+    "Marketing switch off: a text that says this person may not",
+    "The same on a phone"
+   ],
+   "rules": [
+    "With one School organisation the link opens it at once.",
+    "With several, the person picks one first.",
+    "The X hides the message until the browser is closed.",
+    "The Marketing text does not promise that the other person is told."
+   ],
+   "figma": [
+    {
+     "label": "Marketing switch",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835"
+    },
+    {
+     "label": "Marketing switch, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The message is on the page today, but its link and its X do not work yet. The small window to choose an organisation has no frame. The new texts are ours; please correct them."
+  },
+  {
+   "id": "ICE-01.56.17.01",
+   "slug": "data-contacts-entry-method",
+   "title": "Data Contacts: how the contact was added",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. Each record says how it was added: typed by hand, from a file, or from a scanned card. This is that line on the forms.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Add form: \"Manual Entry\", read-only",
+    "Edit form: the saved method, read-only",
+    "Check form of a scanned card: \"Scan of card\", read-only",
+    "A record with no method: a dash"
+   ],
+   "rules": [
+    "ICE fills this in. Nobody can change it.",
+    "The form and the saved record use the same words.",
+    "It shows in the person's own language."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The line is on the Add form today with other words. It is new on the other two forms, and there is no frame for them."
+  },
+  {
+   "id": "ICE-01.56.19.01",
+   "slug": "contacts-readable-and-easy-to-press",
+   "title": "Contacts: readable small text and links that are easy to press",
+   "what": "Small changes on Data Contacts and My Card so that everybody can read the text and press the links, also with a keyboard, a screen reader or a finger.",
+   "state": "not-built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Data Contacts, light colours: small grey text one step darker",
+    "Blue and red numbers in the list summary one step darker",
+    "My Card: links with a larger area to press; nothing moves on the page",
+    "My Card: Message and ICE Calls as plain text until they can be used",
+    "My Card in Arabic: the arrows point the other way"
+   ],
+   "rules": [
+    "Small text needs a contrast of at least 4.5 to 1.",
+    "A link needs an area of at least 24 by 24 pixels.",
+    "A line with no address is not a link."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "We only change colours that are too weak to read. If the shared colours change in Figma, we follow Figma.",
+   "also": [
+    "ICE-01.56.19.02"
+   ]
   }
  ]
 }

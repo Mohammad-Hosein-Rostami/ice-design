@@ -16,12 +16,15 @@ A question that comes up when a person closes a card or a record before saving. 
 - Leave any other form in Contacts or Data Contacts
 - Reminder: only the Notes are not saved
 - The same on a phone
+- Edit My Card, saved one tab while another tab still has changes: a short message, and the window stays open on the next changed tab
 
 ## Rules the design must follow
 
 - The question comes only when something was changed.
 - Planned: the same question and the same buttons on every form.
 - The scan form has it already: "Do You want to Save Changes?" with "Save Changes" and "Discard Changes".
+- On Edit My Card a change on any tab counts, the picture too.
+- Save never throws away changes made on another tab.
 
 ## Questions for you
 
@@ -38,4 +41,4 @@ A question that comes up when a person closes a card or a record before saving. 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.17</sub>
+<sub>Our list number: ICE-01.52.17, ICE-01.52.17.02</sub>

@@ -47,4 +47,7 @@
 | [Data Contacts: fix or delete a person before upload](fix-person-before-upload.md) | Please redesign | Built with our own simple design | yes |  |
 | [Data Contacts: loading and errors in one record](data-contact-record-states.md) | Please redesign | Built with our own simple design | yes |  |
 | [Data Contacts: Enquiry Status without a value](enquiry-status-empty.md) | Please draw | Not built yet | yes |  |
+| [My Card: the message about the School card, and the Marketing text](my-card-parent-card-message.md) | Please draw | Not built yet | yes |  |
+| [Data Contacts: how the contact was added](data-contacts-entry-method.md) | Please check and approve | Not built yet | yes |  |
+| [Contacts: readable small text and links that are easy to press](contacts-readable-and-easy-to-press.md) | Please check and approve | Not built yet | yes |  |
 | [Leave a form with unsaved edits](leave-with-unsaved-edits.md) | Please draw | Built with our own simple design | ? |  |

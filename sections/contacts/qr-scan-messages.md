@@ -16,6 +16,8 @@ People can scan each other's QR code to add a card to their card holder (the car
 - You have no card yet, so make one first
 - Line in the bell of the person whose code was scanned: "<Name> saved your card"
 - All scan messages on a phone, with the drawn ones: already have it, too old, not found
+- The question "Do you want to share your contact card with <Name>?": Accept while the person's own cards load
+- The same question when the cards could not load, with the button "Retry"; Decline still works
 
 ## Rules the design must follow
 
@@ -37,8 +39,9 @@ People can scan each other's QR code to add a card to their card holder (the car
 - [User not found](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-456753)
 - [Warning over the camera, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456146)
 - [Code too old, the warning itself](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961)
+- [Share back after a scan, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.03.03, ICE-01.52.03</sub>
+<sub>Our list number: ICE-01.52.03.03, ICE-01.52.03, ICE-01.52.07.01</sub>
