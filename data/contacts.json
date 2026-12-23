@@ -110,8 +110,8 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "You scanned your own code",
-    "You have no card yet, so make one first",
+    "You scanned your own code, planned text: \"This is your own QR code.\"",
+    "You have no card yet, planned text: \"Create your own card first, then scan again.\" with a link to My Card",
     "Line in the bell of the person whose code was scanned: \"<Name> saved your card\"",
     "All scan messages on a phone, with the drawn ones: already have it, too old, not found",
     "The question \"Do you want to share your contact card with <Name>?\": Accept while the person's own cards load",
@@ -163,7 +163,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages do not have their final screens yet. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner."
   },
   {
    "id": "ICE-01.52.04.03",

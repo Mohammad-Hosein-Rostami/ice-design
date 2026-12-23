@@ -8,12 +8,12 @@ People can scan each other's QR code to add a card to their card holder (the car
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=QR%20code%20messages%2C%20and%20%22saved%20your%20card%22%20in%20the%20bell&part=ICE-01.52.03.03%20QR%20code%20messages%2C%20and%20%22saved%20your%20card%22%20in%20the%20bell)
 
-> The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The "your own code" and "make a card first" messages do not have their final screens yet. The rules marked Planned still wait for a final yes from the product owner.
+> The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The "your own code" and "make a card first" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
-- You scanned your own code
-- You have no card yet, so make one first
+- You scanned your own code, planned text: "This is your own QR code."
+- You have no card yet, planned text: "Create your own card first, then scan again." with a link to My Card
 - Line in the bell of the person whose code was scanned: "<Name> saved your card"
 - All scan messages on a phone, with the drawn ones: already have it, too old, not found
 - The question "Do you want to share your contact card with <Name>?": Accept while the person's own cards load

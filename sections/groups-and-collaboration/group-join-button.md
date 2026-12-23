@@ -8,17 +8,16 @@ A Collab Group is a group of ICE users who work together. On the card of a group
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20the%20button%20to%20join%20a%20group&part=ICE-01.57.02%20Groups%3A%20the%20button%20to%20join%20a%20group)
 
-> Built today: "Join Group", "Request to Join" and "Joined". "Request Sent" and "Group Locked" are in Figma but do not show yet. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?
+> Built today: "Join Group", "Request to Join" and "Joined". A join button still shows on groups the person is already in, asked to join or is invited to; that is being changed. "Request Sent" and "Group Locked" are in Figma but do not show yet. "View Group" and "View Invitation" are our own words. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?
 
 ## Screens and states to draw
 
 - Open group: "Join Group"
 - Closed group: "Request to Join"
 - After asking: a grey "Request Sent"
-- Already in the group: "Joined"
+- Already in the group, or the person's own group: "View Group", which opens the group
 - Closed group that takes no requests: a grey "Group Locked" with a red lock
-- The person was invited and has not answered yet
-- The person's own group: no join button
+- Invited and not answered yet: "View Invitation", which opens the invitations
 - The button is grey because the person may not join
 - The same buttons in the panel and on a phone
 
@@ -26,6 +25,8 @@ A Collab Group is a group of ICE users who work together. On the card of a group
 
 - There is no join button on a group the person already belongs to.
 - Only members see a hidden group, so it has no join button.
+- Planned: after a declined or cancelled request, the join button shows again.
+- Planned: the button changes at once after a press, without loading the page again.
 
 ## Questions for you
 
