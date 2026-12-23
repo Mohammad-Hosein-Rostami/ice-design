@@ -33,6 +33,7 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 - Cancel question: today "Cancel the invitation to [email]?"; planned with the name and the end date in place of the email. Then the message "Invitation to [email] cancelled"
 - Remove from the zone, with a reason, and the message "[name] was removed": see the part "Take a person out of one zone, and give it back"
 - Phone layout
+- Planned: nobody found, with "Search by name"
 
 ## Rules the design must follow
 
@@ -45,6 +46,7 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 - The reason has up to 500 characters.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- Planned: the list shows everyone who can enter the zone, also people invited to the whole organisation, so no text may say "invited to this zone".
 
 ## In Figma
 
@@ -58,4 +60,4 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.22.01.07, ICE-01.84.04, ICE-01.60.24, ICE-01.22.01</sub>
+<sub>Our list number: ICE-01.22.01.07, ICE-01.84.04, ICE-01.60.24, ICE-01.22.01, ICE-01.60.06.12, ICE-01.60.06.13</sub>

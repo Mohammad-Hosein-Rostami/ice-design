@@ -39,7 +39,7 @@
 | [Hand over Admin Control](transfer-admin-control.md) | Please draw | Not built yet | yes |  |
 | [Admin: Roles & Permissions](roles-and-permissions.md) | Please draw | Not built yet | yes |  |
 | [Admin: zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |
-| [A module's own page, ICE Cloud first](module-page.md) | Please draw | Not built yet | yes |  |
+| [Modules list, and a module's own page, ICE Cloud first](module-page.md) | Please draw | Not built yet | yes |  |
 | [Admin: Security page and Activity Log](admin-security-and-activity.md) | Please draw | Not built yet | yes |  |
 | [Admin: the organisation's own look](customisation.md) | Please draw | Not built yet | yes |  |
 | [New versions of the Terms, and asking people to agree again](terms-versions.md) | Please draw | Not built yet | yes |  |

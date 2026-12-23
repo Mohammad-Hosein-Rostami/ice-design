@@ -516,7 +516,9 @@
    "id": "ICE-01.09.05.03.01",
    "also": [
     "ICE-01.09.05.03",
-    "ICE-01.09.05.03.02"
+    "ICE-01.09.05.03.02",
+    "ICE-01.09.05.03.03",
+    "ICE-01.09.05.03.04"
    ],
    "slug": "setup-modules-step",
    "title": "Modules step in the setup",
@@ -533,14 +535,21 @@
     "ICE Cloud card: with no controller, with a controller, with one who still has to accept",
     "Cards for Payments, Events and Room booking: \"coming soon\"",
     "Loading, failed, saved",
-    "Phone layout"
+    "Phone layout",
+    "Name a controller: the window with a search, somebody chosen already (pale), nobody found",
+    "What the controller may do: four switches",
+    "Remove the controller"
    ],
    "rules": [
     "The step can be skipped.",
     "Go Live does not wait for this step.",
     "When ICE Cloud is off, the step does not count in the progress.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "What is named here also shows in the Zones step, and the other way round.",
+    "A Module Controller may download the activity only when they may also see it.",
+    "After a controller is named, also one who has not accepted yet, the step is completed.",
+    "Before Go Live, naming a controller does not ask for the password again."
    ],
    "figma": [
     {
@@ -1254,7 +1263,9 @@
    "also": [
     "ICE-01.84.04",
     "ICE-01.60.24",
-    "ICE-01.22.01"
+    "ICE-01.22.01",
+    "ICE-01.60.06.12",
+    "ICE-01.60.06.13"
    ],
    "slug": "zone-members",
    "title": "Zone members and inviting to a zone",
@@ -1283,7 +1294,8 @@
     "Waiting invitations with \"Cancel Invitation\" and, planned, send again",
     "Cancel question: today \"Cancel the invitation to [email]?\"; planned with the name and the end date in place of the email. Then the message \"Invitation to [email] cancelled\"",
     "Remove from the zone, with a reason, and the message \"[name] was removed\": see the part \"Take a person out of one zone, and give it back\"",
-    "Phone layout"
+    "Phone layout",
+    "Planned: nobody found, with \"Search by name\""
    ],
    "rules": [
     "A Zone Controller sees only the people and invitations of their own zones.",
@@ -1294,7 +1306,8 @@
     "A Zone Controller cannot remove themselves or an Admin Controller.",
     "The reason has up to 500 characters.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Planned: the list shows everyone who can enter the zone, also people invited to the whole organisation, so no text may say \"invited to this zone\"."
    ],
    "figma": [
     {
@@ -1332,7 +1345,8 @@
     "ICE-01.60.06.05",
     "ICE-01.60.06.06",
     "ICE-01.60.06.08",
-    "ICE-01.60.06.11"
+    "ICE-01.60.06.11",
+    "ICE-01.60.06.13"
    ],
    "slug": "remove-from-one-zone",
    "title": "Take a person out of one zone, and give it back",
@@ -1349,7 +1363,8 @@
     "Inviting someone who was taken out: ICE offers \"give back\" in place of \"invite\"",
     "Line beside a role given meanwhile: it has no effect until the zone is given back",
     "Someone else took them out or gave it back meanwhile",
-    "Phone layout"
+    "Phone layout",
+    "Reason too long, shown in the window"
    ],
    "rules": [
     "It takes away this zone only; roles, other zones and the membership stay.",
@@ -1358,7 +1373,8 @@
     "A new invitation to this zone, or naming the person to run it, also gives it back.",
     "Giving a zone back does not give back a module that was taken away on its own.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "The window for the reason and the list of people taken out look the same here and on a module's page."
    ],
    "figma": [
     {
@@ -2013,15 +2029,24 @@
     "ICE-01.60.10.03",
     "ICE-01.60.10.04",
     "ICE-01.60.10.05",
-    "ICE-01.60.10.06"
+    "ICE-01.60.10.06",
+    "ICE-01.60.10.07",
+    "ICE-01.60.10.09",
+    "ICE-01.60.10.10",
+    "ICE-01.60.10.11",
+    "ICE-01.60.10.12",
+    "ICE-01.60.10.13"
    ],
    "slug": "module-page",
-   "title": "A module's own page, ICE Cloud first",
-   "what": "The people who run the organisation, a zone or a module (Admin, Zone and Module Controllers) open one module and see if it is on, who runs it, who can use it and what happened in it.",
+   "title": "Modules list, and a module's own page, ICE Cloud first",
+   "what": "The menu entry \"Modules\" opens a list of the modules a person runs or may see. From there, Admin, Zone and Module Controllers open one module and see if it is on, who runs it, who can use it and what happened in it.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
+    "Modules list: a card for each module with its name, on or off, and who runs it",
+    "Modules list for an Admin Controller: Payments, Events and Room booking as \"Coming soon\", without a link",
+    "Modules list: the card of a module that is off, and of one whose controller has not accepted yet",
     "The page: name, on or off, its controllers, and only the buttons this person may use",
     "The module is off: people and controllers can be read, activity cannot",
     "A controller who has not accepted yet: marked as waiting",
@@ -2032,21 +2057,29 @@
     "Refused: the module cannot be given back while the whole zone is taken away",
     "Activity: newest first, filter by time and by action; empty; nothing found",
     "Download the activity as a CSV file (a simple table file): running, ready, too many rows so choose a shorter time",
-    "A person who runs no module",
+    "A person who runs no module: \"You run no module\"",
     "Loading and failed for each block",
-    "Phone layout"
+    "Phone layout",
+    "Name a controller: the window with a search, somebody chosen already (pale), nobody found",
+    "Remove a controller: confirm; after the last one, \"nobody runs this module\"",
+    "Download: failed, and nothing to download (the button is off)",
+    "A module that is not there or not theirs: a not-found page with a way back to Modules"
    ],
    "rules": [
     "At launch only ICE Cloud has this page.",
     "Admin Controllers see every module, Zone Controllers those of their zones, Module Controllers their own.",
-    "Names only, never email addresses.",
+    "Names only, never email addresses. The one exception is the search an Admin Controller uses to name a controller: it shows emails, to pick the right person.",
     "Taking a person out of a module leaves the zone, the other modules and the roles.",
     "Their own files stay, and come back when the module is given back.",
     "The reason has up to 500 characters, on one line.",
     "The activity never shows a person's own files, not even their number.",
-    "A download has up to 50,000 rows; with no activity it holds only the header.",
+    "A download has up to 50,000 rows and follows the filters in use. With nothing found, the button is off.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "Only an Admin Controller names or removes a Module Controller. Others can read who it is.",
+    "When the module is off, nobody can be named or removed.",
+    "Everyone can open a module until it is taken away from them, so there is no \"Add\". A line under the list says this (our plan, not confirmed yet).",
+    "A line above the activity says that private files are never shown, and that the list is not complete, because events of files deleted for good are gone."
    ],
    "figma": [
     {
@@ -2080,6 +2113,14 @@
     {
      "label": "Map of Module Control",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10271-561993"
+    },
+    {
+     "label": "Zone Controllers of one zone; follow this for naming a controller",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-273397"
+    },
+    {
+     "label": "Activity Log; follow this for a module's activity and its download",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
     }
    ],
    "questions": [],

@@ -21,6 +21,7 @@ A person who runs the organisation or a zone (Admin or Zone Controller) takes so
 - Line beside a role given meanwhile: it has no effect until the zone is given back
 - Someone else took them out or gave it back meanwhile
 - Phone layout
+- Reason too long, shown in the window
 
 ## Rules the design must follow
 
@@ -31,6 +32,7 @@ A person who runs the organisation or a zone (Admin or Zone Controller) takes so
 - Giving a zone back does not give back a module that was taken away on its own.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- The window for the reason and the list of people taken out look the same here and on a module's page.
 
 ## In Figma
 
@@ -39,4 +41,4 @@ A person who runs the organisation or a zone (Admin or Zone Controller) takes so
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.60.06, ICE-01.60.06.05, ICE-01.60.06.06, ICE-01.60.06.08, ICE-01.60.06.11</sub>
+<sub>Our list number: ICE-01.60.06, ICE-01.60.06.05, ICE-01.60.06.06, ICE-01.60.06.08, ICE-01.60.06.11, ICE-01.60.06.13</sub>

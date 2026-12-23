@@ -21,6 +21,9 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 - Cards for Payments, Events and Room booking: "coming soon"
 - Loading, failed, saved
 - Phone layout
+- Name a controller: the window with a search, somebody chosen already (pale), nobody found
+- What the controller may do: four switches
+- Remove the controller
 
 ## Rules the design must follow
 
@@ -29,6 +32,10 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 - When ICE Cloud is off, the step does not count in the progress.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- What is named here also shows in the Zones step, and the other way round.
+- A Module Controller may download the activity only when they may also see it.
+- After a controller is named, also one who has not accepted yet, the step is completed.
+- Before Go Live, naming a controller does not ask for the password again.
 
 ## In Figma
 
@@ -40,4 +47,4 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.09.05.03.01, ICE-01.09.05.03, ICE-01.09.05.03.02</sub>
+<sub>Our list number: ICE-01.09.05.03.01, ICE-01.09.05.03, ICE-01.09.05.03.02, ICE-01.09.05.03.03, ICE-01.09.05.03.04</sub>
