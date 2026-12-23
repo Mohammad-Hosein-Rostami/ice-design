@@ -1,0 +1,1289 @@
+{
+ "section": "Portal shell, My Hub and Help",
+ "order": 3,
+ "parts": [
+  {
+   "id": "ICE-01.22.05",
+   "slug": "integrations-coming-soon",
+   "title": "Integrations page (coming soon)",
+   "what": "A page that will list the outside services an account can connect to. For now it only says it is coming soon.",
+   "state": "built",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "The coming-soon page",
+    "Later: the list of services, each marked \"coming soon\" until it works"
+   ],
+   "rules": [
+    "The Integrations tile is hidden at launch.",
+    "Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections."
+   ],
+   "figma": [
+    {
+     "label": "The Integrations tile in the apps menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591354"
+    },
+    {
+     "label": "The whole apps menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343"
+    },
+    {
+     "label": "Early idea for a connections page, a concept only",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596"
+    },
+    {
+     "label": "Early idea for customisation and connections, a concept only",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "After launch. No picture of this page was found."
+  },
+  {
+   "id": "ICE-01.22.06",
+   "slug": "ai-network-coming-soon",
+   "title": "AI Network page (coming soon)",
+   "what": "A page behind the AI Network tile in the apps menu. For now it only says it is coming soon.",
+   "state": "built",
+   "need": "approve",
+   "launch": false,
+   "draw": [
+    "The coming-soon page"
+   ],
+   "rules": [
+    "The AI Network tile is hidden at launch.",
+    "Nothing more is built until someone decides what AI Network is."
+   ],
+   "figma": [
+    {
+     "label": "The AI Network tile in the apps menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591359"
+    },
+    {
+     "label": "The whole apps menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343"
+    }
+   ],
+   "questions": [
+    "What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond \"coming soon\" until this is known."
+   ],
+   "pictures": [],
+   "note": "After launch. No picture of this page was found."
+  },
+  {
+   "id": "ICE-01.50.03",
+   "slug": "communication-zone-coming-soon",
+   "title": "Communication Zone page (coming soon)",
+   "what": "A zone is one of the big areas of ICE, opened from the top bar. The Communication Zone is not made yet, so its tile must open a clear \"coming soon\" page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The coming-soon page inside the normal header and side menu",
+    "The same page on a phone"
+   ],
+   "rules": [
+    "The top bar shows every zone the person may use; one that is not made yet says \"coming soon\".",
+    "The tile must never open a \"not found\" page."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "If the full zone turns out to be needed at launch, this page is replaced by it."
+  },
+  {
+   "id": "ICE-01.22.07",
+   "also": [
+    "ICE-01.20.03"
+   ],
+   "slug": "help-page",
+   "title": "Help page",
+   "what": "The Help & Support page. A person reads common questions, or types a question and gets an answer from ICE's help articles.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Question list: loading",
+    "Question list: empty",
+    "Question list: failed, with Try again",
+    "An answer with links to the matching articles",
+    "No matching answer, with Contact support",
+    "The answer failed",
+    "Thanks after a thumbs up or down",
+    "The thumbs up or down could not be saved",
+    "An open article",
+    "Phone layout of the list and of the answer"
+   ],
+   "rules": [
+    "The answers are the same ones AYA, the ICE helper, gives.",
+    "Answers come only from ICE's own help articles.",
+    "Contacting ICE and past requests live on the separate Support requests page.",
+    "There is always a way on: Try again or Contact support.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Help Center",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976"
+    },
+    {
+     "label": "Help Center, question and answer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446"
+    },
+    {
+     "label": "Help Center, more states",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40329-461258"
+    },
+    {
+     "label": "Common questions list (marked pending)",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-244850"
+    },
+    {
+     "label": "Nearest frame for the empty states",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "Older note about this page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40404-462353"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/help-page-01-computer.png",
+     "caption": "An answer with matching articles",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-02-computer.png",
+     "caption": "No matching answer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-03-computer.png",
+     "caption": "The answer failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-04-computer.png",
+     "caption": "Question list loading",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-05-computer.png",
+     "caption": "Question list empty",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-06-computer.png",
+     "caption": "Question list failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-07-computer.png",
+     "caption": "Thanks after a vote",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/help-page-08-phone.png",
+     "caption": "An answer on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "An older note in Figma says this page may be deleted. The page is kept."
+  },
+  {
+   "id": "ICE-01.22.08",
+   "also": [
+    "ICE-01.62.02"
+   ],
+   "slug": "home-no-access-not-found",
+   "title": "Home, no access and page not found",
+   "what": "The plain pages a person meets when a link is wrong, when they may not open a page, or at the bare start address.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "No access, inside the normal header and menu",
+    "No access, on a bare page",
+    "Page not found",
+    "Home page",
+    "Each one on a phone"
+   ],
+   "rules": [
+    "One look for \"no access\" everywhere.",
+    "One \"page not found\" page, shown in place, so the address stays as typed.",
+    "Back goes to the previous page, or to home when there is none.",
+    "These pages and the crash page share one layout.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    },
+    {
+     "label": "Button rules",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657"
+    },
+    {
+     "label": "Older \"404\" picture, for reference only",
+     "url": "https://www.figma.com/design/IC8ZsQWUJscMaTycQddF5y/?node-id=5651-53735"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/home-no-access-not-found-01-computer.png",
+     "caption": "No access, inside the header and menu",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/home-no-access-not-found-02-computer.png",
+     "caption": "No access, on a bare page",
+     "device": "computer"
+    }
+   ],
+   "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found."
+  },
+  {
+   "id": "ICE-01.22.18",
+   "slug": "crash-page",
+   "title": "Crash page",
+   "what": "What a person sees when a page breaks. Today a break can leave a white screen.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A page broke: message, Reload and Go to home, with header and menu still there",
+    "The whole app broke: the same message on a bare page",
+    "Each one on a phone"
+   ],
+   "rules": [
+    "Planned words: \"Something went wrong on this page. Your saved work is safe. Reload the page, or go to your home page.\"",
+    "A running call must not end because a page broke.",
+    "ICE Calls keeps its own message.",
+    "The bare page must stay readable with no pictures or special styling, because those may be what broke.",
+    "The page shares its layout with \"no access\" and \"page not found\".",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty pages of the Collaboration Zone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The words still wait for a final yes. The maintenance banner and page are a part of the billing and support section; this page shares its look."
+  },
+  {
+   "id": "ICE-01.22.09",
+   "also": [
+    "ICE-01.63.03"
+   ],
+   "slug": "sign-out-and-loading",
+   "title": "Signing out and loading screens",
+   "what": "The short screens between ICE and the sign-in page: \"Do you want to sign out?\", signing out, signed out, and the loading screen while ICE opens.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Confirm signing out",
+    "Signing out",
+    "Signed out",
+    "Signing out failed",
+    "Already signed out",
+    "The loading screen while ICE opens",
+    "ICE could not check the sign-in, with Try again",
+    "Each one on a phone"
+   ],
+   "rules": [
+    "Everyone sees these screens, every time.",
+    "They follow the look of the sign-in page.",
+    "English only at launch. German and Arabic texts come later."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981"
+    },
+    {
+     "label": "Nearest: written list of sign-in messages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
+    },
+    {
+     "label": "Older sign-out question, for reference only",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7485-483354"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-01-computer.png",
+     "caption": "Confirm signing out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-02-computer.png",
+     "caption": "Signing out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-03-computer.png",
+     "caption": "Signed out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-04-computer.png",
+     "caption": "Signing out failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-05-computer.png",
+     "caption": "Already signed out",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-06-computer.png",
+     "caption": "ICE could not check the sign-in",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-07-phone.png",
+     "caption": "Confirm signing out, phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/sign-out-and-loading-08-phone.png",
+     "caption": "Signing out failed, phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The sign-out pages also appear in the \"Sign-in and sign-up\" section: draw them once. No picture of the loading screen was found."
+  },
+  {
+   "id": "ICE-01.03.32",
+   "also": [
+    "ICE-01.03.07"
+   ],
+   "slug": "signed-out-after-quiet-time",
+   "title": "\"You were signed out\" notice",
+   "what": "When a person has done nothing for a while, ICE signs them out. Back on the sign-in page, a short notice says why.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Sign-in page with the notice: signed out after a quiet time",
+    "Sign-in page with the notice: the sign-in reached its time limit",
+    "Both on a phone"
+   ],
+   "rules": [
+    "A sign-in lasts 12 hours at most, or less if the organisation sets it.",
+    "Admins are signed out after 15 quiet minutes.",
+    "The notice says the reason in plain words.",
+    "After signing in, the person returns to the page they were on."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: start of the sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982"
+    },
+    {
+     "label": "Admin Security page, where the time is set",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.10",
+   "also": [
+    "ICE-07.01"
+   ],
+   "slug": "profile-language-organisation",
+   "title": "Profile picker, language and Enter organisation",
+   "what": "Three small screens: choose which of your profiles to use, choose the language, and, for ICE staff only, enter a customer's organisation to help.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Profile picker",
+    "Change language, at launch with English only",
+    "Change language, later with 25 languages",
+    "Enter organisation, ICE staff only",
+    "The profile menu that opens the first two",
+    "Each one on a phone"
+   ],
+   "rules": [
+    "The picker shows only the person's own profiles.",
+    "English is the only language at launch.",
+    "Later the list grows to 25 languages, some with their own scripts and some read from right to left.",
+    "Enter organisation is for ICE staff only, and every visit is recorded.",
+    "ICE staff see basic facts by default, never the content of chats, mail or files."
+   ],
+   "figma": [
+    {
+     "label": "Profile menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833"
+    },
+    {
+     "label": "Account settings side menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468"
+    },
+    {
+     "label": "My memberships, nearest for the picker",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    },
+    {
+     "label": "Language list on the public pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2019-90338"
+    },
+    {
+     "label": "Language choice in the public header",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=303-14703"
+    },
+    {
+     "label": "Older language window, for reference only",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7356-389225"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/profile-language-organisation-01-computer.png",
+     "caption": "The profile menu, with the language row",
+     "device": "computer"
+    }
+   ],
+   "note": "No clean picture of the profile picker, the language window or Enter organisation was found."
+  },
+  {
+   "id": "ICE-01.22.11",
+   "also": [
+    "ICE-01.21.01"
+   ],
+   "slug": "header-menus-and-narrow-menu",
+   "title": "Header, zone menu and the menu on small screens",
+   "what": "The bar at the top and the menus on the left, on every page. On a small screen the left menus become a drawer.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Header at 1530, 1024, 768 and 375 px",
+    "The zone menu, when there are more than three zones",
+    "The button that folds the side menu away",
+    "The drawer that replaces the side menu below 1200 px",
+    "The organisation (Microsystem) menu, small screen",
+    "The member menu, small screen",
+    "The profile menu, small screen",
+    "Quick Links and Add Quick Links, small screen",
+    "Icons for the tiles in the apps menu"
+   ],
+   "rules": [
+    "The top bar shows every zone the person may use; one not made yet says \"coming soon\".",
+    "With more than three zones, a Zone Selection menu opens.",
+    "Zone tiles keep a fixed width of 128 px; a long name is cut and shown in full on hover.",
+    "No zone is dimmed on My Hub.",
+    "The organisation's own zone carries the organisation's name.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Header parts",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013"
+    },
+    {
+     "label": "Apps menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343"
+    },
+    {
+     "label": "Side menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1422-145021"
+    },
+    {
+     "label": "Header and profile menu",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-67629"
+    },
+    {
+     "label": "My Sidebar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387"
+    },
+    {
+     "label": "My Hub on a phone",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-109030"
+    },
+    {
+     "label": "My Hub on a phone, second frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-109275"
+    },
+    {
+     "label": "Phone menu bar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-109118"
+    },
+    {
+     "label": "Phone app side menu, nearest for the drawer",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=52207-367795"
+    },
+    {
+     "label": "Phone app bottom bar",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=30067-213790"
+    },
+    {
+     "label": "Phone app My Sidebar",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42885-333788"
+    },
+    {
+     "label": "Phone app Quick Links",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42802-338589"
+    },
+    {
+     "label": "Phone app profile menu",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47453-313469"
+    }
+   ],
+   "questions": [
+    "A click on the organisation's own zone tile does nothing yet. What should it open?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-01-computer.png",
+     "caption": "Header, wide screen",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-02-computer.png",
+     "caption": "Header, tablet width",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-03-phone.png",
+     "caption": "Header, phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-04-phone.png",
+     "caption": "The drawer, phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-05-phone.png",
+     "caption": "Zone menu, very small phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-06-computer.png",
+     "caption": "The drawer with My Sidebar, tablet width",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-07-computer.png",
+     "caption": "Side menu with the fold button",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/header-menus-and-narrow-menu-08-computer.png",
+     "caption": "Member menu",
+     "device": "computer"
+    }
+   ],
+   "note": "The phone app frames are for the native app; no frame shows ICE in a phone browser, except the three My Hub ones. The apps menu icons are stand-ins."
+  },
+  {
+   "id": "ICE-01.62.03",
+   "slug": "keyboard-focus",
+   "title": "Outline for people who use the keyboard",
+   "what": "When a person moves through ICE with the Tab key, a clear outline shows which button or tile they are on.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The outline on a menu tile",
+    "The outline on the Quick Links minus button",
+    "The outline on the profile button",
+    "The outline on the My Sidebar switch",
+    "The outline on a normal button, a link and a field"
+   ],
+   "rules": [
+    "ICE aims for the accessibility level WCAG 2.2 AA.",
+    "The outline shows for the keyboard only, not after a mouse click.",
+    "Today it is a solid blue line, 2 px wide."
+   ],
+   "figma": [
+    {
+     "label": "Button rules",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657"
+    },
+    {
+     "label": "Header parts",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013"
+    },
+    {
+     "label": "Left menu and its tiles",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1957-90539"
+    },
+    {
+     "label": "Quick Links",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191"
+    },
+    {
+     "label": "My Sidebar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/keyboard-focus-01-computer.png",
+     "caption": "Outline on an organisation tile",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/keyboard-focus-02-computer.png",
+     "caption": "Outline on a Quick Links tile",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/keyboard-focus-03-computer.png",
+     "caption": "Outline on a minus button",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/keyboard-focus-04-computer.png",
+     "caption": "Outline in the member menu",
+     "device": "computer"
+    }
+   ],
+   "note": "Built for the menu tiles and the minus button. The profile button and the My Sidebar switch are still to do."
+  },
+  {
+   "id": "ICE-01.22.12",
+   "slug": "zones-and-modules",
+   "title": "Zones & Modules page",
+   "what": "One page of cards with all zones (the big areas of ICE) and modules (the tools inside a zone). A label on each card says if the person can use it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Card grid with the status labels",
+    "A zone or module that is coming soon",
+    "Phone layout"
+   ],
+   "rules": [
+    "Every zone shows by the person's access; one not made yet says \"coming soon\".",
+    "A sponsored member (an outside guest of the organisation) does not see Data Contacts.",
+    "A Nomad (a person with no organisation) needs no own version of this page.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: filled My Hub",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967"
+    },
+    {
+     "label": "Nearest: activity card of a zone",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542"
+    },
+    {
+     "label": "Nearest: activity card of a zone, second one",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No picture of this page was found."
+  },
+  {
+   "id": "ICE-01.22.14",
+   "also": [
+    "ICE-01.20.05",
+    "ICE-01.20.06"
+   ],
+   "slug": "aya-panel",
+   "title": "AYA, the ICE helper",
+   "what": "AYA is the helper robot in the header. A person types or speaks a question and AYA answers from ICE's help articles.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Suggested questions: loading and failed",
+    "Answer loading",
+    "Answer failed, with Try again",
+    "No matching answer, with Contact support",
+    "Answer with links to the matching articles",
+    "Thumbs up or down chosen, with thanks",
+    "The tools button menu",
+    "Voice: microphone blocked",
+    "Voice: listening failed",
+    "Voice: \"Check your question\" before sending",
+    "Voice: the quiet sound line",
+    "All of it below 1028 px and on a phone"
+   ],
+   "rules": [
+    "AYA answers only from ICE help articles; it does not make up answers.",
+    "AYA says that it is still being prepared.",
+    "Closing the panel ends the conversation.",
+    "The tools button opens the suggested questions.",
+    "The microphone is hidden in browsers that cannot turn speech into text.",
+    "The AYA button sits after the Apps button in the header.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "AYA start",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40422-459879"
+    },
+    {
+     "label": "AYA conversation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40431-463906"
+    },
+    {
+     "label": "AYA conversation, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40431-465794"
+    },
+    {
+     "label": "AYA voice",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40438-467711"
+    },
+    {
+     "label": "AYA voice, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40450-471111"
+    },
+    {
+     "label": "AYA voice, third state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40506-475209"
+    },
+    {
+     "label": "AYA voice, fourth state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40506-477884"
+    },
+    {
+     "label": "The AYA button in the header",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40422-460038"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/aya-panel-01-computer.png",
+     "caption": "No matching answer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-02-computer.png",
+     "caption": "Answer failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-03-computer.png",
+     "caption": "Suggested questions failed",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-04-computer.png",
+     "caption": "Thanks after a vote",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-05-computer.png",
+     "caption": "Microphone blocked",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-06-computer.png",
+     "caption": "Check your question",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-07-phone.png",
+     "caption": "Conversation, phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/aya-panel-08-phone.png",
+     "caption": "Listening, phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The states Figma draws were built from it. Only the states listed here are ours."
+  },
+  {
+   "id": "ICE-01.22.15",
+   "slug": "avatar-and-card-extras",
+   "title": "Choose a picture, card permissions and card loading",
+   "what": "Three small parts around the contact card on My Hub: a side panel to choose a profile picture, the view that sets who may edit the card, and the card while it loads.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Choose-a-picture side panel",
+    "Card edit permissions",
+    "Card summary while loading"
+   ],
+   "rules": [
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [],
+   "questions": [
+    "Should the choose-a-picture panel stay? If not, it needs no frame."
+   ],
+   "pictures": [],
+   "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it."
+  },
+  {
+   "id": "ICE-01.22.16",
+   "slug": "my-hub-welcome",
+   "title": "My Hub welcome page",
+   "what": "My Hub is the first page after sign-in. Today everyone in an organisation sees only a robot and a welcome line there; the plan is a full page with cards from every zone.",
+   "state": "needs-decision",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Welcome page for a person in an organisation",
+    "Welcome page for a Nomad (a person with no organisation)",
+    "My Hub before the profile is complete",
+    "Phone layout"
+   ],
+   "rules": [
+    "Where Figma has the text, Figma's words are used.",
+    "The plan is the full My Hub, with zone cards that show real information.",
+    "No zone is dimmed here.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "My Hub, empty",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497"
+    },
+    {
+     "label": "My Hub, filled",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-112290"
+    },
+    {
+     "label": "My Hub, filled, second frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967"
+    },
+    {
+     "label": "Tour of My Hub",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-19765"
+    },
+    {
+     "label": "Tour of My Hub, second frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114498"
+    },
+    {
+     "label": "My Hub on a phone",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-109030"
+    }
+   ],
+   "questions": [
+    "When the full My Hub is ready, does this welcome page stay for people with nothing to show yet, or does the empty My Hub frame replace it?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/my-hub-welcome-01-computer.png",
+     "caption": "Welcome page in an organisation",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/my-hub-welcome-02-computer.png",
+     "caption": "Welcome page of a Nomad",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/my-hub-welcome-03-computer.png",
+     "caption": "Before the profile is complete",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.17",
+   "also": [
+    "ICE-01.20.02"
+   ],
+   "slug": "legal-page",
+   "title": "Terms and Privacy page",
+   "what": "A public page with ICE's Terms and Privacy Policy. It opens with or without signing in.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The page on a computer",
+    "The page on a phone"
+   ],
+   "rules": [
+    "One set of Terms and one Privacy Policy for all of ICE.",
+    "No cookie banner; the page has a section about cookies.",
+    "It opens signed in or signed out.",
+    "Sign-up and the call recording notice link to it.",
+    "The text is a stand-in until the real legal text comes.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the Terms pop-up at sign-up, whose style we used",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/legal-page-01-computer.png",
+     "caption": "The page on a computer",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/legal-page-02-phone.png",
+     "caption": "The page on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "On a phone the logo and the title overlap: the new drawing should fix this. The page also appears in the \"Sign-in and sign-up\" section: draw it once."
+  },
+  {
+   "id": "ICE-01.99.08.01",
+   "slug": "quick-links-no-results",
+   "title": "Add Quick Links: nothing found",
+   "what": "Quick Links are a person's own shortcuts. In the window that adds them, a search with no match now says \"No results found\".",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Search with no match"
+   ],
+   "rules": [
+    "The words are \"No results found\".",
+    "A tab with nothing in it is hidden."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Quick Links open over a page",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2526-100567"
+    },
+    {
+     "label": "Quick Links",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191"
+    },
+    {
+     "label": "Add Quick Links window",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-01-computer.png",
+     "caption": "Nothing found",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-02-computer.png",
+     "caption": "The full list, for comparison",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-03-computer.png",
+     "caption": "No Quick Links yet",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-no-results-04-phone.png",
+     "caption": "Quick Links on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.62.04",
+   "also": [
+    "ICE-01.62.05"
+   ],
+   "slug": "quick-links-sidebar-states",
+   "title": "Quick Links and My Sidebar: loading, failed and empty",
+   "what": "Quick Links are a person's shortcuts and My Sidebar is their own menu. These are the moments when the list is loading, could not be read or saved, or a tab has nothing in it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Quick Links loading",
+    "Quick Links could not load, with Try again",
+    "My Sidebar could not load, with Try again",
+    "A change could not be saved, with the reason",
+    "Empty Content tab and Workflow tab in Add Quick Links"
+   ],
+   "rules": [
+    "Loading must not look like \"No Quick Links yet\".",
+    "A person may keep up to 50 Quick Links, 30 My Sidebar items and 20 items under each.",
+    "A saved link whose page is gone is hidden but stays saved.",
+    "The Tips button shows only on pages that have tips.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "My Sidebar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387"
+    },
+    {
+     "label": "My Sidebar, empty",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746"
+    },
+    {
+     "label": "Quick Links",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191"
+    },
+    {
+     "label": "Quick Links icons",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=45-83711"
+    },
+    {
+     "label": "Tips",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931"
+    }
+   ],
+   "questions": [
+    "Do the empty Content and Workflow tabs stay, or are they hidden until they have something in them?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/quick-links-sidebar-states-01-computer.png",
+     "caption": "Today: a Quick Link could not be saved",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/quick-links-sidebar-states-02-computer.png",
+     "caption": "Today: My Sidebar could not be saved",
+     "device": "computer"
+    }
+   ],
+   "note": "The limits and the hidden-link rule still wait for a final yes."
+  },
+  {
+   "id": "ICE-01.21.02",
+   "slug": "dark-mode",
+   "title": "Dark mode",
+   "what": "All of ICE in dark colours, and the switch that turns it on.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The set of dark colours",
+    "Header, side menu and My Hub in dark",
+    "A list, a form, a pop-up and a side panel in dark",
+    "Messages: success, warning, error and notice boxes in dark",
+    "The light and dark switch, and where it sits",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Dark mode is there at launch. We choose the first colours; the designer's exact colours replace them later.",
+    "Text must stay readable: accessibility level WCAG 2.2 AA.",
+    "The chosen menu row and the notice boxes need care: they are unreadable in our first try."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: Data Contacts in dark, the nearest dark frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51426-362460"
+    },
+    {
+     "label": "Phone app: side menu, light and dark",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51715-414169"
+    },
+    {
+     "label": "Phone app: shared part, light and dark",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=53297-379991"
+    },
+    {
+     "label": "Early idea with a Light/Dark choice",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036"
+    }
+   ],
+   "questions": [
+    "Where should a person switch between light and dark: the profile menu or account settings?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/dark-mode-01-computer.png",
+     "caption": "Our first try: some text cannot be read",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.52.13",
+   "also": [
+    "ICE-01.53.19",
+    "ICE-01.54.06",
+    "ICE-01.59.07",
+    "ICE-01.60.07"
+   ],
+   "slug": "narrow-screens",
+   "title": "Small screens across ICE",
+   "what": "How the bigger parts of ICE look on a phone or tablet: contacts, calls and calendar, email and chat, Cloud, organisation setup and the admin pages.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Contacts: lists, pop-ups and side panels",
+    "Calls and calendar",
+    "Email and chat",
+    "ICE Cloud: every page from 320 to 1024 px",
+    "Organisation setup: every step",
+    "Admin pages: tables, side panels and forms"
+   ],
+   "rules": [
+    "Everything works in a phone browser down to 360 px wide.",
+    "Pop-ups and side panels that have a fixed size today must fit the screen.",
+    "Accessibility level WCAG 2.2 AA.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Contacts, computer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=767-103096"
+    },
+    {
+     "label": "Data Contacts, computer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-94505"
+    },
+    {
+     "label": "Phone app: ICE Contacts, nearest small-screen frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906"
+    },
+    {
+     "label": "ICE Cloud, computer",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2565-264029"
+    },
+    {
+     "label": "Organisation setup, computer",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118"
+    },
+    {
+     "label": "Staff setup, computer",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-21200"
+    },
+    {
+     "label": "Admin pages, computer",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "This part sets the general way small screens work. Single screens of contacts, calls, email and Cloud are in their own sections. Some pages already fit a small screen; which ones are left is not fully checked."
+  },
+  {
+   "id": "ICE-06.05",
+   "also": [
+    "ICE-06.06",
+    "ICE-06.07",
+    "ICE-01.03.18"
+   ],
+   "slug": "right-to-left",
+   "title": "Arabic layout: everything from right to left",
+   "what": "When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored and read from right to left.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Header, side menu and drawer, mirrored",
+    "Account settings, mirrored",
+    "Organisation setup and admin pages, mirrored",
+    "Collaboration Zone and ICE Cloud, mirrored",
+    "Sign-in pages, mirrored",
+    "ICE emails, mirrored",
+    "Fonts for Arabic, Hebrew and Persian"
+   ],
+   "rules": [
+    "After launch: ICE starts in English only.",
+    "The mirrored screens follow the English frames."
+   ],
+   "figma": [
+    {
+     "label": "Header parts",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013"
+    },
+    {
+     "label": "Account settings side menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468"
+    },
+    {
+     "label": "Admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463"
+    },
+    {
+     "label": "Organisation setup",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118"
+    },
+    {
+     "label": "Email card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Sign-in page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/right-to-left-01-computer.png",
+     "caption": "Account settings in Arabic, a first try",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/right-to-left-02-phone.png",
+     "caption": "Account settings in Arabic, phone",
+     "device": "phone"
+    }
+   ],
+   "note": "A first try exists on some pages, but no Arabic frame exists. The people and details in the pictures are made up."
+  },
+  {
+   "id": "ICE-01.35.01",
+   "slug": "too-many-tries",
+   "title": "\"Too many tries\" message",
+   "what": "When a person does the same thing too often in a short time, ICE asks them to wait and try again.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The message as a short notice",
+    "The message inside a pop-up or form",
+    "Both on a phone"
+   ],
+   "rules": [
+    "One look everywhere: card scans, sending mail, card and contact requests, group invitations, Cloud uploads and links, and help answers.",
+    "The message says to wait and try again."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: short notices drawn for the phone",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Not certain if this is needed at launch: the limits are not settled yet."
+  }
+ ]
+}

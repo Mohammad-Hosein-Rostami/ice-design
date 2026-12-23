@@ -1,0 +1,30 @@
+# Communication Zone page (coming soon)
+
+[All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+A zone is one of the big areas of ICE, opened from the top bar. The Communication Zone is not made yet, so its tile must open a clear "coming soon" page.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Communication%20Zone%20page%20%28coming%20soon%29&part=ICE-01.50.03%20Communication%20Zone%20page%20%28coming%20soon%29)
+
+> If the full zone turns out to be needed at launch, this page is replaced by it.
+
+## Screens and states to draw
+
+- The coming-soon page inside the normal header and side menu
+- The same page on a phone
+
+## Rules the design must follow
+
+- The top bar shows every zone the person may use; one that is not made yet says "coming soon".
+- The tile must never open a "not found" page.
+
+## In Figma
+
+- [Nearest frame: the empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.50.03</sub>

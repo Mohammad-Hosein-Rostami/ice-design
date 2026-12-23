@@ -263,7 +263,8 @@
    "pictures": [],
    "note": "Needed when payments start on 15 February 2027. The page for an organisation stopped by ICE staff may be needed earlier, because staff can stop an organisation from launch. The person who runs a blocked organisation should be able to pay or download the data during the 90 days; the download still needs a final yes, so draw it as a second button that can be left out.",
    "also": [
-    "ICE-01.11.10"
+    "ICE-01.11.10",
+    "ICE-01.22.01.10"
    ]
   },
   {

@@ -1,0 +1,36 @@
+# Zones & Modules page
+
+[All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+One page of cards with all zones (the big areas of ICE) and modules (the tools inside a zone). A label on each card says if the person can use it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zones%20%26%20Modules%20page&part=ICE-01.22.12%20Zones%20%26%20Modules%20page)
+
+> No picture of this page was found.
+
+## Screens and states to draw
+
+- Card grid with the status labels
+- A zone or module that is coming soon
+- Phone layout
+
+## Rules the design must follow
+
+- Every zone shows by the person's access; one not made yet says "coming soon".
+- A sponsored member (an outside guest of the organisation) does not see Data Contacts.
+- A Nomad (a person with no organisation) needs no own version of this page.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## In Figma
+
+- [Nearest frame: filled My Hub](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)
+- [Nearest: activity card of a zone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542)
+- [Nearest: activity card of a zone, second one](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.22.12</sub>

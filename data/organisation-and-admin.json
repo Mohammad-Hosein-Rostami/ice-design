@@ -1,0 +1,1009 @@
+{
+ "section": "Organisation setup and Admin Control",
+ "order": 4,
+ "parts": [
+  {
+   "id": "ICE-01.22.01.01",
+   "slug": "setup-step-states",
+   "title": "Organisation setup: loading, failed and other states",
+   "what": "Setup is the set of steps a new organisation goes through before it starts using ICE. Figma draws each step when all is well; these are the moments when it loads, fails, or ICE staff look at it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A step while loading",
+    "A step that failed to load, with Try again",
+    "A step as ICE staff see it",
+    "A step below 1200 px and on a phone"
+   ],
+   "rules": [
+    "One look for all steps: Organization, Staff Members, Sponsored Members, Zones, Invitations, Subscription Details, Security, Go Live.",
+    "A Modules step is added before launch.",
+    "Inside the organisation, only the Admin Controller (the person who runs an organisation in ICE) sees setup.",
+    "ICE staff may fill in and save steps for a customer.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Organisation step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118"
+    },
+    {
+     "label": "The row of steps at the top",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=5528-177780"
+    },
+    {
+     "label": "Zones step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6980-174530"
+    },
+    {
+     "label": "Invitations step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2735-89783"
+    },
+    {
+     "label": "Invitations step, second state",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=3419-123289"
+    },
+    {
+     "label": "Invitations step, two empty groups",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2752-91920"
+    },
+    {
+     "label": "Note about one admin at a time",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34999"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-01-computer.png",
+     "caption": "A step while loading (Security step)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-02-computer.png",
+     "caption": "A step that failed to load (Security step)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-03-computer.png",
+     "caption": "A step as ICE staff see it (Security step, older version)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-step-states-04-computer.png",
+     "caption": "A step at tablet width (Security step)",
+     "device": "computer"
+    }
+   ],
+   "note": "The pictures are of the Security step only; the other steps share its look. In the ICE staff picture the Next button is missing: that is the older version, before staff were allowed to save steps."
+  },
+  {
+   "id": "ICE-01.22.01.02",
+   "also": [
+    "ICE-01.20.07"
+   ],
+   "slug": "setup-security-step",
+   "title": "Organisation setup: Security step",
+   "what": "The setup step where an organisation chooses its security rules, for example who must use two-step sign-in.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The step with all switches",
+    "Loading",
+    "Failed to load, with Try again",
+    "As ICE staff see it",
+    "Below 1200 px and on a phone"
+   ],
+   "rules": [
+    "Every switch in the design stays, and each one really works.",
+    "Turning off a role's right removes that right.",
+    "The module switches repeat for each real module.",
+    "Admins must use two-step sign-in; this is on by default.",
+    "Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.",
+    "Risky actions ask for the password again: deleting the organisation or a zone, exporting data, changing roles or admins, and changing security settings.",
+    "A password has at least 12 characters.",
+    "A sign-in lasts 12 hours at most, or less if the organisation sets it.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The Security step",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10253-101676"
+    },
+    {
+     "label": "Early idea for the same step, a concept only",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10254-562738"
+    },
+    {
+     "label": "The Security page for admins after setup",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-01-computer.png",
+     "caption": "The step, ready",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-02-computer.png",
+     "caption": "Loading",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-03-computer.png",
+     "caption": "Failed to load",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-04-computer.png",
+     "caption": "As ICE staff see it (older version)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-05-computer.png",
+     "caption": "Tablet width",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-security-step-06-phone.png",
+     "caption": "Phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The ready state was built from Figma; only the other states are ours. The pictures are older than the newest rules about the switches."
+  },
+  {
+   "id": "ICE-01.22.01.03",
+   "also": [
+    "ICE-01.09.15"
+   ],
+   "slug": "setup-in-progress",
+   "title": "\"Setup is already in progress\" pop-up",
+   "what": "Only one Admin Controller (a person who runs the organisation in ICE) can do the setup at a time. A second one who opens it sees this pop-up.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The pop-up over the setup page",
+    "Phone layout"
+   ],
+   "rules": [
+    "Only one person may do the setup at a time.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The note that asks for this; there is no drawing",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34999"
+    },
+    {
+     "label": "Nearest frame: the setup page behind the pop-up",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118"
+    }
+   ],
+   "questions": [
+    "Does the second person only wait, or may they look at the setup or take it over?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.09.08",
+   "slug": "go-live-summary",
+   "title": "Go Live: summary before the start",
+   "what": "The last setup step. The Admin Controller (the person who runs the organisation in ICE) checks everything on one page and presses \"Go Live Now\".",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Summary with one card per step: organisation, staff, sponsored members, zones, roles, invitations, security",
+    "A card for a step that is not finished",
+    "Phone layout"
+   ],
+   "rules": [
+    "It comes before the success page.",
+    "The cards list the steps that the setup really has.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "The summary for a Nomad (a person with no organisation); follow this one",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10365-110898"
+    },
+    {
+     "label": "The success page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10365-109660"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has this page for Nomads only. Today the step goes straight to the success look."
+  },
+  {
+   "id": "ICE-01.22.01.05",
+   "also": [
+    "ICE-01.60.01"
+   ],
+   "slug": "dashboard-organisation-card",
+   "title": "Admin dashboard: organisation card",
+   "what": "A card on the admin dashboard with the organisation's name and logo. The admin can add, change or remove the logo.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Card with a logo",
+    "Card with no logo",
+    "Uploading a logo",
+    "The logo could not be saved",
+    "Removing the logo",
+    "Read-only card"
+   ],
+   "rules": [
+    "A logo is up to 2 MB and 4,096 px on each side.",
+    "A Zone Controller (a person who runs one zone) sees the card read-only.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the dashboard, which has no such card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196907"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "No picture was found."
+  },
+  {
+   "id": "ICE-01.22.01.06",
+   "also": [
+    "ICE-01.60.02"
+   ],
+   "slug": "members-table",
+   "title": "Admin: members list and its actions",
+   "what": "The page where an admin sees everyone in the organisation, and can suspend, bring back or remove a person.",
+   "state": "needs-decision",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The list with its count cards and status filter",
+    "Suspend, with a reason",
+    "Bring back a suspended person",
+    "Remove, with a reason",
+    "Invitations: list, empty, sent again",
+    "List: loading, empty, failed",
+    "Phone layout"
+   ],
+   "rules": [
+    "Statuses: Active, Pending, Not Invited, Disabled.",
+    "A suspended person keeps the membership and can be brought back. Removing ends it.",
+    "The reason is optional, and the person sees it.",
+    "Admins cannot suspend or remove each other.",
+    "The HR and Administration roles can only read.",
+    "A suspended person can still sign in to ICE and use other organisations.",
+    "An invitation ends after 7 days and can be sent again.",
+    "The page opens only after Go Live.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Members page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8873-188476"
+    },
+    {
+     "label": "Pop-up over the list",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9472-20283"
+    },
+    {
+     "label": "Second pop-up over the list",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9468-274775"
+    },
+    {
+     "label": "The status names",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9566-202614"
+    },
+    {
+     "label": "The count cards and staff summary",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9453-16535"
+    },
+    {
+     "label": "To-do list for the admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9457-190635"
+    }
+   ],
+   "questions": [
+    "Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing."
+   ],
+   "pictures": [],
+   "note": "No picture was found."
+  },
+  {
+   "id": "ICE-01.22.01.07",
+   "also": [
+    "ICE-01.84.04"
+   ],
+   "slug": "zone-members",
+   "title": "Zone members and inviting to a zone",
+   "what": "A Zone Controller is a person who runs one zone (one big area of ICE). Here they see the people in their zone, invite new ones and remove people from the zone.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The people in the zone: list, empty, loading, failed",
+    "Invite window: email and type of member",
+    "Invite refused, three messages",
+    "Waiting invitations, with Send again",
+    "Remove from the zone, with a reason",
+    "Phone layout"
+   ],
+   "rules": [
+    "A Zone Controller sees only the people and invitations of their own zones.",
+    "They see names only, never other people's email addresses.",
+    "Remove takes away this zone only; the person stays in the organisation.",
+    "They cannot suspend anyone, or remove anyone from the organisation.",
+    "Only the Admin Controller (the person who runs the organisation) names Zone Controllers.",
+    "A Zone Controller cannot remove themselves or an Admin Controller.",
+    "The reason has up to 500 characters.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Zone Controller: members",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74415"
+    },
+    {
+     "label": "Zone Controller: members, second frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74588"
+    },
+    {
+     "label": "Zone Controller: members, third frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74696"
+    },
+    {
+     "label": "Zone Controller: members, fourth frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74908"
+    },
+    {
+     "label": "Zone Controller: empty lists",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-75043"
+    },
+    {
+     "label": "Changing a person's zone access",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-61910"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The page and the invite window are built. Sending an invitation again, and seeing only the own zones' invitations, are not built yet. The frames are in a general style, not in ICE's look. No picture was found."
+  },
+  {
+   "id": "ICE-01.60.05",
+   "slug": "zone-controller-pages",
+   "title": "Zone Controller pages",
+   "what": "The small admin area of a Zone Controller (a person who runs one zone): dashboard, members, roles, zones, modules and activity.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Dashboard",
+    "Members",
+    "Roles and permissions",
+    "Zones",
+    "Modules",
+    "Activity",
+    "Phone layouts"
+   ],
+   "rules": [
+    "Figma has all six, but in a general style. They must be redrawn in ICE's look, like the admin pages.",
+    "A Zone Controller sees only their own zones.",
+    "The dashboard is read-only and has no usage figures.",
+    "They see names only, never other people's email addresses.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "All six flows",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-73848"
+    },
+    {
+     "label": "Dashboard",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-73853"
+    },
+    {
+     "label": "Members",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74408"
+    },
+    {
+     "label": "Roles",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-75160"
+    },
+    {
+     "label": "Zones",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-75950"
+    },
+    {
+     "label": "Modules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-76540"
+    },
+    {
+     "label": "Activity",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-77254"
+    },
+    {
+     "label": "Overview, single frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-60764"
+    },
+    {
+     "label": "Staff members",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-61106"
+    },
+    {
+     "label": "Sponsored members",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-61523"
+    },
+    {
+     "label": "Zones and modules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-62429"
+    },
+    {
+     "label": "One zone",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-62848"
+    },
+    {
+     "label": "Roles and access",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-63282"
+    },
+    {
+     "label": "The look to follow: the admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8870-188463"
+    }
+   ],
+   "questions": [
+    "May a Zone Controller see the Activity page? The admin's own Activity Log is for the Admin Controller only."
+   ],
+   "pictures": [],
+   "note": "The members page of this set is also the part \"Zone members and inviting to a zone\"."
+  },
+  {
+   "id": "ICE-01.22.01.04",
+   "also": [
+    "ICE-01.09.03.02",
+    "ICE-01.09.03"
+   ],
+   "slug": "join-requests",
+   "title": "Requests to join an organisation",
+   "what": "A person asks to join an organisation. The people who run it see the waiting requests and accept or decline them.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The list of requests",
+    "Empty, loading, failed",
+    "Accept: confirm",
+    "Decline: confirm",
+    "The bell notice that opens the list",
+    "Phone layout"
+   ],
+   "rules": [
+    "Admin Controllers (who run the organisation in ICE) and the Authorised Person (who is legally responsible for it) can accept or decline.",
+    "A person may have one waiting request per organisation.",
+    "The bell notice opens this list.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: members page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8873-188476"
+    },
+    {
+     "label": "Nearest frame: invitations page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305701"
+    }
+   ],
+   "questions": [
+    "When a request is declined, is the person told?",
+    "Is there a field for a reason?"
+   ],
+   "pictures": [],
+   "note": "After launch: at launch people join by invitation only."
+  },
+  {
+   "id": "ICE-01.22.01.08",
+   "also": [
+    "ICE-01.60.12",
+    "ICE-01.60.11"
+   ],
+   "slug": "membership-ends",
+   "title": "When a membership ends",
+   "what": "A person is removed from an organisation or leaves it. They get an email and a bell notice, and their old chats can only be read.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The email: your membership has ended",
+    "The bell notice",
+    "An old chat that can only be read",
+    "The last days of the personal files",
+    "The notice to guests that a call is cancelled"
+   ],
+   "rules": [
+    "The email and the notice give the reason and say whom to contact.",
+    "An old chat has no message box, only one line that says why.",
+    "A chat stays open if both people still share an organisation or have each other's cards.",
+    "Personal files are hidden for 30 days, then deleted.",
+    "A group the person ran passes to its longest-standing member.",
+    "Their planned calls are cancelled and the guests are told.",
+    "The email uses ICE's email card.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Email card to follow",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    },
+    {
+     "label": "Nearest frame for the old chat: Messages",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The texts are stand-ins. It is not certain that a screen for the last days of the files is wanted."
+  },
+  {
+   "id": "ICE-01.22.01.12",
+   "slug": "membership-notice-landing",
+   "title": "Where a membership notice leads",
+   "what": "The bell tells a person that something changed in their membership. A click on it opens nothing today; it needs a page.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "You were suspended: page with the reason",
+    "You were brought back",
+    "You were removed",
+    "My Memberships with an organisation marked Suspended",
+    "Phone layout"
+   ],
+   "rules": [
+    "A suspended person gets the bell notice and a clear page with the reason.",
+    "The organisation stays in My Memberships, marked Suspended.",
+    "An email goes out as well as the bell notice.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "My Memberships, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655"
+    }
+   ],
+   "questions": [
+    "For each kind of notice, which page should open: My Memberships, or a page of its own?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.01.09",
+   "also": [
+    "ICE-01.09.04"
+   ],
+   "slug": "remove-admin-and-contact-us",
+   "title": "Remove an Admin Controller, and Contact us",
+   "what": "On the Organisation page, an Admin Controller (a person who runs the organisation in ICE) can be taken away. The Authorised Person, who is legally responsible for the organisation, also has a \"Contact us\" button there.",
+   "state": "needs-decision",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Remove Admin Controller: button, confirm, done",
+    "It cannot be removed: the last one",
+    "Contact us: the support form with the topic filled in",
+    "Contact us: sent",
+    "Phone layout"
+   ],
+   "rules": [
+    "At least one active Admin Controller must stay.",
+    "An organisation has two by default; ICE can allow more.",
+    "Admin Controllers never remove each other; only a higher-level account can.",
+    "Removing an admin asks for the password again.",
+    "Contact us opens the normal support request form with the topic filled in.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Organisation page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969"
+    },
+    {
+     "label": "Edit Admin Controller details",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-187461"
+    },
+    {
+     "label": "Contact us side panel",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=1382-68325"
+    },
+    {
+     "label": "The button on the person card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222327"
+    },
+    {
+     "label": "Sending a nomination again",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=993-49663"
+    },
+    {
+     "label": "Map where removing is marked \"not designed\"",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8637-184178"
+    }
+   ],
+   "questions": [
+    "Which higher-level account removes an Admin Controller: the Authorised Person, or ICE staff? It decides who sees the button."
+   ],
+   "pictures": [],
+   "note": "Removing an admin is not built. A Contact us side panel exists and will change to open the support form."
+  },
+  {
+   "id": "ICE-01.22.01.11",
+   "also": [
+    "ICE-01.09.16"
+   ],
+   "slug": "transfer-admin-control",
+   "title": "Hand over Admin Control",
+   "what": "An Admin Controller (the person who runs the organisation in ICE) hands the job to someone else.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Choose the new person, who must be checked first",
+    "Confirm",
+    "Handed over",
+    "What the old admin sees afterwards",
+    "Phone layout"
+   ],
+   "rules": [
+    "Only a checked person can take over.",
+    "Changing an admin asks for the password again.",
+    "At least one active Admin Controller must always be there.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Map of the admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967"
+    },
+    {
+     "label": "To-do list for the admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9457-190635"
+    },
+    {
+     "label": "Nearest frame: Organisation page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "An older plan put this after launch; the newest decision is before launch."
+  },
+  {
+   "id": "ICE-01.09.05",
+   "slug": "roles-zones-modules",
+   "title": "Admin: roles, zones and modules, and turning a zone off",
+   "what": "After setup, an admin can change what each role may do, and turn zones and modules on or off. Turning off a zone that people use needs a clear warning first.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Turn off a zone: what members lose",
+    "Turn off a zone: confirm",
+    "The zone is off, with a way to turn it on again",
+    "Roles & Permissions: loading, failed, saved",
+    "Modules: loading, failed, saved",
+    "Phone layouts"
+   ],
+   "rules": [
+    "Turning a zone off hides it; its data is kept.",
+    "The warning lists what members lose.",
+    "Only the Admin Controller (the person who runs the organisation) uses these pages.",
+    "Module Controllers (people who run one module) are part of the launch.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Roles & Permissions",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209337"
+    },
+    {
+     "label": "Zones",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8951-211602"
+    },
+    {
+     "label": "One zone",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8953-214642"
+    },
+    {
+     "label": "Note: turning off a live zone needs a warning",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8951-211600"
+    },
+    {
+     "label": "Add a Zone Controller; follow this for the warning",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9484-275647"
+    },
+    {
+     "label": "Modules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-198764"
+    },
+    {
+     "label": "Assign a Module Controller",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9491-279530"
+    },
+    {
+     "label": "Empty rules strip for Roles",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209335"
+    },
+    {
+     "label": "Empty rules strip for Modules",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-190659"
+    }
+   ],
+   "questions": [
+    "The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?"
+   ],
+   "pictures": [],
+   "note": "The pages have frames; the warning has none. That data is kept, and what a new or renamed role can do, still wait for a final yes."
+  },
+  {
+   "id": "ICE-01.09.06",
+   "slug": "admin-security-and-activity",
+   "title": "Admin: Security page and Activity Log",
+   "what": "Two pages for the admin after setup. Security holds the organisation's sign-in rules; the Activity Log shows who did what.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Security: Methods screen",
+    "Security: Edit Policy screen",
+    "Security: Manage Admins screen",
+    "Security: loading, failed, saved",
+    "Activity Log: empty, loading, failed",
+    "Activity Log: details of one event",
+    "Activity Log: export running and ready",
+    "Phone layouts"
+   ],
+   "rules": [
+    "Only the Admin Controller (the person who runs the organisation) sees both pages.",
+    "Every switch the design shows really works, or is hidden.",
+    "Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.",
+    "Admins are signed out after 15 quiet minutes.",
+    "A trusted device skips two-step sign-in for 30 days.",
+    "Changing a security setting and exporting data ask for the password again.",
+    "The log can be filtered by category, result and date, and exported as a CSV file.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Security page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    },
+    {
+     "label": "Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    },
+    {
+     "label": "Empty rules strip for Security",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206880"
+    },
+    {
+     "label": "Empty rules strip for Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207269"
+    },
+    {
+     "label": "Map of the admin pages",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The three screens behind the Security page's buttons have no frame; we make simple ones first."
+  },
+  {
+   "id": "ICE-01.09.14",
+   "slug": "staff-access-consent",
+   "title": "Let ICE staff look inside",
+   "what": "ICE staff cannot read a customer's chats, mail, files or recordings on their own. When they need to, the customer sees a request and says yes or no.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The request: who asks, for what and for how long",
+    "Say yes",
+    "Say no",
+    "Access is on, with the time left",
+    "Access has ended",
+    "The same request to a Nomad",
+    "Phone layout"
+   ],
+   "rules": [
+    "Any Admin Controller (a person who runs the organisation) can say yes. A Nomad (a person with no organisation) says yes for themselves.",
+    "A second ICE staff member must also say yes.",
+    "The access ends by itself after a set time, and every visit is recorded.",
+    "Without a yes, ICE staff see only basic facts: names, counts and status.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: admin Security page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    }
+   ],
+   "questions": [
+    "How long does one yes last? The design needs the choices, for example hours or days.",
+    "Can the customer end the access early?"
+   ],
+   "pictures": [],
+   "note": "An older plan showed ICE staff visits as a line in the customer's Activity Log. The newest decision is that customers do not see them there, so that line needs no drawing."
+  },
+  {
+   "id": "ICE-01.03.15",
+   "slug": "ice-staff-log",
+   "title": "ICE staff: log of visits and sign-ins",
+   "what": "A page only for ICE staff. It lists the visits staff made to customers and the sign-ins, and can be exported.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The log: list with filters",
+    "Empty, loading, failed",
+    "Details of one line",
+    "Export"
+   ],
+   "rules": [
+    "It lives in the ICE staff dashboard, a space of its own, apart from the customers' pages.",
+    "The staff dashboard is laid out like the Collaboration Zone.",
+    "Customers do not see this log.",
+    "The page shows names of staff and organisations, not numbers."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the organisation's Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    },
+    {
+     "label": "Early idea for audit and activity logs",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "This part covers only the log. The rest of the ICE staff dashboard has no frame either and is not in this list yet."
+  },
+  {
+   "id": "ICE-01.09.18",
+   "slug": "customisation",
+   "title": "Admin: the organisation's own look",
+   "what": "An admin gives ICE the organisation's own brand: logo and colours, own web address, email header and theme.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Brand settings",
+    "Own web address: add, waiting for the check, working, failed",
+    "Email header, with a preview",
+    "Theme, with a preview",
+    "Phone layout"
+   ],
+   "rules": [
+    "Only what the frame shows is agreed; the web address, email header and theme go further.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Connections & Branding, an early idea",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596"
+    },
+    {
+     "label": "The section that holds it",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190840"
+    },
+    {
+     "label": "Customisation, an early idea",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036"
+    }
+   ],
+   "questions": [
+    "What may an organisation change: only the logo and colours, or also the theme of every page?"
+   ],
+   "pictures": [],
+   "note": "An older plan put this after launch; the newest decision is that all admin extras without a frame come before launch."
+  },
+  {
+   "id": "ICE-01.09.19",
+   "slug": "terms-versions",
+   "title": "New versions of the Terms, and asking people to agree again",
+   "what": "When the Terms or the Privacy Policy change, people are asked to agree again. An admin can see the versions and who agreed.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "List of versions",
+    "The question to members: please agree to the new version",
+    "Log of who agreed and when",
+    "Empty, loading, failed",
+    "Phone layout"
+   ],
+   "rules": [
+    "There is one set of Terms and one Privacy Policy for all of ICE.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Map of the admin pages, which only names this",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967"
+    },
+    {
+     "label": "Nearest frame for the log: Activity Log",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271"
+    }
+   ],
+   "questions": [
+    "Can a person keep using ICE before they agree to the new version?"
+   ],
+   "pictures": [],
+   "note": "Not certain: one plan says only the texts are needed at launch and this comes later; the newest decision puts all admin extras without a frame before launch."
+  },
+  {
+   "id": "ICE-01.09.20",
+   "slug": "privacy-portal",
+   "title": "Admin: privacy page",
+   "what": "A page where an admin sets the organisation's data protection choices and handles requests from people who want their data deleted.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Data protection switches",
+    "List of deletion requests",
+    "One request and its states",
+    "Empty, loading, failed",
+    "Phone layout"
+   ],
+   "rules": [
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
+   "figma": [
+    {
+     "label": "Map of the admin pages, which only names this",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967"
+    },
+    {
+     "label": "Nearest frame: admin Security page",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
+    }
+   ],
+   "questions": [
+    "Which switches belong on this page? No source lists them."
+   ],
+   "pictures": [],
+   "note": "Planned for after launch. A newer decision to bring admin extras forward may cover this page too; that is not certain."
+  }
+ ]
+}

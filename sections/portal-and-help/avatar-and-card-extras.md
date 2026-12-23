@@ -1,0 +1,31 @@
+# Choose a picture, card permissions and card loading
+
+[All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Three small parts around the contact card on My Hub: a side panel to choose a profile picture, the view that sets who may edit the card, and the card while it loads.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading&part=ICE-01.22.15%20Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading)
+
+> No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it.
+
+## Screens and states to draw
+
+- Choose-a-picture side panel
+- Card edit permissions
+- Card summary while loading
+
+## Rules the design must follow
+
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## Questions for you
+
+- Should the choose-a-picture panel stay? If not, it needs no frame.
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.22.15</sub>

@@ -3,7 +3,7 @@
 Every part of ICE that has no Figma design: what we designed ourselves, and what we will design next. Each part has
 its own page with what it does, the screens to draw, the rules, Figma links, and pictures where we have them.
 
-**The other sections are being added today.**
+**Every section is in. We are now checking every screen, dialog and message in ICE, so small parts are still being added.**
 
 [راهنمای فارسی](README.fa.md) · [What is new](NEWS.md)
 
@@ -12,6 +12,8 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 |---|---|---|---|---|
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 11 | 11 | 8 | 9 |
 | [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 34 | 34 | 31 | 25 |
+| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 22 | 22 | 18 | 13 |
+| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 20 | 20 | 18 | 2 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 24 | 24 | 24 | 4 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 47 | 17 |
 | [Messages and Email](sections/messages-and-email/README.md) | 18 | 18 | 16 | 5 |
@@ -19,7 +21,7 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 13 | 1 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 16 | 16 | 6 | 3 |
 | [Phone apps](sections/phone-apps/README.md) | 2 | 2 | 0 | 0 |
-| **All** | **180** | **180** | **151** | **64** |
+| **All** | **222** | **222** | **187** | **79** |
 <!-- /table -->
 
 ## How it works

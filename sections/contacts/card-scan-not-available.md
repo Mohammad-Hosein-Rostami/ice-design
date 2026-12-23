@@ -36,4 +36,4 @@ People can take a photo of a paper business card, and ICE reads the details from
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.04.03</sub>
+<sub>Our list number: ICE-01.52.04.03, ICE-01.52.04</sub>

@@ -1,0 +1,33 @@
+# Integrations page (coming soon)
+
+[All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
+
+**Please check and approve** · Built with our own simple design · After launch
+
+A page that will list the outside services an account can connect to. For now it only says it is coming soon.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Integrations%20page%20%28coming%20soon%29&part=ICE-01.22.05%20Integrations%20page%20%28coming%20soon%29)
+
+> After launch. No picture of this page was found.
+
+## Screens and states to draw
+
+- The coming-soon page
+- Later: the list of services, each marked "coming soon" until it works
+
+## Rules the design must follow
+
+- The Integrations tile is hidden at launch.
+- Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections.
+
+## In Figma
+
+- [The Integrations tile in the apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591354)
+- [The whole apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)
+- [Early idea for a connections page, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596)
+- [Early idea for customisation and connections, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.22.05</sub>

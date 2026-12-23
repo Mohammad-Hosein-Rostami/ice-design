@@ -155,7 +155,10 @@
     "Hide the button, or show it with a note? Hiding is the plan and keeps the page clean. A note tells people the feature exists and will come back."
    ],
    "pictures": [],
-   "note": "Today people see a general error. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "Today people see a general error. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.52.04"
+   ]
   },
   {
    "id": "ICE-01.52.09.02",

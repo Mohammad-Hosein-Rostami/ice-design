@@ -1,0 +1,53 @@
+# Quick Links and My Sidebar: loading, failed and empty
+
+[All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+Quick Links are a person's shortcuts and My Sidebar is their own menu. These are the moments when the list is loading, could not be read or saved, or a tab has nothing in it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20Links%20and%20My%20Sidebar%3A%20loading%2C%20failed%20and%20empty&part=ICE-01.62.04%20Quick%20Links%20and%20My%20Sidebar%3A%20loading%2C%20failed%20and%20empty)
+
+> The limits and the hidden-link rule still wait for a final yes.
+
+## Screens and states to draw
+
+- Quick Links loading
+- Quick Links could not load, with Try again
+- My Sidebar could not load, with Try again
+- A change could not be saved, with the reason
+- Empty Content tab and Workflow tab in Add Quick Links
+
+## Rules the design must follow
+
+- Loading must not look like "No Quick Links yet".
+- A person may keep up to 50 Quick Links, 30 My Sidebar items and 20 items under each.
+- A saved link whose page is gone is hidden but stays saved.
+- The Tips button shows only on pages that have tips.
+- It must work in a phone browser down to 360 px wide.
+- English only at launch.
+
+## Questions for you
+
+- Do the empty Content and Workflow tabs stay, or are they hidden until they have something in them?
+
+## In Figma
+
+- [My Sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387)
+- [My Sidebar, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746)
+- [Quick Links](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191)
+- [Quick Links icons](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=45-83711)
+- [Tips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2-34931)
+
+## What it looks like today
+
+**Today: a Quick Link could not be saved** (computer)
+
+<img src="../../pictures/portal-and-help/quick-links-sidebar-states-01-computer.png" alt="Today: a Quick Link could not be saved">
+
+**Today: My Sidebar could not be saved** (computer)
+
+<img src="../../pictures/portal-and-help/quick-links-sidebar-states-02-computer.png" alt="Today: My Sidebar could not be saved">
+
+---
+<sub>Our list number: ICE-01.62.04, ICE-01.62.05</sub>
