@@ -33,7 +33,7 @@ Two pages for the admin after setup. Security holds the organisation's sign-in r
 - Admins are signed out after 15 quiet minutes.
 - A trusted device skips two-step sign-in for 30 days.
 - Changing a security setting and exporting data ask for the password again.
-- The log can be filtered by category, result and date, and exported as a CSV file.
+- The log can be filtered by category and date, and exported as a CSV file. The search box and the result filter of the design come after launch: today the log keeps only changes that worked, and it cannot be searched (our plan, not confirmed yet).
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 

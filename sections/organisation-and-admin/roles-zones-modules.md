@@ -26,7 +26,7 @@ After setup, an admin can change what each role may do, and turn zones and modul
 
 - Turning a zone off hides it; its data is kept.
 - Turning a zone on again brings everything back.
-- The warning lists what members lose.
+- The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).
 - Only the Admin Controller (the person who runs the organisation) uses these pages.
 - Module Controllers (people who run one module) are part of the launch.
 - It must work in a phone browser down to 360 px wide.

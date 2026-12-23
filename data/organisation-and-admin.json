@@ -1860,7 +1860,7 @@
    "rules": [
     "Turning a zone off hides it; its data is kept.",
     "Turning a zone on again brings everything back.",
-    "The warning lists what members lose.",
+    "The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).",
     "Only the Admin Controller (the person who runs the organisation) uses these pages.",
     "Module Controllers (people who run one module) are part of the launch.",
     "It must work in a phone browser down to 360 px wide.",
@@ -2027,7 +2027,7 @@
     "Admins are signed out after 15 quiet minutes.",
     "A trusted device skips two-step sign-in for 30 days.",
     "Changing a security setting and exporting data ask for the password again.",
-    "The log can be filtered by category, result and date, and exported as a CSV file.",
+    "The log can be filtered by category and date, and exported as a CSV file. The search box and the result filter of the design come after launch: today the log keeps only changes that worked, and it cannot be searched (our plan, not confirmed yet).",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch."
    ],
