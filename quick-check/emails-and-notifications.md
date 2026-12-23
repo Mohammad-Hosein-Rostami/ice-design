@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-20 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+23 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20Emails%20and%20notifications&part=Quick%20check%3A%20Emails%20and%20notifications)
 
@@ -314,3 +314,33 @@ After launch, the ICE phone apps can show an alert on a locked phone: a new mess
 *Not built yet, so there is no picture.*
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/phone-alerts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Alerts%20on%20a%20locked%20phone&part=ICE-01.08.05%20Alerts%20on%20a%20locked%20phone)</sub>
+
+### 21. Bell: you now look after a zone or a module
+
+A notice in the bell for a person who was made Zone Controller or Module Controller (the person who runs one zone or one module), with a link to their new page.
+
+- The row in the bell
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/emails-and-notifications/bell-you-are-a-controller.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20you%20now%20look%20after%20a%20zone%20or%20a%20module&part=Bell%3A%20you%20now%20look%20after%20a%20zone%20or%20a%20module)</sub>
+
+### 22. Email: your account is back
+
+An email that tells a person that their closed account was brought back.
+
+- The email
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/emails-and-notifications/email-account-is-back.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20your%20account%20is%20back&part=Email%3A%20your%20account%20is%20back)</sub>
+
+### 23. Email to admins: somebody asked to join
+
+The email beside the row "New Join Request" in the bell.
+
+- The email
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/emails-and-notifications/email-somebody-asked-to-join.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%20to%20admins%3A%20somebody%20asked%20to%20join&part=Email%20to%20admins%3A%20somebody%20asked%20to%20join)</sub>

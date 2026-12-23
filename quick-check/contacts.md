@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-33 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+34 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20ICE%20Contacts%20and%20Data%20Contacts&part=Quick%20check%3A%20ICE%20Contacts%20and%20Data%20Contacts)
 
@@ -428,6 +428,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 **We ask you:**
 
 - One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.
+- A note in Figma says "Sliders may change to this design". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go.
 
 *Built. The picture is still to come.*
 
@@ -538,3 +539,13 @@ Small changes on Data Contacts and My Card so that everybody can read the text a
 *Not built yet, so there is no picture.*
 
 <sub>[Rules and Figma links](../sections/contacts/contacts-readable-and-easy-to-press.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contacts%3A%20readable%20small%20text%20and%20links%20that%20are%20easy%20to%20press&part=ICE-01.56.19.01%20Contacts%3A%20readable%20small%20text%20and%20links%20that%20are%20easy%20to%20press)</sub>
+
+### 34. Switch "Show my card to other Nomads"
+
+A Nomad (a person with no organisation) decides if other Nomads they do not know may see their card.
+
+- The switch, off and on, with one line that explains it
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/contacts/show-my-card-to-nomads.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Switch%20%22Show%20my%20card%20to%20other%20Nomads%22&part=Switch%20%22Show%20my%20card%20to%20other%20Nomads%22)</sub>

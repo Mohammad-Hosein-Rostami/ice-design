@@ -27,6 +27,8 @@ Messages is the chat page of ICE. One search field sits above the chat list. It 
 ## Questions for you
 
 - Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.
+- How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".
+- What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.
 
 ## In Figma
 

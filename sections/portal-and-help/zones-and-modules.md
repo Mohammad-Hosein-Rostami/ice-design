@@ -28,6 +28,10 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - English only at launch.
 - Loading, empty and "coming soon" follow the parts with those names in the section "Shared pieces: one look for every small thing".
 
+## Questions for you
+
+- Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub.
+
 ## In Figma
 
 - [Nearest frame: filled My Hub](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)

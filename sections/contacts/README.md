@@ -52,3 +52,4 @@
 | [Data Contacts: how the contact was added](data-contacts-entry-method.md) | Please check and approve | Not built yet | yes |  |
 | [Contacts: readable small text and links that are easy to press](contacts-readable-and-easy-to-press.md) | Please check and approve | Not built yet | yes |  |
 | [Leave a form with unsaved edits](leave-with-unsaved-edits.md) | Please draw | Built with our own simple design | ? |  |
+| [Switch "Show my card to other Nomads"](show-my-card-to-nomads.md) | Please draw | Waits for a decision | ? |  |

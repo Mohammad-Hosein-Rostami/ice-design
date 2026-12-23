@@ -29,6 +29,10 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
+## Questions for you
+
+- The admin file has 24 frames named "Welcome-Knektu" and 10 named "Setting Up Process". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them.
+
 ## In Figma
 
 - [Organisation](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969)

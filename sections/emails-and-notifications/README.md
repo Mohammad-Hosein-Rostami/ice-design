@@ -29,3 +29,6 @@
 | [Answers to a request to join an organisation](answers-to-a-request-to-join.md) | Please draw | Waits for a decision | later |  |
 | [Notice: storage is nearly full](storage-nearly-full.md) | Please draw | Waits for a decision | ? |  |
 | [Alerts on a locked phone](phone-alerts.md) | Please draw | Not built yet | later |  |
+| [Bell: you now look after a zone or a module](bell-you-are-a-controller.md) | Please draw | Waits for a decision | ? |  |
+| [Email: your account is back](email-account-is-back.md) | Please draw | Not built yet | ? |  |
+| [Email to admins: somebody asked to join](email-somebody-asked-to-join.md) | Please draw | Not built yet | later |  |

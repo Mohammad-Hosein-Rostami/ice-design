@@ -908,6 +908,72 @@
    "note": "Nothing of this is built, and no frame was found.",
    "size": "small",
    "kind": "message"
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "bell-you-are-a-controller",
+   "title": "Bell: you now look after a zone or a module",
+   "what": "A notice in the bell for a person who was made Zone Controller or Module Controller (the person who runs one zone or one module), with a link to their new page.",
+   "size": "small",
+   "kind": "message",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The row in the bell"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The product side still decides if this part is made. Nothing to draw before that.",
+   "answer": null,
+   "answer_note": ""
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "email-account-is-back",
+   "title": "Email: your account is back",
+   "what": "An email that tells a person that their closed account was brought back.",
+   "size": "small",
+   "kind": "message",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The email"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "",
+   "answer": null,
+   "answer_note": ""
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "email-somebody-asked-to-join",
+   "title": "Email to admins: somebody asked to join",
+   "what": "The email beside the row \"New Join Request\" in the bell.",
+   "size": "small",
+   "kind": "message",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The email"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "",
+   "answer": null,
+   "answer_note": ""
   }
  ]
 }

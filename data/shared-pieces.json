@@ -209,7 +209,8 @@
     "The error icon is a red \"!\" on the sheet and a red cross in ICE today. Which one is right?",
     "Success texts: short (\"Changes Saved\") or long (\"Edits have been Saved Successfully\")? Your rule from August was short, but the sheet and the setup pages still use long ones. One style would make all of ICE read the same.",
     "Is 5 seconds right for every toast, or should errors stay longer or have a close button?",
-    "Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert."
+    "Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert.",
+    "Beside each toast on the sheet stands a green tick, a red cross or a black question mark. What do they mean? A: tick = approved, cross = do not use, question mark = not decided. Then we leave out those with a cross and ask you about those with a question mark. B: something else, please say what."
    ],
    "pictures": [
     {
@@ -355,10 +356,15 @@
     {
      "label": "Nearest frame: the Add Quick Links window",
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936"
+    },
+    {
+     "label": "List with tick boxes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33513-437442"
     }
    ],
    "questions": [
-    "Should one sentence be used everywhere, for example \"No results for '[words]'\" with \"Try other words or clear the filters\"? Today there are about ten. One sentence is easier to learn and to translate."
+    "Should one sentence be used everywhere, for example \"No results for '[words]'\" with \"Try other words or clear the filters\"? Today there are about ten. One sentence is easier to learn and to translate.",
+    "How high is a row in a drop-down list with tick boxes? Your frame seems to say 52 pixels, ICE has 38. A: 52, easier to press on a phone. B: 38, more rows fit without scrolling."
    ],
    "pictures": [
     {

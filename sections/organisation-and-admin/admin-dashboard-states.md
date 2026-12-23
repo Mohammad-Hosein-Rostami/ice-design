@@ -30,6 +30,10 @@ The first page of Admin Control, with four number cards, the progress of the set
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
+## Questions for you
+
+- Every other admin page has a strip of notes beside it in Figma. The Dashboard and Organisation frames have none. Are they final? A: yes, we build from them. B: no, a new version comes, and admins keep the plain page until then.
+
 ## In Figma
 
 - [The dashboard](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196907)

@@ -270,6 +270,10 @@ A public page with ICE's Terms and Privacy Policy. It opens with or without sign
 - The page on a computer
 - The page on a phone
 
+**We ask you:**
+
+- Where do people find the Terms and the Privacy Policy after they sign in? Today only sign-up and the recording notice link to this page. A: in the profile menu. B: on the Help page. C: in a line at the bottom of every page, which ICE does not have today.
+
 **The page on a computer** (computer)
 
 <img src="../pictures/portal-and-help/legal-page-01-computer.png" alt="The page on a computer">

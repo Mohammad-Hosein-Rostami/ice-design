@@ -432,10 +432,14 @@
     {
      "label": "The list",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392"
+    },
+    {
+     "label": "Newer copy of the list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-517007"
     }
    ],
    "questions": [
-    "Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise."
+    "Figma has two versions of the Data Contacts list and its filters. Which one is current? A: the older one. B: the newer copy; the columns and the menu with the totals may then change. We follow the newer copy until you say otherwise."
    ],
    "pictures": [],
    "note": "The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner.",
@@ -1274,7 +1278,8 @@
     }
    ],
    "questions": [
-    "The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space."
+    "The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space.",
+    "Your six desktop frames of My Hub differ. Which one is final? Or choose for each point: a Back button, or a path at the top (My Hub > Collaboration); cards in an even grid, or in columns with different heights; an icon that makes a card bigger, on every card or not at all; and is the empty card with the word \"Example\" a real state or only a sample?"
    ],
    "pictures": [],
    "note": "The product owner chose this on purpose: all zones show, and Figma's words win. No other words are written yet. Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner.",
@@ -1985,10 +1990,15 @@
     {
      "label": "Edit panel, nearest frame",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590"
+    },
+    {
+     "label": "The note \"Sliders may change to this design\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19137-611915"
     }
    ],
    "questions": [
-    "One text says \"Refresh and try again\", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control."
+    "One text says \"Refresh and try again\", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.",
+    "A note in Figma says \"Sliders may change to this design\". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go."
    ],
    "pictures": [],
    "note": "All are built.",
@@ -2125,6 +2135,30 @@
    ],
    "size": "small",
    "kind": "detail"
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "show-my-card-to-nomads",
+   "title": "Switch \"Show my card to other Nomads\"",
+   "what": "A Nomad (a person with no organisation) decides if other Nomads they do not know may see their card.",
+   "size": "small",
+   "kind": "detail",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The switch, off and on, with one line that explains it"
+   ],
+   "rules": [
+    "It is off at first."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The product side still decides if this part is made. Nothing to draw before that.",
+   "answer": null,
+   "answer_note": ""
   }
  ]
 }

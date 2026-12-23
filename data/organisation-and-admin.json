@@ -705,7 +705,9 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882"
     }
    ],
-   "questions": [],
+   "questions": [
+    "We built this step from frames you drew for a Nomad (a person with no organisation). Is that look right for an organisation too? A: yes, nothing changes. B: no, an organisation gets its own drawing, made for a team with several admins."
+   ],
    "pictures": [
     {
      "src": "pictures/organisation-and-admin/setup-security-step-01-computer.png",
@@ -989,7 +991,9 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196907"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Every other admin page has a strip of notes beside it in Figma. The Dashboard and Organisation frames have none. Are they final? A: yes, we build from them. B: no, a new version comes, and admins keep the plain page until then."
+   ],
    "pictures": [],
    "note": "The words of these states are not written yet. The card with the logo has its own part, \"Admin dashboard: organisation card and logo\". No picture was found.",
    "also": [
@@ -1154,7 +1158,9 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9573-314661"
     }
    ],
-   "questions": [],
+   "questions": [
+    "The admin file has 24 frames named \"Welcome-Knektu\" and 10 named \"Setting Up Process\". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them."
+   ],
    "pictures": [],
    "note": "The words are not written yet.",
    "size": "small",
@@ -2103,7 +2109,9 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9713-284235"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose."
+   ],
    "pictures": [],
    "note": "The page has frames. The states here, the reason field and the \"wins and loses\" window have none. A standard role that was renamed gets no \"(custom)\" mark at launch, although the design text has one.",
    "size": "full"
@@ -2549,6 +2557,70 @@
    "note": "There is no frame. It follows the look of the pop-up's own rows.",
    "size": "small",
    "kind": "detail"
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "organisation-is-being-set-up",
+   "title": "\"Your organisation is being set up\"",
+   "what": "A page for the founder of an organisation while somebody else does the setup. It shows who does it and how far it is.",
+   "size": "full",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The page with the name of the person who does the setup, and the progress"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The product side still decides if this part is made. Nothing to draw before that.",
+   "answer": null,
+   "answer_note": ""
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "members-many-at-once",
+   "title": "Members: actions on many people at once",
+   "what": "An admin chooses several people in the list, then suspends them, invites them again or changes their role.",
+   "size": "full",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The list with people chosen, and the bar with the actions",
+    "The question before many people are suspended"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "",
+   "answer": null,
+   "answer_note": ""
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "admin-notification-settings",
+   "title": "Notification settings of an admin",
+   "what": "An admin chooses which admin notices they get.",
+   "size": "full",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The page or tab with the switches"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "",
+   "answer": null,
+   "answer_note": ""
   }
  ]
 }

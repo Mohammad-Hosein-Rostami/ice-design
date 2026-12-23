@@ -38,6 +38,10 @@ After setup, the Admin Controller (the person who runs the organisation) adds, r
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
+## Questions for you
+
+- Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose.
+
 ## In Figma
 
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209337)

@@ -788,7 +788,9 @@
     }
    ],
    "questions": [
-    "Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations."
+    "Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.",
+    "How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say \"you choose\".",
+    "What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time."
    ],
    "pictures": [
     {
@@ -1071,7 +1073,9 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=37998-442658"
     }
    ],
-   "questions": [],
+   "questions": [
+    "What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?"
+   ],
    "pictures": [],
    "note": "The progress is not built yet. Today the writing field only turns grey during the check.",
    "size": "full"
@@ -1753,6 +1757,31 @@
    "pictures": [],
    "note": "The texts are not written yet; please suggest them. Open for the product owner: does a report go to the organisation's Admin Controller, to ICE, or to both?",
    "size": "full"
+  },
+  {
+   "id": "ICE-01.55.20",
+   "also": [],
+   "slug": "message-ticks",
+   "title": "Messages: ticks for sent, delivered and read",
+   "what": "The small marks beside a message you sent, and in a group the list of who has seen it.",
+   "size": "small",
+   "kind": "detail",
+   "state": "not-built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "The marks for sent, delivered and read",
+    "The list of who has seen a message in a group"
+   ],
+   "rules": [],
+   "figma": [],
+   "questions": [
+    "Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group?"
+   ],
+   "pictures": [],
+   "note": "",
+   "answer": null,
+   "answer_note": ""
   }
  ]
 }

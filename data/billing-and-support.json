@@ -238,7 +238,9 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Figma says \"Billings and Plans\" and \"TAX ID\". The usual English is \"Billing and Plans\" and \"Tax ID\". A: keep yours. B: change them everywhere, in Figma too."
+   ],
    "pictures": [
     {
      "src": "pictures/billing-and-support/payment-and-plan-windows-01-computer.png",

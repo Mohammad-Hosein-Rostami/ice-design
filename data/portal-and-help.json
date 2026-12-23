@@ -889,7 +889,9 @@
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub."
+   ],
    "pictures": [],
    "note": "No picture of this page was found.",
    "also": [
@@ -1201,7 +1203,9 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828"
     }
    ],
-   "questions": [],
+   "questions": [
+    "Where do people find the Terms and the Privacy Policy after they sign in? Today only sign-up and the recording notice link to this page. A: in the profile menu. B: on the Help page. C: in a line at the bottom of every page, which ICE does not have today."
+   ],
    "pictures": [
     {
      "src": "pictures/portal-and-help/legal-page-01-computer.png",
@@ -1630,6 +1634,29 @@
    "note": "Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned.",
    "size": "small",
    "kind": "message"
+  },
+  {
+   "id": "",
+   "also": [],
+   "slug": "accessibility-statement",
+   "title": "Accessibility statement page",
+   "what": "A public page that says how well ICE works for people with poor sight or without a mouse, and what is still missing.",
+   "size": "full",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The page, on a computer and a phone"
+   ],
+   "rules": [
+    "Anyone can open it, also without an account."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "We write the text after our own accessibility check.",
+   "answer": null,
+   "answer_note": ""
   }
  ]
 }

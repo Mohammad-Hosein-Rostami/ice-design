@@ -36,7 +36,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ## Questions for you
 
-- Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise.
+- Figma has two versions of the Data Contacts list and its filters. Which one is current? A: the older one. B: the newer copy; the columns and the menu with the totals may then change. We follow the newer copy until you say otherwise.
 
 ## In Figma
 
@@ -45,6 +45,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Filter steps, newer copy](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-311683)
 - [Location rule](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437649)
 - [The list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392)
+- [Newer copy of the list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-517007)
 
 *Built. The picture is still to come.*
 

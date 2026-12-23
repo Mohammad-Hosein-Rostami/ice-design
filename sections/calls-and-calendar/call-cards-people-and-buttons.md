@@ -31,6 +31,7 @@ Each card in the Scheduled and History lists shows a name, how many people take 
 - Figma uses both "Members" and "Contacts" for the people of a group. Is "Members" right everywhere?
 - A scheduled call between two people shows the meeting's name and "2 contacts". Figma shows the person's name, job title and company. Is ours fine, or should it follow Figma?
 - Is the small list of people on a card still wanted?
+- Our calls page has a switch "List | Grid". In your frame the switch is there but seems to be hidden. A: keep it, people choose between small rows and big cards. B: remove it, the page has one look and is simpler.
 
 ## In Figma
 

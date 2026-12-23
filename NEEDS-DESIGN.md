@@ -334,6 +334,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
 | [Arabic layout: everything from right to left](sections/portal-and-help/right-to-left.md) | Please draw | Not built yet | 2 |
+| [Accessibility statement page](sections/portal-and-help/accessibility-statement.md) | Please draw | Not built yet |  |
 
 ### Organisation setup and Admin Control
 
@@ -343,6 +344,9 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md) | Please draw | Not built yet |  |
 | [Requests to join an organisation](sections/organisation-and-admin/join-requests.md) | Please draw | Not built yet |  |
 | [Admin: privacy page](sections/organisation-and-admin/privacy-portal.md) | Please draw | Not built yet |  |
+| ["Your organisation is being set up"](sections/organisation-and-admin/organisation-is-being-set-up.md) | Please draw | Waits for a decision |  |
+| [Members: actions on many people at once](sections/organisation-and-admin/members-many-at-once.md) | Please draw | Not built yet |  |
+| [Notification settings of an admin](sections/organisation-and-admin/admin-notification-settings.md) | Please draw | Not built yet |  |
 
 ### ICE Calls and calendar
 

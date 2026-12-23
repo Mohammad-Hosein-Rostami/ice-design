@@ -26,6 +26,10 @@ What a person sees after sending a photo, video or file in an ICE chat. Each fil
 - Others see the file only after the check.
 - The text the person typed stays in the field when sending fails.
 
+## Questions for you
+
+- What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?
+
 ## In Figma
 
 - [Attach a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20371-433202)

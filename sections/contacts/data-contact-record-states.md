@@ -28,11 +28,13 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 ## Questions for you
 
 - One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.
+- A note in Figma says "Sliders may change to this design". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go.
 
 ## In Figma
 
 - [View panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2376-158378)
 - [Edit panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590)
+- [The note "Sliders may change to this design"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19137-611915)
 
 *Built. The picture is still to come.*
 

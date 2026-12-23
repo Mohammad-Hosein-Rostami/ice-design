@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-22 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+23 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20Messages%20and%20Email&part=Quick%20check%3A%20Messages%20and%20Email)
 
@@ -398,3 +398,18 @@ A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidd
 *Not built yet, so there is no picture.*
 
 <sub>[Rules and Figma links](../sections/messages-and-email/pinned-chats.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20pinned%20chats&part=ICE-01.55.02%20Messages%3A%20pinned%20chats)</sub>
+
+### 23. Messages: ticks for sent, delivered and read
+
+The small marks beside a message you sent, and in a group the list of who has seen it.
+
+- The marks for sent, delivered and read
+- The list of who has seen a message in a group
+
+**We ask you:**
+
+- Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group?
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/messages-and-email/message-ticks.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20ticks%20for%20sent%2C%20delivered%20and%20read&part=ICE-01.55.20%20Messages%3A%20ticks%20for%20sent%2C%20delivered%20and%20read)</sub>

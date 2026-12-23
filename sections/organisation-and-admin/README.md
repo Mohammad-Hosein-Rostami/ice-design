@@ -50,3 +50,6 @@
 | [Access of one person in one zone: Operator, Observer, No access](zone-access-levels.md) | Please draw | Not built yet | ? |  |
 | [Requests to join an organisation](join-requests.md) | Please draw | Not built yet | later |  |
 | [Admin: privacy page](privacy-portal.md) | Please draw | Not built yet | later |  |
+| ["Your organisation is being set up"](organisation-is-being-set-up.md) | Please draw | Waits for a decision | ? |  |
+| [Members: actions on many people at once](members-many-at-once.md) | Please draw | Not built yet | later |  |
+| [Notification settings of an admin](admin-notification-settings.md) | Please draw | Not built yet | later |  |

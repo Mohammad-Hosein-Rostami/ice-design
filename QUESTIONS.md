@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-203 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+219 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -16,19 +16,21 @@
 6. Success texts: short ("Changes Saved") or long ("Edits have been Saved Successfully")? Your rule from August was short, but the sheet and the setup pages still use long ones. One style would make all of ICE read the same.<br><sub>[Toast: the short message at the top](sections/shared-pieces/toasts.md)</sub>
 7. Is 5 seconds right for every toast, or should errors stay longer or have a close button?<br><sub>[Toast: the short message at the top](sections/shared-pieces/toasts.md)</sub>
 8. Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert.<br><sub>[Toast: the short message at the top](sections/shared-pieces/toasts.md)</sub>
-9. Which pages deserve a picture of their own, and which can share the general robot?<br><sub>[Empty page and empty list](sections/shared-pieces/empty-page-and-list.md)</sub>
-10. Should one sentence be used everywhere, for example "No results for '[words]'" with "Try other words or clear the filters"? Today there are about ten. One sentence is easier to learn and to translate.<br><sub>[No search result](sections/shared-pieces/no-search-result.md)</sub>
-11. When should a screen use grey bars and when the round loader? Our choice so far: bars for lists and cards, a loader for a whole page, a button or a panel.<br><sub>[Loading: rows, page and button](sections/shared-pieces/loading.md)</sub>
-12. Should the full page show a line of text, or only the logo and the loader?<br><sub>[Loading: rows, page and button](sections/shared-pieces/loading.md)</sub>
-13. Should this have a picture, like the empty pages, or stay a line and a button? A picture makes it easier to see that something is wrong; in small cards there is no room for it.<br><sub>["Could not load": in a page and as a full page](sections/shared-pieces/could-not-load.md)</sub>
-14. When a person may not use a button, should it be hidden or grey? Today both happen. Hidden is calmer; grey with a reason explains why.<br><sub>[No access](sections/shared-pieces/no-access.md)</sub>
-15. Should all of ICE show a banner when the connection is lost, or is a line at the failed action enough? A banner explains many failures at once, but it takes space on a phone.<br><sub>[Offline and reconnecting](sections/shared-pieces/offline-and-reconnecting.md)</sub>
-16. Is there a drawn red field in your component library? We did not find one to link.<br><sub>[Error under a field](sections/shared-pieces/field-error.md)</sub>
-17. Your note on the toast sheet says that the web does not need this toast. What should a person see on the web: the button that changes to a tick, or nothing? Today a toast shows.<br><sub>[Copied to clipboard](sections/shared-pieces/copied.md)</sub>
-18. One text for all ("Text Copied to your clipboard"), or a text that names the thing ("Link copied", "Answer copied")?<br><sub>[Copied to clipboard](sections/shared-pieces/copied.md)</sub>
-19. Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page.<br><sub>[Upload and download: progress and refused file](sections/shared-pieces/upload-download-and-refused-file.md)</sub>
-20. The full page and the page inside Collaboration show different robots today. Which one should all of them use?<br><sub>[Coming soon](sections/shared-pieces/coming-soon.md)</sub>
-21. Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window.<br><sub>[Session ended: sign in again](sections/shared-pieces/session-ended.md)</sub>
+9. Beside each toast on the sheet stands a green tick, a red cross or a black question mark. What do they mean? A: tick = approved, cross = do not use, question mark = not decided. Then we leave out those with a cross and ask you about those with a question mark. B: something else, please say what.<br><sub>[Toast: the short message at the top](sections/shared-pieces/toasts.md)</sub>
+10. Which pages deserve a picture of their own, and which can share the general robot?<br><sub>[Empty page and empty list](sections/shared-pieces/empty-page-and-list.md)</sub>
+11. Should one sentence be used everywhere, for example "No results for '[words]'" with "Try other words or clear the filters"? Today there are about ten. One sentence is easier to learn and to translate.<br><sub>[No search result](sections/shared-pieces/no-search-result.md)</sub>
+12. How high is a row in a drop-down list with tick boxes? Your frame seems to say 52 pixels, ICE has 38. A: 52, easier to press on a phone. B: 38, more rows fit without scrolling.<br><sub>[No search result](sections/shared-pieces/no-search-result.md)</sub>
+13. When should a screen use grey bars and when the round loader? Our choice so far: bars for lists and cards, a loader for a whole page, a button or a panel.<br><sub>[Loading: rows, page and button](sections/shared-pieces/loading.md)</sub>
+14. Should the full page show a line of text, or only the logo and the loader?<br><sub>[Loading: rows, page and button](sections/shared-pieces/loading.md)</sub>
+15. Should this have a picture, like the empty pages, or stay a line and a button? A picture makes it easier to see that something is wrong; in small cards there is no room for it.<br><sub>["Could not load": in a page and as a full page](sections/shared-pieces/could-not-load.md)</sub>
+16. When a person may not use a button, should it be hidden or grey? Today both happen. Hidden is calmer; grey with a reason explains why.<br><sub>[No access](sections/shared-pieces/no-access.md)</sub>
+17. Should all of ICE show a banner when the connection is lost, or is a line at the failed action enough? A banner explains many failures at once, but it takes space on a phone.<br><sub>[Offline and reconnecting](sections/shared-pieces/offline-and-reconnecting.md)</sub>
+18. Is there a drawn red field in your component library? We did not find one to link.<br><sub>[Error under a field](sections/shared-pieces/field-error.md)</sub>
+19. Your note on the toast sheet says that the web does not need this toast. What should a person see on the web: the button that changes to a tick, or nothing? Today a toast shows.<br><sub>[Copied to clipboard](sections/shared-pieces/copied.md)</sub>
+20. One text for all ("Text Copied to your clipboard"), or a text that names the thing ("Link copied", "Answer copied")?<br><sub>[Copied to clipboard](sections/shared-pieces/copied.md)</sub>
+21. Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page.<br><sub>[Upload and download: progress and refused file](sections/shared-pieces/upload-download-and-refused-file.md)</sub>
+22. The full page and the page inside Collaboration show different robots today. Which one should all of them use?<br><sub>[Coming soon](sections/shared-pieces/coming-soon.md)</sub>
+23. Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window.<br><sub>[Session ended: sign in again](sections/shared-pieces/session-ended.md)</sub>
 
 ## Sign-in and sign-up
 
@@ -66,13 +68,15 @@
 3. A click on the organisation's own zone tile does nothing yet. What should it open?<br><sub>[Header, zone menu and the menu on small screens](sections/portal-and-help/header-menus-and-narrow-menu.md)</sub>
 4. Where should the button that folds the side menu sit? Today it is in the header, above the side menu, until you give it a place.<br><sub>[Header, zone menu and the menu on small screens](sections/portal-and-help/header-menus-and-narrow-menu.md)</sub>
 5. Should a locked link say why, for example "Opens when setup is done"? Today it says nothing.<br><sub>[Narrow left bar: locked during setup, and no organisations](sections/portal-and-help/left-bar-locked.md)</sub>
-6. Should the choose-a-picture panel stay? If not, it needs no frame.<br><sub>[Choose a picture, card permissions and card loading](sections/portal-and-help/avatar-and-card-extras.md)</sub>
-7. When the full My Hub is ready, does this welcome page stay for people with nothing to show yet, or does the empty My Hub frame replace it?<br><sub>[My Hub welcome page](sections/portal-and-help/my-hub-welcome.md)</sub>
-8. Should a box show a picture or a video? The "Video" and "Image" buttons are in your boxes. Without them a box is smaller and quicker to read.<br><sub>[Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md)</sub>
-9. Which parts of each new section are worth a box? Please mark them on the page frames, five or fewer a page.<br><sub>[Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md)</sub>
-10. Do the empty Content and Workflow tabs stay, or are they hidden until they have something in them?<br><sub>[Quick Links and My Sidebar: loading, failed and empty](sections/portal-and-help/quick-links-sidebar-states.md)</sub>
-11. Where should a person switch between light and dark: the profile menu or account settings?<br><sub>[Dark mode](sections/portal-and-help/dark-mode.md)</sub>
-12. What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond "coming soon" until this is known. *(after launch)*<br><sub>[AI Network page (coming soon)](sections/portal-and-help/ai-network-coming-soon.md)</sub>
+6. Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub.<br><sub>[Zones & Modules page](sections/portal-and-help/zones-and-modules.md)</sub>
+7. Should the choose-a-picture panel stay? If not, it needs no frame.<br><sub>[Choose a picture, card permissions and card loading](sections/portal-and-help/avatar-and-card-extras.md)</sub>
+8. When the full My Hub is ready, does this welcome page stay for people with nothing to show yet, or does the empty My Hub frame replace it?<br><sub>[My Hub welcome page](sections/portal-and-help/my-hub-welcome.md)</sub>
+9. Should a box show a picture or a video? The "Video" and "Image" buttons are in your boxes. Without them a box is smaller and quicker to read.<br><sub>[Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md)</sub>
+10. Which parts of each new section are worth a box? Please mark them on the page frames, five or fewer a page.<br><sub>[Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md)</sub>
+11. Where do people find the Terms and the Privacy Policy after they sign in? Today only sign-up and the recording notice link to this page. A: in the profile menu. B: on the Help page. C: in a line at the bottom of every page, which ICE does not have today.<br><sub>[Terms and Privacy page](sections/portal-and-help/legal-page.md)</sub>
+12. Do the empty Content and Workflow tabs stay, or are they hidden until they have something in them?<br><sub>[Quick Links and My Sidebar: loading, failed and empty](sections/portal-and-help/quick-links-sidebar-states.md)</sub>
+13. Where should a person switch between light and dark: the profile menu or account settings?<br><sub>[Dark mode](sections/portal-and-help/dark-mode.md)</sub>
+14. What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond "coming soon" until this is known. *(after launch)*<br><sub>[AI Network page (coming soon)](sections/portal-and-help/ai-network-coming-soon.md)</sub>
 
 ## Organisation setup and Admin Control
 
@@ -80,17 +84,21 @@
 
 1. Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?<br><sub>[Uploading people: the file is not right](sections/organisation-and-admin/csv-file-refused.md)</sub>
 2. Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.<br><sub>[Fix Errors: empty, saving, done, and the same person twice](sections/organisation-and-admin/fix-errors-states.md)</sub>
-3. The only button is "Log Out". Is that all, or may the second person also look at the setup or take it over?<br><sub>["Setup is already in progress" pop-up](sections/organisation-and-admin/setup-in-progress.md)</sub>
-4. Do you have a page in mind behind "Subscription Details" and "Security" for a Nomad? If yes, we build it. If no, both names leave the row until payments start.<br><sub>[Nomad setup: the steps Subscription Details and Security](sections/organisation-and-admin/nomad-setup-empty-steps.md)</sub>
-5. Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
-6. Your two windows say "Deactivate" and "Activate", and their grey text is marked "(Change It)". Which words are final: yours, or our "Suspend" and "Reinstate"? The same words then go in the menu, the messages and the notices.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
-7. Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?<br><sub>[Admin: Add Staff and Add Sponsored Member](sections/organisation-and-admin/add-staff-and-sponsored.md)</sub>
-8. For each kind of notice, which page should open: My Memberships, or a page of its own?<br><sub>[Where a membership notice leads](sections/organisation-and-admin/membership-notice-landing.md)</sub>
-9. The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?<br><sub>[Admin: zones and modules, and turning a zone off](sections/organisation-and-admin/roles-zones-modules.md)</sub>
-10. What may an organisation change: only the logo and colours, or also the theme of every page?<br><sub>[Admin: the organisation's own look](sections/organisation-and-admin/customisation.md)</sub>
-11. Can a person keep using ICE before they agree to the new version?<br><sub>[New versions of the Terms, and asking people to agree again](sections/organisation-and-admin/terms-versions.md)</sub>
-12. What may a Zone Observer do: only read, or also write messages and join calls?<br><sub>[Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md)</sub>
-13. Which switches belong on this page? No source lists them. *(after launch)*<br><sub>[Admin: privacy page](sections/organisation-and-admin/privacy-portal.md)</sub>
+3. We built this step from frames you drew for a Nomad (a person with no organisation). Is that look right for an organisation too? A: yes, nothing changes. B: no, an organisation gets its own drawing, made for a team with several admins.<br><sub>[Organisation setup: Security step](sections/organisation-and-admin/setup-security-step.md)</sub>
+4. The only button is "Log Out". Is that all, or may the second person also look at the setup or take it over?<br><sub>["Setup is already in progress" pop-up](sections/organisation-and-admin/setup-in-progress.md)</sub>
+5. Do you have a page in mind behind "Subscription Details" and "Security" for a Nomad? If yes, we build it. If no, both names leave the row until payments start.<br><sub>[Nomad setup: the steps Subscription Details and Security](sections/organisation-and-admin/nomad-setup-empty-steps.md)</sub>
+6. Every other admin page has a strip of notes beside it in Figma. The Dashboard and Organisation frames have none. Are they final? A: yes, we build from them. B: no, a new version comes, and admins keep the plain page until then.<br><sub>[Admin dashboard: number cards and progress](sections/organisation-and-admin/admin-dashboard-states.md)</sub>
+7. The admin file has 24 frames named "Welcome-Knektu" and 10 named "Setting Up Process". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them.<br><sub>[Admin pages you drew: loading, empty, failed, saved and phone](sections/organisation-and-admin/admin-pages-states.md)</sub>
+8. Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
+9. Your two windows say "Deactivate" and "Activate", and their grey text is marked "(Change It)". Which words are final: yours, or our "Suspend" and "Reinstate"? The same words then go in the menu, the messages and the notices.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
+10. Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?<br><sub>[Admin: Add Staff and Add Sponsored Member](sections/organisation-and-admin/add-staff-and-sponsored.md)</sub>
+11. For each kind of notice, which page should open: My Memberships, or a page of its own?<br><sub>[Where a membership notice leads](sections/organisation-and-admin/membership-notice-landing.md)</sub>
+12. Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose.<br><sub>[Admin: Roles & Permissions](sections/organisation-and-admin/roles-and-permissions.md)</sub>
+13. The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?<br><sub>[Admin: zones and modules, and turning a zone off](sections/organisation-and-admin/roles-zones-modules.md)</sub>
+14. What may an organisation change: only the logo and colours, or also the theme of every page?<br><sub>[Admin: the organisation's own look](sections/organisation-and-admin/customisation.md)</sub>
+15. Can a person keep using ICE before they agree to the new version?<br><sub>[New versions of the Terms, and asking people to agree again](sections/organisation-and-admin/terms-versions.md)</sub>
+16. What may a Zone Observer do: only read, or also write messages and join calls?<br><sub>[Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md)</sub>
+17. Which switches belong on this page? No source lists them. *(after launch)*<br><sub>[Admin: privacy page](sections/organisation-and-admin/privacy-portal.md)</sub>
 
 ## ICE Contacts and Data Contacts
 
@@ -101,7 +109,7 @@
 3. Is one line in the panel enough, or do you want a small picture with it?<br><sub>[Business card scan is not available](sections/contacts/card-scan-not-available.md)</sub>
 4. What should the line say? For example: "More details show once they share their card with you."<br><sub>[A colleague's card before they share it](sections/contacts/colleague-card-not-shared.md)</sub>
 5. We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick.<br><sub>[Data Contacts: the Role field](sections/contacts/data-contacts-role-field.md)</sub>
-6. Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise.<br><sub>[Data Contacts: filter panel](sections/contacts/data-contacts-filters.md)</sub>
+6. Figma has two versions of the Data Contacts list and its filters. Which one is current? A: the older one. B: the newer copy; the columns and the menu with the totals may then change. We follow the newer copy until you say otherwise.<br><sub>[Data Contacts: filter panel](sections/contacts/data-contacts-filters.md)</sub>
 7. We plan to put sorting in the column headings, because it saves space. Does that also work for you on a phone, or do you want a separate control there?<br><sub>[Data Contacts: export button and sorting](sections/contacts/data-contacts-export-and-sort.md)</sub>
 8. On the no access page, should the filters, Export and Upload buttons stay or go? Today they stay. Removing them makes it clear that nothing works here.<br><sub>[Data Contacts: error, no access, wait and offline](sections/contacts/data-contacts-list-states.md)</sub>
 9. Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind.<br><sub>[Contacts pages and windows on a phone](sections/contacts/contacts-windows-on-phones.md)</sub>
@@ -111,12 +119,14 @@
 13. Which form stays? One form is simpler to learn. Two forms keep people on the page they are on.<br><sub>[Add a card by hand](sections/contacts/add-card-by-hand.md)</sub>
 14. What does the form save: a private record in Data Contacts (people who may not use ICE), or a card? A record belongs only to the person. A card can be shared.<br><sub>[Add a card by hand](sections/contacts/add-card-by-hand.md)</sub>
 15. The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space.<br><sub>[My Hub cards: loading, empty, failed and the small moments](sections/contacts/my-hub-card-states.md)</sub>
-16. What are the final words of each step, and which part of the page does each step point at?<br><sub>[Page tips: the first pop-up](sections/contacts/page-tips-welcome.md)</sub>
-17. What should the first line say to a Nomad (a person with no organisation)? It names an organisation today.<br><sub>[Page tips: the first pop-up](sections/contacts/page-tips-welcome.md)</sub>
-18. Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once.<br><sub>[Take back a card you shared](sections/contacts/remove-shared-cards.md)</sub>
-19. Should the window link to the record that is already there? It helps people compare, but it takes them away from the form.<br><sub>[Data Contacts: "this may be a duplicate" before saving](sections/contacts/duplicate-warning-while-typing.md)</sub>
-20. One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.<br><sub>[Data Contacts: loading and errors in one record](sections/contacts/data-contact-record-states.md)</sub>
-21. Which buttons should every form use: "Save Changes" and "Discard Changes", or "Continue editing" and "Delete Selection"? Figma has both. The first pair lets people save on the way out.<br><sub>[Leave a form with unsaved edits](sections/contacts/leave-with-unsaved-edits.md)</sub>
+16. Your six desktop frames of My Hub differ. Which one is final? Or choose for each point: a Back button, or a path at the top (My Hub > Collaboration); cards in an even grid, or in columns with different heights; an icon that makes a card bigger, on every card or not at all; and is the empty card with the word "Example" a real state or only a sample?<br><sub>[My Hub cards: loading, empty, failed and the small moments](sections/contacts/my-hub-card-states.md)</sub>
+17. What are the final words of each step, and which part of the page does each step point at?<br><sub>[Page tips: the first pop-up](sections/contacts/page-tips-welcome.md)</sub>
+18. What should the first line say to a Nomad (a person with no organisation)? It names an organisation today.<br><sub>[Page tips: the first pop-up](sections/contacts/page-tips-welcome.md)</sub>
+19. Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once.<br><sub>[Take back a card you shared](sections/contacts/remove-shared-cards.md)</sub>
+20. Should the window link to the record that is already there? It helps people compare, but it takes them away from the form.<br><sub>[Data Contacts: "this may be a duplicate" before saving](sections/contacts/duplicate-warning-while-typing.md)</sub>
+21. One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.<br><sub>[Data Contacts: loading and errors in one record](sections/contacts/data-contact-record-states.md)</sub>
+22. A note in Figma says "Sliders may change to this design". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go.<br><sub>[Data Contacts: loading and errors in one record](sections/contacts/data-contact-record-states.md)</sub>
+23. Which buttons should every form use: "Save Changes" and "Discard Changes", or "Continue editing" and "Delete Selection"? Figma has both. The first pair lets people save on the way out.<br><sub>[Leave a form with unsaved edits](sections/contacts/leave-with-unsaved-edits.md)</sub>
 
 ## ICE Calls and calendar
 
@@ -127,30 +137,31 @@
 3. Figma uses both "Members" and "Contacts" for the people of a group. Is "Members" right everywhere?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
 4. A scheduled call between two people shows the meeting's name and "2 contacts". Figma shows the person's name, job title and company. Is ours fine, or should it follow Figma?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
 5. Is the small list of people on a card still wanted?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
-6. The website now writes "Canceled" for a call that was called off. Should we use "Canceled" or "Cancelled" everywhere?<br><sub>[Call history: every result, with its icon and colour](sections/calls-and-calendar/history-removed-and-cancelled.md)</sub>
-7. A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it.<br><sub>[Calendar: a plain text for every "no"](sections/calls-and-calendar/calendar-text-for-every-no.md)</sub>
-8. Search box, "Load more", or both? A search is quicker for a known name. "Load more" is what the calls list already uses.<br><sub>[Call someone: loading, could not load, and more than 100 contacts](sections/calls-and-calendar/find-a-contact-in-a-long-list.md)</sub>
-9. Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
-10. The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
-11. In which places should a call button be? We follow the frames that show one, but have not listed them all yet.<br><sub>[Call someone from a chat or a profile](sections/calls-and-calendar/call-from-chat-or-profile.md)</sub>
-12. "+2 more" is only text now. Should a press on it open the day's full list?<br><sub>[Month view: a full day and an empty day](sections/calls-and-calendar/month-full-and-empty-days.md)</sub>
-13. Is a note needed at launch, when there is only the ICE calendar?<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
-14. Which icon should each row have? Ours are stand-ins.<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
-15. Figma has a split button with an arrow; ours is one button. Is that fine?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
-16. The German "Persönliches Meeting" is too long for the menu and ends in "…". A wider menu, a shorter German word, or keep it with the full text on hover?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
-17. The site uses "In Person Meeting" and "In-person Meeting". Which one should we use everywhere?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
-18. For an ICE call the message says "Event Created", but the form says "Meeting". Which word should we use?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
-19. Should the notice say why the call is cancelled, or only that it is?<br><sub>[Notice: calls cancelled because someone left](sections/calls-and-calendar/member-left-notice.md)</sub>
-20. Is one line in the form enough, or should people confirm it before saving?<br><sub>[Repeating event: a new time from today on](sections/calls-and-calendar/change-series-from-today.md)</sub>
-21. For a repeating meeting: does one answer count for all dates, with single dates able to differ? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
-22. After a "No": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
-23. What should the hint say? For example: "People you assign find this Task in the Workflow Zone".<br><sub>[Task form without sub-tasks](sections/calls-and-calendar/task-form-without-sub-tasks.md)</sub>
-24. Are the words "Ends the next day" right?<br><sub>[A meeting that runs past midnight](sections/calls-and-calendar/meeting-past-midnight.md)</sub>
-25. Do you agree with one bar per item and at most three lines before it scrolls?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
-26. The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
-27. Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?<br><sub>[Calendar: items over several days in month and list](sections/calls-and-calendar/items-over-several-days.md)</sub>
-28. Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?<br><sub>[Day view: cards at their real time, or stacked rows](sections/calls-and-calendar/day-view-cards.md)</sub>
-29. The frames show Google and Apple. Outlook comes before Apple, so where does it go? *(after launch)*<br><sub>[Connect Google, Outlook or Apple calendar](sections/calls-and-calendar/connect-other-calendars.md)</sub>
+6. Our calls page has a switch "List | Grid". In your frame the switch is there but seems to be hidden. A: keep it, people choose between small rows and big cards. B: remove it, the page has one look and is simpler.<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
+7. The website now writes "Canceled" for a call that was called off. Should we use "Canceled" or "Cancelled" everywhere?<br><sub>[Call history: every result, with its icon and colour](sections/calls-and-calendar/history-removed-and-cancelled.md)</sub>
+8. A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it.<br><sub>[Calendar: a plain text for every "no"](sections/calls-and-calendar/calendar-text-for-every-no.md)</sub>
+9. Search box, "Load more", or both? A search is quicker for a known name. "Load more" is what the calls list already uses.<br><sub>[Call someone: loading, could not load, and more than 100 contacts](sections/calls-and-calendar/find-a-contact-in-a-long-list.md)</sub>
+10. Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
+11. The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
+12. In which places should a call button be? We follow the frames that show one, but have not listed them all yet.<br><sub>[Call someone from a chat or a profile](sections/calls-and-calendar/call-from-chat-or-profile.md)</sub>
+13. "+2 more" is only text now. Should a press on it open the day's full list?<br><sub>[Month view: a full day and an empty day](sections/calls-and-calendar/month-full-and-empty-days.md)</sub>
+14. Is a note needed at launch, when there is only the ICE calendar?<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
+15. Which icon should each row have? Ours are stand-ins.<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
+16. Figma has a split button with an arrow; ours is one button. Is that fine?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
+17. The German "Persönliches Meeting" is too long for the menu and ends in "…". A wider menu, a shorter German word, or keep it with the full text on hover?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
+18. The site uses "In Person Meeting" and "In-person Meeting". Which one should we use everywhere?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
+19. For an ICE call the message says "Event Created", but the form says "Meeting". Which word should we use?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
+20. Should the notice say why the call is cancelled, or only that it is?<br><sub>[Notice: calls cancelled because someone left](sections/calls-and-calendar/member-left-notice.md)</sub>
+21. Is one line in the form enough, or should people confirm it before saving?<br><sub>[Repeating event: a new time from today on](sections/calls-and-calendar/change-series-from-today.md)</sub>
+22. For a repeating meeting: does one answer count for all dates, with single dates able to differ? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
+23. After a "No": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
+24. What should the hint say? For example: "People you assign find this Task in the Workflow Zone".<br><sub>[Task form without sub-tasks](sections/calls-and-calendar/task-form-without-sub-tasks.md)</sub>
+25. Are the words "Ends the next day" right?<br><sub>[A meeting that runs past midnight](sections/calls-and-calendar/meeting-past-midnight.md)</sub>
+26. Do you agree with one bar per item and at most three lines before it scrolls?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
+27. The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
+28. Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?<br><sub>[Calendar: items over several days in month and list](sections/calls-and-calendar/items-over-several-days.md)</sub>
+29. Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?<br><sub>[Day view: cards at their real time, or stacked rows](sections/calls-and-calendar/day-view-cards.md)</sub>
+30. The frames show Google and Apple. Outlook comes before Apple, so where does it go? *(after launch)*<br><sub>[Connect Google, Outlook or Apple calendar](sections/calls-and-calendar/connect-other-calendars.md)</sub>
 
 ## Inside a call
 
@@ -184,16 +195,20 @@
 9. Where should the signature sit: in Account Settings, or in Email itself?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
 10. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
 11. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-12. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
-13. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
-14. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
-15. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
-16. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
-17. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-18. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-19. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
-20. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
-21. Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
+12. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+13. What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+14. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
+15. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
+16. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
+17. What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?<br><sub>[Messages: sending files](sections/messages-and-email/sending-files.md)</sub>
+18. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
+19. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
+20. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+21. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+22. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
+23. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
+24. Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
+25. Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group? *(after launch)*<br><sub>[Messages: ticks for sent, delivered and read](sections/messages-and-email/message-ticks.md)</sub>
 
 ## Groups, Management Info and Collaboration shell
 
@@ -231,6 +246,7 @@
 
 1. When several notices are open, how should they show? One below the other: people see all of them, but they push the page down. One at a time with arrows: it takes little space, but people may miss one.<br><sub>[Maintenance notice](sections/billing-and-support/maintenance-notice.md)</sub>
 2. Side panel as in Figma, or a window in the middle as today? The panel keeps the page in view; the window needs less space on a phone.<br><sub>[Contact us window](sections/billing-and-support/contact-us-window.md)</sub>
+3. Figma says "Billings and Plans" and "TAX ID". The usual English is "Billing and Plans" and "Tax ID". A: keep yours. B: change them everywhere, in Figma too. *(after launch)*<br><sub>[Payment method, billing address and plan windows](sections/billing-and-support/payment-and-plan-windows.md)</sub>
 
 ## Phone apps
 

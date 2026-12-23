@@ -178,6 +178,10 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 - Each page for a person who may only look
 - Phone layout of each page
 
+**We ask you:**
+
+- The admin file has 24 frames named "Welcome-Knektu" and 10 named "Setting Up Process". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them.
+
 *Not built yet, so there is no picture.*
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/admin-pages-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone&part=ICE-01.60.03%20Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone)</sub>

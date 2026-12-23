@@ -47,3 +47,4 @@
 | [Messages: lines that ICE writes in a group chat](system-lines-in-chat.md) | Please draw | Waits for a decision | ? |  |
 | [Messages: pinned chats](pinned-chats.md) | Please draw | Not built yet | later |  |
 | [Turn off marketing messages](marketing-opt-out.md) | Please draw | Waits for a decision | later |  |
+| [Messages: ticks for sent, delivered and read](message-ticks.md) | Please choose | Not built yet | later |  |

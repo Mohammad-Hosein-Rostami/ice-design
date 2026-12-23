@@ -57,6 +57,7 @@ A small box that appears for a moment and tells a person what happened: done, wa
 - Success texts: short ("Changes Saved") or long ("Edits have been Saved Successfully")? Your rule from August was short, but the sheet and the setup pages still use long ones. One style would make all of ICE read the same.
 - Is 5 seconds right for every toast, or should errors stay longer or have a close button?
 - Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert.
+- Beside each toast on the sheet stands a green tick, a red cross or a black question mark. What do they mean? A: tick = approved, cross = do not use, question mark = not decided. Then we leave out those with a cross and ask you about those with a question mark. B: something else, please say what.
 
 ## In Figma
 

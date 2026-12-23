@@ -31,3 +31,4 @@
 | [AI Network page (coming soon)](ai-network-coming-soon.md) | Please check and approve | Built with our own simple design | later |  |
 | [Arabic layout: everything from right to left](right-to-left.md) | Please draw | Not built yet | later | 2 |
 | ["Too many tries" message](too-many-tries.md) | Please draw | Not built yet | ? |  |
+| [Accessibility statement page](accessibility-statement.md) | Please draw | Not built yet | ? |  |

@@ -62,6 +62,10 @@ Here a customer adds or changes a card, fills in the billing address, moves to a
 - Planned: when the smaller plan is below what the organisation uses, ICE keeps all data and only stops new items above the limit.
 - Uses the shared look of the section Shared pieces.
 
+## Questions for you
+
+- Figma says "Billings and Plans" and "TAX ID". The usual English is "Billing and Plans" and "Tax ID". A: keep yours. B: change them everywhere, in Figma too.
+
 ## In Figma
 
 - [Upgrade plan and cancel subscription, copied from a template](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630)

@@ -35,6 +35,10 @@ The setup step where an organisation sees who manages it and chooses what each k
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
+## Questions for you
+
+- We built this step from frames you drew for a Nomad (a person with no organisation). Is that look right for an organisation too? A: yes, nothing changes. B: no, an organisation gets its own drawing, made for a team with several admins.
+
 ## In Figma
 
 - [The Security step](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10253-101676)
