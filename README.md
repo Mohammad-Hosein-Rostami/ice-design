@@ -11,12 +11,15 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 11 | 11 | 8 | 9 |
-| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 35 | 35 | 32 | 26 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 34 | 34 | 31 | 25 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 24 | 24 | 24 | 4 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 47 | 17 |
 | [Messages and Email](sections/messages-and-email/README.md) | 18 | 18 | 16 | 5 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 6 | 6 | 6 | 0 |
-| **All** | **146** | **146** | **133** | **61** |
+| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 13 | 1 |
+| [Billing, support and system emails](sections/billing-and-support/README.md) | 16 | 16 | 6 | 3 |
+| [Phone apps](sections/phone-apps/README.md) | 2 | 2 | 0 | 0 |
+| **All** | **180** | **180** | **151** | **64** |
 <!-- /table -->
 
 ## How it works

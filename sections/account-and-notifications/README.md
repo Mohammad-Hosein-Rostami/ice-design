@@ -14,7 +14,6 @@
 | [My Memberships: several organisations side by side](memberships-many-organisations.md) | Please redesign | Built with our own simple design | yes | 5 |
 | [My Memberships: suspended card and Zone Control card](memberships-suspended-and-zone.md) | Please redesign | Built with our own simple design | yes |  |
 | [My Memberships: loading, empty and could not load](memberships-loading-empty-error.md) | Please redesign | Built with our own simple design | yes | 3 |
-| [Billings and Plans: the plan card](billing-plan-card.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [Notifications tab: the Mute row](notifications-mute.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Notifications tab: loading and could not load](notifications-loading-error.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Connections: apps with access](apps-with-access.md) | Please redesign | Built with our own simple design | yes | 2 |

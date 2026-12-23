@@ -1,0 +1,798 @@
+{
+ "section": "ICE Cloud, Nomad, School and Time Table",
+ "order": 9,
+ "parts": [
+  {
+   "id": "ICE-01.19.01.01",
+   "slug": "cloud-file-versions",
+   "title": "File versions in ICE Cloud",
+   "what": "ICE Cloud is where people keep and share files. When someone opens the details of a file, a Versions tab lists every older copy of it. They can upload a new version or bring an old one back.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Versions tab with a list of versions",
+    "Upload a new version, with the optional note",
+    "Restore an old version, with the question before it happens",
+    "The file has reached its version limit",
+    "A new version was refused, with the reason",
+    "Loading, and could not load with Try again"
+   ],
+   "rules": [
+    "A file keeps up to 100 versions.",
+    "Each version can carry a note of up to 256 characters.",
+    "Restoring an old version never removes the newer ones.",
+    "A restore also shows in the file's Activity tab.",
+    "When a new version is refused, the screen says why: storage is full, the version limit is reached, or the security scan found a problem."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: file details, File info tab",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77355"
+    },
+    {
+     "label": "Nearest frame: file details, Activity tab",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77543"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws two tabs in the file details. Versions is a third tab that we added in our own design, so it has no frame. The redraw can come after launch."
+  },
+  {
+   "id": "ICE-01.19.01.02",
+   "slug": "cloud-public-link-page",
+   "title": "Page behind a shared file link",
+   "what": "Someone gets a link to a file and opens it without signing in to ICE. The page shows the file and lets them download it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Normal page with the file name and Download",
+    "The link does not work",
+    "Loading, and could not load with Try again",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "The visitor does not need an ICE account.",
+    "A wrong, ended, turned-off or removed link always shows the same message.",
+    "That message never says which of these reasons it was.",
+    "A link can have an end date.",
+    "For now a link can point to a file only; links to folders come later."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the Share window where a link is made. The page itself has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2558-51865"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The redraw can come after launch.",
+   "also": [
+    "ICE-01.59.05"
+   ]
+  },
+  {
+   "id": "ICE-01.19.01.03",
+   "slug": "cloud-organisation-space",
+   "title": "Shared files of the whole organisation",
+   "what": "A shared place in ICE Cloud for the files of the whole organisation. It sits next to each person's own files.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Organisation space with files and folders, as an ordinary staff member",
+    "The same page for someone who may delete and share",
+    "Empty organisation space",
+    "Side menu with its own Organisation entry"
+   ],
+   "rules": [
+    "Every staff member can see the files and add new ones.",
+    "Only the Admin Controller (the person who runs the organisation in ICE) and the roles they pick can delete, share and change settings.",
+    "People who may not delete do not see delete buttons.",
+    "Planned: Organisation gets its own entry in the side menu, separate from the person's own files.",
+    "Planned: the shared space is for staff only. Sponsored members (outside people an organisation brings in) keep only their own files."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: ICE Cloud home. The organisation space has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The two planned rules still wait for a final yes from the product owner. The redraw can come after launch."
+  },
+  {
+   "id": "ICE-01.19.01.04",
+   "slug": "cloud-recent-files",
+   "title": "Recent files",
+   "what": "Shows the files a person opened or changed last, so they can get back to them quickly. Today it is a page in the side menu.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Row of recent files on the home page, with See all",
+    "Full Recent page with a switch between My Files and Organisation",
+    "The row could not load, with Try again",
+    "Full page: loading, empty and could not load"
+   ],
+   "rules": [
+    "Planned: the home page gets a row of recent files, and See all opens the full page.",
+    "Planned: Recent then leaves the side menu.",
+    "When there are no recent files, the row is hidden.",
+    "When the row fails to load, the file list below it still works."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: ICE Cloud home, where Recents is a row. The full page has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The page is built. The row on the home page is planned to follow your Figma. The redraw can come after launch."
+  },
+  {
+   "id": "ICE-01.19.01.05",
+   "slug": "cloud-select-many-and-trash",
+   "title": "Working with many files at once, and Deleted files",
+   "what": "A person ticks several files and a bar appears with actions for all of them. On the Deleted page they can bring files back or remove them for good, one page at a time.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Bar that appears when files are ticked, on the file list",
+    "The same bar on the Deleted page",
+    "Question before files move to Deleted",
+    "Question before files are removed for good, with Delete page permanently",
+    "Result when some of the files were refused"
+   ],
+   "rules": [
+    "Delete actions show only for people who may delete.",
+    "ICE asks \"are you sure?\" before it moves files to Deleted.",
+    "ICE does not ask before it restores files.",
+    "Removing files for good cannot be undone, and the question must say so.",
+    "When some files are refused, the message says which ones."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: ICE Cloud home, file list",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78779"
+    },
+    {
+     "label": "Deleted page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-67233"
+    },
+    {
+     "label": "Deleted page, second frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-67237"
+    },
+    {
+     "label": "Menu of one deleted item",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-71404"
+    },
+    {
+     "label": "Delete window for one item",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-68566"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The bar and Delete page permanently have no frame of their own. The redraw can come after launch."
+  },
+  {
+   "id": "ICE-01.19.01.06",
+   "slug": "cloud-settings",
+   "title": "ICE Cloud settings for the organisation",
+   "what": "The person who runs the organisation decides here how files may be shared by link and how large a file may be.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Settings page",
+    "Shared links turned off for the organisation",
+    "Largest file size",
+    "Saved, and could not save",
+    "Loading, and could not load with Try again"
+   ],
+   "rules": [
+    "Only the Admin Controller (the person who runs the organisation in ICE) and the roles they pick can change these settings.",
+    "Other people do not see Settings in the menu.",
+    "Shared links can be turned off for the whole organisation.",
+    "The largest file is 25 MB at first, and the organisation can raise it up to 2 GB.",
+    "Some file types are always blocked."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Storage page. Settings has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The redraw can come after launch."
+  },
+  {
+   "id": "ICE-01.19.01.07",
+   "slug": "cloud-storage-per-member",
+   "title": "Storage page, with storage per member",
+   "what": "Shows how much space files take. Each person sees their own storage; an admin also sees the whole organisation below it, member by member.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Storage page for an ordinary person",
+    "Storage page for an admin, with the organisation part below",
+    "List of members and how much each one uses",
+    "Give one member their own limit",
+    "One part could not load while the rest still shows"
+   ],
+   "rules": [
+    "Everyone sees their own storage first.",
+    "Only an admin sees the organisation part.",
+    "ICE sets one limit for the organisation, and an admin can give a member their own limit.",
+    "When there is a limit, the text reads \"X of Y\"; when there is none, it reads \"X used\".",
+    "Four cards split the space: Images, Videos, Documents and Others.",
+    "When one part fails, it shows Try again and the other parts stay."
+   ],
+   "figma": [
+    {
+     "label": "Storage page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
+    },
+    {
+     "label": "Nearest frame: second storage frame. The list per member has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2659-98669"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The admin page is built. The page for every person is agreed but not built yet; today only admins can open Storage. The redraw can come after launch.",
+   "also": [
+    "ICE-01.11.01"
+   ]
+  },
+  {
+   "id": "ICE-01.19.01.08",
+   "slug": "cloud-loading-empty-small-screens",
+   "title": "Loading, empty, error and small-screen states of ICE Cloud",
+   "what": "What a person sees in ICE Cloud while a page loads, when it has nothing in it, when something goes wrong, and on a tablet or phone.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Loading state of each page",
+    "Empty state of each page except Starred, which you already drew",
+    "Could not load, with Try again, for each page",
+    "Upload refused by the security scan",
+    "Each page on a tablet and on a phone, from 1024 down to 320 pixels wide"
+   ],
+   "rules": [
+    "Every page that can fail offers Try again.",
+    "When the security scan refuses a file, the text is: \"This file can't be uploaded because our security scan found a problem with it. Please choose another file.\""
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: empty Starred page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-66064"
+    },
+    {
+     "label": "Nearest frame: ICE Cloud home on a computer",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78637"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "These states are built in our own design. We have not yet checked the small-screen layouts by eye. The redraw can come after launch.",
+   "also": [
+    "ICE-01.19.01",
+    "ICE-01.59.04.01"
+   ]
+  },
+  {
+   "id": "ICE-01.19.01.09",
+   "slug": "cloud-share-upload-folders",
+   "title": "Sharing with an end date, upload progress and folder path",
+   "what": "A person shares a file or folder and can set a day when the access ends. They upload files or a whole folder and see how far it is. Inside a folder, a path at the top shows where they are.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Share window with an end date for a person and for a link",
+    "Role list with Can view, Can edit and Can manage",
+    "Upload button with the choice File or Folder",
+    "Upload card with several files: waiting, uploading, done, failed and cancelled",
+    "Upload card folded",
+    "Question when the person leaves during an upload",
+    "Folder path at the top, also when it is very long",
+    "Inside a folder that someone else shared"
+   ],
+   "rules": [
+    "A person's access and a link can both have an end date.",
+    "One file or folder can be shared with up to 200 people and can have up to 20 links.",
+    "Folders can be up to 32 levels deep.",
+    "Up to 20 files upload at the same time.",
+    "Planned: each file in the upload card has its own progress, Cancel and Try again.",
+    "Planned: a small file shows \"uploading\" with no percentage.",
+    "Planned: a cancel that comes too late shows the file as uploaded.",
+    "Planned: leaving ICE Cloud during an upload asks first.",
+    "Uploading a folder with a name that already exists adds to the existing folder."
+   ],
+   "figma": [
+    {
+     "label": "Manage access window",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-77817"
+    },
+    {
+     "label": "Manage access, second frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-39650"
+    },
+    {
+     "label": "Manage access, third frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2547-40513"
+    },
+    {
+     "label": "Upload card",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2545-78330"
+    },
+    {
+     "label": "Inside a folder",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2611-76529"
+    },
+    {
+     "label": "Nearest frame: Shared page. Inside a shared folder has no frame",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2642-306935"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "End dates and the folder path are built. The upload card with progress and Cancel is planned; today files go up one at a time with a single line of text. Can manage is a role we added, so it has no frame. The redraw can come after launch.",
+   "also": [
+    "ICE-01.59.04.02"
+   ]
+  },
+  {
+   "id": "ICE-01.19.01.10",
+   "slug": "cloud-storage-full",
+   "title": "Storage is full",
+   "what": "When there is no space left, new files cannot be uploaded. A notice at the top of the file pages tells the person what happened and what they can do.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Notice for an admin",
+    "Notice for an ordinary member",
+    "Upload card with the files that were not uploaded",
+    "Later version with an upgrade button"
+   ],
+   "rules": [
+    "New uploads stop, but every file already in ICE Cloud is kept.",
+    "People can still download, move and delete files.",
+    "The upload stops at the first file that does not fit, and the files not sent are marked.",
+    "An ordinary member does not see the organisation's limit.",
+    "There is no upgrade button at launch; it comes once people can buy a plan.",
+    "Planned text: \"Your files are safe. Free up space or ask your admin for more\"."
+   ],
+   "figma": [
+    {
+     "label": "Side menu that shows the storage is used up",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=1644-464433"
+    },
+    {
+     "label": "Nearest frame for the notice: Storage page",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2645-91479"
+    },
+    {
+     "label": "Early concept: storage message. An old draft, for reference only",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138689"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Our notes disagree about this part. The newest ones say only a short error message exists today, so it is listed as not built. The side menu has a frame for full storage; the notice on the pages has none. The planned text still waits for a final yes."
+  },
+  {
+   "id": "ICE-01.12.13",
+   "slug": "nomad-first-page-and-menus",
+   "title": "First page and menus for a Nomad",
+   "what": "A Nomad is a person who uses ICE without an organisation. This part is the first page they land on after signing in, the menus around it, and the page where they manage their own ICE.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "First page of a Nomad after signing in",
+    "Header with only the parts a Nomad has",
+    "Side menu with its title",
+    "The three pop-ups at the top of the side menu",
+    "Admin page for a Nomad, if it stays",
+    "The same pages on a phone"
+   ],
+   "rules": [
+    "At launch a Nomad gets their personal setup and Collaboration (calls, messages, contacts and calendar).",
+    "A Nomad lands on My Hub until the Collaboration pages for Nomads are ready.",
+    "After that, a Nomad lands on Data Contacts, their list of contacts.",
+    "A Nomad does not get Management Information, the reports an organisation sees.",
+    "Planned: a Nomad has no ICE Cloud at launch."
+   ],
+   "figma": [
+    {
+     "label": "My Hub for a Nomad",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056"
+    },
+    {
+     "label": "My Hub for a Nomad, second frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204057"
+    },
+    {
+     "label": "My Hub for a Nomad, third frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145"
+    },
+    {
+     "label": "Header and step bar in the Nomad setup",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8773-76321"
+    },
+    {
+     "label": "Nearest frame: Collaboration for the staff of an organisation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=17491-451516"
+    }
+   ],
+   "questions": [
+    "Does a Nomad need an Admin Controller page (the page where someone runs an organisation)? Keep it: it needs its own simpler design for one person. Hide it: a Nomad manages everything from their account settings and there is one page less to draw."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/nomad-first-page-and-menus-01-computer.png",
+     "caption": "My Hub of a Nomad today, with the Nomad Member pop-up open",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/nomad-first-page-and-menus-02-computer.png",
+     "caption": "Side menu of a Nomad today",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/nomad-first-page-and-menus-03-computer.png",
+     "caption": "Nomad ECOSystem pop-up, opened over the setup pages",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/nomad-first-page-and-menus-04-computer.png",
+     "caption": "Nomad MICROSystem pop-up, opened over the setup pages",
+     "device": "computer"
+    }
+   ],
+   "note": "The first page and menus are built, but parts are unfinished: the Collaboration button in the header leads nowhere useful yet, the side menu inside is only called Home, and the admin page is the one made for organisations."
+  },
+  {
+   "id": "ICE-01.12.14",
+   "slug": "nomad-notifications",
+   "title": "Notifications for a Nomad",
+   "what": "A Nomad is a person who uses ICE without an organisation. The bell at the top tells them about new messages, calls, card requests and other Collaboration news. A click on an entry opens the page it is about.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Open bell panel with entries for a Nomad",
+    "Each kind of Collaboration entry, read and unread",
+    "Empty bell panel",
+    "The same panel on a phone"
+   ],
+   "rules": [
+    "A Nomad gets news about Collaboration only.",
+    "A Nomad gets no news about Management Information, the reports an organisation sees.",
+    "Every entry opens the page it is about."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: bell panel for the staff of an organisation",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Nearest frame: bell panel, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Nearest frame: bell panel, third frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The bell itself exists. The entries for a Nomad are listed as not built because the pages they should open are not there yet for a Nomad."
+  },
+  {
+   "id": "ICE-01.46.06",
+   "slug": "school-and-time-table",
+   "title": "School and Time Table",
+   "what": "The part of ICE for schools: staff, teachers, parents and pupils each get their own pages for attendance, behaviour, clubs, documents and events. The Time Table page shows the lessons of the week.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Time Table page for a teacher, a pupil and a parent",
+    "Time Table with no lessons",
+    "Loading state of the School pages",
+    "Empty state of the School pages",
+    "Could not load, with Try again",
+    "Loading, empty and could not load for the first page of each role"
+   ],
+   "rules": [
+    "School is hidden at launch.",
+    "School and Time Table are built after launch.",
+    "What a parent sees before they are linked to a pupil is decided when the School work starts."
+   ],
+   "figma": [
+    {
+     "label": "School: staff who run the school",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7157-368872"
+    },
+    {
+     "label": "School: school staff",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7172-370511"
+    },
+    {
+     "label": "School: teacher",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370586"
+    },
+    {
+     "label": "School: parent",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370587"
+    },
+    {
+     "label": "School: pupil",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370588"
+    },
+    {
+     "label": "Nearest frame for Time Table: School calendar",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11292-273540"
+    },
+    {
+     "label": "Attendance",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8730-34606"
+    },
+    {
+     "label": "Behaviour",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-76632"
+    },
+    {
+     "label": "Clubs",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10272-156588"
+    },
+    {
+     "label": "Documents",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297"
+    },
+    {
+     "label": "Events",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10267-157136"
+    },
+    {
+     "label": "Nearest frame for empty pages: shared empty states",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497"
+    },
+    {
+     "label": "School: first page (My Hub) for staff who run the school",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7157-371292"
+    },
+    {
+     "label": "Documents, second section",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736"
+    },
+    {
+     "label": "Documents, third section",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=12067-282386"
+    },
+    {
+     "label": "Events, second section",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=13658-235302"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Your School file already covers most School pages. Only the Time Table page and the loading, empty and error states have no frame. The School screens in ICE today show sample data only, and Time Table is an empty page.",
+   "also": [
+    "ICE-01.46",
+    "ICE-01.46.01",
+    "ICE-01.46.02",
+    "ICE-01.46.03"
+   ]
+  },
+  {
+   "id": "ICE-01.12.03",
+   "slug": "nomad-collaboration-pages",
+   "title": "Collaboration pages for a Nomad",
+   "what": "A Nomad is a person who uses ICE without an organisation. In Collaboration they keep contacts and cards, and use messages, email, calls and groups, much like the staff of an organisation.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Data Contacts, the first page a Nomad sees in Collaboration",
+    "ICE Contacts with cards of other Nomads",
+    "New card request",
+    "My Card and My Card Holder",
+    "Messages",
+    "Emails",
+    "ICE Calls",
+    "Groups",
+    "Empty state of each page",
+    "The same pages on a phone"
+   ],
+   "rules": [
+    "Nomads are part of the first release.",
+    "In Collaboration, a Nomad lands on Data Contacts.",
+    "ICE Contacts shows a random choice of cards of other Nomads.",
+    "A Nomad has no \"All Contacts\" list until they apply to an organisation.",
+    "Nomads and people in organisations can reach each other.",
+    "A Nomad sees another Nomad's online status only when the two are connected.",
+    "A Nomad does not get Management Information, the reports an organisation sees."
+   ],
+   "figma": [
+    {
+     "label": "Collaboration for a Nomad: Data Contacts, empty",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9482-122536"
+    },
+    {
+     "label": "Collaboration for a Nomad: Management Information, empty. Nomads do not get this page, so please do not use it",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9501-133477"
+    },
+    {
+     "label": "My Hub for a Nomad",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056"
+    },
+    {
+     "label": "My Hub for a Nomad, another frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145"
+    },
+    {
+     "label": "Nearest frame for empty pages: Collaboration for staff",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Today these pages say \"coming soon\" for a Nomad. Figma draws the empty pages for a Nomad; the filled ones can follow the pages for staff. The page shown while Collaboration is empty is a separate part in the groups section."
+  },
+  {
+   "id": "ICE-01.12.05",
+   "slug": "nomad-applies-to-organisation",
+   "title": "A Nomad applies to join an organisation",
+   "what": "A Nomad is a person who uses ICE without an organisation. They send a request with a short cover letter to an organisation, and follow the answer in a list called My Applications.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Application form with the cover letter",
+    "My Applications list, also when it is empty",
+    "Application waiting for an answer",
+    "Accepted",
+    "Rejected",
+    "Withdrawn, with the question before it happens",
+    "What the organisation sees: a new application, with Accept and Reject"
+   ],
+   "rules": [
+    "This comes after launch. At launch a Nomad joins an organisation only by invitation.",
+    "There is one cover-letter template for everyone.",
+    "A Nomad can withdraw while the application is waiting.",
+    "The answer comes in the bell and by email.",
+    "An accepted Nomad gets Collaboration only, like a Sponsored member (an outside person an organisation brings in)."
+   ],
+   "figma": [
+    {
+     "label": "Apply to an organisation",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4558-277197"
+    },
+    {
+     "label": "Apply to an organisation, second frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4571-283066"
+    },
+    {
+     "label": "Apply to an organisation, third frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4558-278835"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma draws the way in. The waiting, accepted, rejected and withdrawn states and My Applications are the parts we miss."
+  },
+  {
+   "id": "ICE-01.12.08",
+   "slug": "explore-organisations",
+   "title": "Explore: find an organisation",
+   "what": "A Nomad is a person who uses ICE without an organisation. On Explore they look through organisations that are open to Nomads, and from there they can apply to join one.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "List of organisations with search",
+    "Page of one organisation, with Apply",
+    "Nothing found",
+    "Loading, and could not load with Try again",
+    "The setting where an organisation chooses to be listed"
+   ],
+   "rules": [
+    "This comes after launch, together with applying to an organisation.",
+    "Only organisations that accept Nomads are listed.",
+    "An organisation chooses to be listed itself."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: Explore on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=48432-320944"
+    },
+    {
+     "label": "Nearest frame: \"Become a Nomad too\" flow, where the first step explores organisations",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4146-158170"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "There is no frame for a computer. Finding a whole ecosystem, a family of organisations, comes later."
+  },
+  {
+   "id": "ICE-01.50.01",
+   "slug": "communication-zone",
+   "title": "Communication zone",
+   "what": "A zone is one large area of ICE, like Collaboration. In the Communication zone an organisation will write and plan social posts, newsletters, blog posts and events.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "First page of the zone",
+    "Social posts: list, write, plan a date",
+    "Newsletter: list and write",
+    "Blog: list and write",
+    "Events",
+    "Empty, loading and could not load for each page",
+    "\"Coming soon\" card shown at launch"
+   ],
+   "rules": [
+    "At launch the zone shows \"coming soon\".",
+    "The bar at the top shows the zones that fit what a person may use.",
+    "The pages are built after launch."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: cards of the zones",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967"
+    },
+    {
+     "label": "Roles in Communication",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8500-180239"
+    },
+    {
+     "label": "Older file, for reference: content list",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8882-526380"
+    },
+    {
+     "label": "Older file: blog",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8690-526462"
+    },
+    {
+     "label": "Older file: newsletter",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8691-477077"
+    },
+    {
+     "label": "Older file: social post",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8928-525173"
+    },
+    {
+     "label": "Older file: planner",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7642-439882"
+    },
+    {
+     "label": "Older file: control panel",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=8195-412556"
+    },
+    {
+     "label": "Older file: inbox",
+     "url": "https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7480-426322"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The current files have no frame for this zone. The older staff file has drawings that can be a start. If the product owner decides that the zone is needed at launch, this moves up."
+  }
+ ]
+}

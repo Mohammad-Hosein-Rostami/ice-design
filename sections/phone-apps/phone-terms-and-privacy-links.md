@@ -1,0 +1,34 @@
+# Links to the terms and the privacy policy
+
+[All sections](../../README.md) › [Phone apps](README.md)
+
+**Please draw** · Not built yet · After launch
+
+The phone apps mention the terms and the privacy policy when someone creates an account and when a call is recorded. These words should become links that open the page with the full text.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Links%20to%20the%20terms%20and%20the%20privacy%20policy&part=ICE-01.29%20Links%20to%20the%20terms%20and%20the%20privacy%20policy)
+
+> The phone apps show the text today without links. What we miss is the look of a link inside these texts.
+
+## Screens and states to draw
+
+- Create account form with the two links
+- Notice that a call is recorded, with the links
+- The page with the full text, opened on a phone
+
+## Rules the design must follow
+
+- The phone apps come after the web launch.
+- There is one Terms text and one Privacy Policy for all of ICE.
+- The links open the public page with these texts.
+
+## In Figma
+
+- [Create an account after an invitation, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45227-308576)
+- [Early concept: recording notice on a phone. An old draft](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149809)
+- [Terms and privacy window on a computer](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.29</sub>

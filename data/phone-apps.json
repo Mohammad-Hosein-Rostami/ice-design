@@ -1,0 +1,81 @@
+{
+ "section": "Phone apps",
+ "order": 11,
+ "parts": [
+  {
+   "id": "ICE-01.33",
+   "slug": "phone-sign-in-code",
+   "title": "Sign-in code from an authenticator app",
+   "what": "When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Enter the code from the authenticator app",
+    "Wrong code",
+    "Message that says to open the authenticator app"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The second step uses an authenticator app only; no code is sent by email or SMS."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: code step on a phone. It shows a code sent by email",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37710-268670"
+    },
+    {
+     "label": "Sign-in on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37710-268673"
+    },
+    {
+     "label": "Sign-in on a phone, second frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37629-268600"
+    },
+    {
+     "label": "Nearest frame: code step on a computer",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "It is still open whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait."
+  },
+  {
+   "id": "ICE-01.29",
+   "slug": "phone-terms-and-privacy-links",
+   "title": "Links to the terms and the privacy policy",
+   "what": "The phone apps mention the terms and the privacy policy when someone creates an account and when a call is recorded. These words should become links that open the page with the full text.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Create account form with the two links",
+    "Notice that a call is recorded, with the links",
+    "The page with the full text, opened on a phone"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "There is one Terms text and one Privacy Policy for all of ICE.",
+    "The links open the public page with these texts."
+   ],
+   "figma": [
+    {
+     "label": "Create an account after an invitation, on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45227-308576"
+    },
+    {
+     "label": "Early concept: recording notice on a phone. An old draft",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149809"
+    },
+    {
+     "label": "Terms and privacy window on a computer",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The phone apps show the text today without links. What we miss is the look of a link inside these texts."
+  }
+ ]
+}

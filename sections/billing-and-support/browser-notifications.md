@@ -1,0 +1,33 @@
+# Permission for browser notifications
+
+[All sections](../../README.md) › [Billing, support and system emails](README.md)
+
+**Please draw** · Not built yet · After launch
+
+ICE can show a notification on the computer even when its page is not in front. The browser asks for permission first, so ICE explains why before that question appears.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Permission%20for%20browser%20notifications&part=ICE-01.08.06%20Permission%20for%20browser%20notifications)
+
+> This comes after launch. The settings page has frames; the question and the blocked state do not.
+
+## Screens and states to draw
+
+- ICE's own question before the question of the browser
+- The browser blocks notifications: how to allow them again
+- The switch in the settings when notifications are on, off and blocked
+
+## Rules the design must follow
+
+- Push and SMS settings are hidden at launch.
+- ICE asks first, and only then the browser's own question opens.
+
+## In Figma
+
+- [Notification settings: ways to receive them](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703)
+- [Notification settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947)
+- [Notification settings: areas and devices](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.08.06</sub>

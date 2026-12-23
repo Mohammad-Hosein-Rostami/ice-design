@@ -473,52 +473,6 @@
    "note": "The message shown today says \"Support is not available\", which does not fit this page. The wording needs a check."
   },
   {
-   "id": "ICE-01.18.11",
-   "slug": "billing-plan-card",
-   "title": "Billings and Plans: the plan card",
-   "what": "The card shows the plan and how much of it is used. Figma has an early placeholder with parts we do not show at launch.",
-   "state": "built",
-   "need": "redraw",
-   "launch": true,
-   "draw": [
-    "Card for an Admin Controller: plan and the organisation's use",
-    "Card for a member: only their own use",
-    "Notice that the free period will end",
-    "Card on a phone, one per organisation"
-   ],
-   "rules": [
-    "ICE is free at launch, and people are told from the start that the free period ends.",
-    "An Admin Controller (the person who runs an organisation) sees the plan and the organisation's use.",
-    "Members see only their own use.",
-    "Everything about paying stays hidden until payments start."
-   ],
-   "figma": [
-    {
-     "label": "Billings and Plans, placeholder",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409"
-    }
-   ],
-   "questions": [],
-   "pictures": [
-    {
-     "src": "pictures/account-and-notifications/billing-plan-card-01-computer.png",
-     "caption": "Plan card with use; the red line is a loading error",
-     "device": "computer"
-    },
-    {
-     "src": "pictures/account-and-notifications/billing-plan-card-02-computer.png",
-     "caption": "The whole page",
-     "device": "computer"
-    },
-    {
-     "src": "pictures/account-and-notifications/billing-plan-card-03-phone.png",
-     "caption": "On a phone, one card per organisation",
-     "device": "phone"
-    }
-   ],
-   "note": "The notice about the free period is not built yet."
-  },
-  {
    "id": "ICE-01.18.12",
    "slug": "upgrade-plan",
    "title": "Upgrade Plan window",
