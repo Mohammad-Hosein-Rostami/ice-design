@@ -281,7 +281,9 @@
   {
    "id": "ICE-01.56.01.01",
    "also": [
-    "ICE-01.56.01"
+    "ICE-01.56.01",
+    "ICE-01.56.01.02",
+    "ICE-01.56.01.05"
    ],
    "slug": "data-contacts-role-field",
    "title": "Data Contacts: the Role field",
@@ -293,12 +295,16 @@
     "Role field closed and open, with the fixed list",
     "No role: a dash",
     "Role missing: \"This field is required\"",
-    "The same on a phone"
+    "The same on a phone",
+    "Too many roles chosen: a message under the field"
    ],
    "rules": [
     "Planned: no custom roles at launch, so the window to add, edit or delete a role is not shown.",
     "A role is required. A dash is allowed when the person has no role.",
-    "Later, if custom roles come: a failed save must say so and must never look saved."
+    "Later, if custom roles come: a failed save must say so and must never look saved.",
+    "The list holds the twelve roles from Figma, then the roles this person's contacts already have.",
+    "A person can choose several roles. All the chosen roles together fit in 120 characters. Past that, a message shows under the field and nothing is saved.",
+    "Role names are shown as they were saved. They are not translated."
    ],
    "figma": [
     {
@@ -323,10 +329,10 @@
     }
    ],
    "questions": [
-    "Which roles belong in the fixed list? Figma has Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, and Affiliate, Associate, Consultant, Partner. The screen today has Manager, Developer, Designer and Product Owner. Your choice sets what people can pick and filter by."
+    "We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick."
    ],
    "pictures": [],
-   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner)."
   },
   {
    "id": "ICE-01.56.05.01",
@@ -342,7 +348,9 @@
     "Location filter",
     "How the list shows that filters are on",
     "No record has a location, so the location filter is not there",
-    "The panel on a phone"
+    "The panel on a phone",
+    "Date To is before Date From: a message under Date To",
+    "A contact with two roles: one combined choice in the Role list, for example \"Manager, Finance\""
    ],
    "rules": [
     "The panel is called \"Filter\". Its fields are \"Company\", \"Role\", \"Source\", \"Data Contact\", \"Date From\" and \"Date To\".",
@@ -350,7 +358,11 @@
     "The two buttons are \"Remove Filter\" and \"Apply\".",
     "Planned: the location filter shows only when at least one record has a location.",
     "The role filter should list the roles really in use, not a fixed short list.",
-    "A list with more than 10 choices gets a search box."
+    "A list with more than 10 choices gets a search box.",
+    "When Date To is before Date From, the filter is not used until the dates are right.",
+    "\"Clear filters\" takes away every filter. The chosen status, the search and the order of the list stay.",
+    "With only a search left, \"Clear filters\" is not shown. The search has its own cross.",
+    "Planned: Location comes after Source. A very long place name is cut with three dots on a phone."
    ],
    "figma": [
     {
@@ -378,7 +390,12 @@
     "Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise."
    ],
    "pictures": [],
-   "note": "The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.56.05.02",
+    "ICE-01.56.05.05",
+    "ICE-01.56.01.05"
+   ]
   },
   {
    "id": "ICE-01.56.05",
@@ -391,13 +408,18 @@
    "draw": [
     "Export button \"Export CSV\": ready, working",
     "Export failed: \"Unable to connect. Check your connection and try again\"",
-    "Nothing to export",
-    "Sort control on the list, closed and open",
+    "Empty list: the export button is off",
+    "Column headings as buttons: not sorted, A to Z, and Z to A",
     "Both on a phone"
    ],
    "rules": [
     "The file holds only the records that match the filters in use.",
-    "While an export runs, the button cannot be pressed again."
+    "While an export runs, the button cannot be pressed again.",
+    "The working button shows no percentage.",
+    "With an empty list, the export button is off.",
+    "Planned: pressing a column heading sorts the whole list, not only the page on the screen. The next press turns the order around, and the third press goes back to the usual order.",
+    "The ID column cannot be sorted.",
+    "The file has the same order as the list."
    ],
    "figma": [
     {
@@ -414,7 +436,7 @@
     }
    ],
    "questions": [
-    "Where should sorting live: in the column headings, or as its own control above the list? Headings save space. A separate control is easier on a phone."
+    "We plan to put sorting in the column headings, because it saves space. Does that also work for you on a phone, or do you want a separate control there?"
    ],
    "pictures": [
     {
@@ -423,7 +445,11 @@
      "device": "computer"
     }
    ],
-   "note": "The export button is built. Sorting, and an export that follows the filters, are not built yet."
+   "note": "The export button is built. Sorting, and an export that follows the filters, are not built yet. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.56.05.06",
+    "ICE-01.56.05.09"
+   ]
   },
   {
    "id": "ICE-01.52.09.03",
@@ -924,7 +950,8 @@
     "Delete one row: \"Are you sure you want to Delete this Data Contact?\"",
     "Row deleted, and row kept",
     "Loading, and could not load",
-    "The table on a phone"
+    "The table on a phone",
+    "Short message after Save, in the neutral look: \"Your changes are kept. Press Confirm to add the contacts.\""
    ],
    "rules": [
     "The window is called \"Preview CSV\". Its texts are \"Data Contacts should have First Name / Last Name / Company / Role\", \"Retain or Delete as Required\" and \"This Data Contact may be a Duplicate\".",
@@ -935,7 +962,8 @@
     "A fixed row moves to the top.",
     "Rows of ICE users are blue and rows with errors are red.",
     "A field being edited has a blue outline. It turns green when it is right.",
-    "Planned: good rows are added, and bad rows are listed."
+    "Planned: good rows are added, and bad rows are listed.",
+    "Save on this page only keeps the changes. The contacts are added when the person presses Confirm, so the message must not look like a success."
    ],
    "figma": [
     {
@@ -985,7 +1013,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner."
+   "note": "All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.56.01.02"
+   ]
   },
   {
    "id": "ICE-01.56.12",
@@ -1068,7 +1099,7 @@
     "Company list open",
     "Company list with a search box and Add new",
     "Window for a new company: \"Add New Company Name\", with the field \"Enter Name\" and the buttons \"Add\" and \"Cancel\"",
-    "That company is already in the list: a red box in the window",
+    "That company is already in the list: a red box in the window with \"This company is already in your list. Choose it from the list.\"",
     "Could not be added",
     "Short message after: \"Company Created\"",
     "The same on a phone"
@@ -1078,7 +1109,9 @@
     "Each person has their own private company list.",
     "A list with more than 10 companies gets a search box, scrolling and Add new.",
     "A name that is already in the list gets a clear message.",
-    "A company typed for the first time is added to the list."
+    "A company typed for the first time is added to the list.",
+    "After that message the window stays open with the typed name. The message goes away when the name changes.",
+    "Capital letters and extra spaces make no difference: \"ACME\" and \"Acme\" are the same company."
    ],
    "figma": [
     {
@@ -1094,7 +1127,8 @@
    "pictures": [],
    "note": "The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. The search box and Add new inside the list are not.",
    "also": [
-    "ICE-01.56.15"
+    "ICE-01.56.15",
+    "ICE-01.56.15.01"
    ]
   },
   {
@@ -1693,7 +1727,7 @@
    "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number."
   },
   {
-   "id": "",
+   "id": "ICE-01.56.05.09",
    "slug": "csv-template-download-message",
    "title": "Data Contacts: template download message",
    "what": "People can download an empty example file before they add many Data Contacts (private records about people who may not use ICE) at once. A small card at the bottom right shows the download.",
@@ -1701,14 +1735,16 @@
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Download running: file name, size, a progress line and a close button",
+    "Download running: file name, a moving line without a percentage, and a close button",
     "Download finished",
-    "Download failed (no look for this was found)",
+    "Download failed: the card closes and a short error message shows",
     "Several downloads at once, up to five"
    ],
    "rules": [
     "The card closes by itself after 3 seconds.",
-    "It has no sentence, only the file name and the size."
+    "It has no sentence, only the file name and the size.",
+    "At launch the line only moves. It shows no percentage, because ICE does not measure it yet.",
+    "After a failed download the card closes too."
    ],
    "figma": [
     {
@@ -1805,7 +1841,10 @@
     "The same line in the edit panel, where it cannot be changed"
    ],
    "rules": [
-    "Planned: at launch the line shows, is empty, and can only be read."
+    "Planned: at launch the line shows, is empty, and can only be read.",
+    "In the view panel it is the last line of the right column, after Date Added, and shows a dash.",
+    "In the edit panel it is between Date Added and Notes, grey and empty.",
+    "The form for a new contact does not show it."
    ],
    "figma": [
     {
@@ -1819,7 +1858,10 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The rules marked Planned still wait for a final yes from the product owner."
+   "note": "The rules marked Planned still wait for a final yes from the product owner.",
+   "also": [
+    "ICE-01.56.16.01"
+   ]
   },
   {
    "id": "ICE-01.52.50.01",

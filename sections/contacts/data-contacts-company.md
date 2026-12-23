@@ -15,7 +15,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Company list open
 - Company list with a search box and Add new
 - Window for a new company: "Add New Company Name", with the field "Enter Name" and the buttons "Add" and "Cancel"
-- That company is already in the list: a red box in the window
+- That company is already in the list: a red box in the window with "This company is already in your list. Choose it from the list."
 - Could not be added
 - Short message after: "Company Created"
 - The same on a phone
@@ -27,6 +27,8 @@ Data Contacts are private records a person keeps about people who may not use IC
 - A list with more than 10 companies gets a search box, scrolling and Add new.
 - A name that is already in the list gets a clear message.
 - A company typed for the first time is added to the list.
+- After that message the window stays open with the typed name. The message goes away when the name changes.
+- Capital letters and extra spaces make no difference: "ACME" and "Acme" are the same company.
 
 ## In Figma
 
@@ -36,4 +38,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.14, ICE-01.56.15</sub>
+<sub>Our list number: ICE-01.56.14, ICE-01.56.15, ICE-01.56.15.01</sub>

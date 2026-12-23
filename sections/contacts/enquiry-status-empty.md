@@ -18,6 +18,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 ## Rules the design must follow
 
 - Planned: at launch the line shows, is empty, and can only be read.
+- In the view panel it is the last line of the right column, after Date Added, and shows a dash.
+- In the edit panel it is between Date Added and Notes, grey and empty.
+- The form for a new contact does not show it.
 
 ## In Figma
 
@@ -27,4 +30,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.16</sub>
+<sub>Our list number: ICE-01.56.16, ICE-01.56.16.01</sub>

@@ -18,6 +18,8 @@ Data Contacts are private records a person keeps about people who may not use IC
 - How the list shows that filters are on
 - No record has a location, so the location filter is not there
 - The panel on a phone
+- Date To is before Date From: a message under Date To
+- A contact with two roles: one combined choice in the Role list, for example "Manager, Finance"
 
 ## Rules the design must follow
 
@@ -27,6 +29,10 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Planned: the location filter shows only when at least one record has a location.
 - The role filter should list the roles really in use, not a fixed short list.
 - A list with more than 10 choices gets a search box.
+- When Date To is before Date From, the filter is not used until the dates are right.
+- "Clear filters" takes away every filter. The chosen status, the search and the order of the list stay.
+- With only a search left, "Clear filters" is not shown. The search has its own cross.
+- Planned: Location comes after Source. A very long place name is cut with three dots on a phone.
 
 ## Questions for you
 
@@ -43,4 +49,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.05.01</sub>
+<sub>Our list number: ICE-01.56.05.01, ICE-01.56.05.02, ICE-01.56.05.05, ICE-01.56.01.05</sub>

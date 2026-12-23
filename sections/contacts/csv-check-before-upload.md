@@ -17,6 +17,7 @@ Data Contacts are private records about people who may not use ICE. People can a
 - Row deleted, and row kept
 - Loading, and could not load
 - The table on a phone
+- Short message after Save, in the neutral look: "Your changes are kept. Press Confirm to add the contacts."
 
 ## Rules the design must follow
 
@@ -29,6 +30,7 @@ Data Contacts are private records about people who may not use ICE. People can a
 - Rows of ICE users are blue and rows with errors are red.
 - A field being edited has a blue outline. It turns green when it is right.
 - Planned: good rows are added, and bad rows are listed.
+- Save on this page only keeps the changes. The contacts are added when the person presses Confirm, so the message must not look like a success.
 
 ## In Figma
 
@@ -47,4 +49,4 @@ Data Contacts are private records about people who may not use ICE. People can a
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.03.03</sub>
+<sub>Our list number: ICE-01.56.03.03, ICE-01.56.01.02</sub>

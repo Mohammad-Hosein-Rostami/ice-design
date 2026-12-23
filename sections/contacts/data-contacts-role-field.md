@@ -8,7 +8,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20the%20Role%20field&part=ICE-01.56.01.01%20Data%20Contacts%3A%20the%20Role%20field)
 
-> The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner.
+> The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner).
 
 ## Screens and states to draw
 
@@ -16,16 +16,20 @@ Data Contacts are private records a person keeps about people who may not use IC
 - No role: a dash
 - Role missing: "This field is required"
 - The same on a phone
+- Too many roles chosen: a message under the field
 
 ## Rules the design must follow
 
 - Planned: no custom roles at launch, so the window to add, edit or delete a role is not shown.
 - A role is required. A dash is allowed when the person has no role.
 - Later, if custom roles come: a failed save must say so and must never look saved.
+- The list holds the twelve roles from Figma, then the roles this person's contacts already have.
+- A person can choose several roles. All the chosen roles together fit in 120 characters. Past that, a message shows under the field and nothing is saved.
+- Role names are shown as they were saved. They are not translated.
 
 ## Questions for you
 
-- Which roles belong in the fixed list? Figma has Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, and Affiliate, Associate, Consultant, Partner. The screen today has Manager, Developer, Designer and Product Owner. Your choice sets what people can pick and filter by.
+- We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick.
 
 ## In Figma
 
@@ -38,4 +42,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.56.01.01, ICE-01.56.01</sub>
+<sub>Our list number: ICE-01.56.01.01, ICE-01.56.01, ICE-01.56.01.02, ICE-01.56.01.05</sub>

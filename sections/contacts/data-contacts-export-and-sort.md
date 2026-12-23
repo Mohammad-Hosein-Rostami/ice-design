@@ -8,24 +8,29 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20export%20button%20and%20sorting&part=ICE-01.56.05%20Data%20Contacts%3A%20export%20button%20and%20sorting)
 
-> The export button is built. Sorting, and an export that follows the filters, are not built yet.
+> The export button is built. Sorting, and an export that follows the filters, are not built yet. The rules marked Planned still wait for a final yes from the product owner.
 
 ## Screens and states to draw
 
 - Export button "Export CSV": ready, working
 - Export failed: "Unable to connect. Check your connection and try again"
-- Nothing to export
-- Sort control on the list, closed and open
+- Empty list: the export button is off
+- Column headings as buttons: not sorted, A to Z, and Z to A
 - Both on a phone
 
 ## Rules the design must follow
 
 - The file holds only the records that match the filters in use.
 - While an export runs, the button cannot be pressed again.
+- The working button shows no percentage.
+- With an empty list, the export button is off.
+- Planned: pressing a column heading sorts the whole list, not only the page on the screen. The next press turns the order around, and the third press goes back to the usual order.
+- The ID column cannot be sorted.
+- The file has the same order as the list.
 
 ## Questions for you
 
-- Where should sorting live: in the column headings, or as its own control above the list? Headings save space. A separate control is easier on a phone.
+- We plan to put sorting in the column headings, because it saves space. Does that also work for you on a phone, or do you want a separate control there?
 
 ## In Figma
 
@@ -40,4 +45,4 @@ Data Contacts are private records a person keeps about people who may not use IC
 <img src="../../pictures/contacts/data-contacts-export-and-sort-01-computer.png" alt="The Export CSV button at the top right (the list itself is closed for this person)">
 
 ---
-<sub>Our list number: ICE-01.56.05</sub>
+<sub>Our list number: ICE-01.56.05, ICE-01.56.05.06, ICE-01.56.05.09</sub>
