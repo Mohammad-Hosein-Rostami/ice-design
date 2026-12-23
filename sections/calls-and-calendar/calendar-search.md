@@ -1,0 +1,30 @@
+# Search in the calendar
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A search box above the calendar finds calls, meetings, tasks and reminders.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Search%20in%20the%20calendar&part=ICE-01.22.02.29%20Search%20in%20the%20calendar)
+
+> Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- The box, empty and with text
+- Results
+- No results
+
+## In Figma
+
+- [Nearest frame, not this part itself: the week view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)
+
+## What it looks like today
+
+**The search box above the calendar. No picture of the results exists.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calendar-search-01-computer.png" alt="The search box above the calendar. No picture of the results exists.">
+
+---
+<sub>Our list number: ICE-01.22.02.29</sub>

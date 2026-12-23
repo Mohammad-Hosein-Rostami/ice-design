@@ -1,0 +1,226 @@
+{
+ "section": "Groups, Management Info and Collaboration shell",
+ "order": 8,
+ "parts": [
+  {
+   "id": "ICE-01.12.15",
+   "slug": "nomad-empty-collaboration",
+   "title": "Collaboration pages for a Nomad, before they are ready",
+   "what": "A Nomad is a person who uses ICE without an organisation. The Collaboration zone is the area with contacts, messages, email, calls and groups. A Nomad sees this page wherever the real page is not ready yet.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The \"coming soon\" page with the side menu",
+    "The same page on a phone"
+   ],
+   "rules": [
+    "The real pages for Nomads come before launch. This page is only for one that is not ready.",
+    "A Nomad has no M.I. (Management Information, the page with counts of calls and messages)."
+   ],
+   "figma": [
+    {
+     "label": "Nomad My Hub, nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056"
+    },
+    {
+     "label": "Nomad My Hub, second frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145"
+    },
+    {
+     "label": "All empty pages",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.49.12",
+   "slug": "management-info-states",
+   "title": "Management Information: loading and error",
+   "what": "Management Information (M.I.) shows counts for the organisation, such as calls and messages. These states show while the counts load, or when they fail.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Overview loading",
+    "One count could not load",
+    "The whole page could not load, with Try again",
+    "A detail page loading, and could not load"
+   ],
+   "rules": [
+    "There is no empty state. A count with nothing to show is 0.",
+    "Planned: launch has plain counts only, with no report to download.",
+    "Planned: the page is for Admin Controllers (they run the organisation), Zone Controllers (they each run one zone) and people whose role includes M.I."
+   ],
+   "figma": [
+    {
+     "label": "Statistics page, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13076-344527"
+    },
+    {
+     "label": "Statistics page, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13067-340488"
+    },
+    {
+     "label": "Note: no report in phase 1",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.57.29",
+   "also": [
+    "ICE-01.57.08"
+   ],
+   "slug": "group-list-states",
+   "title": "Groups: loading, more groups and hidden groups",
+   "what": "A Collab Group is a group of ICE users who work together. These are the states of the group lists: loading, refreshing, and when more groups cannot load at the end of a list. A hidden group also needs a mark on its card.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "List loading",
+    "List refreshing while the old groups still show",
+    "More groups could not load, with Try again",
+    "Group card with a mark for a hidden group"
+   ],
+   "rules": [
+    "When more groups cannot load, a message with Try again shows.",
+    "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations."
+   ],
+   "figma": [
+    {
+     "label": "Collaboration Groups, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140"
+    },
+    {
+     "label": "My Groups",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427144"
+    },
+    {
+     "label": "My Groups, second frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Loading and refreshing are built. When more groups cannot load, nothing shows today, so that message is not built yet. The hidden mark is our own icon."
+  },
+  {
+   "id": "ICE-01.57.30",
+   "also": [
+    "ICE-01.57"
+   ],
+   "slug": "group-owner-hands-over",
+   "title": "Groups: the owner hands over and leaves",
+   "what": "A Collab Group is a group of ICE users who work together. Its owner can give the group to another member and then leave it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Leave group, as the owner: pick a new owner first",
+    "Pick the new owner from the members",
+    "The question before handing over",
+    "Done, and the hand-over failed",
+    "The owner is the only member"
+   ],
+   "rules": [
+    "Planned: the owner picks a new owner, confirms, and only then can leave.",
+    "The new owner must already be a member of the group.",
+    "Planned: only the owner makes or removes group admins.",
+    "When an owner leaves the organisation, the group goes to the member who has been in it longest."
+   ],
+   "figma": [
+    {
+     "label": "Collaboration Groups, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140"
+    },
+    {
+     "label": "Leave group, for ordinary members",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240"
+    }
+   ],
+   "questions": [
+    "What should happen when the owner is the only member: offer to delete the group, or leave it empty? Deleting keeps the lists clean. It cannot be undone."
+   ],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.57.31",
+   "slug": "group-invitation-withdraw",
+   "title": "Groups: take back an invitation",
+   "what": "A Collab Group is a group of ICE users who work together. People join after an invitation. Whoever sent one can take it back while it has no answer yet.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Members page with the people who were invited",
+    "Take back an invitation",
+    "The question before it",
+    "The invited person's list after it is taken back"
+   ],
+   "rules": [
+    "Planned: the person who sent the invitation and the group owner can take it back.",
+    "The invited person's list changes at once.",
+    "Planned: an answered invitation leaves the list after 1 hour.",
+    "Planned: an invitation without an answer ends after 7 days.",
+    "Only people from the card holder (the cards other people shared with you) can be invited."
+   ],
+   "figma": [
+    {
+     "label": "Collaboration Groups, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140"
+    },
+    {
+     "label": "Invitations list, for the invited person",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.57.32",
+   "slug": "group-delete",
+   "title": "Groups: delete a group",
+   "what": "A Collab Group is a group of ICE users who work together. This is the question before a group is deleted for everyone.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The question",
+    "Deleting, and the delete failed"
+   ],
+   "rules": [
+    "The group is deleted for all members, and this cannot be undone.",
+    "Planned: only the owner can delete a group.",
+    "Buttons for a negative action have a red outline."
+   ],
+   "figma": [
+    {
+     "label": "Rule for negative buttons",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=28245-444254"
+    },
+    {
+     "label": "Groups section, without this question",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23097-417720"
+    },
+    {
+     "label": "The same question in Messages, nearest text",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39276-448051"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Today group admins also see the Delete button. The rules marked Planned still wait for a final yes from the product owner."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+# Data Contacts: Company field and new company
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Data Contacts are private records a person keeps about people who may not use ICE. The Company field lets them pick a company or add a new one in a small window.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20Company%20field%20and%20new%20company&part=ICE-01.56.14%20Data%20Contacts%3A%20Company%20field%20and%20new%20company)
+
+> The field and the window are built. The search box and Add new inside the list are not.
+
+## Screens and states to draw
+
+- Company list open
+- Company list with a search box and Add new
+- Window for a new company
+- That company is already in the list
+
+## Rules the design must follow
+
+- A company is required.
+- Each person has their own private company list.
+- A list with more than 10 companies gets a search box, scrolling and Add new.
+- A name that is already in the list gets a clear message.
+- A company typed for the first time is added to the list.
+
+## In Figma
+
+- [Rule for long lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27864-444045)
+- [Rule for long lists, second note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27862-443551)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.14</sub>

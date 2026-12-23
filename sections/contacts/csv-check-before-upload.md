@@ -1,0 +1,45 @@
+# Data Contacts: check a file before upload
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Data Contacts are private records about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). This page shows the rows first, so mistakes can be fixed.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20check%20a%20file%20before%20upload&part=ICE-01.56.03.03%20Data%20Contacts%3A%20check%20a%20file%20before%20upload)
+
+> The table and its filter panel are our own design. The rules marked Planned still wait for a final yes from the product owner.
+
+## Screens and states to draw
+
+- All rows
+- Only rows of people with an ICE account
+- Only rows with errors
+- Editing a row, and the row is right now
+- Filter panel
+- The same person twice
+
+## Rules the design must follow
+
+- The check always comes before the upload.
+- Only CSV files, up to 5,000 rows.
+- The check stays open for 24 hours.
+- A row counts as one error, even with several mistakes. The number goes down as rows are fixed.
+- A fixed row moves to the top.
+- Rows of ICE users are blue and rows with errors are red.
+- A field being edited has a blue outline. It turns green when it is right.
+- Planned: good rows are added, and bad rows are listed.
+
+## In Figma
+
+- [Check page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504134)
+- [Notes for this page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47268-515337)
+- [Fixing errors](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47092-514037)
+- [Duplicate note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786)
+- [Duplicate window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149)
+- [Colour of a field being edited](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47552-516131)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.03.03</sub>

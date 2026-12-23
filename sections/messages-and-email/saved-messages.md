@@ -1,0 +1,43 @@
+# Messages: Saved Messages
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+A chat with yourself in ICE. People keep notes and files there, and forward messages to it.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20Saved%20Messages&part=ICE-01.55.08%20Messages%3A%20Saved%20Messages)
+
+## Screens and states to draw
+
+- Saved Messages in the chat list
+- The first time, still empty
+- Open chat with notes and files
+- Choosing it when forwarding a message
+- How to find it again after it was hidden
+- The same on a phone
+
+## Rules the design must follow
+
+- It has its own name and picture, not the person's own card.
+- People find themselves in their contact list to open it.
+- Saved items can be deleted.
+- It never shows an unread number after the person writes in it, and sends no notices.
+- Nobody can be added to it.
+- When a hidden Saved Messages chat is opened again, it returns to the list.
+
+## Questions for you
+
+- Your note says more explanation will follow. Is anything missing from the list of states above?
+
+## In Figma
+
+- [Before](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451125)
+- [After](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451126)
+- [Written note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452188)
+- [Phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46806-312793)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.55.08</sub>

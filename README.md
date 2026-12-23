@@ -11,7 +11,11 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 9 | 9 | 8 | 9 |
-| **All** | **9** | **9** | **8** | **9** |
+| [ICE Contacts and Data Contacts](sections/contacts/README.md) | 24 | 24 | 24 | 4 |
+| [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 47 | 17 |
+| [Messages and Email](sections/messages-and-email/README.md) | 19 | 19 | 17 | 5 |
+| [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 6 | 6 | 6 | 0 |
+| **All** | **110** | **110** | **102** | **35** |
 <!-- /table -->
 
 ## How it works

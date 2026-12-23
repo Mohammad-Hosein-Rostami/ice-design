@@ -1,0 +1,919 @@
+{
+ "section": "ICE Contacts and Data Contacts",
+ "order": 5,
+ "parts": [
+  {
+   "id": "ICE-01.52.01.01",
+   "slug": "my-card-sharing-settings",
+   "title": "My Card: what other people can see",
+   "what": "My Card is a person's own contact card in ICE. The Settings tab of the card form lets them choose which details other people get when the card is shared.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Settings tab with a switch for each detail",
+    "New card with the starting switches",
+    "\"Ask me before I send each card\" on, and off",
+    "Saving, and the save failed"
+   ],
+   "rules": [
+    "Planned: a new card shares name, role, company and work email. Everything else starts off.",
+    "Planned: each card has one switch, \"Ask me before I send each card\".",
+    "When that switch is on, a share panel opens before the card goes out. When it is off, only a short confirmation shows.",
+    "A detail that is switched off is left out of the shared card. It is not shown as hidden or masked.",
+    "People can edit every detail of their own cards."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for this tab. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.02.01",
+   "slug": "card-removed-notice",
+   "title": "Notice when someone removes your card",
+   "what": "A card holder is the place where a person keeps the cards other people shared with them. When someone removes a card from their holder, the card's owner gets a notice.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Question before removing a card, with the new text",
+    "The notice the card's owner gets"
+   ],
+   "rules": [
+    "Planned: removing a card deletes only the remover's own copy. The text must say exactly that.",
+    "Planned: the other person gets a notice only. There is no \"I Agree\" button.",
+    "The removal text on the screen today promises more than ICE does. It is being corrected."
+   ],
+   "figma": [
+    {
+     "label": "Old dialog with \"I Agree\", no longer used",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461791"
+    },
+    {
+     "label": "Delete card question, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716"
+    },
+    {
+     "label": "Phone app version, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40074-287608"
+    }
+   ],
+   "questions": [
+    "Where should the notice show: in the bell, by email, or both? The bell reaches people who are in ICE. Email also reaches people who are away."
+   ],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.03.03",
+   "also": [
+    "ICE-01.52.03"
+   ],
+   "slug": "qr-scan-messages",
+   "title": "QR code messages: your own code, or no card yet",
+   "what": "People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "You scanned your own code",
+    "You have no card yet, so make one first",
+    "You already have this card",
+    "The code is too old",
+    "The code was not found",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "A QR code works for 24 hours.",
+    "Only the person who scans gets the card. The card's owner is told who scanned it.",
+    "Each problem has its own clear message, and only one message shows at a time.",
+    "After a failed scan, the scanner works again without a page reload.",
+    "Planned: after a scan, ICE asks whether to share your card back. With no card, the question is skipped. With several cards, the person picks one.",
+    "Planned: if the person says No to sharing back, the other side is not told."
+   ],
+   "figma": [
+    {
+     "label": "Already connected, nearest frame for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-457152"
+    },
+    {
+     "label": "Section with the scan errors",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31088-448214"
+    },
+    {
+     "label": "Retry",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-455029"
+    },
+    {
+     "label": "Code too old",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31137-456172"
+    },
+    {
+     "label": "User not found",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-456753"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Only partly built: the \"your own code\" message exists, the \"make a card first\" message does not have its own screen yet. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.04.03",
+   "slug": "card-scan-not-available",
+   "title": "Business card scan is not available",
+   "what": "People can take a photo of a paper business card, and ICE reads the details from it. This part is what they see when that service is not ready.",
+   "state": "not-built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The scan page without the business card option",
+    "Or: the option with a calm \"not available right now\" note",
+    "Photo could not be read"
+   ],
+   "rules": [
+    "Planned: the Scan button is hidden when scanning is not ready.",
+    "A photo can be up to 10 MB.",
+    "When the text on the photo cannot be read, the scan stops and says so.",
+    "People can always add the details by hand instead."
+   ],
+   "figma": [
+    {
+     "label": "Scan page, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642"
+    },
+    {
+     "label": "Camera view",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25208-471345"
+    },
+    {
+     "label": "Check the details after a scan",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25217-471816"
+    }
+   ],
+   "questions": [
+    "Hide the button, or show it with a note? Hiding is the plan and keeps the page clean. A note tells people the feature exists and will come back."
+   ],
+   "pictures": [],
+   "note": "Today people see a general error. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.09.02",
+   "also": [
+    "ICE-01.52.09"
+   ],
+   "slug": "contacts-list-loading-and-no-results",
+   "title": "ICE Contacts lists: loading, error and nothing found",
+   "what": "ICE Contacts is where people find other ICE users and keep the cards they shared. These are the states of the people list and the card holder while they load, when they fail, and when a search finds nobody.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "People list loading",
+    "People list could not load, with Try again",
+    "Search finds nobody in the people list",
+    "Search finds nobody in the card holder"
+   ],
+   "rules": [
+    "\"Nothing found\" after a search looks different from an empty list nobody has filled yet.",
+    "The dropdowns above the people list stay usable, also when the list is empty.",
+    "When the card holder is empty, its tabs are switched off.",
+    "The people list shows people from the person's own organisations only."
+   ],
+   "figma": [
+    {
+     "label": "Empty people list, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14844-418549"
+    },
+    {
+     "label": "Rule about the dropdowns",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-474423"
+    },
+    {
+     "label": "Empty card holder",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-419419"
+    },
+    {
+     "label": "All empty pages",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Loading and error are built. The separate \"nothing found\" view still uses one general empty box."
+  },
+  {
+   "id": "ICE-01.56.01.01",
+   "also": [
+    "ICE-01.56.01"
+   ],
+   "slug": "data-contacts-role-field",
+   "title": "Data Contacts: the Role field",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. The Role field is where they pick that person's job. Figma lets people make their own roles. Our version has a fixed list.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Role field closed and open, with the fixed list",
+    "No role: a dash",
+    "Role missing, with the error text"
+   ],
+   "rules": [
+    "Planned: no custom roles at launch, so the window to add, edit or delete a role is not shown.",
+    "A role is required. A dash is allowed when the person has no role.",
+    "Later, if custom roles come: a failed save must say so and must never look saved."
+   ],
+   "figma": [
+    {
+     "label": "Role list in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-506577"
+    },
+    {
+     "label": "Second role list in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43448-864634"
+    },
+    {
+     "label": "Note about the dash",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504107"
+    },
+    {
+     "label": "Make your own role, not at launch",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504111"
+    },
+    {
+     "label": "Role window, newer copy, not at launch",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-312771"
+    }
+   ],
+   "questions": [
+    "Which roles belong in the fixed list? Figma has Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, and Affiliate, Associate, Consultant, Partner. The screen today has Manager, Developer, Designer and Product Owner. Your choice sets what people can pick and filter by."
+   ],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.56.05.01",
+   "slug": "data-contacts-filters",
+   "title": "Data Contacts: filter panel",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. The filter panel slides in from the side and narrows the list.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Filter panel, nothing chosen",
+    "Filter panel with choices made",
+    "Location filter",
+    "How the list shows that filters are on",
+    "The panel on a phone"
+   ],
+   "rules": [
+    "The location filter shows only when at least one record has a location.",
+    "The role filter should list the roles really in use, not a fixed short list.",
+    "A list with more than 10 choices gets a search box."
+   ],
+   "figma": [
+    {
+     "label": "Older filter frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3374-184973"
+    },
+    {
+     "label": "Older filter frame, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3374-186287"
+    },
+    {
+     "label": "Filter steps, newer copy",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-311683"
+    },
+    {
+     "label": "Location rule",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33373-437649"
+    },
+    {
+     "label": "The list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392"
+    }
+   ],
+   "questions": [
+    "Which filter frames are current: the older ones or the newer copy? We follow the newer copy until you say otherwise."
+   ],
+   "pictures": [],
+   "note": "The panel is built. The location filter and the list of real roles are not built yet."
+  },
+  {
+   "id": "ICE-01.56.05",
+   "slug": "data-contacts-export-and-sort",
+   "title": "Data Contacts: export button and sorting",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. People can download the list as a CSV file (a simple spreadsheet) and choose the order of the list.",
+   "state": "built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Export button: ready, working, failed",
+    "Nothing to export",
+    "Sort control on the list, closed and open"
+   ],
+   "rules": [
+    "The file holds only the records that match the filters in use.",
+    "While an export runs, the button cannot be pressed again."
+   ],
+   "figma": [
+    {
+     "label": "The list, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392"
+    },
+    {
+     "label": "Filter steps, newer copy",
+     "url": "https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-311683"
+    },
+    {
+     "label": "Upload progress, nearest look for working",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878"
+    }
+   ],
+   "questions": [
+    "Where should sorting live: in the column headings, or as its own control above the list? Headings save space. A separate control is easier on a phone."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-export-and-sort-01-computer.png",
+     "caption": "The Export CSV button at the top right (the list itself is closed for this person)",
+     "device": "computer"
+    }
+   ],
+   "note": "The export button is built. Sorting is not built, and today the export still ignores the filters."
+  },
+  {
+   "id": "ICE-01.52.09.03",
+   "slug": "data-contacts-list-states",
+   "title": "Data Contacts: error, no access, wait and offline",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. These states take the place of the list when it cannot be shown.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Could not load, with Try again",
+    "No access",
+    "Too many requests, with a countdown",
+    "Offline",
+    "All of these in dark colours and on a phone"
+   ],
+   "rules": [
+    "The wait message counts down the seconds.",
+    "No access is a calm notice, not an error.",
+    "Sponsored members (outside people an organisation brings in) have no Data Contacts at launch."
+   ],
+   "figma": [
+    {
+     "label": "First-use empty list, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231"
+    },
+    {
+     "label": "Second empty frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785"
+    },
+    {
+     "label": "All empty pages",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719"
+    }
+   ],
+   "questions": [
+    "On the no access page, should the filters, Export and Upload buttons stay or go? Today they stay. Removing them makes it clear that nothing works here."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-list-states-01-computer.png",
+     "caption": "No access",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-list-states-02-computer.png",
+     "caption": "No access, dark colours (the text is hard to read and needs new colours)",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-list-states-03-phone.png",
+     "caption": "No access, on a narrow phone in Arabic",
+     "device": "phone"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.52.10.01",
+   "also": [
+    "ICE-01.52.10"
+   ],
+   "slug": "card-permission-save-error",
+   "title": "Card holder: a sharing change was not saved",
+   "what": "In the card holder (the cards other people shared with you), a person can change what each contact sees of their own card. This is the message when that change could not be saved.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The sharing window with the error",
+    "The same window while it saves"
+   ],
+   "rules": [
+    "A save changes everything or nothing.",
+    "The message says plainly that nothing was changed."
+   ],
+   "figma": [
+    {
+     "label": "Edit sharing window, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1832-139583"
+    },
+    {
+     "label": "Shared look for messages",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-142784"
+    },
+    {
+     "label": "Shared look for messages, second state",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-141968"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Today a failed save shows nothing at all."
+  },
+  {
+   "id": "ICE-01.52.13.01",
+   "slug": "contacts-windows-on-phones",
+   "title": "Contacts windows on a phone",
+   "what": "The ICE Contacts windows, such as the card details and the card form, opened in a phone browser.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Card details on a phone",
+    "Card form on a phone, each tab",
+    "Sharing window on a phone",
+    "Question before removing a card on a phone"
+   ],
+   "rules": [
+    "Everything must work down to 360 pixels wide.",
+    "Every button that is only an icon needs a text label for screen readers.",
+    "All windows can be used with a keyboard.",
+    "Text and colours follow the WCAG 2.2 AA accessibility standard."
+   ],
+   "figma": [
+    {
+     "label": "Phone app, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906"
+    },
+    {
+     "label": "Card details on a computer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=767-103096"
+    },
+    {
+     "label": "Card form on a computer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-94505"
+    }
+   ],
+   "questions": [
+    "Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind."
+   ],
+   "pictures": [],
+   "note": "The windows exist, but with fixed sizes made for a computer."
+  },
+  {
+   "id": "ICE-01.52.35",
+   "slug": "contacts-notifications",
+   "title": "Contacts notifications panel",
+   "what": "A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Panel with new and seen items",
+    "Tabs All, Unread and Seen",
+    "Empty",
+    "Loading, and could not load",
+    "After accepting a request"
+   ],
+   "rules": [
+    "Opening a request marks it as seen.",
+    "After a request is accepted, the button says \"Go to Card Holder\" (the cards other people shared with you)."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for this panel."
+  },
+  {
+   "id": "ICE-01.52.36",
+   "slug": "contacts-organisation-filters",
+   "title": "ICE Contacts: organisation filters",
+   "what": "Filters above the list of ICE users. A person first picks an ecosystem (a kind of ICE space, such as Innovation or School), then one of their organisations in it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Filters closed",
+    "Ecosystem and organisation chosen",
+    "Organisation list with a search box",
+    "Filters on a phone"
+   ],
+   "rules": [
+    "The chosen ecosystem decides which organisations are listed.",
+    "Only the person's own organisations are listed.",
+    "A list with more than 10 organisations gets a search box.",
+    "Planned: the old filter by type of contact stays removed."
+   ],
+   "figma": [
+    {
+     "label": "Filter row, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2633-201820"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.37",
+   "slug": "add-card-errors",
+   "title": "Add a card: errors in the form",
+   "what": "What people see when the form for a new card has a mistake, or when the card could not be saved.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Field missing or too long",
+    "The card could not be saved",
+    "Error on a tab that is not open"
+   ],
+   "rules": [
+    "First name and last name are required, up to 255 characters.",
+    "Role is up to 120 characters, company up to 200, and the description up to 2,000.",
+    "A card holds up to 10 each of phones, emails, websites and social links.",
+    "Landline numbers are allowed.",
+    "After an error, everything the person typed stays."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for these errors."
+  },
+  {
+   "id": "ICE-01.52.38",
+   "slug": "card-picture",
+   "title": "Card picture: upload instead of the avatar gallery",
+   "what": "People add a picture to their card. Figma has a gallery of ready-made avatars for this. Our version has only \"Upload New Image\".",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Card form with a picture, and with initials only",
+    "Picture is too big or the wrong type",
+    "If the gallery returns: the gallery panel"
+   ],
+   "rules": [
+    "Planned: the avatar gallery stays out at launch.",
+    "Without a picture, the card shows the person's initials.",
+    "1000 x 1000 pixels is a recommended size, not a limit."
+   ],
+   "figma": [
+    {
+     "label": "Avatar gallery in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3721-114015"
+    },
+    {
+     "label": "Avatar gallery, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3721-114633"
+    },
+    {
+     "label": "Avatar gallery, third state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3721-115107"
+    },
+    {
+     "label": "Note with both buttons",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15705-373962"
+    }
+   ],
+   "questions": [
+    "Is upload alone enough, or should the gallery return after launch? Upload alone needs no more work. A gallery helps people without a photo, but someone has to supply the pictures."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/contacts/card-picture-01-computer.png",
+     "caption": "Card form with initials and only the upload button",
+     "device": "computer"
+    }
+   ],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.52.39",
+   "slug": "my-card-loading",
+   "title": "My Card: loading",
+   "what": "My Card shows the person's own cards on the left and the chosen card on the right. This is what they see while the cards load.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Both sides while they load",
+    "Could not load, with Try again"
+   ],
+   "rules": [
+    "My Card has no empty page."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for this state."
+  },
+  {
+   "id": "ICE-01.52.40",
+   "slug": "delete-my-card",
+   "title": "Delete one of my cards",
+   "what": "The question that comes up before a person deletes one of their own cards.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The question",
+    "Deleting, and the delete failed"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Delete card question, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We built our own dialog. The Figma link is only the nearest frame."
+  },
+  {
+   "id": "ICE-01.52.41",
+   "slug": "add-card-by-hand",
+   "title": "Add a card by hand",
+   "what": "People can type the details of a contact instead of scanning them. Today there are three forms for this: one on the scan page, one behind the QR page and one in the card form.",
+   "state": "needs-decision",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The one form that stays",
+    "How people reach it from the scan page",
+    "Saved, and could not be saved"
+   ],
+   "rules": [
+    "First name and last name are required.",
+    "Leaving a form with changes asks first. With no changes, it closes at once."
+   ],
+   "figma": [
+    {
+     "label": "Form on the scan page, the only one with a frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26494-470363"
+    }
+   ],
+   "questions": [
+    "Which form stays? One form is simpler to learn. Several forms keep people on the page they are on.",
+    "What does the form save: a private record in Data Contacts (people who may not use ICE), or a card? A record belongs only to the person. A card can be shared."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/contacts/add-card-by-hand-01-computer.png",
+     "caption": "One of the three: the card form",
+     "device": "computer"
+    }
+   ],
+   "note": "The forms are built. Which ones stay is not decided."
+  },
+  {
+   "id": "ICE-01.52.42",
+   "slug": "sent-card-requests",
+   "title": "Card requests I sent",
+   "what": "A card request asks another ICE user for their card. This window lists the requests a person has sent. They can cancel one or send it again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "List of sent requests",
+    "Resend not possible yet, with the date",
+    "Resent once already",
+    "Cancel a request",
+    "Empty",
+    "Loading, and could not load"
+   ],
+   "rules": [
+    "A request can be sent again once, after 14 days.",
+    "Before that, the Resend button is switched off and shows the date it opens.",
+    "\"No card requests yet\" is for people who never had one. \"No current card requests outstanding\" is for people who had some."
+   ],
+   "figma": [
+    {
+     "label": "Rule notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775"
+    },
+    {
+     "label": "Rule notes in the phone app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27237-190615"
+    },
+    {
+     "label": "Empty requests, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073"
+    },
+    {
+     "label": "Empty requests, second text",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has no frame for the window itself. The rows are plain text today, without pictures. The 14-day wait is not built yet."
+  },
+  {
+   "id": "ICE-01.56.03.03",
+   "slug": "csv-check-before-upload",
+   "title": "Data Contacts: check a file before upload",
+   "what": "Data Contacts are private records about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). This page shows the rows first, so mistakes can be fixed.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "All rows",
+    "Only rows of people with an ICE account",
+    "Only rows with errors",
+    "Editing a row, and the row is right now",
+    "Filter panel",
+    "The same person twice"
+   ],
+   "rules": [
+    "The check always comes before the upload.",
+    "Only CSV files, up to 5,000 rows.",
+    "The check stays open for 24 hours.",
+    "A row counts as one error, even with several mistakes. The number goes down as rows are fixed.",
+    "A fixed row moves to the top.",
+    "Rows of ICE users are blue and rows with errors are red.",
+    "A field being edited has a blue outline. It turns green when it is right.",
+    "Planned: good rows are added, and bad rows are listed."
+   ],
+   "figma": [
+    {
+     "label": "Check page, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504134"
+    },
+    {
+     "label": "Notes for this page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47268-515337"
+    },
+    {
+     "label": "Fixing errors",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47092-514037"
+    },
+    {
+     "label": "Duplicate note",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786"
+    },
+    {
+     "label": "Duplicate window",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149"
+    },
+    {
+     "label": "Colour of a field being edited",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47552-516131"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The table and its filter panel are our own design. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.56.12",
+   "slug": "data-contacts-no-results",
+   "title": "Data Contacts: search finds nothing",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. This shows when a search or a filter matches no record.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Search finds nothing",
+    "Filters match nothing, with a way to clear them"
+   ],
+   "rules": [
+    "It must look different from the first-use page, which invites people to add their first contact.",
+    "A search can be up to 200 characters."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14246-390081"
+    },
+    {
+     "label": "First-use page, for the difference",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.56.13",
+   "slug": "data-contacts-delete",
+   "title": "Data Contacts: delete a record",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted.",
+   "state": "built",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "The question for one record",
+    "The short message after, with Undo"
+   ],
+   "rules": [
+    "A delete can be undone from the message that shows right after it."
+   ],
+   "figma": [
+    {
+     "label": "Message with Undo",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-181871"
+    },
+    {
+     "label": "Message with Undo, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-183184"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Figma has the message with Undo. The question itself is ours."
+  },
+  {
+   "id": "ICE-01.56.14",
+   "slug": "data-contacts-company",
+   "title": "Data Contacts: Company field and new company",
+   "what": "Data Contacts are private records a person keeps about people who may not use ICE. The Company field lets them pick a company or add a new one in a small window.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Company list open",
+    "Company list with a search box and Add new",
+    "Window for a new company",
+    "That company is already in the list"
+   ],
+   "rules": [
+    "A company is required.",
+    "Each person has their own private company list.",
+    "A list with more than 10 companies gets a search box, scrolling and Add new.",
+    "A name that is already in the list gets a clear message.",
+    "A company typed for the first time is added to the list."
+   ],
+   "figma": [
+    {
+     "label": "Rule for long lists",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27864-444045"
+    },
+    {
+     "label": "Rule for long lists, second note",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27862-443551"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The field and the window are built. The search box and Add new inside the list are not."
+  },
+  {
+   "id": "ICE-01.58.02",
+   "slug": "my-hub-card-states",
+   "title": "My Hub cards: loading and error",
+   "what": "My Hub is the home page after sign-in. It will show a card for each zone (an area of ICE, such as Collaboration) and for recent activity. These states show while a card loads or when it fails.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Zone card loading",
+    "Activity card loading",
+    "One card could not load, with Try again",
+    "Accept or Decline failed in a row"
+   ],
+   "rules": [
+    "All zones show. A zone that is not ready says \"coming soon\".",
+    "Where Figma has the text, Figma's words are used.",
+    "Planned: Delete only hides a row from My Hub.",
+    "Planned: Go to opens the exact item.",
+    "Planned: a card shows as many rows as fit."
+   ],
+   "figma": [
+    {
+     "label": "Activity cards, nearest frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1742-93119"
+    },
+    {
+     "label": "Zone cards, nearest frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967"
+    },
+    {
+     "label": "My Hub with nothing to show",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497"
+    }
+   ],
+   "questions": [
+    "The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space."
+   ],
+   "pictures": [],
+   "note": "Today people see a welcome picture instead of these cards. The rules marked Planned still wait for a final yes from the product owner."
+  }
+ ]
+}

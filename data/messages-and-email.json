@@ -1,0 +1,711 @@
+{
+ "section": "Messages and Email",
+ "order": 7,
+ "parts": [
+  {
+   "id": "ICE-01.54.15",
+   "also": [
+    "ICE-01.54"
+   ],
+   "slug": "email-search",
+   "title": "Email: search field",
+   "what": "ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Search field empty, and with text",
+    "Search results",
+    "Search finds nothing",
+    "The field on a phone"
+   ],
+   "rules": [
+    "The search looks in the subject and in the text."
+   ],
+   "figma": [
+    {
+     "label": "Email page, nearest frame. It has no search",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    },
+    {
+     "label": "Search with many results in Messages, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691"
+    }
+   ],
+   "questions": [
+    "Keep the search field, or drop it? Keeping it needs a place in your design. Dropping it follows Figma, but people can then only scroll to find an old mail."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-search-01-computer.png",
+     "caption": "Search field at the top of the mail list",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-search-02-phone.png",
+     "caption": "Search field on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam."
+  },
+  {
+   "id": "ICE-01.54.16",
+   "slug": "email-flagged-only",
+   "title": "Email: \"Flagged only\" box",
+   "what": "In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The box off and on, if it stays",
+    "The folder entry for flagged mails",
+    "No flagged mails"
+   ],
+   "rules": [
+    "Planned: no pop-up message shows after a mail is flagged."
+   ],
+   "figma": [
+    {
+     "label": "Flagged mails in Figma, called Starred",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198"
+    },
+    {
+     "label": "Flag label in Figma",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24722-450717"
+    }
+   ],
+   "questions": [
+    "Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.",
+    "Is the name Flagged or Starred? Figma uses both. One name should show everywhere."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-flagged-only-01-computer.png",
+     "caption": "\"Flagged only\" box, and Flagged in the folder list",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-flagged-only-02-phone.png",
+     "caption": "The same on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.54.17",
+   "slug": "email-deleted-notice",
+   "title": "Email: notice in the Deleted folder",
+   "what": "A notice at the top of the Deleted folder in ICE Email. It tells people how long deleted mails are kept.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Deleted folder with the notice",
+    "Empty Deleted folder"
+   ],
+   "rules": [
+    "Mails in Deleted are removed for good after 30 days.",
+    "The folder is called \"Deleted\", not \"Trash\"."
+   ],
+   "figma": [
+    {
+     "label": "Deleted folder, nearest frame. It has no notice",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The notice stays as it is until your version comes."
+  },
+  {
+   "id": "ICE-01.54.18",
+   "slug": "email-errors",
+   "title": "Email: error messages",
+   "what": "What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Folders or list could not load, with Try again",
+    "No access",
+    "A field is wrong, such as the receiver or the subject",
+    "Too many mails, with a countdown",
+    "Offline",
+    "Email is not available right now"
+   ],
+   "rules": [
+    "A field error names the field in the person's own language.",
+    "What the person typed stays after an error.",
+    "A person can send up to 60 mails in an hour.",
+    "A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters."
+   ],
+   "figma": [
+    {
+     "label": "Email page, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    },
+    {
+     "label": "Loading, for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Some field errors still show a technical name today. That is being fixed."
+  },
+  {
+   "id": "ICE-01.54.19",
+   "slug": "email-long-list",
+   "title": "Email: moving through a long list",
+   "what": "How people reach older mails in ICE Email. Figma scrolls. Our version has Previous and Next with a page number.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "Row at the end of the list while more mails load",
+    "More mails could not load",
+    "End of the list",
+    "Or: Previous and Next, if they stay"
+   ],
+   "rules": [
+    "Planned: more mails load while the person scrolls, as in Figma, with a loading row at the end."
+   ],
+   "figma": [
+    {
+     "label": "Email page with a scrolling list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
+    }
+   ],
+   "questions": [
+    "Scroll, or Previous and Next? Scrolling matches Figma and Messages. Pages make it easier to return to the same place."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-long-list-01-computer.png",
+     "caption": "Previous, page number and Next under the list",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-long-list-02-phone.png",
+     "caption": "The same on a phone",
+     "device": "phone"
+    }
+   ],
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.54.20",
+   "slug": "email-writing-dialogs",
+   "title": "Email: dialogs while writing",
+   "what": "Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away or closed.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Draft was changed somewhere else",
+    "Not certain that the mail was sent",
+    "Throw this draft away?",
+    "Close with unsaved changes?",
+    "Writing page with its buttons"
+   ],
+   "rules": [
+    "Drafts save by themselves while the person writes.",
+    "A second try never sends the same mail twice."
+   ],
+   "figma": [
+    {
+     "label": "Dialog, nearest frame for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-407401"
+    },
+    {
+     "label": "Writing page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20395-407006"
+    }
+   ],
+   "questions": [
+    "The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma."
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.54.21",
+   "also": [
+    "ICE-01.54.04"
+   ],
+   "slug": "email-delete-draft",
+   "title": "Email: delete a draft",
+   "what": "In ICE Email, a person deletes a draft from the Drafts list. A small question comes first.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Drafts list with a Delete action",
+    "The question before deleting",
+    "The short message after"
+   ],
+   "rules": [
+    "A draft can be deleted from the list, without opening it."
+   ],
+   "figma": [
+    {
+     "label": "Drafts folder",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21906-396572"
+    },
+    {
+     "label": "Dialog, nearest frame for the look",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-407401"
+    },
+    {
+     "label": "Similar question: Move to Spam",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21886-398355"
+    },
+    {
+     "label": "Similar question: Move to Inbox",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21891-400257"
+    },
+    {
+     "label": "Written email flows",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31638-529906"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Today a draft can only be thrown away from inside the writing page."
+  },
+  {
+   "id": "ICE-01.54.22",
+   "slug": "email-on-phones",
+   "title": "Email on phones and tablets",
+   "what": "ICE Email in a phone or tablet browser. The folders sit above the list, and a mail opens in place of the list.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Mail list on a phone",
+    "Folders on a phone",
+    "Reading a mail on a phone",
+    "Writing a mail on a phone",
+    "Tablet width"
+   ],
+   "rules": [
+    "Everything must work down to 360 pixels wide."
+   ],
+   "figma": [
+    {
+     "label": "Phone app, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-on-phones-01-phone.png",
+     "caption": "Mail list on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/messages-and-email/email-on-phones-02-computer.png",
+     "caption": "Mail list at tablet width",
+     "device": "computer"
+    }
+   ],
+   "note": "On a phone the filters take half of the screen today. The picture still shows the folder names Trash and Junk. They become Deleted and Spam."
+  },
+  {
+   "id": "ICE-01.55.21",
+   "slug": "messages-search-bar",
+   "title": "Messages: search bar above the chats",
+   "what": "Messages is the chat page of ICE. One search field sits above the chat list. It took the place of three dropdowns.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Search bar empty, and with text",
+    "Search finds chats",
+    "Search finds nothing",
+    "Search bar on a phone"
+   ],
+   "rules": [
+    "A search can be up to 200 characters.",
+    "A long list of results has a maximum height and scrolls."
+   ],
+   "figma": [
+    {
+     "label": "Messages, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980"
+    },
+    {
+     "label": "Rule for the search results",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691"
+    }
+   ],
+   "questions": [
+    "Is one search field right, or should the three dropdowns return (ecosystem, organisation, type of contact)? One field is simpler. We did not find the frame the dropdowns came from. If you know it, please send it."
+   ],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/messages-search-bar-01-computer.png",
+     "caption": "Search field above the chats",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.55.22",
+   "slug": "messages-errors",
+   "title": "Messages: error messages",
+   "what": "What people see in the ICE chat when a message is not sent, when they have no access, or when they send too many messages.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A message was not sent, with Try again",
+    "No access to this chat",
+    "Too many messages, wait a moment"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Messages, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728"
+    },
+    {
+     "label": "All states of a chat row, with one for failed to send",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.55.23",
+   "slug": "messages-on-phones",
+   "title": "Messages on phones",
+   "what": "The ICE chat page in a phone browser: the chat list, and one open chat with its writing field.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Chat list on a phone",
+    "Open chat on a phone, with the keyboard up",
+    "Chat details on a phone"
+   ],
+   "rules": [
+    "Everything must work down to 360 pixels wide."
+   ],
+   "figma": [
+    {
+     "label": "Phone app, nearest frame",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27506-191796"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.57.04.01",
+   "slug": "group-topics",
+   "title": "Groups: topics in a group chat",
+   "what": "A Collab Group is a group of ICE users who work together. Inside its chat, people can open topics to keep subjects apart. Our version shows topics in their own tab.",
+   "state": "built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "List of topics",
+    "New topic",
+    "Rename and delete a topic",
+    "Inside one topic",
+    "No topics yet"
+   ],
+   "rules": [
+    "A topic has a name only, no picture.",
+    "Planned: every member can upload files.",
+    "Planned: voice notes come later.",
+    "Planned: group admins can delete messages in their group."
+   ],
+   "figma": [
+    {
+     "label": "Group chat with topics",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-470795"
+    },
+    {
+     "label": "Group chat with topics, second state",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24895-458020"
+    },
+    {
+     "label": "New Category",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-471458"
+    },
+    {
+     "label": "Messages tab",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-452613"
+    }
+   ],
+   "questions": [
+    "One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.",
+    "Is a \"Category\" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for."
+   ],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.60.11.01",
+   "slug": "read-only-chat",
+   "title": "Old chat that can only be read",
+   "what": "When someone leaves an organisation, some of their old chats stay readable but take no new messages. A line in place of the writing field says why.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Open chat with the line in place of the writing field",
+    "The chat in the chat list",
+    "The same on a phone"
+   ],
+   "rules": [
+    "The old messages stay.",
+    "No writing field shows. One line says why.",
+    "The chat stays fully open when both people still share an organisation, or when they have each other's card."
+   ],
+   "figma": [
+    {
+     "label": "Messages, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.55.02",
+   "slug": "pinned-chats",
+   "title": "Messages: pinned chats",
+   "what": "A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidden until it has a design.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Chat row with a pin mark",
+    "Pinned chats at the top of the list",
+    "Pin and Unpin in the chat menu"
+   ],
+   "rules": [
+    "Planned: Pin stays hidden in the menu until you have drawn it.",
+    "Pinned chats come before all other chats."
+   ],
+   "figma": [
+    {
+     "label": "Chat list, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20251-415845"
+    },
+    {
+     "label": "Note that mentions pinning",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20818-414817"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The rules marked Planned still wait for a final yes from the product owner."
+  },
+  {
+   "id": "ICE-01.55.05",
+   "slug": "chat-video-preview",
+   "title": "Messages: video and voice in the chat list",
+   "what": "In the ICE chat list, the second line of a row shows the last message. For a video it shows a small picture, and for a voice message its length.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Row with a video as the last message",
+    "Row with a video and a caption",
+    "Row with a voice message and its length",
+    "The video has no picture yet"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Chat list, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20251-415845"
+    },
+    {
+     "label": "All states of a chat row",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185"
+    },
+    {
+     "label": "Voice message",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20517-415720"
+    }
+   ],
+   "questions": [
+    "Is the frame with all states of a chat row final? The caption state in it is marked as a guess."
+   ],
+   "pictures": [],
+   "note": "A plain placeholder shows today."
+  },
+  {
+   "id": "ICE-01.55.08",
+   "slug": "saved-messages",
+   "title": "Messages: Saved Messages",
+   "what": "A chat with yourself in ICE. People keep notes and files there, and forward messages to it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Saved Messages in the chat list",
+    "The first time, still empty",
+    "Open chat with notes and files",
+    "Choosing it when forwarding a message",
+    "How to find it again after it was hidden",
+    "The same on a phone"
+   ],
+   "rules": [
+    "It has its own name and picture, not the person's own card.",
+    "People find themselves in their contact list to open it.",
+    "Saved items can be deleted.",
+    "It never shows an unread number after the person writes in it, and sends no notices.",
+    "Nobody can be added to it.",
+    "When a hidden Saved Messages chat is opened again, it returns to the list."
+   ],
+   "figma": [
+    {
+     "label": "Before",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451125"
+    },
+    {
+     "label": "After",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451126"
+    },
+    {
+     "label": "Written note",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452188"
+    },
+    {
+     "label": "Phone app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46806-312793"
+    }
+   ],
+   "questions": [
+    "Your note says more explanation will follow. Is anything missing from the list of states above?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.55.07",
+   "slug": "marketing-opt-out",
+   "title": "Turn off marketing messages",
+   "what": "A setting where a person says they do not want marketing messages. People who chat with them then see a short alert. Figma has the alert, but no screen for the setting.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The setting in Account Settings, off and on",
+    "The alert at the top of a chat"
+   ],
+   "rules": [
+    "Planned: this comes after launch, after a legal check.",
+    "The alert shows when the chat opens and stays until it is closed.",
+    "In Figma the alert returns every one or two days."
+   ],
+   "figma": [
+    {
+     "label": "The alert",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31286-204678"
+    },
+    {
+     "label": "Account Settings, nearest frame for the setting",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Please wait with this one. Who can set it, and the final texts, are not decided."
+  },
+  {
+   "id": "ICE-01.08.01",
+   "slug": "all-notifications-page",
+   "title": "All notifications page",
+   "what": "The bell shows the latest notices. A \"See all\" link under it opens this full page with every notice.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Page with new and read notices",
+    "Only unread notices",
+    "Empty",
+    "Loading, and could not load with Try again",
+    "Bell with the \"See all\" link",
+    "Bell with no notices",
+    "The page on a phone"
+   ],
+   "rules": [
+    "The page uses the same rows and tabs as the bell.",
+    "Tabs show only the ecosystems (kinds of ICE space, such as Innovation or School) the person belongs to.",
+    "The page can show all notices or only unread ones, and has \"Mark all as read\".",
+    "Older notices come with Load more.",
+    "The \"See all\" link also shows when the bell is empty or could not load."
+   ],
+   "figma": [
+    {
+     "label": "Bell, nearest frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183"
+    },
+    {
+     "label": "Second bell frame",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Notices in the phone app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-126053"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The same page is also in the section about account settings and the bell."
+  },
+  {
+   "id": "ICE-01.08.07",
+   "slug": "system-and-activity-emails",
+   "title": "Emails that ICE sends",
+   "what": "ICE sends emails to people's normal mailbox. Eight of them are still plain text and move to the designed email card. Four new ones tell people what happened while they were away.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "New message",
+    "Missed call",
+    "Card request (someone asks for your contact card)",
+    "Group invitation",
+    "Sign-in code",
+    "Password changed",
+    "Registration link",
+    "Continue the setup of an organisation",
+    "Account deleted",
+    "Three emails about handing over the Admin Controller role (the person who runs the organisation in ICE)"
+   ],
+   "rules": [
+    "All of them use the designed email card.",
+    "A new-message email goes out only when the message is still unread after 30 minutes.",
+    "At most one such email goes out for each chat until the person reads it.",
+    "The emails are in English at launch."
+   ],
+   "figma": [
+    {
+     "label": "The designed email card",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682"
+    }
+   ],
+   "questions": [
+    "Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private."
+   ],
+   "pictures": [],
+   "note": "More security and email-change notices move to the same card."
+  }
+ ]
+}

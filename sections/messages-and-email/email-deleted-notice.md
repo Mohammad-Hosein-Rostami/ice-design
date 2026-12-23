@@ -1,0 +1,30 @@
+# Email: notice in the Deleted folder
+
+[All sections](../../README.md) › [Messages and Email](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A notice at the top of the Deleted folder in ICE Email. It tells people how long deleted mails are kept.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20notice%20in%20the%20Deleted%20folder&part=ICE-01.54.17%20Email%3A%20notice%20in%20the%20Deleted%20folder)
+
+> The notice stays as it is until your version comes.
+
+## Screens and states to draw
+
+- Deleted folder with the notice
+- Empty Deleted folder
+
+## Rules the design must follow
+
+- Mails in Deleted are removed for good after 30 days.
+- The folder is called "Deleted", not "Trash".
+
+## In Figma
+
+- [Deleted folder, nearest frame. It has no notice](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.54.17</sub>

@@ -1,0 +1,1846 @@
+{
+ "section": "ICE Calls and calendar",
+ "order": 6,
+ "parts": [
+  {
+   "id": "ICE-01.22.02.01",
+   "slug": "missed-calls-badge",
+   "title": "Missed-calls count in the side menu",
+   "what": "A red count beside \"ICE Calls\" in the side menu shows how many calls you missed. It goes away when you open ICE Calls.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The count on the menu entry",
+    "The entry with no count",
+    "The count on a phone, where the menu is closed"
+   ],
+   "rules": [
+    "Opening ICE Calls clears the count.",
+    "It also clears for a Nomad (a person with no organisation), whose calls page is empty.",
+    "It should match the counts on Messages and Emails."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/missed-calls-badge-01-computer.png",
+     "caption": "The side menu. Messages and Emails show the count style; ICE Calls is open, so it has no count.",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.02",
+   "slug": "call-alerts-banner",
+   "title": "Banner: turn on call alerts",
+   "what": "A light-blue box at the top of the calls page. It offers to show incoming calls in their own small window and as computer alerts, also when ICE is in the background.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The offer, with \"Enable call windows\" and a close X",
+    "Checking (the button is off)",
+    "Pop-up windows are blocked: a red line says how to allow them, with \"Check again\"",
+    "The success message \"Call Alerts Turned On\"",
+    "The phone layout, stacked"
+   ],
+   "rules": [
+    "It shows only until the browser has been asked, or while pop-up windows are blocked.",
+    "Closing it hides it."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the calls page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/call-alerts-banner-01-computer.png",
+     "caption": "The left end of the light-blue banner, behind the open calendar drawer. No full picture exists.",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.03",
+   "slug": "call-details-drawer",
+   "title": "Call details drawer",
+   "what": "Opens from a call in the history. It shows how long the call took, how it ended, the call's chat and everyone who was in it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "A finished one-to-one call, with \"Call again\"",
+    "A group call that still runs, with \"Rejoin\"",
+    "A missed call",
+    "Loading and empty chat",
+    "Each person's result: answered, missed, rejected, in call, pending",
+    "\"Download Attendance List\" and its small window (file type, what to include)"
+   ],
+   "rules": [
+    "\"Call again\" shows only for one-to-one calls.",
+    "\"Rejoin\" shows only while the call still runs.",
+    "Everyone who was in the call can see and download the attendance list.",
+    "Someone who declined a group call may still join while it runs (planned, not confirmed)."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call history",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16500-385036"
+    },
+    {
+     "label": "Call details with the attendance list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch. The attendance list is not built yet. The built drawer also shows a technical room code; the new design should leave it out."
+  },
+  {
+   "id": "ICE-01.22.02.04",
+   "slug": "calls-page-load-error",
+   "title": "Calls page could not load",
+   "what": "When your calls cannot be loaded, the page shows a short message in the middle with a Retry button.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The message \"Could not load your calls. Check your connection and try again.\" with Retry",
+    "Retry switched off for a moment, when the person must wait",
+    "No access: a message with no Retry"
+   ],
+   "rules": [
+    "No Retry when the person has no access, because it would not help."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the calls page with its lists",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.05",
+   "also": [
+    "ICE-01.55.11",
+    "ICE-01.55.12"
+   ],
+   "slug": "history-removed-and-cancelled",
+   "title": "Call history: Removed and Cancelled",
+   "what": "Two more results in the call history. \"Removed\" shows for someone a host took out of the call. \"Cancelled\" shows for a call whose meeting was deleted.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The \"Removed\" chip on a call in the history",
+    "The \"Cancelled\" chip on a call in the history",
+    "Both chips in the call details drawer",
+    "Both on the phone's history card"
+   ],
+   "rules": [
+    "A removed person keeps the call in their history, once, marked \"Removed\".",
+    "A person who was blocked from the call also sees \"Removed\", never \"Blocked\" (planned, not confirmed).",
+    "A call whose meeting was deleted shows \"Cancelled\" (planned, not confirmed).",
+    "The others in the call do not see the removed person in the list."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the Scheduled and History lists with their status chips",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the phone's call history card",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37148-305678"
+    }
+   ],
+   "questions": [
+    "The website now writes \"Canceled\" for a call that was called off. Should we use \"Canceled\" or \"Cancelled\" everywhere?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.02.06",
+   "also": [
+    "ICE-01.28.16",
+    "ICE-01.53.06.04"
+   ],
+   "slug": "call-outcome-screens",
+   "title": "Your call did not go through: busy, unavailable, declined, no answer",
+   "what": "After you call someone, a dark full screen tells you why the call did not start. You can call again or go back.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Busy: \"... is on another call\"",
+    "Unavailable: \"... is unavailable\"",
+    "Declined: \"... declined the call\"",
+    "No answer: \"... didn't answer\"",
+    "You are already in another call yourself",
+    "You may not call this person",
+    "The same screens on a phone"
+   ],
+   "rules": [
+    "Each screen has the person's picture, a title, one line of text, \"Back to ICE Calls\" and \"Call again\".",
+    "Someone who blocked you shows as \"unavailable\". The screen never says that you were blocked (planned, not confirmed)."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the screen \"Calling James Baker\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-148099"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We made these screens, but busy and unavailable cannot appear yet: the part that tells the website the result is still missing. An older text, \"can't be called\", must not be used for a blocked caller. A do-not-disturb result has its own part."
+  },
+  {
+   "id": "ICE-01.22.02.07",
+   "slug": "camera-and-microphone-check",
+   "title": "Connecting: camera and microphone check",
+   "what": "While a call connects, ICE checks the camera and microphone. When one does not work, the page says why and lets you call anyway.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Connecting",
+    "\"Check your camera and microphone\", access is blocked in the browser",
+    "No camera or microphone was found",
+    "This browser cannot use a camera or microphone",
+    "The button \"Call anyway\""
+   ],
+   "rules": [
+    "A missing camera or microphone never stops the call."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.08",
+   "slug": "before-joining",
+   "title": "Before joining: get ready, wait to be let in",
+   "what": "The steps before you enter a call. You set your camera and microphone. If you were not invited, you wait in the waiting room until a host lets you in.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Get ready: camera, microphone and speaker",
+    "\"Waiting to Join...\"",
+    "\"Still waiting?\" with \"Ask to join again\"",
+    "\"Join Request Denied\", with a countdown until you can ask again",
+    "The final no: \"The host declined your request to join\"",
+    "\"You Cannot Join\": a host blocked you"
+   ],
+   "rules": [
+    "Invited people skip the waiting room.",
+    "A request waits 10 minutes, then the person can ask again.",
+    "There are 30 seconds between two requests.",
+    "The third refusal is final."
+   ],
+   "figma": [
+    {
+     "label": "Waiting to Join",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    },
+    {
+     "label": "Ready to Join?",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412571"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch. Only the waiting screen follows a frame. The other states have none."
+  },
+  {
+   "id": "ICE-01.22.02.09",
+   "also": [
+    "ICE-01.53.06"
+   ],
+   "slug": "busy-do-not-disturb-and-ring-window",
+   "title": "Incoming call window, busy and do not disturb",
+   "what": "What both sides see around a ringing call: the small window for an incoming call, a note when someone calls you during another call, and a note when someone declines.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The small separate window for an incoming call: accept or decline",
+    "The call was answered on another device",
+    "During a call: \"... is calling\" with \"Decline\" and \"Keep ringing\"",
+    "Caller, one-to-one: \"... declined your call\" with \"Call again\"",
+    "Caller, group: \"... and 2 others declined\"",
+    "Caller: the other person is busy, or has do not disturb on",
+    "Calling again after the first ring was closed"
+   ],
+   "rules": [
+    "The note about a declined call goes away after 10 seconds.",
+    "\"Call again\" shows only for one-to-one calls.",
+    "While do not disturb is on, incoming calls are declined as busy."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the screen \"Calling James Baker\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-148099"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch. The caller's busy and do-not-disturb result does not work yet: today the caller only reads that the call was declined."
+  },
+  {
+   "id": "ICE-01.22.02.10",
+   "slug": "meeting-is-starting-banner",
+   "title": "Banner: your meeting is starting",
+   "what": "A dark card at the bottom right, anywhere in the zone, shortly before a planned call. You can join from it or close it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Starts in 10 min\" with Join and Dismiss",
+    "\"Starts now\"",
+    "The computer alert when ICE is in the background",
+    "The phone layout"
+   ],
+   "rules": [
+    "The reminder comes 10 minutes before the start.",
+    "A planned call opens 15 minutes before its start.",
+    "A call holds 1 to 100 people."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the calls page",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.11",
+   "slug": "take-over-screen-share",
+   "title": "Take over a screen share",
+   "what": "Someone is already sharing their screen and you want to share yours. A host takes over at once. Others ask first.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "You press Share while someone else shares: a host sees \"Take over\"",
+    "The same for everyone else: \"Request take-over\"",
+    "Request sent, waiting",
+    "The sharer is asked: \"Hand over\" or \"Keep sharing\"",
+    "Accepted: \"Your turn to share\" with \"Share screen\"",
+    "The sharer is told that someone took over"
+   ],
+   "rules": [
+    "Only one person shares at a time.",
+    "A host takes over at once. Others need a yes from the sharer (planned, not confirmed).",
+    "The sharer is always told."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: a call where someone shares their screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21979-414914"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "It is not decided whether this comes at launch. Only the spotlight, which has its own part, is confirmed for launch."
+  },
+  {
+   "id": "ICE-01.22.02.12",
+   "slug": "raise-hand-and-reactions",
+   "title": "Raise hand and reactions",
+   "what": "During a call you can raise your hand or send a quick reaction. Everyone sees it.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The reaction picker with 6 emoji: thumbs up, clapping, heart, laughing, surprised, party",
+    "A reaction on a person's picture",
+    "A raised hand on the picture and in the people list",
+    "Names at the top left for people who are not on this page"
+   ],
+   "rules": [
+    "Everyone in the call may use both.",
+    "At most 5 names show at the top left."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.13",
+   "slug": "audio-only",
+   "title": "Audio only",
+   "what": "A choice in the call's More menu that stops all video, for a weak connection.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The menu entry, off and on",
+    "The note \"Audio only: you are not sending or receiving video\" with \"Turn video back on\"",
+    "The camera button switched off while audio only is on"
+   ],
+   "rules": [
+    "While audio only is on, you neither send nor receive video.",
+    "The choice is in the More menu only, not on the page before joining."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.14",
+   "slug": "pages-in-big-calls",
+   "title": "Pages in big calls",
+   "what": "A big call does not fit on one screen, so people are spread over pages. A small chip tells you when someone on another page speaks.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Page buttons with \"Page 2 of 4\"",
+    "The chip \"... is speaking\"",
+    "The chip for several people: \"... and 2 others are speaking\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "Pressing the chip goes to that person's page.",
+    "A call holds up to 100 people."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the written rules for calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.15",
+   "slug": "video-tile-menu",
+   "title": "Menu on a person's video: pin, full screen, fit or fill",
+   "what": "Each person's video has a small menu. You can pin the person for yourself, open the video full screen, or choose how it fills the frame.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The menu on another person's video",
+    "The menu on your own video",
+    "A pinned video, with a pin mark",
+    "\"Pin\" and \"Unpin\" in the people list",
+    "Full screen, with \"Exit full screen\"",
+    "\"Fit to frame\" and \"Fill frame\""
+   ],
+   "rules": [
+    "Pin changes only your own view (planned, not confirmed).",
+    "Everyone may pin (planned, not confirmed).",
+    "The host's spotlight, which changes the view for everyone, is a different action and must look different."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Full screen and fit or fill are built. Pin is not."
+  },
+  {
+   "id": "ICE-01.22.02.16",
+   "also": [
+    "ICE-01.06.05"
+   ],
+   "slug": "spotlight-for-everyone",
+   "title": "Spotlight a person for everyone",
+   "what": "The host puts one person's video in the big place on everybody's screen.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Spotlight for everyone\" in the menu on a person's video",
+    "The mark on the person in the spotlight",
+    "\"Stop spotlighting\"",
+    "What the others in the call see"
+   ],
+   "rules": [
+    "This is the host's action, and it changes the view for everyone.",
+    "It must be easy to tell apart from Pin, which changes only your own view."
+   ],
+   "figma": [
+    {
+     "label": "The layout with one big speaker",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-386888"
+    },
+    {
+     "label": "The layout with two big speakers",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16586-386793"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.02.17",
+   "slug": "block-a-person",
+   "title": "Block a person from a call",
+   "what": "A host can keep someone out of a call. Blocked people are in a list, where the host can unblock them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Block from Call\" in the menu on a person",
+    "The \"Blocked\" list with \"Unblock\"",
+    "The messages \"User Blocked\" and \"User Unblocked\"",
+    "The blocked person's screen: \"You Cannot Join\""
+   ],
+   "rules": [
+    "The owner of the meeting can never be removed or blocked.",
+    "A co-host cannot remove, mute or block another co-host (planned, not confirmed). The host can.",
+    "A third refusal in the waiting room also blocks the person."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch. Today the blocked list is empty again after the page is reloaded. A fix is planned."
+  },
+  {
+   "id": "ICE-01.22.02.18",
+   "slug": "lock-the-meeting",
+   "title": "Lock and unlock a meeting",
+   "what": "The host closes the meeting to new people. A small lock shows at the top of the call.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The lock control, off and on",
+    "The lock sign at the top of the call",
+    "The messages \"Meeting Locked\" and \"Meeting Unlocked\""
+   ],
+   "rules": [
+    "Only the host's side can lock and unlock.",
+    "There is no meeting password."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [
+    "Should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes. The product owner has not decided yet. If yes, they need their own message."
+   ],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.19",
+   "slug": "meeting-settings",
+   "title": "Meeting settings, with start muted",
+   "what": "A Settings tab in the call's people panel, for the host. The same settings are in the form that plans a meeting.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The Settings tab with all rows",
+    "Start muted: turn the microphone, the camera or both off for new people",
+    "\"After Participant Count\": how many people join before this starts",
+    "Most people allowed",
+    "Save, saving, saved and could not save",
+    "The same rows in the planning form"
+   ],
+   "rules": [
+    "Rows today: lock the meeting, who may join, who may share the screen, most people allowed.",
+    "Who may join: invited people only, or others through the waiting room.",
+    "Who may share: everyone, or only the host and co-hosts.",
+    "Most people allowed is 100.",
+    "Start muted would begin after 10 people (planned, not confirmed).",
+    "Rows that may follow, not decided: hosts can stop people from unmuting, from using the camera and from writing in the chat. Leave room for them."
+   ],
+   "figma": [
+    {
+     "label": "Advanced Setting",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5463-198922"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The tab with today's rows is built. Start muted is not."
+  },
+  {
+   "id": "ICE-01.22.02.20",
+   "slug": "new-host-notices",
+   "title": "Notices: you are now the host",
+   "what": "Short messages when a person's role in a call changes, for example when the host leaves.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"You Are Now the Host\"",
+    "For the others: \"New Host Assigned\"",
+    "You became a host or co-host",
+    "\"You are no longer a host. Host controls were closed.\""
+   ],
+   "rules": [
+    "When the host leaves, the co-host who joined first becomes the host. With no co-host it is the person who joined first (planned, not confirmed).",
+    "After a hand-over the owner of the meeting loses the host's controls, unless they are a co-host (planned, not confirmed).",
+    "A host who is alone and leaves stays the host.",
+    "Losing the role closes the host's open panels."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.21",
+   "slug": "online-badges",
+   "title": "Badge on a picture: online, in a call, offline",
+   "what": "A small dot on a person's picture shows if they can be reached. It is used in contacts, calls, messages and the page header.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Green: online",
+    "Red: in a call",
+    "Gray: offline",
+    "No dot: not known",
+    "The three sizes, for big, medium and small pictures",
+    "The dot on your own picture"
+   ],
+   "rules": [
+    "Your own picture shows only connected (green) or not connected (gray).",
+    "The dots are 21, 12 and 10 pixels wide, by the size of the picture."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/online-badges-01-computer.png",
+     "caption": "Gray dots on the call list, and the green dot on your own picture at the top right",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/online-badges-02-computer.png",
+     "caption": "The gray dot on your own picture at the top right, when not connected",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.22",
+   "slug": "removed-from-call",
+   "title": "You were removed from the call",
+   "what": "A dark full screen for someone the host took out of the call, with one button back to ICE Calls.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Removed from Meeting\", \"A host removed you from this call\" and \"Return to ICE Calls\"",
+    "The phone layout"
+   ],
+   "rules": [
+    "The call stays in the person's history as \"Removed\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Waiting to Join",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.23",
+   "slug": "call-sounds-and-alerts-settings",
+   "title": "Settings: call sounds, do not disturb, call alerts",
+   "what": "Switches in the call settings. You choose if calls make a sound, if you want to be left alone, and if your computer shows alerts.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Call sounds\"",
+    "\"Do not disturb\"",
+    "\"Desktop call alerts\"",
+    "Alerts blocked in the browser, with a line on how to allow them",
+    "This browser cannot show alerts"
+   ],
+   "rules": [
+    "Each switch has one line of help under it.",
+    "While do not disturb is on, incoming calls are declined as busy."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call settings drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.24",
+   "slug": "sound-and-picture-settings",
+   "title": "Settings: sound and picture",
+   "what": "Switches that improve your sound and video in a call.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Sound: echo cancellation, auto gain control (evens out your volume), noise suppression, enhanced noise suppression",
+    "Picture: \"Mirror my video\"",
+    "Picture: \"Background blur\"",
+    "The message when one of them cannot start"
+   ],
+   "rules": [
+    "Mirroring changes only your own preview. Others see you as normal.",
+    "Background blur is optional and uses more of the computer's power."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call settings drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Advanced Setting",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5463-198922"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.25",
+   "slug": "reconnecting-banner",
+   "title": "Reconnecting to the call",
+   "what": "A yellow bar while the connection comes back. If your screen share stopped meanwhile, a note offers to start it again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "\"Reconnecting to Call...\"",
+    "\"Your screen share stopped while reconnecting\" with \"Resume sharing\" and \"Dismiss\""
+   ],
+   "rules": [
+    "There is no notice about lower video quality. We took it out on purpose."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.26",
+   "slug": "camera-and-sound-notices",
+   "title": "Notices: camera, microphone and sound problems",
+   "what": "Notes during a call when the browser blocks something or a video stops moving.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "Camera or microphone access denied: a box with a red border and \"Try Again\"",
+    "\"Your browser is blocking call audio\" with \"Enable audio\"",
+    "The \"Frozen\" chip on a person's video",
+    "The message that a screen share was stopped because nothing was updating"
+   ],
+   "rules": [
+    "A share stops by itself when no new picture arrives for about 45 seconds, for example because the shared window was minimised.",
+    "There is no notice when a microphone or camera is unplugged. We left it out on purpose."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.27",
+   "slug": "call-minutes-warning",
+   "title": "Warning: call minutes used up",
+   "what": "An organisation has a number of call minutes. When they are used up, people see a warning.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "A warning when the limit is near",
+    "A warning when the limit is reached, at the start of a new call",
+    "The same warning during a running call"
+   ],
+   "rules": [
+    "The limit only warns. It never stops a call.",
+    "A running call goes on to its end, and new calls start with a warning (planned, not confirmed)."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the call screen and its notes",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898"
+    }
+   ],
+   "questions": [
+    "At what point should the first warning come? Nothing is decided yet."
+   ],
+   "pictures": [],
+   "note": "This comes together with payments, not with the launch itself."
+  },
+  {
+   "id": "ICE-01.06.03",
+   "slug": "ask-to-unmute",
+   "title": "Ask someone to unmute",
+   "what": "A host asks a muted person to turn on their microphone. That person sees a small panel and decides.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Ask to Unmute\" in the menu on a person",
+    "The message \"Unmute Request Sent\"",
+    "The panel for the other person: \"A host asked you to unmute\" with \"Unmute\" and \"Not Now\"",
+    "The microphone sign, on and off, on each person"
+   ],
+   "rules": [
+    "A host can mute someone but never turns on another person's microphone. They can only ask."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the people list with the host's controls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434"
+    },
+    {
+     "label": "The microphone control on the call screen",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-139072"
+    },
+    {
+     "label": "The people list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47391-515337"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "A simple stand-in panel exists, but it cannot appear yet, because the site does not yet know who is muted. The notice \"You are now the host\" has its own part."
+  },
+  {
+   "id": "ICE-01.06.01.03",
+   "slug": "call-recording",
+   "title": "Record a call",
+   "what": "The host records a call. Figma shows what the host sees. It does not show what the others see, or what happens when recording fails.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "What the other people see when recording starts",
+    "The sign that stays on their screen while it records",
+    "Recording failed, with \"Try Again\" and \"Dismiss\"",
+    "The same on a phone"
+   ],
+   "rules": [
+    "Everyone in the call must be told that it is recorded.",
+    "Only one recording runs at a time.",
+    "The host's side controls the recording (planned, not confirmed).",
+    "On a phone the start of a recording is an alert, not a short message.",
+    "Recordings are kept for 30 days (planned, not confirmed)."
+   ],
+   "figma": [
+    {
+     "label": "The host's start notice and Stop Recording",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-147386"
+    },
+    {
+     "label": "The running time",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-148361"
+    },
+    {
+     "label": "\"Recording Saved Successfully\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-148720"
+    },
+    {
+     "label": "The start notice on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-147164"
+    },
+    {
+     "label": "Stop recording on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22760-146907"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.06.01.04",
+   "slug": "recorded-calls",
+   "title": "Recorded calls: play and delete",
+   "what": "Finished recordings are in the call history. You can play, download and share them. Figma has the list and the share step, but no player and no delete step.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The player",
+    "\"Preparing the recording...\", just after a call",
+    "Loading, and \"Recording unavailable\"",
+    "The question before deleting: \"Delete Recording?\"",
+    "Deleted, and could not delete"
+   ],
+   "rules": [
+    "Deleting removes the recording for everyone who was in the call, and it cannot be undone.",
+    "Only people who were invited to the call may watch it (planned, not confirmed).",
+    "Recordings are in \"Recorded Calls\" in ICE Calls and in ICE Cloud."
+   ],
+   "figma": [
+    {
+     "label": "The history with a recording",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16565-385660"
+    },
+    {
+     "label": "Share the recorded file",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16581-386060"
+    },
+    {
+     "label": "The note about Recorded Calls",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26554-471749"
+    },
+    {
+     "label": "The phone's call cards, with a recorded one",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37150-266587"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.06.01.05",
+   "slug": "captions-and-transcript",
+   "title": "Captions and live transcript",
+   "what": "Captions show what people say as text. A drawer keeps the whole text of the call. Figma has the menu entry, but not the settings or the drawer.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Captions on the call screen",
+    "The caption settings: language, size, background, top or bottom, speaker names",
+    "The transcript drawer: list, search, one speaker only, copy, export",
+    "An empty transcript, and no matching lines",
+    "Captions could not start"
+   ],
+   "rules": [
+    "Captions start in English. German and Arabic are planned for later (not confirmed).",
+    "A language that is not available falls back to English, and the person is told."
+   ],
+   "figma": [
+    {
+     "label": "Live captioning in the More menu",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146692"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the call settings drawer",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.06.02",
+   "slug": "guests-by-link",
+   "title": "Guests who join by a link",
+   "what": "Someone who was not invited, also someone without an ICE account, opens a call link and waits until the host lets them in.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The guest was refused",
+    "The guest is still waiting after a long time"
+   ],
+   "rules": [
+    "The host lets each guest in from the waiting room.",
+    "There is no meeting password, so the password notes in Figma are not used for now.",
+    "A guest can do nothing in ICE except wait and join this call.",
+    "This comes right after launch."
+   ],
+   "figma": [
+    {
+     "label": "Waiting to Join",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689"
+    },
+    {
+     "label": "\"Welcome to ICE Call!\", the guest's page on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32281-221375"
+    },
+    {
+     "label": "Copy or share the link",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214"
+    },
+    {
+     "label": "The password note, not used for now",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=888-130382"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.53.16",
+   "slug": "find-a-contact-in-a-long-list",
+   "title": "Call someone: a list with more than 100 contacts",
+   "what": "When you start a call you pick a person from a list. The list now stops at 100 people, so it needs a search or a way to load more.",
+   "state": "not-built",
+   "need": "choose",
+   "launch": true,
+   "draw": [
+    "The list with your choice: search, \"Load more\", or both",
+    "Loading more",
+    "No results"
+   ],
+   "rules": [
+    "Every contact must be reachable."
+   ],
+   "figma": [
+    {
+     "label": "The Individual drawer with its contact list",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15917-408131"
+    }
+   ],
+   "questions": [
+    "Search box, \"Load more\", or both? A search is quicker for a known name. \"Load more\" is what the calls list already uses."
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.97",
+   "slug": "invite-members-to-a-group-call",
+   "title": "Call group: invite members",
+   "what": "The drawer about a call group has an \"Invite members\" button. On a computer, Figma has no frame for what opens next.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The step that opens: pick people and confirm",
+    "Sent",
+    "Could not send"
+   ],
+   "rules": [
+    "The button must work at launch.",
+    "It can use the same list of people as \"Create new group\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: inviting from the people list on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Create new group, with its list of people",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6850-242555"
+    },
+    {
+     "label": "Nearest frame, not this part itself: copy or share the link",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=29045-445214"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.53.41",
+   "slug": "share-earlier-messages",
+   "title": "Invite to a chat's call: share earlier messages?",
+   "what": "You invite someone to a call that was started from a group chat. They also join that chat, so ICE asks you if they may see the earlier messages.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": null,
+   "draw": [
+    "The question, when you invite people to the call",
+    "The same question, when you let someone in from the waiting room",
+    "The question for several people at once"
+   ],
+   "rules": [
+    "Closing the question sends nothing.",
+    "One answer counts for everybody you invite or let in at that moment.",
+    "ICE asks only when the call was started from a group chat and you may add people to it.",
+    "The text must not promise that everybody joins the chat, because some people cannot be added."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Add Members in a collab group",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23661-441720"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Add Members in a group chat",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20889-429483"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "For a call from a one-to-one chat our plan is a new group chat for all three people; this is not decided. It is also not decided whether this comes at launch. No frame in Figma asks about earlier messages."
+  },
+  {
+   "id": "ICE-01.22.02.28",
+   "slug": "calendar-loading-and-error",
+   "title": "Calendar: loading, could not load, Today",
+   "what": "The calendar page and the calendar drawer show that they are loading, or that something went wrong. Today a failure looks like an empty calendar.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Loading, in day, week, month and list",
+    "Could not load, with \"Try again\"",
+    "Both states in the calendar drawer",
+    "The Today button in the page's toolbar"
+   ],
+   "rules": [
+    "Never show \"No events\" while loading or after an error.",
+    "If a later update fails, the calendar stays on screen.",
+    "Moving to another week never shows the old week's items under the new dates.",
+    "The Today button is on the page only, not in the drawer (planned, not confirmed)."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the week view",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the month view",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the day view",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95079"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calendar-loading-and-error-01-computer.png",
+     "caption": "The calendar page as it is now. The new states replace the board.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calendar-loading-and-error-02-computer.png",
+     "caption": "The calendar drawer, which needs the same states",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.02.29",
+   "slug": "calendar-search",
+   "title": "Search in the calendar",
+   "what": "A search box above the calendar finds calls, meetings, tasks and reminders.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The box, empty and with text",
+    "Results",
+    "No results"
+   ],
+   "rules": [],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the week view",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calendar-search-01-computer.png",
+     "caption": "The search box above the calendar. No picture of the results exists.",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch."
+  },
+  {
+   "id": "ICE-01.22.02.30",
+   "also": [
+    "ICE-01.27.04"
+   ],
+   "slug": "connect-other-calendars",
+   "title": "Connect Google, Outlook or Apple calendar",
+   "what": "People connect another calendar and see its items in ICE.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Choose a calendar service",
+    "The step out to the service's own sign-in, and back",
+    "Connected",
+    "Could not sync",
+    "The question before you disconnect"
+   ],
+   "rules": [
+    "At first ICE only reads the other calendar. It changes nothing there.",
+    "Google and Outlook come first, then Apple.",
+    "At launch only the ICE calendar shows, and every connect button is hidden."
+   ],
+   "figma": [
+    {
+     "label": "Change to Google calendar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=789-124829"
+    },
+    {
+     "label": "The calendar with Google items",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=794-126095"
+    },
+    {
+     "label": "All calendars together",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=796-127898"
+    },
+    {
+     "label": "Sync New Calendar",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=801-129680"
+    },
+    {
+     "label": "Sync New Calendar on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42549-302948"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the phone's calendar",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=39752-274751"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Connections in the account settings",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138"
+    }
+   ],
+   "questions": [
+    "The frames show Google and Apple. Outlook comes before Apple, so where does it go?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/connect-other-calendars-01-computer.png",
+     "caption": "The \"Calendar\" menu in the drawer, where the other calendars would appear",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.22.02.31",
+   "slug": "edit-one-date-or-all",
+   "title": "Repeating event: this one or all",
+   "what": "When you open a repeating event to change it, ICE asks if you mean only this date or all of them.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The question, with \"This occurrence\" chosen",
+    "The form for one date, with the line \"Changes apply to ... only\"",
+    "The form for all dates"
+   ],
+   "rules": [
+    "\"This occurrence\" is chosen first.",
+    "It works as in Outlook: one date can have its own title, time and place.",
+    "The Delete button is hidden while you change one date."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the drawer of a meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the form that plans a meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/edit-one-date-or-all-01-computer.png",
+     "caption": "The question \"Edit repeating event\"",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/edit-one-date-or-all-02-computer.png",
+     "caption": "An in-person meeting, one date only",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/edit-one-date-or-all-03-computer.png",
+     "caption": "The same meeting, all dates",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/edit-one-date-or-all-04-computer.png",
+     "caption": "After saving: only 31 December has the new title",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch. The line \"Changes apply to ... only\" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.22.02.32",
+   "slug": "repeat-settings",
+   "title": "Repeat settings",
+   "what": "The fields for a repeating event: how often, in which time zone and until when. You can also skip or move one date.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The fields, filled in and empty",
+    "Skip one date",
+    "Move one date: new date, start and end",
+    "The list of changed dates, with \"Undo\"",
+    "Mistakes: unknown time zone, an end before the first meeting, a new end before the new start"
+   ],
+   "rules": [
+    "The meeting keeps its local time when the clocks change.",
+    "The end date is optional, and the last day is included.",
+    "A series takes up to 366 changed dates.",
+    "A title has at most 200 characters, and an event lasts at most 31 days.",
+    "The time zone and the rhythm cannot change once single dates have their own changes."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the form that plans a meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/repeat-settings-01-computer.png",
+     "caption": "The form of a weekly call, with the repeat settings and \"Skip or Move One Occurrence\"",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch. \"From today on\" has its own part. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.22.02.33",
+   "slug": "delete-one-date-or-all",
+   "title": "Delete a repeating event: one date or all",
+   "what": "The owner deletes an event. For a repeating one, ICE asks if only this date goes or the whole series.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The question: this date, or the whole series",
+    "The plain question for a single event",
+    "Only one date is left: delete the whole event?",
+    "The Delete button in the drawer of an in-person meeting",
+    "Messages: this date deleted, the whole event deleted",
+    "The series is already over, or takes no more changes"
+   ],
+   "rules": [
+    "\"This date\" is chosen first.",
+    "Only the owner of the event sees Delete.",
+    "Delete is hidden while you change one date.",
+    "When a repeating meeting has already been held, its organiser can stop the future dates. The past ones stay.",
+    "The call of a deleted meeting shows \"Cancelled\" in the history."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the details of an in-person meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1108-108119"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the message after creating a meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/delete-one-date-or-all-01-computer.png",
+     "caption": "Today's Delete button on a repeating call. It deletes the whole series.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/delete-one-date-or-all-02-computer.png",
+     "caption": "The question when you edit. The delete question should look like it.",
+     "device": "computer"
+    }
+   ],
+   "note": "Deleting a whole call series is built. Deleting one date, and deleting an in-person meeting, are not. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.22.02.34",
+   "slug": "in-person-meeting-updated",
+   "title": "Message: In-person Meeting Updated",
+   "what": "A short green message at the top after you save a change to an in-person meeting.",
+   "state": "built",
+   "need": "redraw",
+   "launch": true,
+   "draw": [
+    "The message"
+   ],
+   "rules": [
+    "It looks like the message after creating a meeting."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the message after creating a meeting",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/in-person-meeting-updated-01-computer.png",
+     "caption": "\"In-person Meeting Updated\" at the top of the calendar",
+     "device": "computer"
+    }
+   ],
+   "note": "Ships as built; the new design can come after launch. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.22.02.35",
+   "slug": "invitation-email",
+   "title": "Email: invitation with a calendar file",
+   "what": "People who are invited to a planned call get an email. A file in it adds the meeting to their own calendar.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "New invitation",
+    "The meeting changed",
+    "The meeting was cancelled",
+    "Each on a phone"
+   ],
+   "rules": [
+    "Every invited person gets the email (planned, not confirmed).",
+    "The calendar file is attached to each of the three emails."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "The answer yes or no inside ICE has its own part."
+  },
+  {
+   "id": "ICE-01.22.02.36",
+   "slug": "member-left-notice",
+   "title": "Notice: calls cancelled because someone left",
+   "what": "When a person leaves the organisation, the calls they planned are cancelled. The invited people are told.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The notice for invited people",
+    "The cancelled calls in the list and the history"
+   ],
+   "rules": [
+    "The calls the person planned are cancelled.",
+    "Everyone who was invited is told."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the Scheduled and History lists with their status chips",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534"
+    }
+   ],
+   "questions": [
+    "Should the notice say why the call is cancelled, or only that it is?"
+   ],
+   "pictures": [],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.36",
+   "slug": "people-on-one-date",
+   "title": "Repeating event: other people on one date",
+   "what": "The owner adds someone to just one date of a repeating event, for example a guest for one week.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The people field in the form for one date",
+    "A line that says the change is for this date only"
+   ],
+   "rules": [
+    "Someone can be added to a single date, and the other dates keep their people.",
+    "Only the owner can change the people."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the form that plans a meeting, with its people field",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the drawer of a meeting with its people",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/people-on-one-date-01-computer.png",
+     "caption": "The people field \"Required Attendance\" in the form for a whole series. The form for one date needs it too.",
+     "device": "computer"
+    }
+   ],
+   "note": "These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.40",
+   "slug": "change-series-from-today",
+   "title": "Repeating event: a new time from today on",
+   "what": "The owner changes the time of a series that began in the past. The new time counts from today on.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A line in the form: the change applies from today on, and past meetings keep the old time"
+   ],
+   "rules": [
+    "Past meetings keep the old time.",
+    "Future meetings get the new time."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the drawer where you edit the series",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256"
+    }
+   ],
+   "questions": [
+    "Is one line in the form enough, or should people confirm it before saving?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/change-series-from-today-01-computer.png",
+     "caption": "A weekly call that began on 2 December, opened on 17 December. The new line belongs in this form.",
+     "device": "computer"
+    }
+   ],
+   "note": "These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.53.04",
+   "slug": "reminder-tick-failed",
+   "title": "Ticking a reminder did not work",
+   "what": "You tick a reminder in the calendar and it cannot be saved. Now nothing happens on screen. A message must say so.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The message after a tick that failed",
+    "A reminder of someone else: you see if it is done, but you cannot tick it"
+   ],
+   "rules": [
+    "After a failure the tick goes back to what is saved.",
+    "Past reminders can be ticked too.",
+    "A task has no tick. It is finished with the Status field in its form.",
+    "Only the owner can tick a reminder."
+   ],
+   "figma": [
+    {
+     "label": "The done switch on a task",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2053-93704"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/reminder-tick-failed-01-computer.png",
+     "caption": "Reminders with an orange tick box, done and not done",
+     "device": "computer"
+    }
+   ],
+   "note": "It can use the same message style as other calendar errors."
+  },
+  {
+   "id": "ICE-01.53.40",
+   "slug": "answer-an-invitation",
+   "title": "Answer an invitation: yes or no",
+   "what": "Someone invited to a meeting answers yes or no. The organiser sees each person's answer.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Yes\" and \"No\" on the item you were invited to",
+    "Your answer, and how to change it",
+    "Each person's answer in the list of guests",
+    "A meeting you declined, in day, week, month and list",
+    "The notice to the organiser"
+   ],
+   "rules": [
+    "The answers are yes and no.",
+    "The person can change the answer.",
+    "The organiser is told."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the notice \"Meeting invitation\", with no buttons",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the drawer of a meeting with its people",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256"
+    }
+   ],
+   "questions": [
+    "For a repeating meeting: does one answer count for all dates, with single dates able to differ? We recommend this. The product owner has not decided yet.",
+    "After a \"No\": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet."
+   ],
+   "pictures": [],
+   "note": "Figma has no design for this. We searched all three files."
+  },
+  {
+   "id": "ICE-01.53.44",
+   "slug": "calendar-form-loading",
+   "title": "Open an event: loading, could not load",
+   "what": "When you open a call, a task or a reminder to edit it, the form first loads. If that fails, it says so.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The form while it loads, with Save and Delete switched off",
+    "Could not load, with \"Try again\" and no form"
+   ],
+   "rules": [
+    "Nothing can be saved before the item has loaded.",
+    "If a later update fails, what the person typed stays.",
+    "The states should look like those on the calls page."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the form drawer",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112"
+    }
+   ],
+   "questions": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calendar-form-loading-01-computer.png",
+     "caption": "The form after it has loaded. The two new states use the same drawer.",
+     "device": "computer"
+    }
+   ],
+   "note": "Figma has no loading or error state for these forms. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.53.46",
+   "slug": "meeting-past-midnight",
+   "title": "A meeting that runs past midnight",
+   "what": "A meeting can go from 23:00 to 01:00. The form says that it ends the next day, and the calendar shows the second part on that day.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "\"Ends the next day\" under the end time",
+    "The second part of the meeting on the next day, in day, week, month and list",
+    "The mistake: start and end are the same time"
+   ],
+   "rules": [
+    "An end earlier than the start means the next day.",
+    "The same start and end time is refused.",
+    "Both parts open the same meeting.",
+    "A meeting that ends at exactly 00:00 shows nothing on the next day."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: Schedule New Meeting",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27144-459351"
+    },
+    {
+     "label": "Nearest frame, not this part itself: Schedule a Meeting",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447423"
+    }
+   ],
+   "questions": [
+    "Are the words \"Ends the next day\" right?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/meeting-past-midnight-01-computer.png",
+     "caption": "The date, start and end fields of a call. The words go under the end time.",
+     "device": "computer"
+    }
+   ],
+   "note": "Figma has no words for this. These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  },
+  {
+   "id": "ICE-01.53.54",
+   "slug": "all-day-row",
+   "title": "Calendar: All-Day row in week and day",
+   "what": "All-day items and items over several days are in a row above the hours. In Figma this row is always empty, and the computer's day view does not have it.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The row in the computer's day view",
+    "One item on one day",
+    "An item over several days, as one bar",
+    "An item that goes on into the next or last week",
+    "Several items, and more than fit",
+    "The row in the calendar drawer",
+    "The row on a phone, day and week"
+   ],
+   "rules": [
+    "Our plan: one bar over the days, one line for each item, a flat edge where it goes on.",
+    "Our plan: the row grows to three lines, then scrolls inside itself.",
+    "The hours must stay reachable on a phone.",
+    "The filters for calls, meetings, tasks and reminders also count for this row.",
+    "A meeting from 23:00 to 01:00 stays among the hours."
+   ],
+   "figma": [
+    {
+     "label": "The week view with an empty All-Day row",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2017-91740"
+    },
+    {
+     "label": "The day view, without the row",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95079"
+    },
+    {
+     "label": "The calendar drawer with an empty row",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25602-479656"
+    },
+    {
+     "label": "The phone's day view with the row",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42688-311295"
+    },
+    {
+     "label": "The phone's week view with the row",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42637-313546"
+    }
+   ],
+   "questions": [
+    "Do you agree with one bar per item and at most three lines before it scrolls?",
+    "The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/all-day-row-01-computer.png",
+     "caption": "The week view now, with no All-Day row",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/all-day-row-02-computer.png",
+     "caption": "The day view now, with no All-Day row",
+     "device": "computer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ICE-01.53.55",
+   "slug": "items-over-several-days",
+   "title": "Calendar: items over several days in month and list",
+   "what": "An item from Friday to Tuesday shows on each of its five days in the month view, the list view and the list beside the month.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "The item on its first, middle and last day, in the month",
+    "The same in the list view",
+    "The same in the list beside the month",
+    "An all-day item, which reads \"All day\" in place of an hour"
+   ],
+   "rules": [
+    "Our plan: the normal chip or row repeats on each day, with no bar across the days.",
+    "Our plan: the first day shows the start hour, the last day the end hour, and the days between read \"All day\".",
+    "On a full day the item counts in \"more\", as others do.",
+    "Pressing it on any day opens the same item."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame, not this part itself: the month view, one-day items only",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453"
+    },
+    {
+     "label": "Nearest frame, not this part itself: the list view, one-day items only",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775"
+    }
+   ],
+   "questions": [
+    "Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/items-over-several-days-01-computer.png",
+     "caption": "The month view and the list beside it, with one-day items only",
+     "device": "computer"
+    }
+   ],
+   "note": "These calendar pictures were taken with a stand-in font; the real site uses Poppins."
+  }
+ ]
+}

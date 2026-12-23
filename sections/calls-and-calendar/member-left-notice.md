@@ -1,0 +1,32 @@
+# Notice: calls cancelled because someone left
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please draw** · Not built yet · Needed for launch
+
+When a person leaves the organisation, the calls they planned are cancelled. The invited people are told.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notice%3A%20calls%20cancelled%20because%20someone%20left&part=ICE-01.22.02.36%20Notice%3A%20calls%20cancelled%20because%20someone%20left)
+
+## Screens and states to draw
+
+- The notice for invited people
+- The cancelled calls in the list and the history
+
+## Rules the design must follow
+
+- The calls the person planned are cancelled.
+- Everyone who was invited is told.
+
+## Questions for you
+
+- Should the notice say why the call is cancelled, or only that it is?
+
+## In Figma
+
+- [Nearest frame, not this part itself: the Scheduled and History lists with their status chips](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.22.02.36</sub>

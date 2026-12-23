@@ -1,0 +1,32 @@
+# Missed-calls count in the side menu
+
+[All sections](../../README.md) › [ICE Calls and calendar](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A red count beside "ICE Calls" in the side menu shows how many calls you missed. It goes away when you open ICE Calls.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Missed-calls%20count%20in%20the%20side%20menu&part=ICE-01.22.02.01%20Missed-calls%20count%20in%20the%20side%20menu)
+
+> Ships as built; the new design can come after launch.
+
+## Screens and states to draw
+
+- The count on the menu entry
+- The entry with no count
+- The count on a phone, where the menu is closed
+
+## Rules the design must follow
+
+- Opening ICE Calls clears the count.
+- It also clears for a Nomad (a person with no organisation), whose calls page is empty.
+- It should match the counts on Messages and Emails.
+
+## What it looks like today
+
+**The side menu. Messages and Emails show the count style; ICE Calls is open, so it has no count.** (computer)
+
+<img src="../../pictures/calls-and-calendar/missed-calls-badge-01-computer.png" alt="The side menu. Messages and Emails show the count style; ICE Calls is open, so it has no count.">
+
+---
+<sub>Our list number: ICE-01.22.02.01</sub>

@@ -1,0 +1,30 @@
+# Collaboration pages for a Nomad, before they are ready
+
+[All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+A Nomad is a person who uses ICE without an organisation. The Collaboration zone is the area with contacts, messages, email, calls and groups. A Nomad sees this page wherever the real page is not ready yet.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready&part=ICE-01.12.15%20Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready)
+
+## Screens and states to draw
+
+- The "coming soon" page with the side menu
+- The same page on a phone
+
+## Rules the design must follow
+
+- The real pages for Nomads come before launch. This page is only for one that is not ready.
+- A Nomad has no M.I. (Management Information, the page with counts of calls and messages).
+
+## In Figma
+
+- [Nomad My Hub, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
+- [Nomad My Hub, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145)
+- [All empty pages](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.12.15</sub>

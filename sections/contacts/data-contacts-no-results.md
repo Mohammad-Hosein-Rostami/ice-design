@@ -1,0 +1,29 @@
+# Data Contacts: search finds nothing
+
+[All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
+
+**Please redesign** · Built with our own simple design · Needed for launch
+
+Data Contacts are private records a person keeps about people who may not use ICE. This shows when a search or a filter matches no record.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20search%20finds%20nothing&part=ICE-01.56.12%20Data%20Contacts%3A%20search%20finds%20nothing)
+
+## Screens and states to draw
+
+- Search finds nothing
+- Filters match nothing, with a way to clear them
+
+## Rules the design must follow
+
+- It must look different from the first-use page, which invites people to add their first contact.
+- A search can be up to 200 characters.
+
+## In Figma
+
+- [Nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14246-390081)
+- [First-use page, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.56.12</sub>
