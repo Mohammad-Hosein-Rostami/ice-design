@@ -8,7 +8,7 @@ The host presses three dots beside a name and chooses what to do with this perso
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Menu%20on%20a%20person%20in%20the%20people%20list&part=Menu%20on%20a%20person%20in%20the%20people%20list)
 
-> The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch.
+> The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch. Built today: "Pin for me" and "Spotlight for everyone" are built but switched off, so a normal participant has no menu for now.
 
 ## Screens and states to draw
 

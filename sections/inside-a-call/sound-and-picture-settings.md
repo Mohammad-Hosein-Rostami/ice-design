@@ -8,7 +8,7 @@ The panel "Setting" in the More menu. It has more rows for sound and picture tha
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Settings%3A%20sound%20and%20picture&part=ICE-01.22.02.24%20Settings%3A%20sound%20and%20picture)
 
-> The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming.
+> The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: the caption tab is built but switched off, so two tabs show: sound and picture.
 
 ## Screens and states to draw
 

@@ -8,7 +8,7 @@ On a narrow screen the call follows the phone design. Some screens and menus hav
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20call%20on%20a%20phone%3A%20what%20the%20phone%20frames%20do%20not%20show&part=A%20call%20on%20a%20phone%3A%20what%20the%20phone%20frames%20do%20not%20show)
 
-> The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming.
+> The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: captions are built but switched off.
 
 ## Screens and states to draw
 

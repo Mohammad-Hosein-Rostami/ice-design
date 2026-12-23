@@ -8,7 +8,7 @@ The three dots in the bar open a short menu.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=More%20menu%20in%20a%20call&part=ICE-01.53.13%20More%20menu%20in%20a%20call)
 
-> Our choice so far: calls have no "Report a problem" and no "Help Center" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch.
+> Our choice so far: calls have no "Report a problem" and no "Help Center" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch. Built today: recording, captions and the live transcript are built but switched off, so the pictures of the menu do not show them.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
 

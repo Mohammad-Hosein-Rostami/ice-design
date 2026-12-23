@@ -606,7 +606,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Our choice so far: calls have no \"Report a problem\" and no \"Help Center\" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch.",
+   "note": "Our choice so far: calls have no \"Report a problem\" and no \"Help Center\" of their own, because the general support form does this. Figma draws both, so please take them out. An open point for the product owner: he asked to keep the call features that Figma draws, so he should confirm that these two go. Recording and captions are not shown yet; they are planned for launch. Built today: recording, captions and the live transcript are built but switched off, so the pictures of the menu do not show them.",
    "size": "small",
    "kind": "detail"
   },
@@ -1332,7 +1332,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch.",
+   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch. Built today: \"Download Attendance List\" is built but switched off.",
    "size": "full"
   },
   {
@@ -1372,7 +1372,7 @@
     "Should \"Remove from Meeting\" and \"Block from Call\" ask \"are you sure?\" first?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch.",
+   "note": "The product owner chose this on purpose: the owner of the meeting can never be removed or blocked, and a co-host is only someone who was made one. Our choice so far: a co-host cannot act on another co-host. Figma has three lines; the others are ours. Pin and spotlight are not shown yet; they are planned for launch. Built today: \"Pin for me\" and \"Spotlight for everyone\" are built but switched off, so a normal participant has no menu for now.",
    "size": "full"
   },
   {
@@ -1569,7 +1569,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the settings in a call have only sound, picture and caption, and no meeting tab. The host's settings are in the people panel. Figma draws mute, microphone, volume, speaker, noise suppression, echo cancellation, turn video off, preview, camera and quality; the rows listed here are ours. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: the caption tab is built but switched off, so two tabs show: sound and picture.",
    "size": "full"
   },
   {
@@ -2001,7 +2001,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: captions are built but switched off.",
    "size": "full"
   },
   {
