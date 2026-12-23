@@ -17,7 +17,7 @@ A Collab Group is a group of ICE users who work together. In the edit panel, "Ad
 - The menu of an admin: take the admin role away
 - The question before a member is removed. Not built: today the member goes at once
 - The question before the admin role is taken away. Not built
-- Some members could not be removed: who, and why. Not built
+- Some members could not be removed: a message names them and says that the rest is saved. Not built
 - Short messages (toasts) for removed, made admin and no longer admin. No words yet
 - The same on a phone
 

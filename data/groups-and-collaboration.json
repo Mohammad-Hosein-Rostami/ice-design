@@ -107,6 +107,7 @@
    ],
    "rules": [
     "When more groups cannot load, the groups on the page stay and a message with Try again shows under them.",
+    "While a search runs, the groups already on the page stay under a spinner.",
     "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.",
     "Only the members of a hidden group can see it.",
     "Uses the shared look of the section Shared pieces."
@@ -460,7 +461,7 @@
    "launch": true,
    "draw": [
     "A search or filter found nothing. This is not the same as an empty list",
-    "Announcements: no announcements yet",
+    "Announcements: no current announcements, and no archived ones",
     "Shared Media: no files yet",
     "\"Choose members\": nobody matches",
     "Joined, Waiting and Declined: an empty list each",
@@ -469,7 +470,7 @@
    ],
    "rules": [
     "Each list has its own sentence, as you drew it. The button \"See Examples\" is only on an empty My Groups, as in the frames we could read.",
-    "A search with no result has different words from a list that is really empty.",
+    "A search with no result has different words from a list that is really empty. They are the same words as in Data Contacts.",
     "Uses the shared look of the section Shared pieces."
    ],
    "figma": [
@@ -520,7 +521,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan the same examples with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link."
+   "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link."
   },
   {
    "id": "ICE-01.57.07",
@@ -797,7 +798,7 @@
     "The menu of an admin: take the admin role away",
     "The question before a member is removed. Not built: today the member goes at once",
     "The question before the admin role is taken away. Not built",
-    "Some members could not be removed: who, and why. Not built",
+    "Some members could not be removed: a message names them and says that the rest is saved. Not built",
     "Short messages (toasts) for removed, made admin and no longer admin. No words yet",
     "The same on a phone"
    ],

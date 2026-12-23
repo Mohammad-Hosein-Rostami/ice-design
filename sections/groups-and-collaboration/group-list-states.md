@@ -24,6 +24,7 @@ A Collab Group is a group of ICE users who work together. These are the states o
 ## Rules the design must follow
 
 - When more groups cannot load, the groups on the page stay and a message with Try again shows under them.
+- While a search runs, the groups already on the page stay under a spinner.
 - The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.
 - Only the members of a hidden group can see it.
 - Uses the shared look of the section Shared pieces.
