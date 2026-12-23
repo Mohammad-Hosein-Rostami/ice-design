@@ -625,7 +625,15 @@
     "Time Table page for a teacher, a pupil and a parent",
     "Time Table with no lessons",
     "Loading state of the School pages",
-    "Empty state of the School pages",
+    "Empty state of the School pages, one sentence for each of these groups:",
+    "Dashboards: Pupils, Teachers, Staff, School Notices, Intervention, School Calendar, the My Hub tabs and the three task lists",
+    "Form Groups: the list, seating, attendance, notices and their archive",
+    "Attendance: Arrivals, Pupils, Detention, Parent Requests",
+    "Behaviour: every list, and the Summary with no numbers",
+    "Payments: payments, waiting payments, no saved card, refunds",
+    "Documents: Templates, Drafts, Saved, Archived, Sent, Signed",
+    "Clubs, Events, Room Booking, Store, and an empty cart",
+    "A search or filter that finds nothing",
     "Could not load, with Try again",
     "Loading, empty and could not load for the first page of each role"
    ],
@@ -702,13 +710,291 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Your School file already covers most School pages. Only the Time Table page and the loading, empty and error states have no frame. The School screens in ICE today show sample data only, and Time Table is an empty page.",
+   "note": "Your School file already covers most School pages. This part holds the Time Table page and the loading, empty and error states; the parts after it hold the other gaps. The School screens in ICE today show sample data only, and Time Table is an empty page.",
    "also": [
     "ICE-01.46",
     "ICE-01.46.01",
     "ICE-01.46.02",
     "ICE-01.46.03"
    ]
+  },
+  {
+   "id": "ICE-01.46.09",
+   "slug": "school-on-a-phone",
+   "title": "School on a phone",
+   "what": "ICE also runs in a phone browser. The School pages are drawn for a computer; on a phone they only shrink today.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Wide tables as cards or short rows: Pupils, Behaviour, Payments",
+    "The seating plan, where a teacher drags pupils to desks",
+    "The calendar",
+    "The charts on Behaviour Summary and My Hub",
+    "The row of filters",
+    "The School menu"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "Must work from 360 px wide.",
+    "No page may scroll sideways."
+   ],
+   "figma": [
+    {
+     "label": "My Hub of a teacher, on a computer",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370586"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We found no phone frame of a School page."
+  },
+  {
+   "id": "ICE-01.46.01",
+   "slug": "school-messages",
+   "title": "School: short messages after an action",
+   "what": "A short message (a toast) tells the person that something was saved, sent or answered. Almost all School forms say nothing today.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Built today, the only one: \"Detention Created\"",
+    "People: a pupil, teacher or staff member added; a CSV file of people uploaded",
+    "Intervention: added, updated, completed, deleted",
+    "School Notices: added, edited; a My Hub task completed",
+    "Form Groups: seating plan saved, attendance taken",
+    "Parent Requests: accepted, declined, message sent",
+    "Behaviour: point, merit, Grade 1, incident, detention, suspension, exclusion and note added",
+    "Payments: card added, card deleted, card set as default, refund requested",
+    "Refunds: approved, rejected, partly refunded, passed on, report downloaded",
+    "Events, Store and Room Booking: event created, item added, room added, room booked",
+    "Each of them when it fails"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "Green for done, red for failed.",
+    "They use the shared toast look in the section Shared pieces."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "Only the texts are needed. They are not written yet; please suggest them."
+  },
+  {
+   "id": "ICE-01.46.03",
+   "slug": "school-questions",
+   "title": "School: questions before something is deleted or changed",
+   "what": "A small window asks the person to confirm before something is deleted or changed.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Delete a saved card, red: \"Are You sure You want to delete Card?\"",
+    "Make a card the default, orange: \"Are you sure you want to set this as the default?\"",
+    "Delete an intervention, red: \"Are You sure You want to delete ?\" (the name is missing, our fault)",
+    "Each has the buttons \"No\" and \"Yes\"",
+    "Planned: remove a pupil from a desk",
+    "Planned: reject a refund",
+    "Planned: decline a parent's request",
+    "Planned: leave a half-filled form or seating plan"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "Red for deleting, orange for a change that can be undone.",
+    "They use the shared question window in the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Small window in Payments, perhaps one of these",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.02",
+   "slug": "school-door-opened",
+   "title": "School: open the school door",
+   "what": "On the Arrivals page a staff member presses \"Door Access\" to open the school door from ICE.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Built: window \"Door Opened\" with a green tick",
+    "Planned: a question before the door opens",
+    "Planned: opening, please wait",
+    "Planned: the door could not be opened"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "No door is connected yet; the window shows at once."
+   ],
+   "figma": [
+    {
+     "label": "Arrivals page",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.02",
+   "slug": "school-pupil-tabs",
+   "title": "School: Holidays and Study Progress of a pupil",
+   "what": "The page of one pupil has four tabs. Personal Info and Attendance have content; Holidays and Study Progress are empty today.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Tab \"Holidays\"",
+    "Tab \"Study Progress\"",
+    "Both tabs with nothing to show",
+    "The same two tabs in the narrow \"Pupil Details\" side panel of the seating plan"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it."
+   ],
+   "figma": [
+    {
+     "label": "Pupil details",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8758-102507"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.02",
+   "slug": "school-behaviour-panels",
+   "title": "School: the notes panel and the filter panels of Behaviour",
+   "what": "Side panels on the Behaviour pages: one to add a note about a pupil, and a filter on six pages. We copied their look from your panels for Points and Merits.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Add Notes: \"Pupil\", \"Reason\", \"Add Point\", \"Add Merit (Optional)\", \"Add Grade 1's\", \"Add Positive Incident\", \"Add Negative Incident\", button \"Confirm\"",
+    "Filter of Notes and Internal Exclusions: \"Start Date\", \"End Date\", button \"Filter\"",
+    "Filter of Positive Incidents, Negative Incidents and Suspensions: the same, plus \"Academic Years\" and \"Demographics\"",
+    "Filter of Permanent Exclusions: not built yet"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it."
+   ],
+   "figma": [
+    {
+     "label": "Notes page",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9288-78259"
+    },
+    {
+     "label": "Add panel of Points",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665"
+    },
+    {
+     "label": "Filter of Points",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9130-67682"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.03",
+   "slug": "school-payment-result",
+   "title": "School: payment done, and payment failed",
+   "what": "A parent pays for their child: they open a waiting payment, choose a card and press \"Pay Now\". A window then shows the result.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Built: \"Payment Confirmed\" with a green tick",
+    "Planned: paying, please wait",
+    "Planned: the card was refused",
+    "Planned: the bank asks for a check",
+    "Planned: already paid",
+    "Planned: the receipt"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "Only parents pay, and only for their own children.",
+    "No real payment happens yet."
+   ],
+   "figma": [
+    {
+     "label": "Payment panels",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650"
+    },
+    {
+     "label": "Small window in Payments",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.03",
+   "slug": "school-document-versions",
+   "title": "School: choose a version of a document",
+   "what": "A document card can say \"3 versions\". A click on it opens a window where the person chooses one.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "One tile per version, with its name and \"PDF\" in red",
+    "A title for the window; it has none today",
+    "What tells the versions apart, for example the date",
+    "On a phone"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it."
+   ],
+   "figma": [
+    {
+     "label": "Documents",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297"
+    },
+    {
+     "label": "Documents, second section",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "ICE-01.46.06",
+   "slug": "school-parent-without-a-child",
+   "title": "School: a parent who is not linked to a pupil yet",
+   "what": "A parent opens School before the school has linked them to their child.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The first page with nothing to show, and what the parent can do or wait for",
+    "On a phone"
+   ],
+   "rules": [
+    "School is hidden at launch and built after it.",
+    "A parent sees only their own children.",
+    "What this page says is decided when the School work starts."
+   ],
+   "figma": [
+    {
+     "label": "My Hub of a parent",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7190-371153"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": ""
   },
   {
    "id": "ICE-01.12.03",

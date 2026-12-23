@@ -1712,6 +1712,39 @@
    "note": "The words are not written yet. Open for the product owner: may an Admin Controller withdraw a nomination at launch? The plan is yes."
   },
   {
+   "id": "ICE-01.09.34",
+   "slug": "nominations-on-my-hub",
+   "title": "My Hub: nobody accepted to be the Admin Controller",
+   "what": "An Admin Controller is the person who runs an organisation in ICE. The Authorised Person, who registered the organisation, names one. When nobody accepts in time, the Authorised Person sees it on My Hub and can repair it there.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "A card on My Hub with the person who was named, the date, and \"open\" or \"expired\"",
+    "Actions: send again, take back, and name someone else",
+    "Name someone else: a small form with name and email",
+    "Nobody is named at all",
+    "Short messages (toasts) after each action",
+    "It failed, with the reason",
+    "Loading, and could not load with \"Try again\"",
+    "All of these on a phone"
+   ],
+   "rules": [
+    "Only the Authorised Person of an organisation that still has no Admin Controller sees it.",
+    "The emails about an expired nomination and about nobody named lead here.",
+    "Uses the shared look of the section Shared pieces."
+   ],
+   "figma": [
+    {
+     "label": "Resend email window, on the page where the first Admin Controller is named",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=993-49663"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We found no frame for this card. The texts are not written yet; please suggest them."
+  },
+  {
    "id": "ICE-01.09.32",
    "slug": "password-again-for-admin-rights",
    "title": "Password again before giving admin rights",

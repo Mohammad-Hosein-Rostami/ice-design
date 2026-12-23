@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-23**: School checked: nine new parts, all for after launch. Also new for launch: My Hub when nobody accepted to be the Admin Controller.
 - **2026-12-23**: every screen checked, down to the small windows and short messages. New sections: Shared pieces, Inside a call, ICE staff dashboard, Emails and notifications. Many new parts in all the others.
 - **2026-12-23**: added Portal shell, My Hub and Help; Organisation setup and Admin Control.
 - **2026-12-23**: added ICE Cloud, Nomad and School; Billing and support tools; Phone apps.

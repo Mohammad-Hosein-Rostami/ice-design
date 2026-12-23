@@ -13,8 +13,8 @@ Setting up an organisation needs a computer or a tablet, so a person can send th
 - Registration link: subject "Register your organisation on ICE"; text "Open this link on a computer or tablet to register your organisation: [link] If you did not ask for it, ignore this email."; Planned: the link becomes a button "Register your Organisation"
 - Continue the set-up: subject "Continue setting up [organisation] on a computer or tablet"; text "Hello [name], open this link on a computer or tablet to continue setting up [organisation]: [link] The link works once and expires in 10 minutes. If you did not ask for it, ignore this email."; Planned: the link becomes a button "Continue Setup"
 - Admin Controller is active: subject "Admin Controller is active for [organisation]"; text "Hello [name], [person] ([email]) is now an Admin Controller for [organisation]."
-- Nomination expired: subject "Admin Controller nomination expired for [organisation]"; text "Hello [name], the Admin Controller nomination for [person] ([email]) on [organisation] expired."; Planned: two buttons, "Resend" and "Revoke"
-- Nobody nominated: subject "No pending Admin Controller nominations for [organisation]"; text "Hello [name], [organisation] has no pending Admin Controller nominations and still no live Admin Controller."; Planned: button "Issue a new nomination"
+- Nomination expired: subject "Admin Controller nomination expired for [organisation]"; text "Hello [name], the Admin Controller nomination for [person] ([email]) on [organisation] expired."; Planned: a button that opens My Hub, where the person can send the nomination again or take it back
+- Nobody nominated: subject "No pending Admin Controller nominations for [organisation]"; text "Hello [name], [organisation] has no pending Admin Controller nominations and still no live Admin Controller."; Planned: a button that opens My Hub, where the person can name someone
 
 ## Rules the design must follow
 

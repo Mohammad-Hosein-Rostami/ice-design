@@ -1,0 +1,33 @@
+# School: the notes panel and the filter panels of Behaviour
+
+[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+
+**Please draw** · Built with our own simple design · After launch
+
+Side panels on the Behaviour pages: one to add a note about a pupil, and a filter on six pages. We copied their look from your panels for Points and Merits.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20the%20notes%20panel%20and%20the%20filter%20panels%20of%20Behaviour&part=ICE-01.46.02%20School%3A%20the%20notes%20panel%20and%20the%20filter%20panels%20of%20Behaviour)
+
+> We looked for a frame by name only. If you already drew it, tell us where.
+
+## Screens and states to draw
+
+- Add Notes: "Pupil", "Reason", "Add Point", "Add Merit (Optional)", "Add Grade 1's", "Add Positive Incident", "Add Negative Incident", button "Confirm"
+- Filter of Notes and Internal Exclusions: "Start Date", "End Date", button "Filter"
+- Filter of Positive Incidents, Negative Incidents and Suspensions: the same, plus "Academic Years" and "Demographics"
+- Filter of Permanent Exclusions: not built yet
+
+## Rules the design must follow
+
+- School is hidden at launch and built after it.
+
+## In Figma
+
+- [Notes page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9288-78259)
+- [Add panel of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665)
+- [Filter of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9130-67682)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.46.02</sub>

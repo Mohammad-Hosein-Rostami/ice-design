@@ -3,7 +3,7 @@
 Every part of ICE that has no Figma design: what we designed ourselves, and what we will design next. Each part has
 its own page with what it does, the screens to draw, the rules, Figma links, and pictures where we have them.
 
-**Every screen, dialog and message of ICE on the web is in. Still to come: a full check of the School pages and of the phone apps.**
+**Every screen, dialog and message of ICE on the web is in. Still to come: a full check of the phone apps.**
 
 [راهنمای فارسی](README.fa.md) · [What is new](NEWS.md)
 
@@ -14,18 +14,18 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 20 | 20 | 16 | 11 |
 | [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 27 |
 | [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 27 | 27 | 23 | 15 |
-| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 42 | 42 | 38 | 2 |
+| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 43 | 43 | 39 | 2 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 44 | 44 | 43 | 6 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 24 |
 | [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 0 |
 | [Messages and Email](sections/messages-and-email/README.md) | 43 | 43 | 40 | 5 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 0 |
-| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 30 | 30 | 25 | 1 |
+| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 39 | 39 | 25 | 1 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 2 |
 | [Phone apps](sections/phone-apps/README.md) | 2 | 2 | 0 | 0 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
-| **All** | **463** | **463** | **405** | **107** |
+| **All** | **473** | **473** | **406** | **107** |
 <!-- /table -->
 
 ## How it works

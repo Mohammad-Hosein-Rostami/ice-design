@@ -1,0 +1,32 @@
+# School: open the school door
+
+[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+
+**Please draw** · Built with our own simple design · After launch
+
+On the Arrivals page a staff member presses "Door Access" to open the school door from ICE.
+
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20open%20the%20school%20door&part=ICE-01.46.02%20School%3A%20open%20the%20school%20door)
+
+> We looked for a frame by name only. If you already drew it, tell us where.
+
+## Screens and states to draw
+
+- Built: window "Door Opened" with a green tick
+- Planned: a question before the door opens
+- Planned: opening, please wait
+- Planned: the door could not be opened
+
+## Rules the design must follow
+
+- School is hidden at launch and built after it.
+- No door is connected yet; the window shows at once.
+
+## In Figma
+
+- [Arrivals page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551)
+
+*No picture yet.*
+
+---
+<sub>Our list number: ICE-01.46.02</sub>

@@ -8,14 +8,22 @@ The part of ICE for schools: staff, teachers, parents and pupils each get their 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%20and%20Time%20Table&part=ICE-01.46.06%20School%20and%20Time%20Table)
 
-> Your School file already covers most School pages. Only the Time Table page and the loading, empty and error states have no frame. The School screens in ICE today show sample data only, and Time Table is an empty page.
+> Your School file already covers most School pages. This part holds the Time Table page and the loading, empty and error states; the parts after it hold the other gaps. The School screens in ICE today show sample data only, and Time Table is an empty page.
 
 ## Screens and states to draw
 
 - Time Table page for a teacher, a pupil and a parent
 - Time Table with no lessons
 - Loading state of the School pages
-- Empty state of the School pages
+- Empty state of the School pages, one sentence for each of these groups:
+- Dashboards: Pupils, Teachers, Staff, School Notices, Intervention, School Calendar, the My Hub tabs and the three task lists
+- Form Groups: the list, seating, attendance, notices and their archive
+- Attendance: Arrivals, Pupils, Detention, Parent Requests
+- Behaviour: every list, and the Summary with no numbers
+- Payments: payments, waiting payments, no saved card, refunds
+- Documents: Templates, Drafts, Saved, Archived, Sent, Signed
+- Clubs, Events, Room Booking, Store, and an empty cart
+- A search or filter that finds nothing
 - Could not load, with Try again
 - Loading, empty and could not load for the first page of each role
 
