@@ -18,6 +18,11 @@ The ICE Contacts and Data Contacts pages and their windows, such as the card det
 - Sharing window, with its two halves under each other
 - Question before removing a card
 - Data Contacts table: scrolls sideways, or becomes cards
+- Several cards of one person: below each other
+- Preview of an uploaded contacts file: the table scrolls sideways inside its window
+- A window with the on-screen keyboard open, and on a phone held sideways
+- The page for scanning a QR code: the camera frame shrinks with the screen
+- Title, bell and switch of New Card Requests on a narrow screen
 
 ## Rules the design must follow
 
@@ -28,6 +33,10 @@ The ICE Contacts and Data Contacts pages and their windows, such as the card det
 - Every button that is only an icon needs a text label for screen readers.
 - All windows can be used with a keyboard.
 - Text and colours follow the WCAG 2.2 AA accessibility standard.
+- Planned: a window keeps its Figma size where it fits. On a smaller screen it leaves 16 pixels free on the left and right.
+- Planned: the top and the buttons of a window stay in view; the part between them scrolls.
+- Planned: long button texts wrap or stack. They are never cut.
+- Planned: the Data Contacts table scrolls sideways inside its own box, and its filters stand below each other.
 
 ## Questions for you
 
@@ -46,4 +55,4 @@ The ICE Contacts and Data Contacts pages and their windows, such as the card det
 *No picture yet.*
 
 ---
-<sub>Our list number: ICE-01.52.13.01</sub>
+<sub>Our list number: ICE-01.52.13.01, ICE-01.52.13.03, ICE-01.52.13.04</sub>
