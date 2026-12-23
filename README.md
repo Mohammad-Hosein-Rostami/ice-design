@@ -3,7 +3,7 @@
 Every part of ICE that has no Figma design: what we designed ourselves, and what we will design next. Each part has
 its own page with what it does, the screens to draw, the rules, Figma links, and pictures where we have them.
 
-**Every screen, dialog and message of ICE on the web is in. Still to come: a full check of the phone apps.**
+**Every screen, dialog and message of ICE without a Figma design is in, for the web and for the phone apps. New ones are added as we design them.**
 
 [راهنمای فارسی](README.fa.md) · [What is new](NEWS.md)
 
@@ -22,10 +22,10 @@ its own page with what it does, the screens to draw, the rules, Figma links, and
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 0 |
 | [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 39 | 39 | 25 | 1 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 2 |
-| [Phone apps](sections/phone-apps/README.md) | 2 | 2 | 0 | 0 |
+| [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 0 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 25 | 25 | 19 | 0 |
-| **All** | **473** | **473** | **406** | **107** |
+| **All** | **512** | **512** | **406** | **107** |
 <!-- /table -->
 
 ## How it works

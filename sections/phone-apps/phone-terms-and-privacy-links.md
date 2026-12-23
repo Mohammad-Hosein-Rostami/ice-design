@@ -8,11 +8,11 @@ The phone apps mention the terms and the privacy policy when someone creates an 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Links%20to%20the%20terms%20and%20the%20privacy%20policy&part=ICE-01.29%20Links%20to%20the%20terms%20and%20the%20privacy%20policy)
 
-> The phone apps show the text today without links. What we miss is the look of a link inside these texts.
+> The phone apps show the text today without links. The line on the form is drawn; the look of a link inside it and the opened page are missing.
 
 ## Screens and states to draw
 
-- Create account form with the two links
+- Create account form with the two links. The line today: "By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy"
 - Notice that a call is recorded, with the links
 - The page with the full text, opened on a phone
 
@@ -21,6 +21,8 @@ The phone apps mention the terms and the privacy policy when someone creates an 
 - The phone apps come after the web launch.
 - There is one Terms text and one Privacy Policy for all of ICE.
 - The links open the public page with these texts.
+- The app stores need a privacy page that people can open.
+- On the website, section "Portal shell, My Hub and Help": see "Terms and Privacy page".
 
 ## In Figma
 

@@ -3,21 +3,62 @@
  "order": 11,
  "parts": [
   {
+   "id": "ICE-01.14.01",
+   "slug": "phone-first-page-sign-in",
+   "title": "Signing in: the first page, and the way to the browser and back",
+   "what": "The first page of the Android app when nobody is signed in. The person goes on with a saved account, signs in or makes an account in the phone's browser, or uses the forms inside the app. The iPhone app has no such page: it opens the drawn sign-in form.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "First page, no saved account: \"Welcome to ICE\" / \"Choose how to sign in. Your OAuth password stays in the browser.\", with \"Sign in with OAuth\", \"Create Account\" and \"Use in-app login / register\"",
+    "First page, with a saved account: \"A saved OAuth session is on this device. Continue with it, sign in as someone else, or use in-app login.\", with \"Continue with current OAuth account\" and \"Sign in as a different OAuth user\"",
+    "Other texts of this page: \"Sign In\", \"Use in-app login\", \"Create account in-app\", and the last line \"Pick an option on every launch — no automatic sign-in\"",
+    "The link \"Use browser sign-in\" on the form inside the app",
+    "While the browser opens: \"Opening ICE sign-in…\"",
+    "Back in the app without signing in: \"Sign-in was not completed\"",
+    "Back in the app, but signing in failed: needs a plain text; today it is a technical one",
+    "The same steps on iPhone (not built)"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Planned: both apps open ICE's own sign-in page in the phone's browser, and then come back to the app.",
+    "With the browser there is one sign-in for the website and the apps, and nobody types a password inside the app.",
+    "The word \"OAuth\" means nothing to people. The page needs plain words.",
+    "In the browser, a page asks whether the app may use the person's ICE account. That page has its own part.",
+    "On the website, section \"Sign-in and sign-up\": see \"Permission page for the phone apps\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the drawn sign-in form. It has no page to choose how to sign in",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320"
+    }
+   ],
+   "questions": [
+    "How should the page look with as few choices as possible, for example one \"Sign in\" button and one \"Create account\" button?"
+   ],
+   "pictures": [],
+   "note": "It is not confirmed yet that both apps use the browser. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
    "id": "ICE-01.33",
    "slug": "phone-sign-in-code",
    "title": "Sign-in code from an authenticator app",
-   "what": "When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds.",
+   "what": "When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds. The phone frames show only codes sent by email or text message.",
    "state": "not-built",
    "need": "draw",
    "launch": false,
    "draw": [
     "Enter the code from the authenticator app",
     "Wrong code",
-    "Message that says to open the authenticator app"
+    "Message that says to open the authenticator app",
+    "The code is being checked"
    ],
    "rules": [
     "The phone apps come after the web launch.",
-    "The second step uses an authenticator app only; no code is sent by email or SMS."
+    "The second step uses an authenticator app only; no code is sent by email or SMS.",
+    "The step works the same way as on the website.",
+    "On the website, section \"Sign-in and sign-up\": see \"Authenticator app code and backup code\"."
    ],
    "figma": [
     {
@@ -39,7 +80,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "It is still open whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait."
+   "note": "It is not confirmed yet whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait."
   },
   {
    "id": "ICE-01.29",
@@ -50,14 +91,16 @@
    "need": "draw",
    "launch": false,
    "draw": [
-    "Create account form with the two links",
+    "Create account form with the two links. The line today: \"By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy\"",
     "Notice that a call is recorded, with the links",
     "The page with the full text, opened on a phone"
    ],
    "rules": [
     "The phone apps come after the web launch.",
     "There is one Terms text and one Privacy Policy for all of ICE.",
-    "The links open the public page with these texts."
+    "The links open the public page with these texts.",
+    "The app stores need a privacy page that people can open.",
+    "On the website, section \"Portal shell, My Hub and Help\": see \"Terms and Privacy page\"."
    ],
    "figma": [
     {
@@ -75,7 +118,1364 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The phone apps show the text today without links. What we miss is the look of a link inside these texts."
+   "note": "The phone apps show the text today without links. The line on the form is drawn; the look of a link inside it and the opened page are missing."
+  },
+  {
+   "id": "",
+   "slug": "phone-sign-in-messages",
+   "title": "Signing in on a phone: messages when it is refused, and \"sign in again\"",
+   "what": "What a person reads when signing in, a code, a new password or a new account is refused, and when their sign-in ends while they use the app. iPhone shows a red ICE toast at the top, and red text under a field that is filled in wrongly. Android shows the phone's own grey message.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Sign-in form, fields, iPhone: \"Email is required\", \"Please enter a valid email address\"",
+    "Sign-in refused, iPhone: \"Invalid email/phone or password\", \"Email not verified\", \"MFA is currently unavailable\", \"An unexpected error occurred\", \"Internal server error. Please try again later\"",
+    "Sign-in refused, Android: \"Enter a valid email address.\", \"Email is not verified yet. Please open the link in your email, then tap Verify.\", \"Network error\", \"Unexpected error\", or only \"HTTP\" with a number",
+    "Asked for a new password, Android: \"If an account exists for that email, a reset link has been sent. Open the link from your email to create a new password.\" A second text says that the link must open in the app; it uses a technical word and needs plain ones",
+    "New password, iPhone: \"Password doesn't meet all requirements\", \"Passwords don't match\"",
+    "Sign-up form refused, iPhone: \"Cannot connect to server. Please check your internet connection\", one \"is required\" line for each empty field, a line for an account that exists already and one for a weak password. Android: \"Network error\" or \"Unexpected error\"",
+    "Signed out while using the app, iPhone: \"Your session expired. Please sign in again.\" in ICE Calls, \"Unauthorized - Please login again\" on other pages",
+    "Signed out, something needs a sign-in, iPhone: \"Please sign in to pick attendees.\", \"Please sign in to schedule a meeting.\", \"Please sign in to see your calendar.\", \"Sign in to ICE Calls first\"",
+    "Signed out, Android: no words yet"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "We suggest: both apps and the website use the same words, because the website already has decided words for the same problems.",
+    "A message about one field stands under that field.",
+    "No code or number such as \"HTTP\" is shown to people.",
+    "\"Sign in again\" is one message with one button.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Session ended: sign in again\".",
+    "On the website, section \"Sign-in and sign-up\": see \"Error messages: sign-in, sign-up, new password, invitations\", \"Sign-in: problems with choosing or asking for a code\", \"New password: after asking, and when it is refused\", \"Sign-up: messages on the forms\" and \"Choosing a password: messages when it is refused\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the section with sign-in on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320"
+    }
+   ],
+   "questions": [
+    "What should a person see when their sign-in ends while they have unsaved work on the screen?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-make-account-on-a-computer",
+   "title": "Notice: make your account on a computer",
+   "what": "Both apps keep a text that sends people to the website to make an account. We found no screen that shows it, and both apps have a sign-up form.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Please wait with drawing. After the decision, only if the notice stays: \"Please go to our website on desktop devices to create an account\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The apps have the sign-up form or this notice, never both."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "It is not decided yet whether this notice stays. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-choose-ecosystem-states",
+   "title": "Choose your ECOSystem: loading, none and could not load",
+   "what": "After signing in, a person who belongs to more than one organisation picks one (ICE calls an organisation an ECOSystem). The list itself is drawn. Waiting, an empty list and a list that could not load are not.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Loading. iPhone: \"Loading microsystems...\", a word people do not know. Android: a round loader with no words",
+    "No organisation to show: no words in either app",
+    "Could not load, with \"Try again\": no words in either app",
+    "A way to sign out in each of these states"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A person with one organisation skips this page.",
+    "Nobody may get stuck here without a way to sign out.",
+    "On the website, section \"Account settings, bell and mini sidebar\": see \"My Memberships: loading, empty and could not load\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the section with sign-in on a phone. We did not check which frame has this list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-hub-and-menus",
+   "title": "My Hub and the menus on a phone: loading, empty and \"coming soon\"",
+   "what": "My Hub is the first page after signing in. My Sidebar and Quick Links are a person's own menus. This part has these places while they load or have nothing, and the pages of the apps that are not ready yet.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "My Hub cards: loading, and could not load. Neither app has a look for them",
+    "My Sidebar with no favourites, Android: \"Use Add to My Sidebar in the zone menu to add favorites.\" iPhone has no text",
+    "Quick Links: loading, and empty",
+    "Coming soon, iPhone: the calendar opened from My Hub. Today: \"No upcoming events\" / \"Tap + to add your first event\"",
+    "Coming soon, Android: the pages \"Communications\" and \"More\". Today: \"Additional features and settings for the collaboration app.\" with \"Get Started\"",
+    "Coming soon, Android: a tab in Add New Card and a tab in the group info that show only their own title",
+    "Coming soon, Android: the Quick Links for Payment and Event"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A part that is not ready says \"coming soon\", in one shared look.",
+    "Loading never looks like an empty page.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Coming soon\".",
+    "On the website, section \"Portal shell, My Hub and Help\": see \"My Hub welcome page\" and \"Quick Links and My Sidebar: loading, failed and empty\"."
+   ],
+   "figma": [
+    {
+     "label": "My Sidebar at first use. We did not check for an empty one",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42888-282271"
+    },
+    {
+     "label": "Nearest frame: My Hub on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46238-305546"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-loading-and-could-not-load",
+   "title": "Loading, \"could not load\" and no internet on a phone",
+   "what": "What every list and page of the phone apps shows while it loads, when it cannot load or save, and when the phone has no internet. Lists of emails and messages can also be pulled down to load again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Loading, both apps: the phone's plain round loader in the middle. iPhone also has a dark cover with the word \"loading\", and \"Loading contacts...\" and \"Loading calendar\". Android has \"Loading calls\" in ICE Calls",
+    "Could not load, iPhone: the phone's own window \"Error\" with one button \"OK\"",
+    "Could not load, Android: a line on the page or a bar, for example \"Failed to load ICE contacts\", \"Failed to load profile\", \"Failed to load my cards\"",
+    "Could not save, Android: for example \"Failed to save permissions\", \"Failed to create card\", \"Failed to update card\", \"Failed to set default card\", \"Failed to update request\"",
+    "Not there any more, Android: \"Card not found\", \"Group not found\"",
+    "iPhone texts that need plain words: \"Invalid URL\", \"No data received\", \"Decoding error:\", \"Access forbidden\", \"Request timeout\"",
+    "No internet, ICE Calls. Android: \"You are offline\" with \"Try again\". iPhone: \"You are offline. Check your connection and try again.\"",
+    "No internet, all other pages: only \"Network error\" on Android and \"No internet connection\" on iPhone, or the loader stays"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Technical words are never shown to people.",
+    "\"Could not load\" has one shared look with \"Try again\".",
+    "We suggest one bar for \"no internet\" in the whole app, because on a phone it is the most common trouble.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Loading: rows, page and button\", \"\"Could not load\": in a page and as a full page\" and \"Offline and reconnecting\"."
+   ],
+   "figma": [
+    {
+     "label": "The loader while signing in",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45891-322043"
+    },
+    {
+     "label": "The loader when the email list is pulled down",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-199528"
+    }
+   ],
+   "questions": [
+    "The website shows grey shapes in the form of the page while it loads. Should the phone apps do the same, or keep a round loader?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-question-windows",
+   "title": "Questions before deleting or leaving: iPhone uses the phone's own window",
+   "what": "Before something is deleted, cleared or left without saving, the app asks first. You drew an ICE window for this. Android uses it; iPhone shows the phone's plain window with other words.",
+   "state": "built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Leave without saving. iPhone: \"Discard Changes?\" / \"Are you sure you want to discard all changes?\" Android: \"Discard Changes\"",
+    "Clear a chat. iPhone: \"Clear Chat\" / \"Are you sure you want to clear all messages in this chat?\" Android: \"Are You Sure You Want to Clear Chat?\"",
+    "Delete a chat, Android: \"Are You Sure You Want to Delete Chat?\"",
+    "Delete a message, iPhone: \"Delete Message\" / \"Are you sure you want to delete this message?\"",
+    "Delete something in the calendar, iPhone: \"Delete this item?\"",
+    "Delete a meeting, iPhone: \"Delete this meeting?\" / \"A repeating meeting is deleted with all its occurrences.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Both apps should use one question window with the same words.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Question window: confirm or cancel\" and \"Warning before leaving with unsaved changes\"."
+   ],
+   "figma": [
+    {
+     "label": "Question before leaving without saving",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42047-295837"
+    },
+    {
+     "label": "Question before deleting",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51171-329395"
+    }
+   ],
+   "questions": [
+    "May iPhone keep the phone's own window, or should both apps use the ICE window you drew? One window makes the apps look alike; the phone's own is what iPhone users know."
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-empty-lists-and-no-result",
+   "title": "Empty lists, and a search that finds nothing, on a phone",
+   "what": "What a list shows when it has nothing in it, and when a search or a filter finds nothing. You drew the empty pages, and Android follows your words. iPhone has its own words and its own card.",
+   "state": "built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Empty lists, Android, as drawn: \"Your Messages is Empty!\", \"Your Emails is Empty!\", \"Your ICE Contacts is Empty!\", \"Your Card Holder is Empty!\", \"Your Card Requests is Empty!\", \"Your Data Contacts is Empty!\"",
+    "Empty lists, iPhone, not as drawn: \"No Messages Found!\", \"No email accounts added yet\", \"No Card Requests Yet!\" / \"You don't have any pending card requests at the moment\", \"No Data Contacts Yet!\", \"No Cards Yet\" / \"Add your first card to get started\", \"No Groups Found!\", \"No Group Invitation Yet!\", \"No Content Yet\"",
+    "Nothing found in the groups, Android: \"No groups match your search or filters\"",
+    "Nothing found in the calls, iPhone: \"No calls match your search.\"",
+    "Nothing found in every other list: needs a text. Today they show the empty text, as if the person had nothing at all"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Each list has one text, the same in both apps.",
+    "A search that finds nothing says so, and offers to clear the search.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Empty page and empty list\" and \"No search result\"."
+   ],
+   "figma": [
+    {
+     "label": "One of the empty pages; the others are beside it",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45653-310230"
+    }
+   ],
+   "questions": [
+    "Should iPhone take your drawn words and pictures for every empty list? Then both apps read the same."
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-toasts-and-field-errors",
+   "title": "Short messages and field errors on a phone",
+   "what": "A toast is a short message at the top after an action. Your toast sheet has most of Android's words; iPhone says other words, and two plain outcomes are red there, as if they were errors. This part also has the message for a form field that is empty or wrong.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "iPhone, groups: \"Request Sent to join the [group]\", \"You have Joined the Group\", \"You have Re-Applied\", \"New Group Created & Invitations Sent Successfully\", \"New category created successfully\"",
+    "iPhone, red today although nothing failed: \"You have Declined to Join the Group\", \"Your request has been Cancelled\". Your sheet has \"Your request has been Canceled\" in green",
+    "iPhone, other: \"Changes have been saved successfully\", \"Problem Reported Successfully\", \"Contact has been deleted successfully\"",
+    "iPhone, the phone's own window with \"Success\", in place of a toast",
+    "Empty field, Android: \"Title is required\", \"Description is required\"",
+    "Empty field in a data contact, iPhone: the \"is required\" lines stand in a window \"Error\", not under the field",
+    "One field with its error, for the forms card, data contact, group, announcement and email account"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Red is only for something that failed.",
+    "Both apps use the same words.",
+    "The message about a field stands under that field, not in a window.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Toast: the short message at the top\" and \"Error under a field\".",
+    "On the website, section \"Groups, Management Info and Collaboration shell\": see \"Groups: short messages after an action\"."
+   ],
+   "figma": [
+    {
+     "label": "Your toast sheet, about 150 toasts. We could not read every one",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696"
+    }
+   ],
+   "questions": [
+    "Your sheet has \"Canceled\" in green; the website uses orange for something declined or cancelled. Which colour should the phone apps use?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-contacts-not-allowed",
+   "title": "The phone's own contacts: the person said no",
+   "what": "In ICE Contacts, the list \"Mobile Contacts\" shows the people saved in the phone. The phone asks first whether ICE may read them. When the person says no, both apps show an empty list, with no reason and no way to change it.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "After \"no\": why the list is empty, with a button \"Open settings\". Today it says \"Your Mobile Contacts is Empty!\"",
+    "The person allowed it, but the phone has no contacts",
+    "The question itself. iPhone, with our reason: \"We need access to your contacts to display and manage your mobile contacts within the app.\" Android: the phone's own words"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The page says why the list is empty and offers the way to the phone's settings.",
+    "The phone draws the question; ICE can write only the reason, and only on iPhone."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the contacts list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-cards-and-scanning",
+   "title": "Contacts and cards on a phone: scanning, loading and not saved",
+   "what": "A person scans someone's QR code to add them to Data Contacts, and opens their own card, the cards others shared, card requests and card permissions. This part has the moments when the camera is not allowed, the code is wrong, or a page cannot load or save.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Scanner, camera not allowed, Android: \"Camera permission is required to scan QR codes.\"",
+    "Scanner, the code is not an ICE card: no words yet",
+    "My Card, card holder, card requests, permissions and data contact: loading, and could not load",
+    "A changed permission could not be saved, Android: \"Failed to save permissions\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The scanner uses the same words as the website's scanner.",
+    "When a change could not be saved, the message says that nothing was changed.",
+    "On the website, section \"ICE Contacts and Data Contacts\": see \"QR code messages, and \"saved your card\" in the bell\", \"Scanning: camera blocked, no picture, and hints\", \"ICE Contacts: when an action fails\", \"Card holder: a sharing change was not saved\", \"Card holder: one person's cards are loading\" and \"My Card: loading\"."
+   ],
+   "figma": [
+    {
+     "label": "The scanner",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22847-174326"
+    },
+    {
+     "label": "The card holder",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18758-96179"
+    },
+    {
+     "label": "My Card",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18333-11120"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-groups-and-management-info",
+   "title": "Groups and Management Information on a phone: loading, empty and could not load",
+   "what": "A Collab Group is a group of ICE users who work together. Management Information (M.I.) shows counts and charts, such as calls and messages. This part has both while they load, when they have nothing, and when they fail.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Group lists, a group's page and invitations: loading, and could not load",
+    "A group that is gone, Android: \"Group not found\"",
+    "Choosing a group for a call: \"Couldn't load your groups\", \"Couldn't create the group\"",
+    "M.I. could not load, Android: \"Failed to load MI data\"",
+    "M.I. for a new member, iPhone: \"No Content Yet\"",
+    "A chart with no numbers yet, in both apps"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A chart with no numbers needs its own look.",
+    "On the website, section \"Groups, Management Info and Collaboration shell\": see \"Groups: loading, more groups and the marks on a card\", \"Groups: something went wrong\" and \"Management Information: loading and error\"."
+   ],
+   "figma": [
+    {
+     "label": "M.I. on a phone. We did not check for a chart with no numbers",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26946-176405"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-messages-states",
+   "title": "Messages on a phone: voice, files and Saved Messages",
+   "what": "In a chat a person holds the microphone to record, and attaches files and pictures. Saved Messages is a chat with yourself. This part has the messages when something does not work, and Saved Messages with nothing in it.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Voice message, Android: \"Microphone unavailable\", \"Voice recording failed\", \"Unable to play voice note\"",
+    "Voice message, iPhone: the phone's question says \"We need access to your microphone to enable audio calls with your team members.\", although this is a voice message",
+    "File refused, Android: \"File must be [number] MB or smaller\", \"This file type is not allowed\", \"Could not read this file\"",
+    "Picture from a chat, Android: \"Image downloaded\", \"Could not download image\"",
+    "Nothing to send, Android: \"Message is empty\", \"Nothing to forward\"",
+    "The same file and picture messages on iPhone",
+    "Saved Messages in the list when forwarding, iPhone: \"Save for yourself\"",
+    "Saved Messages, empty, iPhone: \"Forward messages to Saved Messages to keep them for later. Only you can see messages here.\"",
+    "Saved Messages, empty, on Android: we read this first look on iPhone only"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The message says how big a file may be.",
+    "Both apps use the same words as the website.",
+    "Android shows these in the phone's own grey message today; we suggest the ICE toast.",
+    "On the website, section \"Shared pieces: one look for every small thing\": see \"Upload and download: progress and refused file\".",
+    "On the website, section \"Messages and Email\": see \"Messages: recording a voice message\", \"Messages: sending files\", \"Messages: error messages\" and \"Messages: Saved Messages\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the field where people write, with the microphone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28089-211841"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-picture-and-location-tools",
+   "title": "Tools to change a picture or send a place in a chat",
+   "what": "On iPhone, a person can change a picture before sending it in a chat: crop it, draw on it, change its brightness and colour, and add a caption. They can also pick a place on a map and send it. Android has only the page with a caption and send.",
+   "state": "built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Crop a picture",
+    "Draw on a picture",
+    "Change brightness and colour: \"Brightness\", \"Saturation\"",
+    "Caption and send: \"Add caption...\"",
+    "Pick a place on a map: \"Select Location\", \"Send Location\"",
+    "How a sent place looks in the chat"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Both apps should have the same tools."
+   ],
+   "figma": [],
+   "questions": [
+    "Should the picture tools come to Android too, or leave iPhone? Both apps then work the same; adding them is more to draw and build.",
+    "Should sending a place come to Android too, or leave iPhone?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-encryption-line",
+   "title": "The line about end-to-end encryption goes away",
+   "what": "Today a line about end-to-end encryption stands at the top of a chat on iPhone, and on the calls pages of both apps. The line goes away on phones, as on the website.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Top of a chat on iPhone, without the line",
+    "The calls pages of both apps, without the line"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The line goes away on phones, as on the website.",
+    "The place needs a new look, or nothing.",
+    "On the website, section \"Inside a call\": see \"The top of the call: no encryption line\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the section with the phone's calls. We did not check which frame has the line",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=19591-34629"
+    }
+   ],
+   "questions": [
+    "Should the place stay empty, or should something else stand there?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-email",
+   "title": "Email on a phone: loading, errors and adding a mailbox",
+   "what": "The inbox, one email, writing an email and adding a mailbox while they load or fail. On iPhone, a person who adds another kind of mailbox also fills in its mail servers by hand.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Inbox and one email: loading, and could not load",
+    "An email could not be sent",
+    "A mailbox could not be added. iPhone: a window \"Error\". Android: the same bar as for every failure. Neither has its own words",
+    "Adding another mailbox by hand, iPhone: fields such as \"IMAP Server\" and \"SMTP Server\", with help in plain words"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Filling in servers by hand is only for a mailbox that ICE cannot connect by itself.",
+    "On the website, section \"Messages and Email\": see \"Email: error messages\", \"Email: empty and loading\" and \"Email: connect a Gmail or Outlook mailbox\"."
+   ],
+   "figma": [
+    {
+     "label": "The inbox and all folders",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559"
+    },
+    {
+     "label": "Add an email account. We did not check for the server fields",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45643-304434"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-notification-settings",
+   "title": "Notification settings on a phone",
+   "what": "In the account, a person chooses which notifications they get and where. The page is drawn, but its box asks for permission from a browser. A phone app has no browser: the permission is in the phone's own settings.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Box, notifications not allowed, in words for a phone. Today: \"We need Permission from your Browser to Show Notifications\" with \"Request Permission\"",
+    "Notifications allowed: no box",
+    "The choices for each notification: today \"Both\", \"Desktop\", \"Mobile\"",
+    "Saving, saved and could not be saved"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The button opens the phone's own notification settings.",
+    "When notifications are allowed, the box goes away.",
+    "Both apps show the same words.",
+    "On the website, section \"Account settings, bell and mini sidebar\": see \"Notifications tab: saved, reset and blocked browser\"."
+   ],
+   "figma": [
+    {
+     "label": "The page. Its text about the browser does not fit a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23466-158804"
+    }
+   ],
+   "questions": [
+    "Which words should the box and its button have on a phone?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-account-and-bell",
+   "title": "Account pages and the bell on a phone: loading, empty, saved and failed",
+   "what": "The account pages are settings, security, two-step sign-in and My Memberships. The bell opens the list of notifications. The pages and the list are drawn; these states are not.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Account pages: loading, and could not load. Android: \"Failed to load profile\"",
+    "Saved, iPhone: \"Changes have been saved successfully\"",
+    "Could not be saved, and a wrong old password",
+    "Two-step sign-in is off, iPhone: \"Two factor authentication is not enabled yet.\"",
+    "Bell: loading, no notifications, and could not load. No words in either app",
+    "Bell on iPhone: it opens the notification settings today, so the list is still missing there"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "\"Saved\" shows only after the change is saved.",
+    "The bell opens the list in both apps.",
+    "On the website, section \"Account settings, bell and mini sidebar\": see \"Account Settings: saved, half saved and city messages\", \"Two-step sign-in: set up and turn off\", \"My Memberships: loading, empty and could not load\", \"Notifications tab: loading and could not load\" and \"Bell on a phone\"."
+   ],
+   "figma": [
+    {
+     "label": "An account page on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812"
+    },
+    {
+     "label": "Another account page on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-109862"
+    },
+    {
+     "label": "The notification list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45282-310761"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-calls-page",
+   "title": "ICE Calls page on a phone: lists, small signs and failed actions",
+   "what": "The page has the lists of scheduled, past and recorded calls. This part has the lists while they load, are empty or fail, the small signs on the cards, and the messages when an action from this page does not work.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Loading, Android: \"Loading calls\"",
+    "Nothing in a list. Android: \"There isn't any data to show\", \"Your Calls is Empty!\" iPhone: \"Nothing here yet\", \"No calls yet.\"",
+    "Could not load. Android: \"Could not load calls\" with \"Try again\". iPhone: \"Retry\"",
+    "No internet. Android: \"You are offline\". iPhone: \"You are offline. Check your connection and try again.\"",
+    "No internet, when an action is pressed: \"You're offline. Check your connection and try again.\"",
+    "More calls. Android: \"Load more\", \"Show more\". iPhone, when it fails: \"Couldn't load more. Tap to retry\"",
+    "Signs on the cards: \"Available\", \"About to join a call\", \"In a call\", \"Busy\", \"Unavailable\", and the button \"Go to call\"",
+    "New group call: \"Couldn't load your groups\", \"Couldn't load your contacts\", \"Couldn't send the invitation. Try again.\" iPhone also: \"Couldn't create the group\"",
+    "Sharing a recording failed: \"Couldn't share the recording. Try again.\"",
+    "Report a Problem: \"The problem could not be reported. Please try again.\", \"File must be 5 MB or smaller\", and the choice \"Include diagnostic logs (no personal data) to help us investigate\"",
+    "Help Center: \"Couldn't load the Help Center. Try again.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "When one list fails, only that list shows the error. The others stay.",
+    "A sign on a picture means the same as on the website.",
+    "The choice to send extra data with a problem always says that it holds no personal data.",
+    "On the website, section \"ICE Calls and calendar\": see \"Calls lists: loading, nothing found, no calls yet\", \"Calls page could not load\", \"Calls lists: load more, and the New Call menu\", \"Badge on a picture: online, in a call, offline\" and \"Calls cards: number of people and buttons\".",
+    "On the website, section \"Inside a call\": see \"Messages: an action in a call did not work\".",
+    "On the website, section \"Groups, Management Info and Collaboration shell\": see \"Groups: something went wrong\"."
+   ],
+   "figma": [
+    {
+     "label": "The page with calls",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=19591-34633"
+    },
+    {
+     "label": "Nearest frame for the small signs on the cards",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40742-324112"
+    },
+    {
+     "label": "Question before closing a half-made group",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20449-66365"
+    },
+    {
+     "label": "Share a recorded file",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=36383-286818"
+    },
+    {
+     "label": "Report a problem",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22863-175733"
+    },
+    {
+     "label": "Help Center",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21027-126909"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-past-call-details",
+   "title": "Details of a past call on a phone",
+   "what": "A tap on a past or recorded call opens a sheet from the bottom. It shows the time, the people, the recording, the text of the call and its chat, and lets the person call again.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "The sheet, Android: \"Duration [time]\", \"[number] members\", \"Play\", \"Attendance list\", \"Share recording\", \"Transcript\", \"Rejoin / call again\", \"Delete recording\"",
+    "The recording is not ready yet, Android: \"(processing)\"",
+    "Question before deleting, both apps: \"Delete this recording? This cannot be undone.\"",
+    "Recording failed. Android: \"Could not load or change the recording.\" iPhone: \"Could not load the recording.\", \"Could not delete the recording.\"",
+    "Text of the call, with search. Android: \"Search this transcript\", \"No matches in this transcript.\" iPhone: \"No matching lines.\", \"Could not search the transcript.\", \"Download transcript\"",
+    "No text. Android: \"No transcript is available for this call.\" iPhone: \"No transcript for this call.\", \"Nothing to download for this call.\"",
+    "Chat of the call, to read only. Android: \"Read-only chat of this call\", \"No chat messages.\" iPhone: \"No chat messages in this call.\", \"Could not load the chat.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Only the person who recorded can delete the recording.",
+    "The question always comes before deleting.",
+    "The sheet follows the drawer on the website.",
+    "On the website, section \"ICE Calls and calendar\": see \"Call details drawer\" and \"Recorded calls: play and delete\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: share a recorded file",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=36383-286818"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-plan-a-meeting",
+   "title": "Planning a meeting on a phone: settings, repeating and what the form refuses",
+   "what": "The form \"Schedule Call\" plans a meeting. The basic form is drawn. The extra settings, the part for one date of a repeating meeting and the messages when it cannot be saved are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Settings: \"Meeting settings\", \"Waiting room (lobby)\", \"Time zone\", \"Repeat until\". iPhone also: \"Max participants\", \"Start Muted\"",
+    "Wrong time, both apps: \"End time must be after start time.\" iPhone also: \"Repeat end date must not be before the meeting.\"",
+    "Another event at the same time, with \"Open Calendar\". Android: \"This time conflicts with an existing event.\" iPhone: \"Conflict with an existing event!\"",
+    "Saving, Android: \"Saving\". Not saved: \"Could not save the meeting\" on Android, \"Couldn't save. Please try again.\" on iPhone",
+    "People could not load, Android: \"Could not load contacts\"",
+    "Not the host, iPhone: \"Only the host can change the participant limit.\"",
+    "Repeating meeting, bottom of the form: \"Skip or move one occurrence\", with \"Skip\", \"Move\", \"Restore\", \"New day\", \"Apply move\"",
+    "After that: \"Skipped: [date]\", \"Moved: [date] to [date]\"; wrong time: \"Move end time must be after start time.\"",
+    "Only on iPhone: \"Occurrence\" and \"Stop repeating on a date\"",
+    "\"Delete meeting\": \"Delete this meeting? A repeating meeting is deleted with all its occurrences.\" iPhone also: \"Couldn't delete. Please try again.\" and the toast \"Meeting deleted\"",
+    "Please wait with this one: \"Password (optional)\", \"Set password\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Another event at the same time is a warning, with a way to the calendar.",
+    "Skipping one date leaves the rest. Deleting the whole meeting removes the coming dates; past dates stay. The sentence \"deleted with all its occurrences\" needs new words.",
+    "The form has the same choices as on the website.",
+    "On the website, section \"ICE Calls and calendar\": see \"Times the calendar forms do not take\", \"The time clashes with another item\", \"Repeating event: this one or all\", \"Delete an event: the plain question, and one date or all\" and \"Repeat settings\".",
+    "On the website, section \"Inside a call\": see \"Call settings for the host, with start muted\"."
+   ],
+   "figma": [
+    {
+     "label": "The form",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20561-67438"
+    },
+    {
+     "label": "Nearest frame: planning a call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32680-216653"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The website has no meeting password; both phone apps still have the field. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-calendar-states",
+   "title": "Calendar on a phone: loading, whole-day row, other calendars and \"starts soon\"",
+   "what": "The calendar in ICE Calls shows a day, a week or a month. This part has it while it loads or fails, its row for whole-day events and holidays, the message when another calendar cannot be joined, and the bar shortly before a meeting.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Loading, iPhone: \"Loading calendar\"",
+    "Could not load, iPhone: \"Couldn't load the calendar. Tap to retry.\" No internet: \"You are offline. Tap to retry.\"",
+    "Whole-day row, Android: \"All-Day\", \"Holidays\", \"Show more\", \"Show less\"",
+    "Another calendar could not be joined. Android: \"This calendar could not be synced. Check the URL and try again.\" iPhone, in the phone's own window: \"Couldn't sync this calendar. Check the link and try again.\"",
+    "Bar at the top before a meeting: \"[meeting] starts in [number] min\", \"[meeting] starts now\", with \"Join\" and \"Calendar\"",
+    "The bar when the name is not known: \"Your meeting starts soon\", \"Your meeting starts now\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The bar shows on every page of ICE Calls, a few minutes before a planned meeting.",
+    "The bar closes by itself after the meeting begins.",
+    "Only one bar shows at a time.",
+    "On the website, section \"ICE Calls and calendar\": see \"Calendar: loading, could not load, Today\", \"Calendar: All-Day row in week and day\", \"Connect Google, Outlook or Apple calendar\" and \"Banner: your meeting is starting\"."
+   ],
+   "figma": [
+    {
+     "label": "The calendar",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31832-239645"
+    },
+    {
+     "label": "The window to join another calendar, without an error",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42615-308444"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-calendar-quick-add",
+   "title": "Calendar on a phone: meeting sheet, quick task and quick reminder",
+   "what": "In the calendar of ICE Calls, a tap on a meeting opens a sheet to join or edit it. The plus button opens a small window for a task or a reminder. You drew full pages for a task and a reminder; Android has those too, in another, older calendar.",
+   "state": "built",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Sheet of a meeting: \"Join\", \"Edit\"",
+    "Small window: \"New task\" or \"New reminder\", with \"Title\", \"Repeat\", \"All day\" and \"Create\"",
+    "Not saved: \"Could not save. Try again.\"",
+    "Saved, iPhone: the toasts \"New Task Created\", \"New Reminder Created\"",
+    "A reminder: \"Edit reminder\", \"Mark as done\", \"Mark as not done\", \"Save changes\", \"Delete reminder\"",
+    "Question: \"Delete this reminder?\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Each app should have one calendar.",
+    "On the website, section \"ICE Calls and calendar\": see \"Calendar: Add New\"."
+   ],
+   "figma": [
+    {
+     "label": "The menu to create something",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42509-314419"
+    },
+    {
+     "label": "The drawn page for a task",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42549-302948"
+    },
+    {
+     "label": "The drawn page for a reminder",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42550-310819"
+    }
+   ],
+   "questions": [
+    "Which should stay for a task and a reminder: the small window or your full page? The window is quicker; the page has room for more."
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-did-not-start",
+   "title": "Your call did not go through, on a phone",
+   "what": "After ringing someone, a full page says what happened and lets the person call again or go back. This part also has the message when someone is not on ICE Calls yet, and the page when the person is already in another call.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Declined, both apps: \"Declined\"",
+    "No answer. Android: \"No answer\". iPhone: \"No Answer\"",
+    "Busy, both apps: \"Busy\". Under it, Android: \"The person you are calling is busy\". iPhone: \"That contact is busy on another call\"",
+    "Unavailable. Android: \"The person you are calling is unavailable\". iPhone: \"Unavailable\" / \"This contact can't be called right now.\"",
+    "The other person does not take calls from you. Android: \"You can't call this contact\". iPhone: \"Call blocked\" / \"This contact isn't accepting calls from you.\"",
+    "Not allowed to call. Android: \"You don't have permission to start this call\". iPhone: \"You can't start this call\" / \"You do not have permission to start this call.\"",
+    "Could not start: \"Couldn't start the call\". Android also: \"We couldn't verify your connection. Check it and try again.\" iPhone also: \"Check your connection and try again.\"",
+    "Buttons. Android: \"Call again\", \"Try again\", \"Back to ICE Calls\". iPhone: \"Call again\", \"Return to ICE Calls\"",
+    "Not on ICE Calls yet, Android: \"[name] is not on ICE Calls yet, so the call cannot ring them.\"",
+    "Already in a call: \"You are already in a call\" with \"Rejoin\". iPhone also: \"Rejoin your current call or go back.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "\"Call again\" is only for a call between two people.",
+    "A person can be in one call at a time.",
+    "On the website, someone who does not take your calls reads \"unavailable\", never \"blocked\". We suggest the same on phones.",
+    "When someone is not on ICE Calls yet, we suggest offering to invite them.",
+    "On the website, section \"ICE Calls and calendar\": see \"Your call did not go through: busy, unavailable, declined, no answer\" and \"Call someone from a chat or a profile\".",
+    "On the website, section \"Inside a call\": see \"Someone declined your call, or is busy\" and \"Messages: you could not enter the call\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: calling someone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22665-142521"
+    },
+    {
+     "label": "Nearest frame: invite someone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20188-44616"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-ready-to-join",
+   "title": "Before joining on a phone: camera, sound, and when the host says no",
+   "what": "The page before a meeting lets a person check the camera, microphone and sound. Someone who must wait for the host sees a waiting page. The basic page and the waiting page are drawn; the states here are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Sound: \"Microphone level\", \"Test speaker\", and \"Audio output\" with \"Earpiece\", \"Speaker\", \"Bluetooth\", \"Headset\"",
+    "Camera or microphone not allowed, with \"Open settings\". Android: \"Camera and microphone access is blocked. Allow it in Settings to be seen and heard.\" iPhone: \"We could not access your microphone or camera.\" / \"Allow microphone and camera access to be seen and heard.\"",
+    "Going in: \"Preparing your call…\", \"Registering…\", \"Connecting…\", \"Entering the room…\"",
+    "No answer from the host. Android: \"Your request expired\" with \"Ask again\". iPhone: \"Still waiting?\" / \"The host has not responded yet. You can ask to join again.\"",
+    "The host said no. Android: \"The host did not let you in\". iPhone: \"Join Request Denied\" / \"A host denied your request to join this call.\" Both count down: \"You can ask again in [number] s\"",
+    "The final no, Android: \"You can no longer ask to join this meeting.\"",
+    "Blocked. Android: \"You can't join this meeting\" / \"The host has blocked you from this meeting.\" iPhone: \"You are Blocked from This Call\" / \"A host blocked you from joining this call.\"",
+    "Removed. Android: \"You were removed from the meeting\". iPhone: \"Removed from Meeting\" / \"A host removed you from this call.\"",
+    "The call is over. Android: \"The meeting has ended\". iPhone: \"This call has ended\" / \"The host ended this call for everyone.\"",
+    "Could not go in. Android: \"Couldn't join the call\". iPhone: \"Could Not Enter Call Room\"",
+    "Please wait with these: \"Meeting password\", \"Enter the meeting password to join\", \"Wrong password. Try again.\" and, on iPhone, \"This meeting requires a password.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A person can join with no camera and no microphone.",
+    "After a no, the person waits some seconds before asking again.",
+    "The final no has no button to ask again.",
+    "On the website, section \"ICE Calls and calendar\": see \"Before joining: get ready, wait to be let in\" and \"Connecting, with the camera and microphone check\".",
+    "On the website, section \"Inside a call\": see \"Messages: you could not enter the call\" and \"You cannot be in this call: removed, blocked, ended\"."
+   ],
+   "figma": [
+    {
+     "label": "The page before joining",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=29880-198742"
+    },
+    {
+     "label": "Nearest frame: the page before joining",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47986-325897"
+    },
+    {
+     "label": "Waiting for the host",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-267324"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The website has no meeting password; both phone apps still ask for one. It is not decided yet what the phone apps do. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-notices",
+   "title": "Inside a call on a phone: short notices, a lost connection and a second call",
+   "what": "Small lines and cards over the picture during a call. They say that the connection is lost, that something changed in the call, or that another person is calling.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Connection lost. Android: \"Reconnecting…\". iPhone: \"Reconnecting to Call…\". Both have \"Retry\", also on the small call window",
+    "The screen share stopped meanwhile, iPhone: \"Your screen share stopped while reconnecting.\" with \"Resume sharing\" and \"Dismiss\"",
+    "Another person calls. Android: \"[name] is calling you while you are in a call\" with \"Keep current call\". iPhone: \"is calling you while you are on another call\" with \"Keep waiting\"",
+    "Someone you called: \"[name] declined the call\", \"[name] is busy\", \"[name] has Do Not Disturb on\"",
+    "You talk while muted. Android: \"You are muted. Unmute to speak.\" iPhone: \"You are muted\"",
+    "The host asks, iPhone: \"A host asked you to unmute.\" with \"Unmute\"",
+    "What changed: \"You are now the host\", \"[name] left the call\", \"A device was disconnected\", \"Call is locked\", \"Waiting for others to join\", \"The call was declined\"",
+    "Something failed: \"Too many attempts. Please wait a moment and try again.\", \"Something went wrong. Please try again later.\"",
+    "The end: \"Call Ended Successfully\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "All notices have one place, with the newest on top.",
+    "The call stays open while it connects again.",
+    "A person can always keep the first call.",
+    "On the website, section \"Inside a call\": see \"The place and look of notices during a call\", \"Reconnecting to the call\", \"Someone calls while you are in a call\", \"Someone declined your call, or is busy\", \"Messages: you talk while muted, noisy microphone\", \"Messages: microphone, camera or speaker changed\", \"Notices: you are now the host\" and \"Ask someone to unmute\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: an incoming call as a full page",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237"
+    },
+    {
+     "label": "Your toast sheet, with \"Call ended successfully\"",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-screen-sharing",
+   "title": "Inside a call on a phone: taking over a screen share, and when sharing stops",
+   "what": "Only one person shares a screen at a time. This part is what people see when they want to share while someone else does, and when a shared screen stands still or cannot start.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "For a host. Android: \"Someone is sharing. Take over their screen?\" with \"Take over\". iPhone: \"Someone else is sharing. Taking over stops their share so you can present.\"",
+    "For everyone else. Android: \"Someone is sharing. Ask them to hand over?\" with \"Request\". iPhone: \"Someone else is sharing. Ask them to hand over the screen.\"",
+    "The person who shares is asked: \"[name] wants to share their screen\"",
+    "Sent, iPhone: \"Request sent. You can share as soon as they accept.\"",
+    "Accepted. Android: \"Your takeover request was accepted\" with \"Share screen\". iPhone: \"Your request was accepted. Start sharing now.\"",
+    "Failed, iPhone: \"Could not send the request. Try again.\", \"Could not take over the share. Try again.\"",
+    "The shared screen stands still: \"Screen sharing has stalled\", \"Share frozen · [number] s\"",
+    "iPhone's own sharing window: \"Could not reach the ICE app. Open ICE and try again.\", \"The connection to the ICE app was lost.\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A host may take over. Others ask first.",
+    "On the website, section \"Inside a call\": see \"Take over a screen share\" and \"Screen share could not start\"."
+   ],
+   "figma": [
+    {
+     "label": "The question before sharing",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22978-143674"
+    },
+    {
+     "label": "The bar while sharing",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22722-165627"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-recording-and-captions",
+   "title": "Inside a call on a phone: recording, captions and transcript",
+   "what": "Everyone in a call is told when it is recorded. Captions show what people say as text, and the transcript is a page with all of it. The start of a recording, its bar, the \"saved\" toast and the caption lines are drawn.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Everyone, when recording runs: \"This call is being recorded. By staying you consent to the recording; you can leave at any time.\"",
+    "Could not start: \"Recording Failed to Start\", \"Recording Not Allowed\", \"Recording Already in Progress\"",
+    "Broke off or did not stop: \"Recording Failed\", \"Recording Not Active\", \"Recording Stop Timed Out\", \"Recording failed. Nothing was saved for this part of the call.\"",
+    "After the call: \"Recording is Processing. It Will Appear in History Shortly.\"",
+    "Choosing what to record: \"Choose a Screen Tab Or Window To Record\" makes no sense on a phone and needs other words",
+    "Captions: \"Captions On\", \"Captions Off\", \"Could Not Start Captions\", \"Could Not Change the Caption Language\", \"Captions Are Not Available in That Language. Using English\"",
+    "The page \"Transcript\": \"Search transcript\", \"All speakers\", \"Export\"",
+    "The page when empty: \"No transcript yet.\" When it fails: \"Could not load the transcript.\" with \"Retry\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Everyone in the call sees that it is recorded.",
+    "Captions work the same way as on the website.",
+    "On the website, section \"Inside a call\": see \"Record a call\" and \"Captions and live transcript\"."
+   ],
+   "figma": [
+    {
+     "label": "Recording a call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22741-144565"
+    },
+    {
+     "label": "The caption lines",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42360-300885"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-people-pictures",
+   "title": "Inside a call on a phone: people's pictures, layouts, reactions and raised hand",
+   "what": "Each person has a picture in the call. A menu on it can pin the person or make the picture big. People also choose a layout, turn pages in a big call, send a reaction and raise a hand.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Menu on a picture: \"Pin\", \"Unpin\", \"Full screen\", \"Exit full screen\", \"Fit to frame\", \"Fill frame\". It opens with a tap on Android and with a long press on iPhone",
+    "In the same menu, for the host: \"Spotlight for everyone\", \"Remove spotlight\"",
+    "One picture on the full screen",
+    "A picture that stands still: \"Video frozen\"",
+    "Many people: \"+[number]\" and \"Page [number] of [number]\"",
+    "The list \"Layout\": \"Auto\", \"Grid\", \"Speaker\", \"Sidebar\", \"Side by side\", \"Spotlight\", \"One-to-one\"",
+    "\"Reactions\": a row of small faces to send, and faces that float up",
+    "\"Raise hand\", \"Lower hand\", and the sign \"Hand raised\" on the person's picture"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Pin changes only your own view. Spotlight changes the view for everyone.",
+    "The faces are the same as on the website.",
+    "On the website, the layout \"Sidebar\" is for computers only.",
+    "On the website, section \"Inside a call\": see \"Menu on a person's video: pin, full screen, fit or fill\", \"Change the layout of a call\", \"Pages in big calls\", \"Spotlight a person for everyone\" and \"Raise hand and reactions\"."
+   ],
+   "figma": [
+    {
+     "label": "The pictures in a group call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-267981"
+    }
+   ],
+   "questions": [
+    "Which layouts does a phone really need? Fewer choices are easier on a small screen.",
+    "Should the menu open the same way in both apps: a tap or a long press?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-people-and-host-tools",
+   "title": "Inside a call on a phone: people list, host tools and attendance list",
+   "what": "The people button opens a sheet with everyone in the call. Hosts and co-hosts also manage people and lock the call from there. The list, the menu with \"remove\" and the choices for the attendance list are drawn.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Groups in the list: \"Members\", \"Waiting in lobby\", \"Invited\", \"Ringing\", \"Declined\", \"Blocked\" with \"Unblock\"",
+    "Marks: \"Host\", \"Co-host\", a raised hand, and \"[name] did not join\"",
+    "The host's menu on one person: \"Mute participant\", \"Ask to unmute\", \"Allow unmute\", \"Block unmute\", \"Make co-host\", \"Remove co-host\", \"Remove from call\", \"Block from call\"",
+    "\"Host Tools\": \"Mute Mic for New Joiners\", \"Camera Off for New Joiners\"",
+    "Lock the call. Android: \"Lock call\", \"Unlock call\". iPhone: \"Lock Meeting\", in the phone's own window",
+    "Attendance list. Android: \"Downloading attendance list…\". Done, with where the file is, and failed: no words yet",
+    "Please wait with these: \"Visitors\", \"Mute everyone\", \"Allow Members to Invite\", \"AV Moderation\", \"Message privately\", and \"Password (optional)\" when locking"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Only hosts and co-hosts see the actions and the host tools.",
+    "After the download, the message says where the file is.",
+    "On the website, section \"Inside a call\": see \"People list in a call\", \"Menu on a person in the people list\", \"Block a person from a call\", \"Messages after a host's action\", \"Lock and unlock a meeting\", \"Call settings for the host, with start muted\" and \"Download the attendance list\"."
+   ],
+   "figma": [
+    {
+     "label": "The people list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20574-69558"
+    },
+    {
+     "label": "Nearest frame: the people list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40695-299674"
+    },
+    {
+     "label": "More actions, with the row to lock the call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49280-335956"
+    },
+    {
+     "label": "Download the attendance list",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=49280-336047"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "The tools to wait with are not decided on the website either. There, locking has no password. We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-chat",
+   "title": "Inside a call on a phone: the chat when empty, failed, and with files",
+   "what": "The chat opens as a sheet over the call. The messages, the top and the field to write in are drawn. The states here are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Nothing yet: \"No messages yet.\"",
+    "Sending: \"Sending…\". Not sent: \"Failed to send. Tap to retry\"",
+    "Too many or too big files. Android: \"You can attach up to 5 files\", \"Files must be 5 MB or smaller\". iPhone: \"Attachments are limited to 5 files of 5 MB each.\"",
+    "Wrong file. Android: \"That file type cannot be attached\", \"No app can open this file\". iPhone: \"Could not attach that file.\", \"Could not open the file.\"",
+    "\"Media & files\", and when empty: \"No files shared yet.\"",
+    "\"Search messages\", and \"No results\"",
+    "No access: \"You cannot access this chat\"",
+    "Please wait with private messages: \"Send to\", \"Everyone\", \"Private message to [name]\", \"Reply privately\", \"Cancel private message\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "A message can have up to 5 files of 5 MB each.",
+    "On the website, section \"Inside a call\": see \"Chat in a call: the states Figma does not show\"."
+   ],
+   "figma": [
+    {
+     "label": "The chat in a call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21017-106206"
+    },
+    {
+     "label": "Nearest frame: the chat in a call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28084-199313"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "It is not decided yet, also for the website, whether a call has private messages. We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-tools-not-decided",
+   "title": "Inside a call on a phone: polls, breakout rooms and connection numbers",
+   "what": "Extra tools that both apps have in a simple form. Polls ask a question in the call, and breakout rooms split a call into smaller ones. Two more pages show the quality of the connection and who spoke for how long.",
+   "state": "needs-decision",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Please wait with drawing. After the decision, only for the tools that stay:",
+    "Polls: \"No polls yet.\", \"Ask a question\", \"Option [number]\", \"Add option\", \"Allow multiple answers\", \"Create Poll\", \"Vote\", \"End poll\", \"Poll closed\"",
+    "Breakout rooms: \"No breakout rooms yet.\", \"Room name\", \"Create\", \"Join\", \"Leave breakout room\", \"Main room\", \"Move [name] here\", \"Remove room\"",
+    "Moved to another room: \"A host sent you to another room. Join to continue the call there.\"",
+    "Breakout rooms cannot be used: \"Breakout rooms are not available on this meeting server.\" needs plain words",
+    "\"Speaker stats\": who spoke for how long. iPhone, when empty: \"No speaker stats yet.\"",
+    "\"Connection\": \"Quality\" with \"Excellent\", \"Good\", \"Poor\", \"Unknown\", and technical numbers such as \"Round trip\" and \"Jitter\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "On the website, signs for the connection and technical names never come back.",
+    "The website has no decision about polls, breakout rooms and speaker stats yet.",
+    "On the website, section \"Inside a call\": see \"Breakout rooms, polls and other tools that are not on the screen\"."
+   ],
+   "figma": [],
+   "questions": [],
+   "pictures": [],
+   "note": "It is not decided yet which of these tools stay. The connection numbers are too technical for most people. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-call-settings",
+   "title": "Inside a call on a phone: the settings nobody drew",
+   "what": "Settings open during a call and from the ICE Calls page. Microphone, speaker, camera, quality and caption language are drawn. The rows here are not.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Sound: \"Automatic gain control\" with \"Applies the next time the microphone starts\", and \"Test speaker\"",
+    "Call sounds: \"Call sounds\" with \"Play sounds for incoming calls, waiting to connect, and when a call ends.\"",
+    "Do not disturb: \"Do not disturb\" with \"Decline incoming calls as busy while this is on.\"",
+    "Picture: \"Mirror my video\", \"Blur my background\", \"Audio only\", \"Switch camera\"",
+    "Captions: \"Caption size\", \"Caption background\", \"Caption position\", \"Show speaker names\", \"Show captions automatically\", \"Mask profanity\", \"Mask e-mails and phone numbers\""
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The rows work the same way as on the website.",
+    "On iPhone, the phone itself decides where the sound comes out.",
+    "On the website, section \"Inside a call\": see \"Settings: sound and picture\", \"Settings: call sounds, do not disturb, call alerts\" and \"Audio only\"."
+   ],
+   "figma": [
+    {
+     "label": "Settings on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21026-106356"
+    },
+    {
+     "label": "Nearest frame: settings on a phone",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21027-114000"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-permission-questions",
+   "title": "Questions the phone asks: camera, microphone, contacts, photos and more",
+   "what": "The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth or notifications, the phone asks the person. Android also asks before the screen is recorded. ICE shows nothing before the question to explain it.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "A short ICE page or line before the question, if you want one",
+    "Camera, iPhone: \"We need access to your camera to enable video calls with your team members.\" It leaves out scanning and photos",
+    "Microphone, iPhone: \"We need access to your microphone to enable audio calls with your team members.\" It leaves out voice messages",
+    "Contacts, iPhone: \"We need access to your contacts to display and manage your mobile contacts within the app.\"",
+    "Photos, iPhone: \"Would like to access your photos\". It does not say why",
+    "Bluetooth, iPhone: \"We use Bluetooth to route call audio to your headset or car.\"",
+    "Android: the questions have the phone's own words"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The phone draws the window. On iPhone, ICE writes only the line with the reason.",
+    "ICE asks only at the moment it needs something.",
+    "The app stores refuse a reason that is not clear.",
+    "On the website, section \"ICE Calls and calendar\": see \"Connecting, with the camera and microphone check\"."
+   ],
+   "figma": [],
+   "questions": [
+    "Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.",
+    "Which clear words should the camera, microphone and photos lines have?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-permission-refused",
+   "title": "The person said no to camera, microphone or notifications",
+   "what": "When a person did not allow the camera or microphone, a line before and during a call says so and opens the phone's settings. For notifications the calls pages say nothing, so people do not know that calls will not ring.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "Camera or microphone, before and during a call. Android: \"Camera and microphone access is blocked. Allow it in Settings to be seen and heard.\" with \"Open settings\". iPhone: \"We could not access your microphone or camera.\" with \"Open Settings\"",
+    "New, text not written: notifications are off, so calls will not ring on this phone. With the way to the settings, and a way to close it"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Without notifications a locked phone stays silent. We suggest that the app says so once.",
+    "On the website, section \"ICE Calls and calendar\": see \"Banner: turn on call alerts\".",
+    "On the website, section \"Inside a call\": see \"Notices: camera, microphone and sound problems\"."
+   ],
+   "figma": [],
+   "questions": [
+    "Where should the note about notifications show: on the ICE Calls page, or after the first missed call?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-locked-screen-calls-and-alerts",
+   "title": "Outside the app: incoming, running and missed calls, and alerts",
+   "what": "What a person sees when the phone is locked or another app is open. iPhone uses Apple's own call page with the ICE name. Android shows a notification with answer and decline, and ICE's own incoming page over the lock screen.",
+   "state": "built",
+   "need": "redraw",
+   "launch": false,
+   "draw": [
+    "Incoming call, Android: the notification, and ICE's page over the lock screen",
+    "Incoming call, iPhone: Apple's page, with only the name, icon and sound from ICE",
+    "The caller is not known: \"Unknown caller\"",
+    "A running call in the notification list, Android: \"ICE call\" with \"Mute\", \"Unmute\", \"Stop sharing\". iPhone: Apple's own call sign",
+    "A missed call, Android: \"Missed call\"",
+    "Names in Android's own settings: \"Incoming ICE calls\", \"Ongoing ICE calls\", \"Missed ICE calls\"",
+    "Not built, no text yet: alerts for a message, an invitation and a card request"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The phone's own look cannot be changed. ICE chooses the name, icon and sound.",
+    "A running call keeps its line until it ends.",
+    "On the website, section \"Inside a call\": see \"Incoming call in its own small window\".",
+    "On the website, section \"Emails and notifications\": see \"Alerts on a locked phone\" and \"Bell: missed and refused calls\"."
+   ],
+   "figma": [
+    {
+     "label": "ICE's own page for an incoming call",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237"
+    }
+   ],
+   "questions": [],
+   "pictures": [],
+   "note": "How much of a message may show on a locked phone is asked in \"Alerts on a locked phone\". We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-small-call-window",
+   "title": "Small call window over other apps",
+   "what": "On Android, a call can become a small window that stays on top of other apps. On iPhone there is only the small bar inside ICE, which is drawn.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "The small window over other apps, Android: camera on, and camera off",
+    "The small window while someone shares a screen",
+    "The connection is lost, with \"Retry\"",
+    "The buttons on the window"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The call goes on while the person uses another app.",
+    "On the website, section \"Inside a call\": see \"Minimized call in its own small window\"."
+   ],
+   "figma": [
+    {
+     "label": "Nearest frame: the small call inside the app",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21017-105924"
+    }
+   ],
+   "questions": [
+    "Which buttons should the small window have, for example mute and end call?",
+    "Should iPhone get a small window over other apps too?"
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone."
+  },
+  {
+   "id": "",
+   "slug": "phone-tablets",
+   "title": "Tablets and iPad",
+   "what": "People can install the iPhone app on an iPad and the Android app on any tablet. Both show the phone page, stretched. No tablet layout is designed or built.",
+   "state": "needs-decision",
+   "need": "choose",
+   "launch": false,
+   "draw": [
+    "Please answer the question first. Then, if tablets get their own layout: My Hub, a list beside an open item (Messages, Email, Contacts), and a call"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "Until a tablet layout is there, the phone page is what people see on a tablet."
+   ],
+   "figma": [],
+   "questions": [
+    "Do you want to draw a tablet layout, or should the first version be for phones only? A layout is much more to draw; phones only means no design for tablets for now."
+   ],
+   "pictures": [],
+   "note": "We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
+  },
+  {
+   "id": "",
+   "slug": "phone-sideways-dark-and-languages",
+   "title": "Phone on its side, dark colours and other languages",
+   "what": "Three looks for the whole app. Both apps stay upright when the phone turns, also in a call. Both show only light colours. The calls pages have German and Arabic texts, but most other pages are English only.",
+   "state": "built",
+   "need": "draw",
+   "launch": false,
+   "draw": [
+    "A call with a shared screen, phone on its side",
+    "Dark colours: your dark set has only Data Contacts; the other sections are missing",
+    "Arabic: one page from right to left, for example ICE Calls",
+    "German: one page with long words"
+   ],
+   "rules": [
+    "The phone apps come after the web launch.",
+    "The apps start in English only.",
+    "Arabic turns the whole page around.",
+    "German words are long and need room.",
+    "On the website, section \"Portal shell, My Hub and Help\": see \"Dark mode\" and \"Arabic layout: everything from right to left\".",
+    "On the website, section \"Inside a call\": see \"A call on a phone: what the phone frames do not show\"."
+   ],
+   "figma": [
+    {
+     "label": "Data Contacts in dark colours",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51426-362460"
+    }
+   ],
+   "questions": [
+    "Should a call turn when the phone is on its side? A shared screen is hard to read upright.",
+    "Can the phone apps use the dark colours of the website, or do you want to draw them for the phone?"
+   ],
+   "pictures": [],
+   "note": "On Android, dark colours are ready but switched off. The sign-in and home pages on Android also have French. We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where."
   }
  ]
 }

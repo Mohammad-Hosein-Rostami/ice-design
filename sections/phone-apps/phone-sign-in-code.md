@@ -4,22 +4,25 @@
 
 **Please draw** · Not built yet · After launch
 
-When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds.
+When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds. The phone frames show only codes sent by email or text message.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%20code%20from%20an%20authenticator%20app&part=ICE-01.33%20Sign-in%20code%20from%20an%20authenticator%20app)
 
-> It is still open whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait.
+> It is not confirmed yet whether the phone apps have their own sign-in screens or open the browser. With the browser, the web page is used and this part is not needed, so it is best to wait.
 
 ## Screens and states to draw
 
 - Enter the code from the authenticator app
 - Wrong code
 - Message that says to open the authenticator app
+- The code is being checked
 
 ## Rules the design must follow
 
 - The phone apps come after the web launch.
 - The second step uses an authenticator app only; no code is sent by email or SMS.
+- The step works the same way as on the website.
+- On the website, section "Sign-in and sign-up": see "Authenticator app code and backup code".
 
 ## In Figma
 
