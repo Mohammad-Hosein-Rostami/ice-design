@@ -13,7 +13,9 @@ In an organisation that is live, an admin names someone to run a zone or a modul
 ## Screens and states to draw
 
 - Window: why ICE asks, field for the password, "Cancel" and the button to go on
-- The same window with a code in place of the password
+- After the password: choose where the code goes (email, or the authenticator app)
+- Type the code, with "send again"
+- Wrong code, and too soon to send again
 - Wrong password: the message under the field
 - While it checks and saves
 - The same window opened from the roles, permissions, zone and Security pages
@@ -22,6 +24,8 @@ In an organisation that is live, an admin names someone to run a zone or a modul
 
 ## Rules the design must follow
 
+- The password comes first, then always a code, as at sign-in.
+- The choice of a text message stays hidden until text messages work.
 - Only in an organisation that is live; before Go Live nothing is asked.
 - It asks when naming a Zone or Module Controller (a person who runs one zone or one module), and when naming, correcting or resending an admin.
 - It also asks for every change to roles: making, renaming and removing a role, what a role may do, and giving a member a role or taking it away.
