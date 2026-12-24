@@ -24,7 +24,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Folder list and mail list while they load
 - Open mail while it loads
 - Planned, empty folder: "No emails here yet"
-- Planned: five grey rows while the folders load
+- Planned: five grey rows while the folders load, with Flagged already shown in its place
 
 ## Rules the design must follow
 

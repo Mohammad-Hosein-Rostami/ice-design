@@ -558,7 +558,7 @@
     "Folder list and mail list while they load",
     "Open mail while it loads",
     "Planned, empty folder: \"No emails here yet\"",
-    "Planned: five grey rows while the folders load"
+    "Planned: five grey rows while the folders load, with Flagged already shown in its place"
    ],
    "rules": [
     "An empty folder and a search without a result need two texts. Today both say \"No conversations match these filters\"."

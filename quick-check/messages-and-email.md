@@ -404,7 +404,7 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 - Folder list and mail list while they load
 - Open mail while it loads
 - Planned, empty folder: "No emails here yet"
-- Planned: five grey rows while the folders load
+- Planned: five grey rows while the folders load, with Flagged already shown in its place
 
 **ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
 
