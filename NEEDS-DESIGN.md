@@ -85,7 +85,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 |---|---|---|---|---|
 | [Organisation setup: loading, failed and other states](sections/organisation-and-admin/setup-step-states.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [Naming the first Admin Controller: resend the email, and the page on a phone](sections/organisation-and-admin/nomination-resend-and-phone.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
-| [Fix Errors: empty, saving, done, and the same person twice](sections/organisation-and-admin/fix-errors-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
+| [Fix Errors: empty, saving, done, and the same person twice](sections/organisation-and-admin/fix-errors-states.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [Zones step: finding a controller, and nobody found](sections/organisation-and-admin/find-a-controller.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Invitations step: locked group, choosing people, date and time](sections/organisation-and-admin/setup-invitations-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 2 |
 | [Organisation setup: Security step](sections/organisation-and-admin/setup-security-step.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 6 |

@@ -108,7 +108,7 @@
 
 ## [Fix Errors: empty, saving, done, and the same person twice](../sections/organisation-and-admin/fix-errors-states.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **The list of rows with a problem; the first two rows are the same person.** (computer)
 

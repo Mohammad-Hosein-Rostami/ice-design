@@ -10,7 +10,7 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Uploading%20people%3A%20the%20file%20is%20not%20right&part=ICE-01.09.31%20Uploading%20people%3A%20the%20file%20is%20not%20right)
 
-> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB.
+> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB. We checked the newer page Upload Staff on 24 December: no refusal is drawn.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 
@@ -42,11 +42,12 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 ## Questions for you
 
 - Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
+- Your newer Upload Staff page says "Maximum file size 25 MB"; ICE accepts 2 MB today. Was 25 MB a decision, or only an example?
 
 ## Nearest frames in Figma (not this part itself)
 
 - [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
-- [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
+- [Newer Fix Errors pages: Upload Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 
 ## What it looks like today
 

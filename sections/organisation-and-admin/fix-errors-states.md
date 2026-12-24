@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please redesign** · Built with our own simple design · Needed for launch
 
@@ -10,11 +10,11 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice&part=ICE-01.09.13%20Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the word "Saving…" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the "Save" button.
+> No picture was found. We checked the newer Fix Errors pages on 24 December. They have a small "Saved" sign in Bulk Edit, and "All 7 records are fixed" above the list when no error is left. The empty lists, the same person twice in these words, and the phone are not there. Built today: the word "Saving…" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the "Save" button.
 
 ## Screens and states to draw
 
-- Errors tab, empty: "No Errors to Fix", "Every Staff Member record is ready. Continue to Add Roles"
+- Errors tab, empty: "No Errors to Fix", "Every Staff Member record is ready. Continue to Add Roles". Your newer page shows the green line "All 7 records are fixed" and the fixed list instead
 - Fixed tab, empty: "Nothing Fixed Yet", "Staff Members you fix appear here"
 - Side panel while it saves: "Saving..."
 - Messages "Changes Saved", "Staff Member Retained", "Staff Member Deleted"
@@ -39,16 +39,16 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 
 - Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
 - [Fix Errors, the pages we follow today](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4170-155337)
 - [The types of error](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=479-26626)
 - [Your note about duplicates](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10491-306250)
-- [Newer Fix Errors pages: Fix Errors, overview. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-626115)
-- [Newer Fix Errors pages: one record with several errors. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-629764)
-- [Newer Fix Errors pages: the edit panel. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-633469)
-- [Newer Fix Errors pages: partly fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
-- [Newer Fix Errors pages: all records fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
+- [Newer Fix Errors pages: Fix Errors, overview](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-626115)
+- [Newer Fix Errors pages: one record with several errors](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-629764)
+- [Newer Fix Errors pages: the edit panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-633469)
+- [Newer Fix Errors pages: partly fixed](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
+- [Newer Fix Errors pages: all records fixed](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
 
 ## What it looks like today
 

@@ -10,7 +10,7 @@ Setup is the set of steps a new organisation goes through before it starts using
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Organisation%20setup%3A%20loading%2C%20failed%20and%20other%20states&part=ICE-01.22.01.01%20Organisation%20setup%3A%20loading%2C%20failed%20and%20other%20states)
 
-> The pictures are of the Security step only; the other steps share its look. The product owner chose this on purpose: every step has the same grey footer with a 1 px line; cards are as tall as their content, two in a row are equal, and the page does not scroll; a button spins and switches off while it works. The "no access" page is one shared page: it is also in the section "Portal shell, My Hub and Help", so draw it once. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> The pictures are of the Security step only; the other steps share its look. The product owner chose this on purpose: every step has the same grey footer with a 1 px line; cards are as tall as their content, two in a row are equal, and the page does not scroll; a button spins and switches off while it works. The "no access" page is one shared page: it is also in the section "Portal shell, My Hub and Help", so draw it once. We checked the ten newer staff setup pages on 24 December: these states are not there.
 
 ## Screens and states to draw
 

@@ -1,6 +1,6 @@
 # What is new
 
-- **2026-12-24**: we compared more parts with your Figma pages: the toast sheet, staff roles in the setup, and School. Where you already drew something, the part says so now, for example the two-line phone toast and the window after a School payment. The question about the error icon is gone: it was our mistake.
+- **2026-12-24**: we compared more parts with your Figma pages: the toast sheet, the ten newer staff setup pages, and School. One new question: the largest size of an uploaded file. Where you already drew something, the part says so now, for example the two-line phone toast and the window after a School payment. The question about the error icon is gone: it was our mistake.
 - **2026-12-24**: planned words of ours for chats and email are in their parts, please approve or change them: for example undo send, Saved Messages, the lines "[name] joined" and "[name] left" (now decided for launch), and "Starred" in email.
 - **2026-12-24**: 336 more pictures: groups, messages, email, setup, calls, contacts and account settings. Every website part that is built has its pictures now, except three small ones. The phone apps have no pictures yet; they come after the website.
 - **2026-12-24**: every part now says where it comes from: 🟠 not from Figma, or 🟡 partly from Figma. You can approve ours, draw your own, change some words, or say it is not needed.

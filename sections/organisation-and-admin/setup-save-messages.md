@@ -10,7 +10,7 @@ In any setup step a person presses Save, Delete, Upload or Go Live. When it does
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Organisation%20setup%3A%20messages%20when%20a%20save%20fails%20or%20must%20wait&part=SETUP-NEW-01%20Organisation%20setup%3A%20messages%20when%20a%20save%20fails%20or%20must%20wait)
 
-> Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We checked the ten newer staff setup pages on 24 December: these messages are not there.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 

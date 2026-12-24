@@ -145,6 +145,7 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 **We ask you:**
 
 - Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
+- Your newer Upload Staff page says "Maximum file size 25 MB"; ICE accepts 2 MB today. Was 25 MB a decision, or only an example?
 
 **The chosen file is not a CSV file.** (computer)
 

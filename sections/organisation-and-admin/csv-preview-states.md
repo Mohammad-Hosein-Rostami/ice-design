@@ -10,7 +10,7 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22&part=SETUP-NEW-04%20Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the buttons of "Discard your changes?" are "No" and "Discard".
+> No picture was found. We checked the newer pages Upload Staff and Bulk Edit on 24 December: this window is not there. Built today: the buttons of "Discard your changes?" are "No" and "Discard".
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 
@@ -36,8 +36,8 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Preview CSV](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-325778)
 - [Preview CSV, a cell being edited](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4776-178083)
-- [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
-- [Newer Fix Errors pages: Bulk Edit. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008)
+- [Newer Fix Errors pages: Upload Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
+- [Newer Fix Errors pages: Bulk Edit](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008)
 
 ## What it looks like today
 

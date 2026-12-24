@@ -95,7 +95,7 @@
      "device": "computer"
     }
    ],
-   "note": "The pictures are of the Security step only; the other steps share its look. The product owner chose this on purpose: every step has the same grey footer with a 1 px line; cards are as tall as their content, two in a row are equal, and the page does not scroll; a button spins and switches off while it works. The \"no access\" page is one shared page: it is also in the section \"Portal shell, My Hub and Help\", so draw it once. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "The pictures are of the Security step only; the other steps share its look. The product owner chose this on purpose: every step has the same grey footer with a 1 px line; cards are as tall as their content, two in a row are equal, and the page does not scroll; a button spins and switches off while it works. The \"no access\" page is one shared page: it is also in the section \"Portal shell, My Hub and Help\", so draw it once. We checked the ten newer staff setup pages on 24 December: these states are not there.",
    "also": [
     "ICE-01.22.01"
    ],
@@ -151,7 +151,7 @@
      "device": "computer"
     }
    ],
-   "note": "Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We checked the ten newer staff setup pages on 24 December: these messages are not there.",
    "size": "small",
    "kind": "message"
   },
@@ -368,12 +368,13 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055"
     },
     {
-     "label": "Newer Fix Errors pages: Upload Staff. Not checked yet",
+     "label": "Newer Fix Errors pages: Upload Staff",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904"
     }
    ],
    "questions": [
-    "Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?"
+    "Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?",
+    "Your newer Upload Staff page says \"Maximum file size 25 MB\"; ICE accepts 2 MB today. Was 25 MB a decision, or only an example?"
    ],
    "pictures": [
     {
@@ -392,7 +393,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB.",
+   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB. We checked the newer page Upload Staff on 24 December: no refusal is drawn.",
    "size": "small",
    "kind": "message"
   },
@@ -431,11 +432,11 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4776-178083"
     },
     {
-     "label": "Newer Fix Errors pages: Upload Staff. Not checked yet",
+     "label": "Newer Fix Errors pages: Upload Staff",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904"
     },
     {
-     "label": "Newer Fix Errors pages: Bulk Edit. Not checked yet",
+     "label": "Newer Fix Errors pages: Bulk Edit",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008"
     }
    ],
@@ -457,7 +458,7 @@
      "device": "computer"
     }
    ],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
+   "note": "No picture was found. We checked the newer pages Upload Staff and Bulk Edit on 24 December: this window is not there. Built today: the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
    "size": "small",
    "kind": "state"
   },
@@ -523,11 +524,11 @@
    "title": "Fix Errors: empty, saving, done, and the same person twice",
    "what": "After an upload, the Fix Errors page lists rows with a problem, in the tabs Errors and Fixed. These are its quiet moments, and rows that hold the same person twice.",
    "state": "built",
-   "origin": "none",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Errors tab, empty: \"No Errors to Fix\", \"Every Staff Member record is ready. Continue to Add Roles\"",
+    "Errors tab, empty: \"No Errors to Fix\", \"Every Staff Member record is ready. Continue to Add Roles\". Your newer page shows the green line \"All 7 records are fixed\" and the fixed list instead",
     "Fixed tab, empty: \"Nothing Fixed Yet\", \"Staff Members you fix appear here\"",
     "Side panel while it saves: \"Saving...\"",
     "Messages \"Changes Saved\", \"Staff Member Retained\", \"Staff Member Deleted\"",
@@ -561,23 +562,23 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10491-306250"
     },
     {
-     "label": "Newer Fix Errors pages: Fix Errors, overview. Not checked yet",
+     "label": "Newer Fix Errors pages: Fix Errors, overview",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-626115"
     },
     {
-     "label": "Newer Fix Errors pages: one record with several errors. Not checked yet",
+     "label": "Newer Fix Errors pages: one record with several errors",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-629764"
     },
     {
-     "label": "Newer Fix Errors pages: the edit panel. Not checked yet",
+     "label": "Newer Fix Errors pages: the edit panel",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-633469"
     },
     {
-     "label": "Newer Fix Errors pages: partly fixed. Not checked yet",
+     "label": "Newer Fix Errors pages: partly fixed",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301"
     },
     {
-     "label": "Newer Fix Errors pages: all records fixed. Not checked yet",
+     "label": "Newer Fix Errors pages: all records fixed",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636"
     }
    ],
@@ -606,7 +607,7 @@
      "device": "phone"
     }
    ],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the word \"Saving…\" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the \"Save\" button.",
+   "note": "No picture was found. We checked the newer Fix Errors pages on 24 December. They have a small \"Saved\" sign in Bulk Edit, and \"All 7 records are fixed\" above the list when no error is left. The empty lists, the same person twice in these words, and the phone are not there. Built today: the word \"Saving…\" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the \"Save\" button.",
    "size": "full"
   },
   {
