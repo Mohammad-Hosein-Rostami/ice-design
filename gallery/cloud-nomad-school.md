@@ -1,4 +1,4 @@
-# Pictures: ICE Cloud, Nomad, School and Time Table
+# Pictures: Nomad, School and Time Table
 
 [Start](../README.md) › [All pictures](README.md)
 

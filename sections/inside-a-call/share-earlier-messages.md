@@ -2,22 +2,23 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
-**Please draw** · Not built yet · Launch or later: not decided
+**Please draw** · Not built yet · Needed for launch
 
 You invite someone to a call that was started from a group chat. They also join that chat, so ICE asks you if they may see the earlier messages.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Invite%20to%20a%20chat%27s%20call%3A%20share%20earlier%20messages%3F&part=ICE-01.53.41%20Invite%20to%20a%20chat%27s%20call%3A%20share%20earlier%20messages%3F)
 
-> The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet.
+> The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. When the call began in a one-to-one chat, our plan is a new group chat for all of them; the product owner still has to confirm it.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
 
 ## Texts and states to check
 
+- Our words: "Share earlier messages?"; "People you add now can also join this call's chat. Should they see its earlier messages?"; "Someone who has not shared a contact card for messages with you joins the call only."
 - The question, when you invite people to the call
 - The same question, when you let someone in from the waiting room
 - The question once for "Admit All" or for several people
-- Its two answers: share the earlier messages, or do not share them
+- Its two answers: "Share" and "Don't share"
 - The phone layout
 
 ## Rules the design must follow

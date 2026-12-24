@@ -1,6 +1,6 @@
 # School: choose a version of a document
 
-[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+[All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
 **Please draw** · Built with our own simple design · After launch
 

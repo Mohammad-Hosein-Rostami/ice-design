@@ -30,7 +30,6 @@ A small window that asks "are you sure?" before something important happens. It 
 - Texts, Groups: "Are You Sure You Want to Leave Group?"; "Are you sure you want to Delete this Group?"; "Are you sure you want to delete the Announcement?"; "Are you sure you want to delete the File?"; "How would you like to Edit the Image?" with "Remove Image" and "Upload New Image"
 - Texts, Calls and Calendar: "Are you sure you want to decline the call?"; "Delete Recording?" with "The recording is removed for everyone who attended. This cannot be undone."; "Are you sure you want to Delete this [event]?"; "This time overlaps with an existing event. Do you still want to schedule it?" with "Cancel" and "Schedule anyway"
 - Texts, Setup and admin pages: "Are you sure you want to Delete this Role?" with the field "Move Members to"; "Remove the logo?" with "Keep Logo" and "Remove Logo"; "Suspend [name]?"; "Reinstate [name]?"; "Remove [name]?" with "Reason (optional)"; "Cancel the invitation to [email]?"; "Are you sure you want to Resend Email to 2nd Admin Controller?"
-- Texts, ICE Cloud: "Delete permanently?" with "This item and everything in it will be deleted. You can't undo this."; "Delete [number] items permanently?"
 
 ## Rules the design must follow
 

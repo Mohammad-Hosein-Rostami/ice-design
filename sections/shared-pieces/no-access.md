@@ -24,7 +24,6 @@ What a person sees when they may not open a page, a list or an item. One approve
 - Texts, Calls: "Not Allowed for This Call"; "You are Not a Member of This Call"; "You are Blocked from This Call"
 - Texts, Support desk: "This page is for ICE staff"
 - Texts, member window: "You don't have access to this organisation. Switch to one of your organisations and try again."
-- Texts, ICE Cloud: "This file or folder no longer exists or you can't open it"
 
 ## Rules the design must follow
 

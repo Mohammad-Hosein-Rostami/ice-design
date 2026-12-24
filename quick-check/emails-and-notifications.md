@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-23 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+22 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20Emails%20and%20notifications&part=Quick%20check%3A%20Emails%20and%20notifications)
 
@@ -136,24 +136,23 @@ A zone is one area of ICE inside an organisation. An admin can take a person out
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-removed-from-zone.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20you%20were%20removed%20from%20one%20zone&part=ICE-01.60.06.10%20Bell%3A%20you%20were%20removed%20from%20one%20zone)</sub>
 
-### 10. Bell: messages, emails, shared files and support
+### 10. Bell: messages, emails and support
 
-The bell tells a person that something new arrived: a chat message, an email inside ICE, a shared file or folder, or a reply from ICE support. A click opens it.
+The bell tells a person that something new arrived: a chat message, an email inside ICE, or a reply from ICE support. A click opens it.
 
 - "New message received 👋🏻", one message: "You have a new message from [name]"
 - The same, several messages in one row: "[number] new messages, the latest from [name]"
 - The same, with no name: "New messages: [number]"
 - "New Email": "You received a new email"
-- "Shared With You": "A file or folder was shared with you in ICE Cloud"
 - "ICE Support Replied": "New replies to your support request: [number]"
 
 **We ask you:**
 
-- Should the rows for an email and a shared file say who sent it? Today they do not.
+- Should the row for an email say who sent it? Today it does not.
 
 *Built. The picture is still to come.*
 
-<sub>[Rules and Figma links](../sections/emails-and-notifications/bell-messages-files-support.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20messages%2C%20emails%2C%20shared%20files%20and%20support&part=MSG-NEW-09%20Bell%3A%20messages%2C%20emails%2C%20shared%20files%20and%20support)</sub>
+<sub>[Rules and Figma links](../sections/emails-and-notifications/bell-messages-files-support.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20messages%2C%20emails%20and%20support&part=MSG-NEW-09%20Bell%3A%20messages%2C%20emails%20and%20support)</sub>
 
 ### 11. Bell: contact cards
 
@@ -287,18 +286,7 @@ A person asked to join an organisation, or a Nomad (a person with no organisatio
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/answers-to-a-request-to-join.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Answers%20to%20a%20request%20to%20join%20an%20organisation&part=ICE-01.09.03.01%20Answers%20to%20a%20request%20to%20join%20an%20organisation)</sub>
 
-### 19. Notice: storage is nearly full
-
-ICE Cloud holds the files of an organisation up to a limit. This notice would warn the Admin Controller (the person who runs the organisation in ICE) before uploads stop.
-
-- Bell row for the admin: Planned: "Storage Nearly Full": "[organisation] has used [number]% of its storage"
-- A line on the Storage page with the same message
-
-*Not built yet, so there is no picture.*
-
-<sub>[Rules and Figma links](../sections/emails-and-notifications/storage-nearly-full.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notice%3A%20storage%20is%20nearly%20full&part=MSG-NEW-12%20Notice%3A%20storage%20is%20nearly%20full)</sub>
-
-### 20. Alerts on a locked phone
+### 19. Alerts on a locked phone
 
 After launch, the ICE phone apps can show an alert on a locked phone: a new message, a missed call or an incoming call.
 
@@ -315,7 +303,7 @@ After launch, the ICE phone apps can show an alert on a locked phone: a new mess
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/phone-alerts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Alerts%20on%20a%20locked%20phone&part=ICE-01.08.05%20Alerts%20on%20a%20locked%20phone)</sub>
 
-### 21. Bell: you now look after a zone or a module
+### 20. Bell: you now look after a zone or a module
 
 A notice in the bell for a person who was made Zone Controller or Module Controller (the person who runs one zone or one module), with a link to their new page.
 
@@ -325,7 +313,7 @@ A notice in the bell for a person who was made Zone Controller or Module Control
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-you-are-a-controller.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20you%20now%20look%20after%20a%20zone%20or%20a%20module&part=Bell%3A%20you%20now%20look%20after%20a%20zone%20or%20a%20module)</sub>
 
-### 22. Email: your account is back
+### 21. Email: your account is back
 
 An email that tells a person that their closed account was brought back.
 
@@ -335,7 +323,7 @@ An email that tells a person that their closed account was brought back.
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/email-account-is-back.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20your%20account%20is%20back&part=Email%3A%20your%20account%20is%20back)</sub>
 
-### 23. Email to admins: somebody asked to join
+### 22. Email to admins: somebody asked to join
 
 The email beside the row "New Join Request" in the bell.
 

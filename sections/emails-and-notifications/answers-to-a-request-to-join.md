@@ -8,7 +8,7 @@ A person asked to join an organisation, or a Nomad (a person with no organisatio
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Answers%20to%20a%20request%20to%20join%20an%20organisation&part=ICE-01.09.03.01%20Answers%20to%20a%20request%20to%20join%20an%20organisation)
 
-> Open for the product owner: is a person told that their request was declined, and with a reason? "Join Request Accepted" exists already, in the part "Bell: your membership". The pages for the application are in the section ICE Cloud, Nomad, School and Time Table.
+> Open for the product owner: is a person told that their request was declined, and with a reason? "Join Request Accepted" exists already, in the part "Bell: your membership". The pages for the application are in the section Nomad, School and Time Table.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
 

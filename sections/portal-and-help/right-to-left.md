@@ -15,7 +15,7 @@ When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored an
 - Header, side menu and drawer, mirrored
 - Account settings, mirrored
 - Organisation setup and admin pages, mirrored
-- Collaboration Zone and ICE Cloud, mirrored
+- Collaboration Zone, mirrored
 - Sign-in pages, mirrored
 - ICE emails, mirrored
 - Fonts for Arabic, Hebrew and Persian

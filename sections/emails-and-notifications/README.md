@@ -17,7 +17,7 @@
 | [Bell row: one look for every notice](shared-bell-row.md) | Please redesign | Built with our own simple design | yes |  |
 | [Bell: your membership](bell-membership.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Bell: you were removed from one zone](bell-removed-from-zone.md) | Please draw | Not built yet | yes |  |
-| [Bell: messages, emails, shared files and support](bell-messages-files-support.md) | Please check and approve | Built with our own simple design | yes |  |
+| [Bell: messages, emails and support](bell-messages-files-support.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Bell: contact cards](bell-contact-cards.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Bell: groups](bell-groups.md) | Please check and approve | Built with our own simple design | yes |  |
 | [Bell: missed and refused calls](bell-missed-and-refused-calls.md) | Please check and approve | Built with our own simple design | yes |  |
@@ -27,7 +27,6 @@
 | [Email: you have a new ICE email](new-ice-email-outside-notice.md) | Please draw | Waits for a decision | ? |  |
 | [Text messages (SMS)](text-messages.md) | Please check and approve | Not built yet | later |  |
 | [Answers to a request to join an organisation](answers-to-a-request-to-join.md) | Please draw | Waits for a decision | later |  |
-| [Notice: storage is nearly full](storage-nearly-full.md) | Please draw | Waits for a decision | ? |  |
 | [Alerts on a locked phone](phone-alerts.md) | Please draw | Not built yet | later |  |
 | [Bell: you now look after a zone or a module](bell-you-are-a-controller.md) | Please draw | Waits for a decision | ? |  |
 | [Email: your account is back](email-account-is-back.md) | Please draw | Not built yet | ? |  |

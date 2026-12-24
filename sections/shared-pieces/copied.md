@@ -21,7 +21,6 @@ A short sign that a text or a link was copied. One approved look here covers eve
 - Texts, AYA (the ICE helper): "Answer copied"; failed: "Could not copy. Select the text and copy it yourself"
 - Texts, Messages: "Text Copied to Your Clipboard"
 - Texts, Calls: "Invite Link Copied"; "Transcript Copied"
-- Texts, ICE Cloud: "Link copied"; failed: "The link could not be copied: select it and copy it yourself"
 
 ## Rules the design must follow
 

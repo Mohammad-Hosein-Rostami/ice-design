@@ -1,6 +1,6 @@
 # School: a parent who is not linked to a pupil yet
 
-[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+[All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
 **Please draw** · Not built yet · After launch
 

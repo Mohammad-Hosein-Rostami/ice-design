@@ -23,7 +23,6 @@ A red line under a field that is empty or wrong. The field gets a red outline an
 - Texts, password: "12 to 128 characters"; "One upper-case letter (A-Z)"; "One number (0-9)"; "One symbol"; "Both new passwords match"; "This password appeared in a data leak. Choose a different one."; "Caps Lock is on"
 - Texts, Calendar: "Conflict with an existing event!"; "Cannot schedule meetings in the past"
 - Texts, Setup: "This Role is already in the List"; "Choose a date and time that have not passed"; "No other Role is left for their Members to move to. Keep at least one Role."; "[number] / [number] characters"
-- Texts, ICE Cloud: "Enter a name"; "The name is too long: use a shorter one"; "A name cannot be . or .., or contain / or \ or control characters"
 
 ## Rules the design must follow
 

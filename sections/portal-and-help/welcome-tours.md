@@ -8,7 +8,7 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Welcome%20tours%3A%20small%20boxes%20that%20explain%20a%20page&part=ICE-01.62.19%20Welcome%20tours%3A%20small%20boxes%20that%20explain%20a%20page)
 
-> The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons "Video" and "Image", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email, ICE Cloud and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found.
+> The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons "Video" and "Image", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found.
 
 ## Screens and states to draw
 
@@ -18,7 +18,7 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 - A box when the thing it points at is not on the screen
 - The page behind the box: darker, with the explained part lit
 - A box on a phone
-- Sections without a tour today: Messages, Calls, Calendar, Email, ICE Cloud, admin pages, organisation setup, setup of a Nomad (a person with no organisation) and Account
+- Sections without a tour today: Messages, Calls, Calendar, Email, admin pages, organisation setup, setup of a Nomad (a person with no organisation) and Account
 - Buttons today: "Skip"; "Previous"; "Next"; "Done"; "Video"; "Image"
 - Texts, first box today: "Selecting T will provide Tips and Information on how to navigate each section on each page"
 

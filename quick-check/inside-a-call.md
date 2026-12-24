@@ -52,10 +52,11 @@ You press the red button. A small question asks if you want to leave. The host o
 
 You invite someone to a call that was started from a group chat. They also join that chat, so ICE asks you if they may see the earlier messages.
 
+- Our words: "Share earlier messages?"; "People you add now can also join this call's chat. Should they see its earlier messages?"; "Someone who has not shared a contact card for messages with you joins the call only."
 - The question, when you invite people to the call
 - The same question, when you let someone in from the waiting room
 - The question once for "Admit All" or for several people
-- Its two answers: share the earlier messages, or do not share them
+- Its two answers: "Share" and "Don't share"
 - The phone layout
 
 *Not built yet, so there is no picture.*

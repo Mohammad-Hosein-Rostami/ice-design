@@ -29,7 +29,6 @@ What a person sees while a file goes up or comes down, and when ICE does not acc
 - Texts, file box: "Max size [number] MB"; "[file] is larger than [number] MB"
 - Texts, member and contact files (CSV, a plain table file): "Choose a .csv file"; "This file is empty. Choose a CSV with Members in it"; "This file is too large. The limit is [size]"; "This file has too many rows. The limit is [number] rows per file"; "The CSV file is too large"; "Upload a valid CSV file using the template"
 - Texts, business card: "Could not read that image. Try another photo of the business card."
-- Texts, ICE Cloud: "Uploading [file]"; "1 file uploaded"; "[number] files uploaded"; "[file] was not uploaded: files must be between 1 byte and [size]"; "[file] was not uploaded: your organisation does not allow this file type"; "[file] was not uploaded: [reason]"
 - Download card: it has no sentence, only the file name and the size. Used for the sample file of Data Contacts and of the setup members step
 
 ## Rules the design must follow
@@ -39,7 +38,7 @@ What a person sees while a file goes up or comes down, and when ICE does not acc
 - Planned: a picture that is too big is made smaller by ICE, instead of being refused.
 - The download card closes by itself a few seconds after it is done.
 - The account picture has no crop window today.
-- Special screens (many member files, card scan, ICE Cloud) are in their own sections and use these pieces.
+- Special screens (many member files, card scan) are in their own sections and use these pieces.
 - It must work in a phone browser down to 360 px wide.
 
 ## Questions for you

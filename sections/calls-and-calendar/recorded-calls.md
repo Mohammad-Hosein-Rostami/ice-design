@@ -27,7 +27,7 @@ Finished recordings are in the call history. You can play, download and share th
 
 - Deleting removes the recording for everyone who was in the call, and it cannot be undone.
 - Only people who were invited to the call may watch it (planned, not confirmed).
-- Recordings are in "Recorded Calls" in ICE Calls and in ICE Cloud.
+- Recordings are in "Recorded Calls" in ICE Calls.
 
 ## In Figma
 

@@ -46,6 +46,7 @@
 | [Settings: sound and picture](sound-and-picture-settings.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Group panel in a call: invite members](group-panel-in-a-call.md) | Please draw | Not built yet | yes |  |
 | [Info panel in a call: shared files](shared-files-in-the-info-panel.md) | Please draw | Not built yet | yes |  |
+| [Invite to a chat's call: share earlier messages?](share-earlier-messages.md) | Please draw | Not built yet | yes |  |
 | [Chat in a call: the states Figma does not show](chat-in-a-call.md) | Please draw | Not built yet | yes |  |
 | [Download the attendance list](attendance-list.md) | Please draw | Not built yet | yes |  |
 | [Screen share could not start](screen-share-could-not-start.md) | Please redesign | Built with our own simple design | yes |  |
@@ -54,6 +55,5 @@
 | [A call on a phone: what the phone frames do not show](call-on-a-phone.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Warning: call minutes used up](call-minutes-warning.md) | Please draw | Not built yet | ? |  |
 | [The call screen cannot go on](call-screen-stopped.md) | Please draw | Not built yet | ? |  |
-| [Invite to a chat's call: share earlier messages?](share-earlier-messages.md) | Please draw | Not built yet | ? |  |
 | [Take over a screen share](take-over-screen-share.md) | Please draw | Not built yet | ? |  |
 | [Breakout rooms, polls and other tools that are not on the screen](extra-tools-not-decided.md) | Please draw | Waits for a decision | ? |  |

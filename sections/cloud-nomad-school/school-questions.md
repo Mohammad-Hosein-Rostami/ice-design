@@ -1,6 +1,6 @@
 # School: questions before something is deleted or changed
 
-[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+[All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
 **Please draw** · Built with our own simple design · After launch
 

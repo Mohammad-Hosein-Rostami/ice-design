@@ -1695,12 +1695,13 @@
    "what": "You invite someone to a call that was started from a group chat. They also join that chat, so ICE asks you if they may see the earlier messages.",
    "state": "not-built",
    "need": "draw",
-   "launch": null,
+   "launch": true,
    "draw": [
+    "Our words: \"Share earlier messages?\"; \"People you add now can also join this call's chat. Should they see its earlier messages?\"; \"Someone who has not shared a contact card for messages with you joins the call only.\"",
     "The question, when you invite people to the call",
     "The same question, when you let someone in from the waiting room",
     "The question once for \"Admit All\" or for several people",
-    "Its two answers: share the earlier messages, or do not share them",
+    "Its two answers: \"Share\" and \"Don't share\"",
     "The phone layout"
    ],
    "rules": [
@@ -1725,7 +1726,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. An open point for the product owner: what happens when the call began in a one-to-one chat? Our plan is a new group chat for all of them. It is also not decided whether this comes at launch. The words are not written yet.",
+   "note": "The product owner chose this on purpose: a person invited to a call that began in a chat also joins that chat, and a window asks the inviter whether to share the earlier messages. No frame in Figma asks this. Our choice so far: one answer for everybody at that moment. When the call began in a one-to-one chat, our plan is a new group chat for all of them; the product owner still has to confirm it.",
    "size": "small",
    "kind": "question"
   },

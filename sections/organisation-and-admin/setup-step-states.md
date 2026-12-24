@@ -33,7 +33,7 @@ Setup is the set of steps a new organisation goes through before it starts using
 ## Rules the design must follow
 
 - One look for all steps: Organization, Staff Members, Sponsored Members, Zones, Invitations, Subscription Details, Security, Go Live.
-- A Modules step is added before launch.
+- A Modules step is added after launch.
 - Inside the organisation, only the Admin Controller (the person who runs an organisation in ICE) sees setup.
 - An ICE operator may fill in and save steps for a customer.
 - A person comes back to the step where they stopped.

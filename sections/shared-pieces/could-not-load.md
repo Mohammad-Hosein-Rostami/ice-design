@@ -8,7 +8,7 @@ What a person sees when ICE could not get the data. It says what went wrong and 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22Could%20not%20load%22%3A%20in%20a%20page%20and%20as%20a%20full%20page&part=ICE-01.99.17%20%22Could%20not%20load%22%3A%20in%20a%20page%20and%20as%20a%20full%20page)
 
-> Today some small panels in ICE Cloud and the admin pages use the full-page form; they will get the card form.
+> Today some small panels in the admin pages use the full-page form; they will get the card form.
 
 ## Screens and states to draw
 

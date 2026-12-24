@@ -1,14 +1,14 @@
-# Modules list, and a module's own page, ICE Cloud first
+# Modules list, and a module's own page
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
-**Please draw** · Not built yet · Needed for launch
+**Please draw** · Not built yet · After launch
 
 The menu entry "Modules" opens a list of the modules a person runs or may see. From there, Admin, Zone and Module Controllers open one module and see if it is on, who runs it, who can use it and what happened in it.
 
-### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Modules%20list%2C%20and%20a%20module%27s%20own%20page%2C%20ICE%20Cloud%20first&part=ICE-01.60.10%20Modules%20list%2C%20and%20a%20module%27s%20own%20page%2C%20ICE%20Cloud%20first)
+### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Modules%20list%2C%20and%20a%20module%27s%20own%20page&part=ICE-01.60.10%20Modules%20list%2C%20and%20a%20module%27s%20own%20page)
 
-> The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?
+> After launch: no module needs a controller of its own yet, so please leave this one for later. The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?
 
 ## Screens and states to draw
 
@@ -35,7 +35,6 @@ The menu entry "Modules" opens a list of the modules a person runs or may see. F
 
 ## Rules the design must follow
 
-- At launch only ICE Cloud has this page.
 - Admin Controllers see every module, Zone Controllers those of their zones, Module Controllers their own.
 - Names only, never email addresses. The one exception is the search an Admin Controller uses to name a controller: it shows emails, to pick the right person.
 - Taking a person out of a module leaves the zone, the other modules and the roles.

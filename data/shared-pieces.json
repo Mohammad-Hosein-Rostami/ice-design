@@ -28,8 +28,7 @@
     "Texts, Messages and Email: \"Are you sure you want to Delete this [file]?\"; \"Delete topic '[name]'?\"; \"Move the selected conversations to trash?\" with \"Move to Trash\"; \"Permanently delete these conversations from your mailbox? This cannot be undone.\" with \"Delete Permanently\"",
     "Texts, Groups: \"Are You Sure You Want to Leave Group?\"; \"Are you sure you want to Delete this Group?\"; \"Are you sure you want to delete the Announcement?\"; \"Are you sure you want to delete the File?\"; \"How would you like to Edit the Image?\" with \"Remove Image\" and \"Upload New Image\"",
     "Texts, Calls and Calendar: \"Are you sure you want to decline the call?\"; \"Delete Recording?\" with \"The recording is removed for everyone who attended. This cannot be undone.\"; \"Are you sure you want to Delete this [event]?\"; \"This time overlaps with an existing event. Do you still want to schedule it?\" with \"Cancel\" and \"Schedule anyway\"",
-    "Texts, Setup and admin pages: \"Are you sure you want to Delete this Role?\" with the field \"Move Members to\"; \"Remove the logo?\" with \"Keep Logo\" and \"Remove Logo\"; \"Suspend [name]?\"; \"Reinstate [name]?\"; \"Remove [name]?\" with \"Reason (optional)\"; \"Cancel the invitation to [email]?\"; \"Are you sure you want to Resend Email to 2nd Admin Controller?\"",
-    "Texts, ICE Cloud: \"Delete permanently?\" with \"This item and everything in it will be deleted. You can't undo this.\"; \"Delete [number] items permanently?\""
+    "Texts, Setup and admin pages: \"Are you sure you want to Delete this Role?\" with the field \"Move Members to\"; \"Remove the logo?\" with \"Keep Logo\" and \"Remove Logo\"; \"Suspend [name]?\"; \"Reinstate [name]?\"; \"Remove [name]?\" with \"Reason (optional)\"; \"Cancel the invitation to [email]?\"; \"Are you sure you want to Resend Email to 2nd Admin Controller?\""
    ],
    "rules": [
     "The safe button (\"Cancel\") is on the left with an outline. The button that acts is on the right and filled.",
@@ -159,8 +158,7 @@
     "Texts, Calls, what happened: \"Hand Raised\"; \"Hand Lowered\"; \"Reaction Sent\"; \"Guest Admitted\"; \"Guest Denied\"; \"All Guests Admitted\"; \"Invited to Call\"; \"Mute Request Sent\"; \"Unmute Request Sent\"; \"Unmute Allowed\"; \"Unmute Blocked\"; \"Co-Host Added\"; \"Co-Host Removed\"; \"[name] Removed\"; \"User Blocked\"; \"User Unblocked\"; \"Meeting Locked\"; \"Meeting Unlocked\"; \"You Are Now the Host\"; \"New Host Assigned\"; \"Microphone Switched\"; \"Camera Switched\"; \"Speaker Switched\"; \"Captions On\"; \"Captions Off\"; \"Recording Saved\"; \"Recording Deleted\"; \"Call Continued In Another Tab\"",
     "Texts, Calls, failed or warning: \"Call Not Found\"; \"Call Already Ended\"; \"Could Not Connect to Call\"; \"Unable to join the call. Please try again.\"; \"Screen Sharing Access Denied\"; \"Someone Else is Already Sharing\"; \"Screen Sharing Stopped Because Nothing Was Updating\"; \"Microphone is in use by another app. Close it and try again.\"; \"Camera is in use by another app. Close it and try again.\"; \"Microphone Disconnected\"; \"You are talking while muted\"; \"Noisy Microphone Detected\"; \"Recording Failed to Start\"; \"Could Not Start Captions\"; \"That contact is busy on another call\"",
     "Texts, Setup and admin pages, done (as they are today): \"Edits have been Saved Successfully\"; \"Role has been Added to the List Successfully\"; \"Role has been Deleted Successfully\"; \"Completed CSV has been Uploaded Successfully\"; \"CSV Template has been Downloaded Successfully\"; \"Member has been Deleted Successfully\"; \"[zone] Set Up Process has been Completed Successfully\"; \"Zone Controller has been Assigned Successfully\"; \"Staff Member Added\"; \"Invitations Saved\"; \"Logo Uploaded\"; \"Logo Removed\"; \"[name] is suspended\"; \"[name] is reinstated\"; \"[name] is removed\"; \"The invitation to [email] is sent again\"; \"The invitation to [email] is cancelled\"",
-    "Texts, Setup and admin pages, warning or failed: \"Saving your changes. Try again in a moment.\"; \"We could not save your progress. Try again.\"; \"[zone] cannot be finished yet. Assign a controller to the zone and to every enabled module first.\"; \"This Zone is mandatory and cannot be removed\"; \"Role could not be Added. Try again.\"; \"Staff Member could not be Added. Try again.\"; \"This member is no longer active. The list is up to date now.\"; \"This invitation was just sent. You can resend it in [number] seconds.\"",
-    "Texts, ICE Cloud: \"Folder created\"; \"Renamed\"; \"Moved\"; \"[number] items moved\"; \"Moved to trash\"; \"Restored\"; \"Deleted permanently\"; \"[number] files uploaded\"; \"New version uploaded\"; \"Version [number] restored\"; \"Shared with [name]\"; \"[name] no longer has access\"; \"Link made\"; \"Link revoked\"; \"Settings saved\"; \"[number] items were not changed: [reason]\""
+    "Texts, Setup and admin pages, warning or failed: \"Saving your changes. Try again in a moment.\"; \"We could not save your progress. Try again.\"; \"[zone] cannot be finished yet. Assign a controller to the zone and to every enabled module first.\"; \"This Zone is mandatory and cannot be removed\"; \"Role could not be Added. Try again.\"; \"Staff Member could not be Added. Try again.\"; \"This member is no longer active. The list is up to date now.\"; \"This invitation was just sent. You can resend it in [number] seconds.\""
    ],
    "rules": [
     "Where it sits today: top centre, 118 px from the top of the page. On a phone, call toasts sit right under the header.",
@@ -266,7 +264,6 @@
     "Texts, Calls and Calendar: \"No events on this day\"; \"No messages yet\"; \"No polls yet\"; \"No reactions yet\"; \"No breakout rooms yet\"; \"No speaker stats yet\"; \"No connection stats yet\"; \"No caption lines yet\"",
     "Texts, Setup and admin pages: \"No members have been uploaded yet\"; \"There are no members yet\"; \"No members with a Role yet\"; \"No members to invite yet. Add them in the members step.\"; \"There are no open Invitations\"; \"No one has joined [zone] through an invitation yet\"; \"You do not manage the members of any zone\"; \"Empty!\"",
     "Good news, Setup: \"No Errors to Fix\" with \"Every Staff Member record is ready. Continue to Add Roles\"; \"Nothing Fixed Yet\" with \"Staff Members you fix appear here\"",
-    "Texts, ICE Cloud: \"This folder is empty\"; \"No files yet\"; \"Nothing has been shared with you yet\"; \"You have not shared anything yet\"; \"Star files and folders to find them here\"; \"The trash is empty\"; \"No activity recorded yet\"; \"No folders here\"; \"Not shared with anyone yet\"; \"No links yet\"; \"No one has stored files yet\"",
     "Texts, Zones & Modules: \"Your ecosystem offers no zones yet\"; \"This zone has no modules yet\""
    ],
    "rules": [
@@ -338,7 +335,6 @@
     "Texts, Help page and AYA (the ICE helper): \"No help article matches your question\" with \"Contact support\"",
     "Texts, Enter organisation (ICE staff only): \"No organisation matches\"; \"More organisations match. Type more of the name.\"",
     "Texts, Setup and admin pages: \"No members match your search\"; \"No Roles or Members match your search\"; \"No groups or members match your search\"; \"No matching person found. Upload them as Staff Members first.\"",
-    "Texts, ICE Cloud: \"Nothing matches your search\"; \"No one in the organisation has that name\"",
     "Texts, Calls: \"No matching lines\" in the transcript",
     "Texts, lists of people in Contacts, Messages and Email: \"There isn't any data to show\""
    ],
@@ -517,7 +513,7 @@
      "device": "phone"
     }
    ],
-   "note": "Today some small panels in ICE Cloud and the admin pages use the full-page form; they will get the card form.",
+   "note": "Today some small panels in the admin pages use the full-page form; they will get the card form.",
    "size": "full"
   },
   {
@@ -540,8 +536,7 @@
     "Texts, Messages, Email and Groups: \"You do not have access to this content\"; \"You do not have access to this Group\"",
     "Texts, Calls: \"Not Allowed for This Call\"; \"You are Not a Member of This Call\"; \"You are Blocked from This Call\"",
     "Texts, Support desk: \"This page is for ICE staff\"",
-    "Texts, member window: \"You don't have access to this organisation. Switch to one of your organisations and try again.\"",
-    "Texts, ICE Cloud: \"This file or folder no longer exists or you can't open it\""
+    "Texts, member window: \"You don't have access to this organisation. Switch to one of your organisations and try again.\""
    ],
    "rules": [
     "The product owner wants one page of its own for \"no access\", with the same look everywhere.",
@@ -642,8 +637,7 @@
     "Texts, Billing: \"Enter a valid card number\"; \"Enter a date as MM/YY that has not passed\"; \"Enter the 3 or 4 digit code\"",
     "Texts, password: \"12 to 128 characters\"; \"One upper-case letter (A-Z)\"; \"One number (0-9)\"; \"One symbol\"; \"Both new passwords match\"; \"This password appeared in a data leak. Choose a different one.\"; \"Caps Lock is on\"",
     "Texts, Calendar: \"Conflict with an existing event!\"; \"Cannot schedule meetings in the past\"",
-    "Texts, Setup: \"This Role is already in the List\"; \"Choose a date and time that have not passed\"; \"No other Role is left for their Members to move to. Keep at least one Role.\"; \"[number] / [number] characters\"",
-    "Texts, ICE Cloud: \"Enter a name\"; \"The name is too long: use a shorter one\"; \"A name cannot be . or .., or contain / or \\ or control characters\""
+    "Texts, Setup: \"This Role is already in the List\"; \"Choose a date and time that have not passed\"; \"No other Role is left for their Members to move to. Keep at least one Role.\"; \"[number] / [number] characters\""
    ],
    "rules": [
     "The error goes away as soon as the field is right.",
@@ -713,8 +707,7 @@
     "Texts, Security, backup codes and API keys: \"Copied\"; failed: \"Could not copy. Select the text and copy it yourself\"",
     "Texts, AYA (the ICE helper): \"Answer copied\"; failed: \"Could not copy. Select the text and copy it yourself\"",
     "Texts, Messages: \"Text Copied to Your Clipboard\"",
-    "Texts, Calls: \"Invite Link Copied\"; \"Transcript Copied\"",
-    "Texts, ICE Cloud: \"Link copied\"; failed: \"The link could not be copied: select it and copy it yourself\""
+    "Texts, Calls: \"Invite Link Copied\"; \"Transcript Copied\""
    ],
    "rules": [
     "If copying fails, the text can still be selected by hand.",
@@ -771,7 +764,6 @@
     "Texts, file box: \"Max size [number] MB\"; \"[file] is larger than [number] MB\"",
     "Texts, member and contact files (CSV, a plain table file): \"Choose a .csv file\"; \"This file is empty. Choose a CSV with Members in it\"; \"This file is too large. The limit is [size]\"; \"This file has too many rows. The limit is [number] rows per file\"; \"The CSV file is too large\"; \"Upload a valid CSV file using the template\"",
     "Texts, business card: \"Could not read that image. Try another photo of the business card.\"",
-    "Texts, ICE Cloud: \"Uploading [file]\"; \"1 file uploaded\"; \"[number] files uploaded\"; \"[file] was not uploaded: files must be between 1 byte and [size]\"; \"[file] was not uploaded: your organisation does not allow this file type\"; \"[file] was not uploaded: [reason]\"",
     "Download card: it has no sentence, only the file name and the size. Used for the sample file of Data Contacts and of the setup members step"
    ],
    "rules": [
@@ -780,7 +772,7 @@
     "Planned: a picture that is too big is made smaller by ICE, instead of being refused.",
     "The download card closes by itself a few seconds after it is done.",
     "The account picture has no crop window today.",
-    "Special screens (many member files, card scan, ICE Cloud) are in their own sections and use these pieces.",
+    "Special screens (many member files, card scan) are in their own sections and use these pieces.",
     "It must work in a phone browser down to 360 px wide."
    ],
    "figma": [

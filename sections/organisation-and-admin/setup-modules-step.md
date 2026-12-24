@@ -2,22 +2,22 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
-**Please draw** · Not built yet · Needed for launch
+**Please draw** · Not built yet · After launch
 
-A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller). At launch this is for ICE Cloud only.
+A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller).
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Modules%20step%20in%20the%20setup&part=ICE-01.09.05.03.01%20Modules%20step%20in%20the%20setup)
 
-> The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.
+> After launch: no module needs a controller of its own yet, so please leave this one for later. The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.
 
 ## Screens and states to draw
 
 - The row of steps with nine names
-- Step "Not available": ICE Cloud is off for this organisation
+- Step "Not available": the module is off for this organisation
 - Step "Not started" and "In progress"
 - Step "Skipped"
-- Step "Completed": ICE Cloud has a Module Controller, also one who has not accepted yet
-- ICE Cloud card: with no controller, with a controller, with one who still has to accept
+- Step "Completed": the module has a Module Controller, also one who has not accepted yet
+- The card of a module: with no controller, with a controller, with one who still has to accept
 - Cards for Payments, Events and Room booking: "coming soon"
 - Loading, failed, saved
 - Phone layout
@@ -29,7 +29,7 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 
 - The step can be skipped.
 - Go Live does not wait for this step.
-- When ICE Cloud is off, the step does not count in the progress.
+- When the module is off, the step does not count in the progress.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 - What is named here also shows in the Zones step, and the other way round.

@@ -15,7 +15,7 @@ Small things only: a text, a confirm window, a loading or empty state. One page 
 | [Inside a call](inside-a-call.md) | 3 | 15 |  | 7 | **25** |
 | [Messages and Email](messages-and-email.md) | 2 | 11 | 4 | 6 | **23** |
 | [Groups, Management Info and Collaboration shell](groups-and-collaboration.md) | 1 | 3 | 4 | 2 | **10** |
-| [ICE Cloud, Nomad, School and Time Table](cloud-nomad-school.md) | 2 | 6 | 3 |  | **11** |
+| [Nomad, School and Time Table](cloud-nomad-school.md) | 2 | 3 | 1 |  | **6** |
 | [Billing, support and system emails](billing-and-support.md) |  | 1 |  |  | **1** |
 | [Phone apps](phone-apps.md) | 2 | 7 | 4 | 1 | **14** |
-| [Emails and notifications](emails-and-notifications.md) |  | 23 |  |  | **23** |
+| [Emails and notifications](emails-and-notifications.md) |  | 22 |  |  | **22** |

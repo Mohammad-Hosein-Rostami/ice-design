@@ -31,7 +31,7 @@
    ],
    "rules": [
     "One look for all steps: Organization, Staff Members, Sponsored Members, Zones, Invitations, Subscription Details, Security, Go Live.",
-    "A Modules step is added before launch.",
+    "A Modules step is added after launch.",
     "Inside the organisation, only the Admin Controller (the person who runs an organisation in ICE) sees setup.",
     "An ICE operator may fill in and save steps for a customer.",
     "A person comes back to the step where they stopped.",
@@ -587,17 +587,17 @@
    ],
    "slug": "setup-modules-step",
    "title": "Modules step in the setup",
-   "what": "A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller). At launch this is for ICE Cloud only.",
+   "what": "A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller).",
    "state": "not-built",
    "need": "draw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "The row of steps with nine names",
-    "Step \"Not available\": ICE Cloud is off for this organisation",
+    "Step \"Not available\": the module is off for this organisation",
     "Step \"Not started\" and \"In progress\"",
     "Step \"Skipped\"",
-    "Step \"Completed\": ICE Cloud has a Module Controller, also one who has not accepted yet",
-    "ICE Cloud card: with no controller, with a controller, with one who still has to accept",
+    "Step \"Completed\": the module has a Module Controller, also one who has not accepted yet",
+    "The card of a module: with no controller, with a controller, with one who still has to accept",
     "Cards for Payments, Events and Room booking: \"coming soon\"",
     "Loading, failed, saved",
     "Phone layout",
@@ -608,7 +608,7 @@
    "rules": [
     "The step can be skipped.",
     "Go Live does not wait for this step.",
-    "When ICE Cloud is off, the step does not count in the progress.",
+    "When the module is off, the step does not count in the progress.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch.",
     "What is named here also shows in the Zones step, and the other way round.",
@@ -636,7 +636,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.",
+   "note": "After launch: no module needs a controller of its own yet, so please leave this one for later. The step has frames for when all is well; the states above have none. The words of the states are not final. That the step can be skipped still waits for a final yes.",
    "size": "full"
   },
   {
@@ -723,7 +723,7 @@
     "The Admin Controller's own switches are on and dimmed: they cannot be turned off.",
     "The row menu has one entry: \"Edit\".",
     "Turning off a role's right removes that right.",
-    "At launch there is one set of module switches, because only ICE Cloud has its own controller. After launch the set repeats for each module (our plan, not confirmed yet).",
+    "There is one set of module switches at launch. After launch the set repeats for each module (our plan, not confirmed yet).",
     "Admins must use two-step sign-in; this is on by default.",
     "Hardware Token, Multi-Sign Approval and IP Allowlist are hidden at launch.",
     "Risky actions ask for the password again: deleting the organisation or a zone, exporting data, changing roles or admins, and changing security settings.",
@@ -1657,7 +1657,7 @@
     "Members",
     "Roles and permissions",
     "Zones",
-    "Modules",
+    "Modules (after launch)",
     "Each page loading, empty and failed",
     "Activity: only if the product owner says yes, see the note",
     "Phone layouts"
@@ -2185,7 +2185,7 @@
     "Turning a zone on again brings everything back.",
     "The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).",
     "Only the Admin Controller (the person who runs the organisation) uses these pages.",
-    "Module Controllers (people who run one module) are part of the launch.",
+    "Module Controllers (people who run one module) come after launch.",
     "Collaboration and the Microsystem Zone cannot be turned off.",
     "A feature that was off before stays off when the zone comes back.",
     "The features of one zone are shown there, not changed (our plan, not confirmed yet).",
@@ -2265,11 +2265,11 @@
     "ICE-01.60.10.13"
    ],
    "slug": "module-page",
-   "title": "Modules list, and a module's own page, ICE Cloud first",
+   "title": "Modules list, and a module's own page",
    "what": "The menu entry \"Modules\" opens a list of the modules a person runs or may see. From there, Admin, Zone and Module Controllers open one module and see if it is on, who runs it, who can use it and what happened in it.",
    "state": "not-built",
    "need": "draw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "Modules list: a card for each module with its name, on or off, and who runs it",
     "Modules list for an Admin Controller: Payments, Events and Room booking as \"Coming soon\", without a link",
@@ -2293,7 +2293,6 @@
     "A module that is not there or not theirs: a not-found page with a way back to Modules"
    ],
    "rules": [
-    "At launch only ICE Cloud has this page.",
     "Admin Controllers see every module, Zone Controllers those of their zones, Module Controllers their own.",
     "Names only, never email addresses. The one exception is the search an Admin Controller uses to name a controller: it shows emails, to pick the right person.",
     "Taking a person out of a module leaves the zone, the other modules and the roles.",
@@ -2352,7 +2351,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?",
+   "note": "After launch: no module needs a controller of its own yet, so please leave this one for later. The words are not written yet. The frames are the nearest ones; a page for one module was not found. Open for the product owner: names only also for Admin Controllers, and is it right that the person gets no notice?",
    "size": "full"
   },
   {
@@ -2606,23 +2605,33 @@
    "kind": "detail"
   },
   {
-   "id": "",
+   "id": "ICE-01.09.10.04",
    "also": [],
    "slug": "organisation-is-being-set-up",
    "title": "\"Your organisation is being set up\"",
-   "what": "A page for the founder of an organisation while somebody else does the setup. It shows who does it and how far it is.",
+   "what": "While the Admin Controller (the person who runs the organisation) does the setup, the founder and the Authorised Person cannot do it themselves. They land on this page: it says that the organisation is being set up, who does it and how far it is.",
    "size": "full",
-   "state": "needs-decision",
+   "state": "not-built",
    "need": "draw",
-   "launch": null,
+   "launch": true,
    "draw": [
-    "The page with the name of the person who does the setup, and the progress"
+    "The page with the name of the person who does the setup, and the progress",
+    "The way on to the ordinary pages, such as My Hub",
+    "Loading, and could not load, with \"Try again\"",
+    "The setup is finished",
+    "The page on a phone"
    ],
-   "rules": [],
+   "rules": [
+    "Only the Admin Controller does the setup. This page has no button to change it.",
+    "The ordinary pages stay open to these two people; this page comes first (our reading, not confirmed yet).",
+    "While nobody has accepted to be the Admin Controller, the part \"Waiting for the first Admin Controller: a page of its own\" shows instead.",
+    "It must work in a phone browser down to 360 px wide.",
+    "English only at launch."
+   ],
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The product side still decides if this part is made. Nothing to draw before that.",
+   "note": "The product owner decided that this page is made. The words are not written yet, and there is no frame for it.",
    "answer": null,
    "answer_note": ""
   },

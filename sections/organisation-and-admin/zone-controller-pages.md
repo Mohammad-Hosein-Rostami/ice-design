@@ -16,7 +16,7 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 - Members
 - Roles and permissions
 - Zones
-- Modules
+- Modules (after launch)
 - Each page loading, empty and failed
 - Activity: only if the product owner says yes, see the note
 - Phone layouts

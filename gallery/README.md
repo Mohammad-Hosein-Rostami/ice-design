@@ -16,7 +16,7 @@ Everything we designed and built ourselves, as it looks today.
 | [Inside a call](inside-a-call.md) | 36 | 9 | 15 |
 | [Messages and Email](messages-and-email.md) | 28 | 6 | 10 |
 | Groups, Management Info and Collaboration shell | 22 | 0 | 0 |
-| [ICE Cloud, Nomad, School and Time Table](cloud-nomad-school.md) | 28 | 1 | 4 |
+| [Nomad, School and Time Table](cloud-nomad-school.md) | 7 | 1 | 4 |
 | [Billing, support and system emails](billing-and-support.md) | 2 | 1 | 7 |
 | [Phone apps](phone-apps.md) | 36 | 1 | 1 |
 | [ICE staff dashboard](staff-dashboards.md) | 3 | 2 | 12 |

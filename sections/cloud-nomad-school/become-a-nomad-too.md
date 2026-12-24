@@ -1,6 +1,6 @@
 # Become a Nomad too
 
-[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+[All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
 **Please draw** · Not built yet · After launch
 

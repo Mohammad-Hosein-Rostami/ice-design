@@ -15,7 +15,6 @@
 | [Fix Errors: empty, saving, done, and the same person twice](fix-errors-states.md) | Please redesign | Built with our own simple design | yes |  |
 | [Zones step: the words on the zone cards](zone-card-words.md) | Please draw | Not built yet | yes |  |
 | [Zones step: finding a controller, and nobody found](find-a-controller.md) | Please redesign | Built with our own simple design | yes |  |
-| [Modules step in the setup](setup-modules-step.md) | Please draw | Not built yet | yes |  |
 | [Invitations step: locked group, choosing people, date and time](setup-invitations-states.md) | Please redesign | Built with our own simple design | yes |  |
 | [Organisation setup: Security step](setup-security-step.md) | Please redesign | Built with our own simple design | yes | 6 |
 | ["Setup is already in progress" pop-up](setup-in-progress.md) | Please draw | Not built yet | yes |  |
@@ -41,16 +40,17 @@
 | [Hand over Admin Control](transfer-admin-control.md) | Please draw | Not built yet | yes |  |
 | [Admin: Roles & Permissions](roles-and-permissions.md) | Please draw | Not built yet | yes |  |
 | [Admin: zones and modules, and turning a zone off](roles-zones-modules.md) | Please draw | Not built yet | yes |  |
-| [Modules list, and a module's own page, ICE Cloud first](module-page.md) | Please draw | Not built yet | yes |  |
 | [Admin: Security page and Activity Log](admin-security-and-activity.md) | Please draw | Not built yet | yes |  |
 | [Admin: the organisation's own look](customisation.md) | Please draw | Not built yet | yes |  |
 | [New versions of the Terms, and asking people to agree again](terms-versions.md) | Please draw | Not built yet | yes |  |
 | [My Hub: empty zone card, and contact card saved](my-hub-small-states.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [ICE operator: "Enter an organisation" in the side rail](operator-entry-in-the-rail.md) | Please draw | Not built yet | yes |  |
+| ["Your organisation is being set up"](organisation-is-being-set-up.md) | Please draw | Not built yet | yes |  |
+| [Modules step in the setup](setup-modules-step.md) | Please draw | Not built yet | later |  |
 | [Nomad with an organisation of their own: setup after the first step](nomad-own-organisation-setup.md) | Please draw | Waits for a decision | ? |  |
 | [Access of one person in one zone: Operator, Observer, No access](zone-access-levels.md) | Please draw | Not built yet | ? |  |
 | [Requests to join an organisation](join-requests.md) | Please draw | Not built yet | later |  |
+| [Modules list, and a module's own page](module-page.md) | Please draw | Not built yet | later |  |
 | [Admin: privacy page](privacy-portal.md) | Please draw | Not built yet | later |  |
-| ["Your organisation is being set up"](organisation-is-being-set-up.md) | Please draw | Waits for a decision | ? |  |
 | [Members: actions on many people at once](members-many-at-once.md) | Please draw | Not built yet | later |  |
 | [Notification settings of an admin](admin-notification-settings.md) | Please draw | Not built yet | later |  |

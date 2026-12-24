@@ -9,12 +9,12 @@ what we designed ourselves, what we will design next, and everything we want to 
 
 | | What it is | How many |
 |---|---|---|
-| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->220<!-- /n --> |
-| 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->222<!-- /n --> |
-| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->308<!-- /n --> |
+| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->208<!-- /n --> |
+| 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->216<!-- /n --> |
+| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->291<!-- /n --> |
 | 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->388<!-- /n --> |
 
-Little time? Do 1 and 2: they unblock the most.
+Little time? Do 1 and 2: they unblock the most. Leave the phone apps for last: they come after the website.
 
 ## How to answer
 
@@ -39,18 +39,18 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 21 | 17 | 12 |
 | [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 31 |
 | [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 23 | 16 |
-| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 50 | 50 | 43 | 3 |
+| [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 50 | 50 | 42 | 3 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 9 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 26 |
-| [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 9 |
+| [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 49 | 9 |
 | [Messages and Email](sections/messages-and-email/README.md) | 44 | 44 | 40 | 6 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 0 |
-| [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 39 | 39 | 25 | 1 |
+| [Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 3 | 1 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 2 |
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 1 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
-| [Emails and notifications](sections/emails-and-notifications/README.md) | 28 | 28 | 19 | 0 |
-| **All** | **530** | **530** | **415** | **130** |
+| [Emails and notifications](sections/emails-and-notifications/README.md) | 27 | 27 | 19 | 0 |
+| **All** | **507** | **507** | **393** | **130** |
 <!-- /table -->
 
 ## Working with your AI

@@ -32,7 +32,7 @@ After setup, an admin can turn zones and modules on or off. Turning off a zone t
 - Turning a zone on again brings everything back.
 - The warning names the zone and the features that members lose. It gives no number of people, because we do not have that number (our plan, not confirmed yet).
 - Only the Admin Controller (the person who runs the organisation) uses these pages.
-- Module Controllers (people who run one module) are part of the launch.
+- Module Controllers (people who run one module) come after launch.
 - Collaboration and the Microsystem Zone cannot be turned off.
 - A feature that was off before stays off when the zone comes back.
 - The features of one zone are shown there, not changed (our plan, not confirmed yet).

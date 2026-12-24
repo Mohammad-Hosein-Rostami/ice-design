@@ -22,7 +22,6 @@ What a person sees when a search or a filter finds nothing. One approved look he
 - Texts, Help page and AYA (the ICE helper): "No help article matches your question" with "Contact support"
 - Texts, Enter organisation (ICE staff only): "No organisation matches"; "More organisations match. Type more of the name."
 - Texts, Setup and admin pages: "No members match your search"; "No Roles or Members match your search"; "No groups or members match your search"; "No matching person found. Upload them as Staff Members first."
-- Texts, ICE Cloud: "Nothing matches your search"; "No one in the organisation has that name"
 - Texts, Calls: "No matching lines" in the transcript
 - Texts, lists of people in Contacts, Messages and Email: "There isn't any data to show"
 

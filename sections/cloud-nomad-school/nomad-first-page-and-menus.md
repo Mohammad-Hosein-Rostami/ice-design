@@ -1,6 +1,6 @@
 # First page and menus for a Nomad
 
-[All sections](../../README.md) › [ICE Cloud, Nomad, School and Time Table](README.md)
+[All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
 **Please redesign** · Built with our own simple design · Needed for launch
 

@@ -27,7 +27,6 @@ What a person sees when a page, list, tab or panel has nothing in it yet. Today 
 - Texts, Calls and Calendar: "No events on this day"; "No messages yet"; "No polls yet"; "No reactions yet"; "No breakout rooms yet"; "No speaker stats yet"; "No connection stats yet"; "No caption lines yet"
 - Texts, Setup and admin pages: "No members have been uploaded yet"; "There are no members yet"; "No members with a Role yet"; "No members to invite yet. Add them in the members step."; "There are no open Invitations"; "No one has joined [zone] through an invitation yet"; "You do not manage the members of any zone"; "Empty!"
 - Good news, Setup: "No Errors to Fix" with "Every Staff Member record is ready. Continue to Add Roles"; "Nothing Fixed Yet" with "Staff Members you fix appear here"
-- Texts, ICE Cloud: "This folder is empty"; "No files yet"; "Nothing has been shared with you yet"; "You have not shared anything yet"; "Star files and folders to find them here"; "The trash is empty"; "No activity recorded yet"; "No folders here"; "Not shared with anyone yet"; "No links yet"; "No one has stored files yet"
 - Texts, Zones & Modules: "Your ecosystem offers no zones yet"; "This zone has no modules yet"
 
 ## Rules the design must follow

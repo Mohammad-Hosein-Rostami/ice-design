@@ -22,7 +22,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 ## Rules the design must follow
 
-- One look everywhere: card scans, sending mail, card and contact requests, group invitations, Cloud uploads and links, and help answers.
+- One look everywhere: card scans, sending mail, card and contact requests, group invitations, and help answers.
 - The message says to wait and try again.
 - As a short notice it follows "Toast: the short message at the top" in the section "Shared pieces: one look for every small thing".
 

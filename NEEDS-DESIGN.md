@@ -86,7 +86,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Naming the first Admin Controller: resend the email, and the page on a phone](sections/organisation-and-admin/nomination-resend-and-phone.md) | Please draw | Not built yet |  |
 | [Fix Errors: empty, saving, done, and the same person twice](sections/organisation-and-admin/fix-errors-states.md) | Please redesign | Built with our own simple design |  |
 | [Zones step: finding a controller, and nobody found](sections/organisation-and-admin/find-a-controller.md) | Please redesign | Built with our own simple design |  |
-| [Modules step in the setup](sections/organisation-and-admin/setup-modules-step.md) | Please draw | Not built yet |  |
 | [Invitations step: locked group, choosing people, date and time](sections/organisation-and-admin/setup-invitations-states.md) | Please redesign | Built with our own simple design |  |
 | [Organisation setup: Security step](sections/organisation-and-admin/setup-security-step.md) | Please redesign | Built with our own simple design | 6 |
 | [Go Live: summary before the start](sections/organisation-and-admin/go-live-summary.md) | Please draw | Not built yet |  |
@@ -108,10 +107,10 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Hand over Admin Control](sections/organisation-and-admin/transfer-admin-control.md) | Please draw | Not built yet |  |
 | [Admin: Roles & Permissions](sections/organisation-and-admin/roles-and-permissions.md) | Please draw | Not built yet |  |
 | [Admin: zones and modules, and turning a zone off](sections/organisation-and-admin/roles-zones-modules.md) | Please draw | Not built yet |  |
-| [Modules list, and a module's own page, ICE Cloud first](sections/organisation-and-admin/module-page.md) | Please draw | Not built yet |  |
 | [Admin: Security page and Activity Log](sections/organisation-and-admin/admin-security-and-activity.md) | Please draw | Not built yet |  |
 | [Admin: the organisation's own look](sections/organisation-and-admin/customisation.md) | Please draw | Not built yet |  |
 | [New versions of the Terms, and asking people to agree again](sections/organisation-and-admin/terms-versions.md) | Please draw | Not built yet |  |
+| ["Your organisation is being set up"](sections/organisation-and-admin/organisation-is-being-set-up.md) | Please draw | Not built yet |  |
 
 ### ICE Contacts and Data Contacts
 
@@ -236,29 +235,12 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Management Information: Data Contacts](sections/groups-and-collaboration/management-info-data-contacts.md) | Please redesign | Built with our own simple design |  |
 | [Groups and Management Information on a phone](sections/groups-and-collaboration/groups-and-management-info-phone.md) | Please redesign | Built with our own simple design |  |
 
-### ICE Cloud, Nomad, School and Time Table
+### Nomad, School and Time Table
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [File versions in ICE Cloud](sections/cloud-nomad-school/cloud-file-versions.md) | Please redesign | Built with our own simple design |  |
-| [Page behind a shared file link](sections/cloud-nomad-school/cloud-public-link-page.md) | Please redesign | Built with our own simple design |  |
-| [Shared files of the whole organisation](sections/cloud-nomad-school/cloud-organisation-space.md) | Please redesign | Built with our own simple design |  |
-| [Recent files](sections/cloud-nomad-school/cloud-recent-files.md) | Please redesign | Built with our own simple design |  |
-| [Working with many files at once, and Deleted files](sections/cloud-nomad-school/cloud-select-many-and-trash.md) | Please redesign | Built with our own simple design |  |
-| [ICE Cloud settings for the organisation](sections/cloud-nomad-school/cloud-settings.md) | Please redesign | Built with our own simple design |  |
-| [Storage page, with storage per member](sections/cloud-nomad-school/cloud-storage-per-member.md) | Please redesign | Built with our own simple design |  |
-| [Sharing with an end date, upload progress and folder path](sections/cloud-nomad-school/cloud-share-upload-folders.md) | Please redesign | Built with our own simple design |  |
-| [Storage is full](sections/cloud-nomad-school/cloud-storage-full.md) | Please draw | Not built yet |  |
 | [First page and menus for a Nomad](sections/cloud-nomad-school/nomad-first-page-and-menus.md) | Please redesign | Built with our own simple design | 4 |
 | [Collaboration pages for a Nomad](sections/cloud-nomad-school/nomad-collaboration-pages.md) | Please draw | Not built yet |  |
-| [Side menu of ICE Cloud, with the storage meter](sections/cloud-nomad-school/cloud-side-menu.md) | Please redesign | Built with our own simple design |  |
-| [My Files: the first page of ICE Cloud, and its filters](sections/cloud-nomad-school/cloud-my-files.md) | Please redesign | Built with our own simple design |  |
-| [New folder and Rename](sections/cloud-nomad-school/cloud-new-folder-and-rename.md) | Please redesign | Built with our own simple design |  |
-| [Choose a folder: move and copy](sections/cloud-nomad-school/cloud-move-and-copy.md) | Please redesign | Built with our own simple design |  |
-| [Shared with me and Shared by me](sections/cloud-nomad-school/cloud-shared-pages.md) | Please redesign | Built with our own simple design |  |
-| [Details of a file, and its activity](sections/cloud-nomad-school/cloud-details-and-activity.md) | Please redesign | Built with our own simple design |  |
-| [Share with everyone, and access from the folders above](sections/cloud-nomad-school/cloud-share-everyone-and-folders-above.md) | Please redesign | Built with our own simple design |  |
-| [Links to a file](sections/cloud-nomad-school/cloud-share-links.md) | Please redesign | Built with our own simple design |  |
 
 ### Billing, support and system emails
 
@@ -340,11 +322,12 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
+| [Modules step in the setup](sections/organisation-and-admin/setup-modules-step.md) | Please draw | Not built yet |  |
 | [Nomad with an organisation of their own: setup after the first step](sections/organisation-and-admin/nomad-own-organisation-setup.md) | Please draw | Waits for a decision |  |
 | [Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md) | Please draw | Not built yet |  |
 | [Requests to join an organisation](sections/organisation-and-admin/join-requests.md) | Please draw | Not built yet |  |
+| [Modules list, and a module's own page](sections/organisation-and-admin/module-page.md) | Please draw | Not built yet |  |
 | [Admin: privacy page](sections/organisation-and-admin/privacy-portal.md) | Please draw | Not built yet |  |
-| ["Your organisation is being set up"](sections/organisation-and-admin/organisation-is-being-set-up.md) | Please draw | Waits for a decision |  |
 | [Members: actions on many people at once](sections/organisation-and-admin/members-many-at-once.md) | Please draw | Not built yet |  |
 | [Notification settings of an admin](sections/organisation-and-admin/admin-notification-settings.md) | Please draw | Not built yet |  |
 
@@ -371,7 +354,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Management Information: the Report tab](sections/groups-and-collaboration/management-info-report-tab.md) | Please check and approve | Built with our own simple design |  |
 | [Management Information as its own zone](sections/groups-and-collaboration/management-info-zone.md) | Please draw | Not built yet |  |
 
-### ICE Cloud, Nomad, School and Time Table
+### Nomad, School and Time Table
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|

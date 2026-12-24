@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-220 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+208 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -223,23 +223,11 @@
 6. Which words do you want for bringing a contact back? "Change back to total" is hard to understand. "Restore" is shorter and says what happens.<br><sub>[Management Information: Data Contacts](sections/groups-and-collaboration/management-info-data-contacts.md)</sub>
 7. What should an empty card list show, since M.I. has no empty state in Figma: a short sentence, or only the count 0 at the top? A sentence is clearer. The count keeps the page calm.<br><sub>[Management Information: messages for contact cards](sections/groups-and-collaboration/management-info-card-messages.md)</sub>
 
-## ICE Cloud, Nomad, School and Time Table
+## Nomad, School and Time Table
 
-[Answer the questions of this section](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%3A%20ICE%20Cloud%2C%20Nomad%2C%20School%20and%20Time%20Table&part=Questions%3A%20ICE%20Cloud%2C%20Nomad%2C%20School%20and%20Time%20Table)
+[Answer the questions of this section](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%3A%20Nomad%2C%20School%20and%20Time%20Table&part=Questions%3A%20Nomad%2C%20School%20and%20Time%20Table)
 
-1. Should ICE ask before it restores an old version? The newer versions stay, so nothing is lost. Without a question it is quicker. With one, nobody restores by mistake.<br><sub>[File versions in ICE Cloud](sections/cloud-nomad-school/cloud-file-versions.md)</sub>
-2. "Retention" is a hard word. Is "How long we keep things" a better title? It is longer, but everyone understands it.<br><sub>[ICE Cloud settings for the organisation](sections/cloud-nomad-school/cloud-settings.md)</sub>
-3. Which words should the empty Starred page have, yours or ours? Yours says that nothing is there. Ours says how to put something there.<br><sub>[Loading, empty, error and small-screen states of ICE Cloud](sections/cloud-nomad-school/cloud-loading-empty-small-screens.md)</sub>
-4. Should ICE ask before it takes a person's access away? A question stops mistakes. Without it, it is quicker, and the person can be added again.<br><sub>[Sharing with an end date, upload progress and folder path](sections/cloud-nomad-school/cloud-share-upload-folders.md)</sub>
-5. Does a Nomad need an Admin Controller page (the page where someone runs an organisation)? Keep it: it needs its own simpler design for one person. Hide it: a Nomad manages everything from their account settings and there is one page less to draw.<br><sub>[First page and menus for a Nomad](sections/cloud-nomad-school/nomad-first-page-and-menus.md)</sub>
-6. The text about signs that are not allowed is hard to read. Can you suggest a shorter one, for example "Please do not use / or \ in a name"?<br><sub>[New folder and Rename](sections/cloud-nomad-school/cloud-new-folder-and-rename.md)</sub>
-7. Which words should we use for many items at once, for a copy, and for "some were refused"?<br><sub>[Short messages after an action on files](sections/cloud-nomad-school/cloud-short-messages.md)</sub>
-8. Please suggest words for "already shared with this person" and for each of the three limits.<br><sub>[Why an action on a file did not work](sections/cloud-nomad-school/cloud-action-refused.md)</sub>
-9. Do the two lines that explain the lists stay? They help a new person. Without them there is more room for files.<br><sub>[Shared with me and Shared by me](sections/cloud-nomad-school/cloud-shared-pages.md)</sub>
-10. Should sharing be a tab in the panel, as we built it, or a window of its own, as in Figma? In the panel everything is in one place. A window has more room for people and links.<br><sub>[Details of a file, and its activity](sections/cloud-nomad-school/cloud-details-and-activity.md)</sub>
-11. Is "Pass down access from the folders above" easy to understand? If you know a shorter name for the switch, please suggest it.<br><sub>[Share with everyone, and access from the folders above](sections/cloud-nomad-school/cloud-share-everyone-and-folders-above.md)</sub>
-12. "Revoke" is a hard word. Is "Turn off" better? It is plain and matches the other texts.<br><sub>[Links to a file](sections/cloud-nomad-school/cloud-share-links.md)</sub>
-13. Should ICE ask before a link is turned off? The link stops for everyone who has it. A question stops mistakes; without it, it is quicker.<br><sub>[Links to a file](sections/cloud-nomad-school/cloud-share-links.md)</sub>
+1. Does a Nomad need an Admin Controller page (the page where someone runs an organisation)? Keep it: it needs its own simpler design for one person. Hide it: a Nomad manages everything from their account settings and there is one page less to draw.<br><sub>[First page and menus for a Nomad](sections/cloud-nomad-school/nomad-first-page-and-menus.md)</sub>
 
 ## Billing, support and system emails
 
@@ -285,7 +273,7 @@
 4. Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private.<br><sub>[Emails about what you missed](sections/emails-and-notifications/missed-activity-emails.md)</sub>
 5. Which picture or icon does each kind get when there is no person? Today a new email, a shared file and a reply from support all show the same grey figure.<br><sub>[Bell row: one look for every notice](sections/emails-and-notifications/shared-bell-row.md)</sub>
 6. Some drawn titles end with an emoji (🤝 🎉 👋🏻), most of ours do not. Should every kind have one, or only the drawn ones?<br><sub>[Bell row: one look for every notice](sections/emails-and-notifications/shared-bell-row.md)</sub>
-7. Should the rows for an email and a shared file say who sent it? Today they do not.<br><sub>[Bell: messages, emails, shared files and support](sections/emails-and-notifications/bell-messages-files-support.md)</sub>
+7. Should the row for an email say who sent it? Today it does not.<br><sub>[Bell: messages, emails and support](sections/emails-and-notifications/bell-messages-files-support.md)</sub>
 8. Figma draws "Request declined 😐" with another face, and "Emma had decline your request". We corrected the grammar and used 🙁. Which face do you want?<br><sub>[Bell: contact cards](sections/emails-and-notifications/bell-contact-cards.md)</sub>
 9. "Reciprocal Card Sharing Declined" is long and stiff. Is there a friendlier title?<br><sub>[Bell: contact cards](sections/emails-and-notifications/bell-contact-cards.md)</sub>
 10. Should "Group Deleted" say the name of the group? Today it does not.<br><sub>[Bell: groups](sections/emails-and-notifications/bell-groups.md)</sub>

@@ -1,5 +1,8 @@
 # What is new
 
+- **2026-12-24**: ICE Cloud is not part of the launch, so its 22 parts and the storage notice are out of this repo. They come back when ICE Cloud does. Modules with a controller of their own move to after launch.
+- **2026-12-24**: decided: a page "Your organisation is being set up", and the question "Share earlier messages?" when you invite someone to a call. Both are for launch.
+- **2026-12-24**: new part: the notice that captions are on. Ten more pictures, for example the people list of a call and the incoming call window.
 - **2026-12-23**: 28 more pictures of parts we built, for example the pages when a call ends or a host says no, the sign-in code step and scanning a card. The rest of the pictures follow.
 - **2026-12-23**: 15 more questions from our older notes, for example which My Hub version is final and what the ticks beside a message mean. Nine parts that were missing are added.
 - **2026-12-23**: easier to use. All our questions are on [one page](QUESTIONS.md). Small things, such as a text or a confirm window, are now separate [quick checks](quick-check/README.md) that you can answer a page at a time. [What needs your design](NEEDS-DESIGN.md) has only the bigger parts. [Pictures](gallery/README.md) are together by section; pictures of the remaining built parts follow.
