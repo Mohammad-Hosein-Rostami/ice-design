@@ -9,7 +9,7 @@ Small things only: a text, a confirm window, a loading or empty state. One page 
 | [Sign-in and sign-up](sign-in-and-sign-up.md) |  | 7 |  | 3 | **10** |
 | [Account settings, bell and mini sidebar](account-and-notifications.md) | 2 | 5 | 4 | 8 | **19** |
 | [Portal shell, My Hub and Help](portal-and-help.md) | 1 | 2 | 7 | 4 | **14** |
-| [Organisation setup and Admin Control](organisation-and-admin.md) | 2 | 4 | 4 | 2 | **12** |
+| [Organisation setup and Admin Control](organisation-and-admin.md) | 2 | 4 | 5 | 2 | **13** |
 | [ICE Contacts and Data Contacts](contacts.md) | 5 | 13 | 8 | 8 | **34** |
 | [ICE Calls and calendar](calls-and-calendar.md) | 4 | 6 | 4 | 11 | **25** |
 | [Inside a call](inside-a-call.md) | 3 | 15 |  | 7 | **25** |

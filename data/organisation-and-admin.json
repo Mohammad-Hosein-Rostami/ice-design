@@ -165,7 +165,8 @@
     "The link for the Authorised Person (who is legally responsible for the organisation) lasts 14 days and works once.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch.",
-    "An organisation has two Admin Controllers at first. ICE can allow more."
+    "An organisation has two Admin Controllers at first. ICE can allow more.",
+    "Planned text while waiting: \"We will email you when [name] becomes the Admin Controller. The set-up starts then.\""
    ],
    "figma": [
     {
@@ -186,7 +187,8 @@
    "note": "The new words are not written yet. No phone frame was found for this page. What \"Contact us\" opens on this page is the part \"Contact us window\" in the section \"Billing, support and system emails\". Please wait with \"send again\" and \"edit\" on this page: the product owner still decides if they stand here or only on the page \"Waiting for the first Admin Controller\".",
    "also": [
     "ICE-01.09.10.01",
-    "ICE-01.83.08"
+    "ICE-01.83.08",
+    "ICE-01.105.58"
    ],
    "size": "full"
   },
@@ -495,6 +497,45 @@
    "pictures": [],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
    "size": "full"
+  },
+  {
+   "id": "ICE-01.105.58",
+   "also": [
+    "ICE-01.105.86"
+   ],
+   "slug": "zone-card-words",
+   "title": "Zones step: the words on the zone cards",
+   "what": "In setup a person chooses zones, the big areas of ICE, from cards. Figma shows \"Lorem Ipsum\" as the text on each card. We wrote real words.",
+   "state": "not-built",
+   "need": "draw",
+   "launch": true,
+   "draw": [
+    "Each card with its real text",
+    "A card with a text of two or three lines",
+    "The same cards on a phone"
+   ],
+   "rules": [
+    "Collaboration: \"Chat, email, calls, calendar and contacts in one place.\"",
+    "The organisation's own zone: \"Your organisation's own space.\"",
+    "Communication: \"Social media, newsletters and the blog.\"",
+    "M.I.: \"Management information about your organisation.\"",
+    "Workflow and Content Creation: \"Coming soon.\"",
+    "The look of the card does not change. The setup of an organisation and of a person without one use the same cards.",
+    "The words are in English, German and Arabic."
+   ],
+   "figma": [
+    {
+     "label": "Zone cards with Lorem Ipsum",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6980-174530"
+    }
+   ],
+   "questions": [
+    "Do these words fit on the card?"
+   ],
+   "pictures": [],
+   "note": "The words are ours and not confirmed yet.",
+   "size": "small",
+   "kind": "state"
   },
   {
    "id": "ICE-01.09.24",

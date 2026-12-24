@@ -4,7 +4,7 @@
 
 | Part | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|
-| [Communication Zone page (coming soon)](communication-zone-coming-soon.md) | Please draw | Not built yet | yes |  |
+| [Coming soon: Communication, Content and Workflow](communication-zone-coming-soon.md) | Please draw | Not built yet | yes |  |
 | [Help page](help-page.md) | Please redesign | Built with our own simple design | yes | 8 |
 | [Home, no access and page not found](home-no-access-not-found.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Crash page](crash-page.md) | Please draw | Not built yet | yes |  |

@@ -13,6 +13,7 @@
 | [Preview CSV: empty, nothing found, and "Discard your changes?"](csv-preview-states.md) | Please redesign | Built with our own simple design | yes |  |
 | [Adding people one by one, Add Roles and Review: messages](add-people-one-by-one.md) | Please redesign | Built with our own simple design | yes |  |
 | [Fix Errors: empty, saving, done, and the same person twice](fix-errors-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Zones step: the words on the zone cards](zone-card-words.md) | Please draw | Not built yet | yes |  |
 | [Zones step: finding a controller, and nobody found](find-a-controller.md) | Please redesign | Built with our own simple design | yes |  |
 | [Modules step in the setup](setup-modules-step.md) | Please draw | Not built yet | yes |  |
 | [Invitations step: locked group, choosing people, date and time](setup-invitations-states.md) | Please redesign | Built with our own simple design | yes |  |

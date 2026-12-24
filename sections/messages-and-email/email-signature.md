@@ -29,10 +29,11 @@ A person writes their own closing text once. ICE puts it into every new mail.
 - At first it is empty and both switches are off.
 - The text has a maximum length (10 KB).
 - Planned: one signature for each person.
+- Planned: a person writes it in Email, not in Account Settings.
 
 ## Questions for you
 
-- Where should the signature sit: in Account Settings, or in Email itself?
+- We plan to put the signature in Email. Where on the Email page should a person open it?
 
 ## In Figma
 

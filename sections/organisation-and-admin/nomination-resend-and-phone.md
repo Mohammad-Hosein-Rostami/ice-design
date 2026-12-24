@@ -28,6 +28,7 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 - An organisation has two Admin Controllers at first. ICE can allow more.
+- Planned text while waiting: "We will email you when [name] becomes the Admin Controller. The set-up starts then."
 
 ## In Figma
 
@@ -38,4 +39,4 @@ Before setup starts, a person names the Admin Controller (who runs the organisat
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.09.10, ICE-01.09.10.01, ICE-01.83.08</sub>
+<sub>Our list number: ICE-01.09.10, ICE-01.09.10.01, ICE-01.83.08, ICE-01.105.58</sub>

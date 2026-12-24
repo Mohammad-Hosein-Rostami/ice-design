@@ -73,16 +73,16 @@ When a person does the same thing too often in a short time, ICE asks them to wa
 
 A short text and maybe a small picture, inside a page that is already designed.
 
-### 4. Communication Zone page (coming soon)
+### 4. Coming soon: Communication, Content and Workflow
 
-A zone is one of the big areas of ICE, opened from the top bar. The Communication Zone is not made yet, so its tile must open a clear "coming soon" page.
+A zone is one of the big areas of ICE, opened from the top bar. Communication, Content and Workflow are not made yet, so each of their tiles must open a clear "coming soon" page.
 
-- The coming-soon page inside the normal header and side menu
+- One coming-soon page for all three zones, inside the normal header and side menu
 - The same page on a phone
 
 *Not built yet, so there is no picture.*
 
-<sub>[Rules and Figma links](../sections/portal-and-help/communication-zone-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Communication%20Zone%20page%20%28coming%20soon%29&part=ICE-01.50.03%20Communication%20Zone%20page%20%28coming%20soon%29)</sub>
+<sub>[Rules and Figma links](../sections/portal-and-help/communication-zone-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Coming%20soon%3A%20Communication%2C%20Content%20and%20Workflow&part=ICE-01.50.03%20Coming%20soon%3A%20Communication%2C%20Content%20and%20Workflow)</sub>
 
 ### 5. Crash page
 

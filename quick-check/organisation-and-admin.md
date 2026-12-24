@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-12 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+13 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20Organisation%20setup%20and%20Admin%20Control&part=Quick%20check%3A%20Organisation%20setup%20and%20Admin%20Control)
 
@@ -150,7 +150,23 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/csv-preview-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22&part=SETUP-NEW-04%20Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22)</sub>
 
-### 8. Nomad setup: loading, failed and refused
+### 8. Zones step: the words on the zone cards
+
+In setup a person chooses zones, the big areas of ICE, from cards. Figma shows "Lorem Ipsum" as the text on each card. We wrote real words.
+
+- Each card with its real text
+- A card with a text of two or three lines
+- The same cards on a phone
+
+**We ask you:**
+
+- Do these words fit on the card?
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/organisation-and-admin/zone-card-words.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zones%20step%3A%20the%20words%20on%20the%20zone%20cards&part=ICE-01.105.58%20Zones%20step%3A%20the%20words%20on%20the%20zone%20cards)</sub>
+
+### 9. Nomad setup: loading, failed and refused
 
 A Nomad (a person with no organisation) has a short setup of their own: choose zones, then go live.
 
@@ -168,7 +184,7 @@ A Nomad (a person with no organisation) has a short setup of their own: choose z
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/nomad-setup-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomad%20setup%3A%20loading%2C%20failed%20and%20refused&part=ICE-01.12.09%20Nomad%20setup%3A%20loading%2C%20failed%20and%20refused)</sub>
 
-### 9. Admin pages you drew: loading, empty, failed, saved and phone
+### 10. Admin pages you drew: loading, empty, failed, saved and phone
 
 Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.
 
@@ -186,7 +202,7 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/admin-pages-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone&part=ICE-01.60.03%20Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone)</sub>
 
-### 10. My Hub: empty zone card, and contact card saved
+### 11. My Hub: empty zone card, and contact card saved
 
 Two small moments on My Hub, the first page after sign-in: a zone card with nothing in it, and the end of the first set-up of the person's contact card.
 
@@ -206,7 +222,7 @@ Two small moments on My Hub, the first page after sign-in: a zone card with noth
 
 One button, chip, row or label on a page that is already designed.
 
-### 11. Nomad setup: the steps Subscription Details and Security
+### 12. Nomad setup: the steps Subscription Details and Security
 
 The row of steps in the setup of a Nomad (a person with no organisation) names two steps that have no page. Either they leave the row, or they get a page.
 
@@ -222,7 +238,7 @@ The row of steps in the setup of a Nomad (a person with no organisation) names t
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/nomad-setup-empty-steps.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomad%20setup%3A%20the%20steps%20Subscription%20Details%20and%20Security&part=ICE-01.12.04%20Nomad%20setup%3A%20the%20steps%20Subscription%20Details%20and%20Security)</sub>
 
-### 12. ICE operator: "Enter an organisation" in the side rail
+### 13. ICE operator: "Enter an organisation" in the side rail
 
 An ICE operator is our own staff. They can enter a customer's organisation to help. The entry is in the account menu today; this adds it to the organisation pop-up in the side rail.
 

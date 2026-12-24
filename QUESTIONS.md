@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-219 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+220 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -84,21 +84,22 @@
 
 1. Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?<br><sub>[Uploading people: the file is not right](sections/organisation-and-admin/csv-file-refused.md)</sub>
 2. Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.<br><sub>[Fix Errors: empty, saving, done, and the same person twice](sections/organisation-and-admin/fix-errors-states.md)</sub>
-3. We built this step from frames you drew for a Nomad (a person with no organisation). Is that look right for an organisation too? A: yes, nothing changes. B: no, an organisation gets its own drawing, made for a team with several admins.<br><sub>[Organisation setup: Security step](sections/organisation-and-admin/setup-security-step.md)</sub>
-4. The only button is "Log Out". Is that all, or may the second person also look at the setup or take it over?<br><sub>["Setup is already in progress" pop-up](sections/organisation-and-admin/setup-in-progress.md)</sub>
-5. Do you have a page in mind behind "Subscription Details" and "Security" for a Nomad? If yes, we build it. If no, both names leave the row until payments start.<br><sub>[Nomad setup: the steps Subscription Details and Security](sections/organisation-and-admin/nomad-setup-empty-steps.md)</sub>
-6. Every other admin page has a strip of notes beside it in Figma. The Dashboard and Organisation frames have none. Are they final? A: yes, we build from them. B: no, a new version comes, and admins keep the plain page until then.<br><sub>[Admin dashboard: number cards and progress](sections/organisation-and-admin/admin-dashboard-states.md)</sub>
-7. The admin file has 24 frames named "Welcome-Knektu" and 10 named "Setting Up Process". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them.<br><sub>[Admin pages you drew: loading, empty, failed, saved and phone](sections/organisation-and-admin/admin-pages-states.md)</sub>
-8. Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
-9. Your two windows say "Deactivate" and "Activate", and their grey text is marked "(Change It)". Which words are final: yours, or our "Suspend" and "Reinstate"? The same words then go in the menu, the messages and the notices.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
-10. Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?<br><sub>[Admin: Add Staff and Add Sponsored Member](sections/organisation-and-admin/add-staff-and-sponsored.md)</sub>
-11. For each kind of notice, which page should open: My Memberships, or a page of its own?<br><sub>[Where a membership notice leads](sections/organisation-and-admin/membership-notice-landing.md)</sub>
-12. Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose.<br><sub>[Admin: Roles & Permissions](sections/organisation-and-admin/roles-and-permissions.md)</sub>
-13. The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?<br><sub>[Admin: zones and modules, and turning a zone off](sections/organisation-and-admin/roles-zones-modules.md)</sub>
-14. What may an organisation change: only the logo and colours, or also the theme of every page?<br><sub>[Admin: the organisation's own look](sections/organisation-and-admin/customisation.md)</sub>
-15. Can a person keep using ICE before they agree to the new version?<br><sub>[New versions of the Terms, and asking people to agree again](sections/organisation-and-admin/terms-versions.md)</sub>
-16. What may a Zone Observer do: only read, or also write messages and join calls?<br><sub>[Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md)</sub>
-17. Which switches belong on this page? No source lists them. *(after launch)*<br><sub>[Admin: privacy page](sections/organisation-and-admin/privacy-portal.md)</sub>
+3. Do these words fit on the card?<br><sub>[Zones step: the words on the zone cards](sections/organisation-and-admin/zone-card-words.md)</sub>
+4. We built this step from frames you drew for a Nomad (a person with no organisation). Is that look right for an organisation too? A: yes, nothing changes. B: no, an organisation gets its own drawing, made for a team with several admins.<br><sub>[Organisation setup: Security step](sections/organisation-and-admin/setup-security-step.md)</sub>
+5. The only button is "Log Out". Is that all, or may the second person also look at the setup or take it over?<br><sub>["Setup is already in progress" pop-up](sections/organisation-and-admin/setup-in-progress.md)</sub>
+6. Do you have a page in mind behind "Subscription Details" and "Security" for a Nomad? If yes, we build it. If no, both names leave the row until payments start.<br><sub>[Nomad setup: the steps Subscription Details and Security](sections/organisation-and-admin/nomad-setup-empty-steps.md)</sub>
+7. Every other admin page has a strip of notes beside it in Figma. The Dashboard and Organisation frames have none. Are they final? A: yes, we build from them. B: no, a new version comes, and admins keep the plain page until then.<br><sub>[Admin dashboard: number cards and progress](sections/organisation-and-admin/admin-dashboard-states.md)</sub>
+8. The admin file has 24 frames named "Welcome-Knektu" and 10 named "Setting Up Process". We know only their names, and we think they are old. A: old, we ignore them. B: current, we compare our admin pages with them.<br><sub>[Admin pages you drew: loading, empty, failed, saved and phone](sections/organisation-and-admin/admin-pages-states.md)</sub>
+9. Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
+10. Your two windows say "Deactivate" and "Activate", and their grey text is marked "(Change It)". Which words are final: yours, or our "Suspend" and "Reinstate"? The same words then go in the menu, the messages and the notices.<br><sub>[Admin: members list and its actions](sections/organisation-and-admin/members-table.md)</sub>
+11. Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?<br><sub>[Admin: Add Staff and Add Sponsored Member](sections/organisation-and-admin/add-staff-and-sponsored.md)</sub>
+12. For each kind of notice, which page should open: My Memberships, or a page of its own?<br><sub>[Where a membership notice leads](sections/organisation-and-admin/membership-notice-landing.md)</sub>
+13. Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose.<br><sub>[Admin: Roles & Permissions](sections/organisation-and-admin/roles-and-permissions.md)</sub>
+14. The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?<br><sub>[Admin: zones and modules, and turning a zone off](sections/organisation-and-admin/roles-zones-modules.md)</sub>
+15. What may an organisation change: only the logo and colours, or also the theme of every page?<br><sub>[Admin: the organisation's own look](sections/organisation-and-admin/customisation.md)</sub>
+16. Can a person keep using ICE before they agree to the new version?<br><sub>[New versions of the Terms, and asking people to agree again](sections/organisation-and-admin/terms-versions.md)</sub>
+17. What may a Zone Observer do: only read, or also write messages and join calls?<br><sub>[Access of one person in one zone: Operator, Observer, No access](sections/organisation-and-admin/zone-access-levels.md)</sub>
+18. Which switches belong on this page? No source lists them. *(after launch)*<br><sub>[Admin: privacy page](sections/organisation-and-admin/privacy-portal.md)</sub>
 
 ## ICE Contacts and Data Contacts
 
@@ -192,7 +193,7 @@
 6. Is the empty email page in Figma final, and is it for every folder?<br><sub>[Email: empty and loading](sections/messages-and-email/email-empty-and-loading.md)</sub>
 7. Should the text change when several mails are moved or deleted, for example with a number?<br><sub>[Email: short messages after an action](sections/messages-and-email/email-success-messages.md)</sub>
 8. Which 8 colours fit the ICE style?<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
-9. Where should the signature sit: in Account Settings, or in Email itself?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
+9. We plan to put the signature in Email. Where on the Email page should a person open it?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
 10. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
 11. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
 12. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>

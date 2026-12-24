@@ -88,18 +88,18 @@
   {
    "id": "ICE-01.50.03",
    "slug": "communication-zone-coming-soon",
-   "title": "Communication Zone page (coming soon)",
-   "what": "A zone is one of the big areas of ICE, opened from the top bar. The Communication Zone is not made yet, so its tile must open a clear \"coming soon\" page.",
+   "title": "Coming soon: Communication, Content and Workflow",
+   "what": "A zone is one of the big areas of ICE, opened from the top bar. Communication, Content and Workflow are not made yet, so each of their tiles must open a clear \"coming soon\" page.",
    "state": "not-built",
    "need": "draw",
    "launch": true,
    "draw": [
-    "The coming-soon page inside the normal header and side menu",
+    "One coming-soon page for all three zones, inside the normal header and side menu",
     "The same page on a phone"
    ],
    "rules": [
     "The top bar shows every zone the person may use; one that is not made yet says \"coming soon\".",
-    "The tile must never open a \"not found\" page.",
+    "The tile must never open a \"not found\" page, and a click must never do nothing.",
     "The look comes from \"Coming soon\" in the section \"Shared pieces: one look for every small thing\"."
    ],
    "figma": [
@@ -112,7 +112,10 @@
    "pictures": [],
    "note": "If the full zone turns out to be needed at launch, this page is replaced by it. The product owner chose this on purpose: the top bar shows every zone the person may use, also one that is not made yet.",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.45.01"
+   ]
   },
   {
    "id": "ICE-01.22.07",
