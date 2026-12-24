@@ -16,6 +16,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - The window "Keyboard shortcuts" with "Close"
 - Its lines: "Mute / unmute" (M), "Camera on / off" (V), "Raise / lower hand" (H), "Open chat" (C), "Open participants" (P), "Show this help" (?)
+- In the Settings of a call: a switch "Keyboard shortcuts", on and off
 
 ## Rules the design must follow
 

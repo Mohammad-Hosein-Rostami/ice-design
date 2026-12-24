@@ -705,7 +705,8 @@
    "launch": true,
    "draw": [
     "The window \"Keyboard shortcuts\" with \"Close\"",
-    "Its lines: \"Mute / unmute\" (M), \"Camera on / off\" (V), \"Raise / lower hand\" (H), \"Open chat\" (C), \"Open participants\" (P), \"Show this help\" (?)"
+    "Its lines: \"Mute / unmute\" (M), \"Camera on / off\" (V), \"Raise / lower hand\" (H), \"Open chat\" (C), \"Open participants\" (P), \"Show this help\" (?)",
+    "In the Settings of a call: a switch \"Keyboard shortcuts\", on and off"
    ],
    "rules": [
     "The window works without a mouse.",

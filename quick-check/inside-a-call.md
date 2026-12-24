@@ -395,6 +395,7 @@ Press "?" during a call. A small window lists the keys.
 
 - The window "Keyboard shortcuts" with "Close"
 - Its lines: "Mute / unmute" (M), "Camera on / off" (V), "Raise / lower hand" (H), "Open chat" (C), "Open participants" (P), "Show this help" (?)
+- In the Settings of a call: a switch "Keyboard shortcuts", on and off
 
 **We ask you:**
 
