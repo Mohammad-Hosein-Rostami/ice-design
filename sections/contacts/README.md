@@ -18,7 +18,7 @@
 | [Contacts pages and windows on a phone](contacts-windows-on-phones.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Contacts notifications panel](contacts-notifications.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [ICE Contacts: organisation filters](contacts-organisation-filters.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
-| [Add a card: errors in the form](add-card-errors.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
+| [Add a card: errors in the form](add-card-errors.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Card picture: upload, crop and remove](card-picture.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 1 |
 | [My Card: loading](my-card-loading.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
 | [Delete one of my cards](delete-my-card.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |

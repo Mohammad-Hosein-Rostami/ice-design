@@ -10,7 +10,7 @@
 | [Staff step: delete a role that people hold](delete-role-with-members.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Staff step: when a role cannot be added, changed or removed](role-messages.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Uploading people: the file is not right](csv-file-refused.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
-| [Preview CSV: empty, nothing found, and "Discard your changes?"](csv-preview-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
+| [Preview CSV: empty, nothing found, and "Discard your changes?"](csv-preview-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Adding people one by one, Add Roles and Review: messages](add-people-one-by-one.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 1 |
 | [Fix Errors: empty, saving, done, and the same person twice](fix-errors-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Zones step: the words on the zone cards](zone-card-words.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |

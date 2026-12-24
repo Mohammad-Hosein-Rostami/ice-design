@@ -720,6 +720,16 @@
      "src": "pictures/emails-and-notifications/shared-bell-row-02-computer.png",
      "caption": "Rows with a very long organisation name, rows with no person (an email, a shared file, a support reply) and a row where we do not know the name.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-bell-row-03-computer.png",
+     "caption": "The same rows close up.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-bell-row-04-phone.png",
+     "caption": "The bell on a phone.",
+     "device": "phone"
     }
    ],
    "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner.",

@@ -58,6 +58,10 @@
 
 <img src="../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
 
+**A field is wrong: a text under the field and the bar at the bottom of the form.** (computer)
+
+<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field and the bar at the bottom of the form.">
+
 ## [Email: moving through a long list](../sections/messages-and-email/email-long-list.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -222,6 +226,10 @@
 
 <img src="../pictures/messages-and-email/text-editor-states-03-phone.png" alt="The box on a phone." width="300">
 
+**The box with an error text under it.** (computer)
+
+<img src="../pictures/messages-and-email/text-editor-states-04-computer.png" alt="The box with an error text under it.">
+
 ## [File upload box: refused files and loading](../sections/messages-and-email/file-uploader-states.md)
 
 **🟠 Not from Figma: our own design**
@@ -313,6 +321,10 @@
 **Nothing found, with the searched word.** (computer)
 
 <img src="../pictures/messages-and-email/search-in-one-chat-02-computer.png" alt="Nothing found, with the searched word.">
+
+**A chosen result, with the arrows to the previous and the next one.** (computer)
+
+<img src="../pictures/messages-and-email/search-in-one-chat-03-computer.png" alt="A chosen result, with the arrows to the previous and the next one.">
 
 ## [Messages: lists of people, empty and loading](../sections/messages-and-email/people-lists-empty-and-loading.md)
 
@@ -418,6 +430,10 @@
 
 <img src="../pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png" alt="Someone tries to write to a person who closed the account.">
 
+**A "Deleted user" in a group chat and in its list of members.** (computer)
+
+<img src="../pictures/messages-and-email/deleted-user-and-unknown-person-04-computer.png" alt="A 'Deleted user' in a group chat and in its list of members.">
+
 ## [Messages: start from an existing group](../sections/messages-and-email/new-group-existing-groups.md)
 
 **🟠 Not from Figma: our own design**
@@ -449,6 +465,10 @@
 **The drawer is closed before the group is made.** (computer)
 
 <img src="../pictures/messages-and-email/new-group-warnings-02-computer.png" alt="The drawer is closed before the group is made.">
+
+**Changing the picture of a group: remove it or choose a new one.** (computer)
+
+<img src="../pictures/messages-and-email/new-group-warnings-03-computer.png" alt="Changing the picture of a group: remove it or choose a new one.">
 
 ## [Groups: topics in a group chat](../sections/messages-and-email/group-topics.md)
 

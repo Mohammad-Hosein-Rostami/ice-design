@@ -16,7 +16,7 @@
 | [Header, zone menu and the menu on small screens](header-menus-and-narrow-menu.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 8 |
 | [Narrow left bar: locked during setup, and no organisations](left-bar-locked.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 2 |
 | [Outline for people who use the keyboard](keyboard-focus.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 4 |
-| [Zones & Modules page](zones-and-modules.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
+| [Zones & Modules page](zones-and-modules.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [AYA, the ICE helper](aya-panel.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 8 |
 | [Choose a picture, card permissions and card loading](avatar-and-card-extras.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [My Hub welcome page](my-hub-welcome.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | yes | 3 |
@@ -28,7 +28,7 @@
 | [Dark mode](dark-mode.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Small screens across ICE](narrow-screens.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | ["Too many tries" message](too-many-tries.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Integrations page (coming soon)](integrations-coming-soon.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | later | 1 |
+| [Integrations page (coming soon)](integrations-coming-soon.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | later | 2 |
 | [AI Network page (coming soon)](ai-network-coming-soon.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | later | 2 |
 | [Arabic layout: everything from right to left](right-to-left.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later | 2 |
 | [Accessibility statement page](accessibility-statement.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | ? |  |

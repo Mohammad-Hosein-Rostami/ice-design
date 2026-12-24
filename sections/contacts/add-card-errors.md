@@ -51,5 +51,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 <img src="../../pictures/contacts/add-card-errors-03-phone.png" alt="The new card could not be saved, on a phone." width="300">
 
+**A new business card saved with nothing filled in: each missing field says so.** (computer)
+
+<img src="../../pictures/contacts/add-card-errors-04-computer.png" alt="A new business card saved with nothing filled in: each missing field says so.">
+
 ---
 <sub>Our list number: ICE-01.52.37</sub>

@@ -46,19 +46,19 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Change your phone number: the code window](sections/account-and-notifications/phone-change-code.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Download my data](sections/account-and-notifications/download-my-data.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [My Memberships: several organisations side by side](sections/account-and-notifications/memberships-many-organisations.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
-| [My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
-| [Connections: apps with access](sections/account-and-notifications/apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 2 |
+| [My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
+| [Connections: apps with access](sections/account-and-notifications/apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 6 |
 | [Reset your password while signed in](sections/account-and-notifications/reset-password-signed-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
 | [Security: the Sign-in card](sections/account-and-notifications/security-sign-in-card.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Security: password fields and their messages](sections/account-and-notifications/password-fields-on-security.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
-| [Two-step sign-in: set up and turn off](sections/account-and-notifications/two-step-sign-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
-| [Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 2 |
-| [Sign-in history](sections/account-and-notifications/sign-in-history.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 2 |
-| [Help: support requests](sections/account-and-notifications/support-requests.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
+| [Two-step sign-in: set up and turn off](sections/account-and-notifications/two-step-sign-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
+| [Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 6 |
+| [Sign-in history](sections/account-and-notifications/sign-in-history.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
+| [Help: support requests](sections/account-and-notifications/support-requests.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
 | [Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [All notifications page](sections/account-and-notifications/all-notifications-page.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 8 |
-| [Bell on a phone](sections/account-and-notifications/bell-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
+| [Bell on a phone](sections/account-and-notifications/bell-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Account cards that are not ready yet](sections/account-and-notifications/account-cards-not-ready.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 3 |
 | [Change the email you sign in with](sections/account-and-notifications/change-sign-in-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 
@@ -72,7 +72,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Profile picker, language and Enter organisation](sections/portal-and-help/profile-language-organisation.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 1 |
 | [Profile picker: your membership ended](sections/portal-and-help/membership-ended-picker.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | 4 |
 | [Header, zone menu and the menu on small screens](sections/portal-and-help/header-menus-and-narrow-menu.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
-| [Zones & Modules page](sections/portal-and-help/zones-and-modules.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
+| [Zones & Modules page](sections/portal-and-help/zones-and-modules.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [AYA, the ICE helper](sections/portal-and-help/aya-panel.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
 | [My Hub welcome page](sections/portal-and-help/my-hub-welcome.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | 3 |
 | [Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
@@ -212,7 +212,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Email: connect a Gmail or Outlook mailbox](sections/messages-and-email/email-connect-outside-mailbox.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 1 |
 | [Messages on phones](sections/messages-and-email/messages-on-phones.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
-| [Messages: search inside one chat](sections/messages-and-email/search-in-one-chat.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 2 |
+| [Messages: search inside one chat](sections/messages-and-email/search-in-one-chat.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 3 |
 | [Messages: recording a voice message](sections/messages-and-email/voice-messages.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 3 |
 | [Messages: sending files](sections/messages-and-email/sending-files.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Messages: shared media](sections/messages-and-email/shared-media.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
@@ -233,7 +233,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Groups: take back an invitation](sections/groups-and-collaboration/group-invitation-withdraw.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Groups: the panel for a person who is not a member](sections/groups-and-collaboration/group-panel-not-a-member.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [Groups: the category of a group](sections/groups-and-collaboration/group-category.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
-| [Groups: delete, archive and bring back an announcement](sections/groups-and-collaboration/group-announcement-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design |  |
+| [Groups: delete, archive and bring back an announcement](sections/groups-and-collaboration/group-announcement-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Groups: Shared Media](sections/groups-and-collaboration/group-shared-media.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [Groups: change or remove the picture](sections/groups-and-collaboration/group-picture.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Groups: members in the edit panel](sections/groups-and-collaboration/group-edit-members.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
@@ -270,7 +270,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Staff dashboard: list states and result messages](sections/staff-dashboards/staff-shared-states.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet |  |
 | [Staff dashboard: steps before a change is saved](sections/staff-dashboards/staff-confirm-a-change.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet |  |
 | [Support desk](sections/staff-dashboards/support-desk.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | 5 |
-| [Enter an organisation (until the staff dashboard is ready)](sections/staff-dashboards/enter-an-organisation.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | 3 |
+| [Enter an organisation (until the staff dashboard is ready)](sections/staff-dashboards/enter-an-organisation.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | 4 |
 | [Staff: list of organisations](sections/staff-dashboards/staff-organisations-list.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet |  |
 | [Staff: one organisation, overview and people](sections/staff-dashboards/staff-one-organisation.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet |  |
 | [Staff: plan and limits of one organisation](sections/staff-dashboards/staff-plan-and-limits.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet |  |
@@ -303,7 +303,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Email card: one look for every email](sections/emails-and-notifications/shared-email-card.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | 8 |
 | [Emails about what you missed](sections/emails-and-notifications/missed-activity-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Email: invitation with a calendar file](sections/emails-and-notifications/invitation-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
-| [Bell row: one look for every notice](sections/emails-and-notifications/shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 2 |
+| [Bell row: one look for every notice](sections/emails-and-notifications/shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 
 ## After launch, or not decided
 

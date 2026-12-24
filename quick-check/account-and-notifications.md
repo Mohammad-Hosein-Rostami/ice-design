@@ -92,6 +92,22 @@ The small messages of the Notifications tab: after saving, after going back to t
 
 <img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png" alt="Notifications tab on a phone: 'We need Permission from your Browser to Show Notifications' with 'Request Permission', and 'All Enabled' beside each zone." width="300">
 
+**Notification settings right after saving.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-02-computer.png" alt="Notification settings right after saving.">
+
+**While the settings are being saved, every switch is locked.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-03-computer.png" alt="While the settings are being saved, every switch is locked.">
+
+**The message after going back to the default settings.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-04-computer.png" alt="The message after going back to the default settings.">
+
+**The message in a browser that cannot show notifications.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-05-computer.png" alt="The message in a browser that cannot show notifications.">
+
 <sub>[Rules and Figma links](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser&part=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser)</sub>
 
 ### 4. Account Settings: saved, half saved and city messages
@@ -217,6 +233,10 @@ On Connections a person links other services, such as a calendar service, and th
 
 <img src="../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
 
+**Connected accounts on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-04-phone.png" alt="Connected accounts on a phone." width="300">
+
 <sub>[Rules and Figma links](../sections/account-and-notifications/connections-linked-accounts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Connections%3A%20messages%20of%20connected%20and%20social%20accounts&part=ICE-01.07.02%20Connections%3A%20messages%20of%20connected%20and%20social%20accounts)</sub>
 
 ## Loading, empty and could not load
@@ -246,6 +266,18 @@ What Account Settings and Billings and Plans show while they load, and when they
 
 <img src="../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
+**Account settings while the address is still loading.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-04-computer.png" alt="Account settings while the address is still loading.">
+
+**Billings and plans when the page could not load.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-05-computer.png" alt="Billings and plans when the page could not load.">
+
+**The same message on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-06-phone.png" alt="The same message on a phone." width="300">
+
 <sub>[Rules and Figma links](../sections/account-and-notifications/account-pages-loading-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)</sub>
 
 ### 9. My Memberships: loading, empty and could not load
@@ -271,6 +303,10 @@ What My Memberships shows while it loads, when there is nothing to show, and whe
 
 <img src="../pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png" alt="After Try again, on a phone" width="300">
 
+**My Memberships while it loads.** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-loading-empty-error-04-computer.png" alt="My Memberships while it loads.">
+
 <sub>[Rules and Figma links](../sections/account-and-notifications/memberships-loading-empty-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20loading%2C%20empty%20and%20could%20not%20load&part=ICE-01.18.10%20My%20Memberships%3A%20loading%2C%20empty%20and%20could%20not%20load)</sub>
 
 ### 10. Notifications tab: loading and could not load
@@ -290,6 +326,10 @@ What the Notifications tab shows while it loads and when it could not load.
 **Could not load, on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/notifications-loading-error-02-phone.png" alt="Could not load, on a phone" width="300">
+
+**Notification settings while they load.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-loading-error-03-computer.png" alt="Notification settings while they load.">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/notifications-loading-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20loading%20and%20could%20not%20load&part=ICE-01.18.14%20Notifications%20tab%3A%20loading%20and%20could%20not%20load)</sub>
 

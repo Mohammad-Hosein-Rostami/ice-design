@@ -202,6 +202,22 @@
 
 <img src="../pictures/groups-and-collaboration/group-category-04-computer.png" alt="A short message says that the category is deleted.">
 
+## [Groups: delete, archive and bring back an announcement](../sections/groups-and-collaboration/group-announcement-actions.md)
+
+**🟠 Not from Figma: our own design**
+
+**After somebody has seen it, the announcement can no longer be edited.** (computer)
+
+<img src="../pictures/groups-and-collaboration/group-announcement-actions-01-computer.png" alt="After somebody has seen it, the announcement can no longer be edited.">
+
+**The person is asked before an announcement is deleted.** (computer)
+
+<img src="../pictures/groups-and-collaboration/group-announcement-actions-02-computer.png" alt="The person is asked before an announcement is deleted.">
+
+**The archived announcements on a phone, with the way back in the menu.** (phone)
+
+<img src="../pictures/groups-and-collaboration/group-announcement-actions-03-phone.png" alt="The archived announcements on a phone, with the way back in the menu." width="300">
+
 ## [Groups: Shared Media](../sections/groups-and-collaboration/group-shared-media.md)
 
 **🟡 Partly from Figma: the states listed here are ours**

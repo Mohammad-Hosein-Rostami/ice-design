@@ -49,5 +49,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/organisation-and-admin/csv-preview-states-02-computer.png" alt="The person closes the window with a changed cell that is not saved.">
 
+**A search in the uploaded people that finds nobody.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-preview-states-03-computer.png" alt="A search in the uploaded people that finds nobody.">
+
 ---
 <sub>Our list number: SETUP-NEW-04</sub>

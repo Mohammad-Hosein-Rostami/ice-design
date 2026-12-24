@@ -10,7 +10,7 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card&part=ICE-01.18.09%20My%20Memberships%3A%20suspended%20card%20and%20Zone%20Control%20card)
 
-> The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet. Built today: the card of a Zone Controller says "Zone Controller", not "Zone Control", and does not name the zone.
+> The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card and the suspended card; the Zone Control card has no picture yet. Built today: the card of a Zone Controller says "Zone Controller", not "Zone Control", and does not name the zone.
 
 ## Screens and states to draw
 
@@ -45,6 +45,14 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 **My Memberships on a phone for a person with one Innovation ECOSystem and its "Admin Control" card.** (phone)
 
 <img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png" alt="My Memberships on a phone for a person with one Innovation ECOSystem and its 'Admin Control' card." width="300">
+
+**My Memberships with the Admin Control card and a suspended organisation.** (computer)
+
+<img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-04-computer.png" alt="My Memberships with the Admin Control card and a suspended organisation.">
+
+**The suspended organisation on a phone.** (phone)
+
+<img src="../../pictures/account-and-notifications/memberships-suspended-and-zone-05-phone.png" alt="The suspended organisation on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.18.09</sub>

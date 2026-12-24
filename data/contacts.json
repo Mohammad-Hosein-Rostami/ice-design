@@ -955,6 +955,11 @@
      "src": "pictures/contacts/add-card-errors-03-phone.png",
      "caption": "The new card could not be saved, on a phone.",
      "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/add-card-errors-04-computer.png",
+     "caption": "A new business card saved with nothing filled in: each missing field says so.",
+     "device": "computer"
     }
    ],
    "note": "Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card.",

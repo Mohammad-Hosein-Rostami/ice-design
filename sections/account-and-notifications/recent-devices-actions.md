@@ -50,5 +50,21 @@ The Recent Devices table has a new last column where a person signs out one devi
 
 <img src="../../pictures/account-and-notifications/recent-devices-actions-02-phone.png" alt="On a phone the table scrolls sideways" width="300">
 
+**The question before one device is signed out.** (computer)
+
+<img src="../../pictures/account-and-notifications/recent-devices-actions-03-computer.png" alt="The question before one device is signed out.">
+
+**The message after a device was signed out.** (computer)
+
+<img src="../../pictures/account-and-notifications/recent-devices-actions-04-computer.png" alt="The message after a device was signed out.">
+
+**The question before all other devices are signed out.** (computer)
+
+<img src="../../pictures/account-and-notifications/recent-devices-actions-05-computer.png" alt="The question before all other devices are signed out.">
+
+**Three devices: this one, another one, and one ICE does not know.** (computer)
+
+<img src="../../pictures/account-and-notifications/recent-devices-actions-06-computer.png" alt="Three devices: this one, another one, and one ICE does not know.">
+
 ---
 <sub>Our list number: ICE-01.18.19</sub>

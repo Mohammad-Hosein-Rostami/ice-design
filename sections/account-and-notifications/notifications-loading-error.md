@@ -39,5 +39,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/account-and-notifications/notifications-loading-error-02-phone.png" alt="Could not load, on a phone" width="300">
 
+**Notification settings while they load.** (computer)
+
+<img src="../../pictures/account-and-notifications/notifications-loading-error-03-computer.png" alt="Notification settings while they load.">
+
 ---
 <sub>Our list number: ICE-01.18.14</sub>

@@ -45,5 +45,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png" alt="After Try again, on a phone" width="300">
 
+**My Memberships while it loads.** (computer)
+
+<img src="../../pictures/account-and-notifications/memberships-loading-empty-error-04-computer.png" alt="My Memberships while it loads.">
+
 ---
 <sub>Our list number: ICE-01.18.10</sub>

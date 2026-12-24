@@ -55,5 +55,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 <img src="../../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
 
+**Connected accounts on a phone.** (phone)
+
+<img src="../../pictures/account-and-notifications/connections-linked-accounts-04-phone.png" alt="Connected accounts on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.07.02</sub>

@@ -78,5 +78,17 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 
 <img src="../../pictures/account-and-notifications/support-requests-05-phone.png" alt="Conversation on a phone" width="300">
 
+**My requests, with the three status marks.** (computer)
+
+<img src="../../pictures/account-and-notifications/support-requests-06-computer.png" alt="My requests, with the three status marks.">
+
+**No requests yet.** (computer)
+
+<img src="../../pictures/account-and-notifications/support-requests-07-computer.png" alt="No requests yet.">
+
+**The form of a new request.** (computer)
+
+<img src="../../pictures/account-and-notifications/support-requests-08-computer.png" alt="The form of a new request.">
+
 ---
 <sub>Our list number: ICE-01.18.21, ICE-01.22.13, ICE-01.61.04, ICE-01.61.08.03</sub>

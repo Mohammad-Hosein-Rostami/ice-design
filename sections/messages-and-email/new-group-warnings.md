@@ -43,5 +43,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 <img src="../../pictures/messages-and-email/new-group-warnings-02-computer.png" alt="The drawer is closed before the group is made.">
 
+**Changing the picture of a group: remove it or choose a new one.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-warnings-03-computer.png" alt="Changing the picture of a group: remove it or choose a new one.">
+
 ---
 <sub>Our list number: ICE-01.55.24</sub>

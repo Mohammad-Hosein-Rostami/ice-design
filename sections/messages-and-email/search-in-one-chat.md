@@ -37,5 +37,9 @@ The magnifier at the top of an open ICE chat finds words in that chat. The searc
 
 <img src="../../pictures/messages-and-email/search-in-one-chat-02-computer.png" alt="Nothing found, with the searched word.">
 
+**A chosen result, with the arrows to the previous and the next one.** (computer)
+
+<img src="../../pictures/messages-and-email/search-in-one-chat-03-computer.png" alt="A chosen result, with the arrows to the previous and the next one.">
+
 ---
 <sub>Our list number: CHAT-NEW-03</sub>

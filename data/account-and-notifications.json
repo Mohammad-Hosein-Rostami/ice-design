@@ -155,6 +155,21 @@
      "src": "pictures/account-and-notifications/account-pages-loading-error-03-computer.png",
      "caption": "Account settings when the details could not load, with a button to try again.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-04-computer.png",
+     "caption": "Account settings while the address is still loading.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-05-computer.png",
+     "caption": "Billings and plans when the page could not load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-06-phone.png",
+     "caption": "The same message on a phone.",
+     "device": "phone"
     }
    ],
    "note": "The message at the Country field is planned, not built.",
@@ -566,9 +581,19 @@
      "src": "pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png",
      "caption": "My Memberships on a phone for a person with one Innovation ECOSystem and its \"Admin Control\" card.",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-suspended-and-zone-04-computer.png",
+     "caption": "My Memberships with the Admin Control card and a suspended organisation.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-suspended-and-zone-05-phone.png",
+     "caption": "The suspended organisation on a phone.",
+     "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet. Built today: the card of a Zone Controller says \"Zone Controller\", not \"Zone Control\", and does not name the zone.",
+   "note": "The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card and the suspended card; the Zone Control card has no picture yet. Built today: the card of a Zone Controller says \"Zone Controller\", not \"Zone Control\", and does not name the zone.",
    "size": "full"
   },
   {
@@ -613,6 +638,11 @@
      "src": "pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png",
      "caption": "After Try again, on a phone",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-loading-empty-error-04-computer.png",
+     "caption": "My Memberships while it loads.",
+     "device": "computer"
     }
    ],
    "note": "The message shown today says \"Support is not available\", which does not fit this page. The wording needs a check.",
@@ -768,6 +798,11 @@
      "src": "pictures/account-and-notifications/notifications-loading-error-02-phone.png",
      "caption": "Could not load, on a phone",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-loading-error-03-computer.png",
+     "caption": "Notification settings while they load.",
+     "device": "computer"
     }
    ],
    "note": "The message shown today says \"Support is not available\", which does not fit this page.",
@@ -813,9 +848,29 @@
      "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png",
      "caption": "Notifications tab on a phone: \"We need Permission from your Browser to Show Notifications\" with \"Request Permission\", and \"All Enabled\" beside each zone.",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-02-computer.png",
+     "caption": "Notification settings right after saving.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-03-computer.png",
+     "caption": "While the settings are being saved, every switch is locked.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-04-computer.png",
+     "caption": "The message after going back to the default settings.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/notifications-saved-and-blocked-browser-05-computer.png",
+     "caption": "The message in a browser that cannot show notifications.",
+     "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the switches are locked while they are being saved.",
    "size": "small",
    "kind": "message"
   },
@@ -867,6 +922,26 @@
     {
      "src": "pictures/account-and-notifications/apps-with-access-02-phone.png",
      "caption": "Connections page on a phone",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-03-computer.png",
+     "caption": "Two apps with access; the second one was never used.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-04-computer.png",
+     "caption": "The question before access is removed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-05-computer.png",
+     "caption": "No apps have access.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/apps-with-access-06-phone.png",
+     "caption": "The list on a phone.",
      "device": "phone"
     }
    ],
@@ -1155,6 +1230,26 @@
      "src": "pictures/account-and-notifications/two-step-sign-in-04-computer.png",
      "caption": "Turn it off: the code was not accepted",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-05-computer.png",
+     "caption": "Setting it up starts with the current password.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-06-computer.png",
+     "caption": "The code to scan, the setup key (made up) and the six digits.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-07-computer.png",
+     "caption": "The ten backup codes to save (made up).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/two-step-sign-in-08-computer.png",
+     "caption": "Turning it off with a backup code.",
+     "device": "computer"
     }
    ],
    "note": "Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned. The product owner chose this on purpose: it is optional for each person, has our own windows and starts with the current password. Figma draws only the card. For the copy message we use Figma's words.",
@@ -1209,6 +1304,26 @@
      "src": "pictures/account-and-notifications/recent-devices-actions-02-phone.png",
      "caption": "On a phone the table scrolls sideways",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-03-computer.png",
+     "caption": "The question before one device is signed out.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-04-computer.png",
+     "caption": "The message after a device was signed out.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-05-computer.png",
+     "caption": "The question before all other devices are signed out.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/recent-devices-actions-06-computer.png",
+     "caption": "Three devices: this one, another one, and one ICE does not know.",
+     "device": "computer"
     }
    ],
    "note": "The heading on our page is \"Where you are signed in\".",
@@ -1258,6 +1373,16 @@
      "src": "pictures/account-and-notifications/sign-in-history-02-phone.png",
      "caption": "Security page on a phone",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/sign-in-history-03-computer.png",
+     "caption": "Several kinds of rows, with \"Load more\" at the end.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/sign-in-history-04-computer.png",
+     "caption": "No sign-ins yet.",
+     "device": "computer"
     }
    ],
    "note": "The product owner chose this on purpose: anything without its own name reads \"Other account activity\".",
@@ -1354,6 +1479,21 @@
      "src": "pictures/account-and-notifications/support-requests-05-phone.png",
      "caption": "Conversation on a phone",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-06-computer.png",
+     "caption": "My requests, with the three status marks.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-07-computer.png",
+     "caption": "No requests yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/support-requests-08-computer.png",
+     "caption": "The form of a new request.",
+     "device": "computer"
     }
    ],
    "note": "Attaching files is not built. The product owner chose this on purpose: requests moved from Help to their own page, and requests get files only if your designs show them.",
@@ -1746,8 +1886,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "The phone app frame has parts we no longer use, such as Go To and Clear.",
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/bell-on-phone-01-phone.png",
+     "caption": "What the bell opens on a phone today.",
+     "device": "phone"
+    }
+   ],
+   "note": "The phone app frame has parts we no longer use, such as Go To and Clear. The picture shows what the bell opens on a phone today: the same small window as on a computer.",
    "size": "full"
   },
   {
@@ -2193,6 +2339,11 @@
      "src": "pictures/account-and-notifications/connections-linked-accounts-03-computer.png",
      "caption": "The question before a social account is unlinked.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/connections-linked-accounts-04-phone.png",
+     "caption": "Connected accounts on a phone.",
+     "device": "phone"
     }
    ],
    "note": "Hidden at launch, so it can wait. No picture of these windows exists.",

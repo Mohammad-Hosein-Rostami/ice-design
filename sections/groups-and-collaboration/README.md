@@ -17,7 +17,7 @@
 | [Groups: grid and list](group-grid-and-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 3 |
 | [Groups: the panel for a person who is not a member](group-panel-not-a-member.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [Groups: the category of a group](group-category.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
-| [Groups: delete, archive and bring back an announcement](group-announcement-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes |  |
+| [Groups: delete, archive and bring back an announcement](group-announcement-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Groups: Shared Media](group-shared-media.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [Groups: change or remove the picture](group-picture.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Groups: members in the edit panel](group-edit-members.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |

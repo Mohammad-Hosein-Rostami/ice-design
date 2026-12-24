@@ -238,6 +238,10 @@ What people see when the form for a new card has a mistake, or when the card cou
 
 <img src="../pictures/contacts/add-card-errors-03-phone.png" alt="The new card could not be saved, on a phone." width="300">
 
+**A new business card saved with nothing filled in: each missing field says so.** (computer)
+
+<img src="../pictures/contacts/add-card-errors-04-computer.png" alt="A new business card saved with nothing filled in: each missing field says so.">
+
 <sub>[Rules and Figma links](../sections/contacts/add-card-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Add%20a%20card%3A%20errors%20in%20the%20form&part=ICE-01.52.37%20Add%20a%20card%3A%20errors%20in%20the%20form)</sub>
 
 ### 10. Share a card: short messages

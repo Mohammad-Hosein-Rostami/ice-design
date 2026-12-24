@@ -206,6 +206,10 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 <img src="../pictures/organisation-and-admin/csv-preview-states-02-computer.png" alt="The person closes the window with a changed cell that is not saved.">
 
+**A search in the uploaded people that finds nobody.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-preview-states-03-computer.png" alt="A search in the uploaded people that finds nobody.">
+
 <sub>[Rules and Figma links](../sections/organisation-and-admin/csv-preview-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22&part=SETUP-NEW-04%20Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22)</sub>
 
 ### 8. Zones step: the words on the zone cards

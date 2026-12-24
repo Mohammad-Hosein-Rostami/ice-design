@@ -204,6 +204,10 @@ A page that will list the outside services an account can connect to. For now it
 
 <img src="../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
 
+**The page on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/integrations-coming-soon-02-phone.png" alt="The page on a phone." width="300">
+
 <sub>[Rules and Figma links](../sections/portal-and-help/integrations-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Integrations%20page%20%28coming%20soon%29&part=ICE-01.22.05%20Integrations%20page%20%28coming%20soon%29)</sub>
 
 ### 10. AI Network page (coming soon)

@@ -39,5 +39,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
 
+**The page on a phone.** (phone)
+
+<img src="../../pictures/portal-and-help/integrations-coming-soon-02-phone.png" alt="The page on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.22.05, ICE-01.47</sub>

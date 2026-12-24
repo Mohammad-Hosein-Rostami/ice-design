@@ -47,5 +47,17 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
+**Account settings while the address is still loading.** (computer)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-04-computer.png" alt="Account settings while the address is still loading.">
+
+**Billings and plans when the page could not load.** (computer)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-05-computer.png" alt="Billings and plans when the page could not load.">
+
+**The same message on a phone.** (phone)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-06-phone.png" alt="The same message on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.07.23, ICE-01.99.55</sub>

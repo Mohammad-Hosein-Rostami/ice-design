@@ -10,7 +10,7 @@
 | [Staff dashboard: list states and result messages](staff-shared-states.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes |  |
 | [Staff dashboard: steps before a change is saved](staff-confirm-a-change.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes |  |
 | [Support desk](support-desk.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 5 |
-| [Enter an organisation (until the staff dashboard is ready)](enter-an-organisation.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
+| [Enter an organisation (until the staff dashboard is ready)](enter-an-organisation.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 4 |
 | [Staff: list of organisations](staff-organisations-list.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes |  |
 | [Staff: one organisation, overview and people](staff-one-organisation.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes |  |
 | [Staff: plan and limits of one organisation](staff-plan-and-limits.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes |  |

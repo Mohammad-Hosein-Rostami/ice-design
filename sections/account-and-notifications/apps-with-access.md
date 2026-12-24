@@ -50,5 +50,21 @@ A list of the apps a person has allowed to use their ICE account. They can remov
 
 <img src="../../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
 
+**Two apps with access; the second one was never used.** (computer)
+
+<img src="../../pictures/account-and-notifications/apps-with-access-03-computer.png" alt="Two apps with access; the second one was never used.">
+
+**The question before access is removed.** (computer)
+
+<img src="../../pictures/account-and-notifications/apps-with-access-04-computer.png" alt="The question before access is removed.">
+
+**No apps have access.** (computer)
+
+<img src="../../pictures/account-and-notifications/apps-with-access-05-computer.png" alt="No apps have access.">
+
+**The list on a phone.** (phone)
+
+<img src="../../pictures/account-and-notifications/apps-with-access-06-phone.png" alt="The list on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.18.15</sub>

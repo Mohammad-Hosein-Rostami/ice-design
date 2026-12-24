@@ -210,6 +210,10 @@
 
 <img src="../pictures/portal-and-help/zones-and-modules-03-computer.png" alt="The page while the zones load.">
 
+**The page when the ecosystem offers no zones yet.** (computer)
+
+<img src="../pictures/portal-and-help/zones-and-modules-04-computer.png" alt="The page when the ecosystem offers no zones yet.">
+
 ## [AYA, the ICE helper](../sections/portal-and-help/aya-panel.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -353,6 +357,10 @@
 **The Integrations page today.** (computer)
 
 <img src="../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
+
+**The page on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/integrations-coming-soon-02-phone.png" alt="The page on a phone." width="300">
 
 ## [AI Network page (coming soon)](../sections/portal-and-help/ai-network-coming-soon.md)
 

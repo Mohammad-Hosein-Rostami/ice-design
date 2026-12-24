@@ -166,6 +166,10 @@
 
 <img src="../pictures/contacts/add-card-errors-03-phone.png" alt="The new card could not be saved, on a phone." width="300">
 
+**A new business card saved with nothing filled in: each missing field says so.** (computer)
+
+<img src="../pictures/contacts/add-card-errors-04-computer.png" alt="A new business card saved with nothing filled in: each missing field says so.">
+
 ## [Card picture: upload, crop and remove](../sections/contacts/card-picture.md)
 
 **🟡 Partly from Figma: the states listed here are ours**

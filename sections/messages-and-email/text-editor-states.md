@@ -41,5 +41,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/messages-and-email/text-editor-states-03-phone.png" alt="The box on a phone." width="300">
 
+**The box with an error text under it.** (computer)
+
+<img src="../../pictures/messages-and-email/text-editor-states-04-computer.png" alt="The box with an error text under it.">
+
 ---
 <sub>Our list number: EMAIL-NEW-01</sub>

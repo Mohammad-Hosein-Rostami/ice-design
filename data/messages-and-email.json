@@ -168,7 +168,7 @@
     "Mail not sent: \"Email could not be sent. Check your draft and try again.\" with the button \"Retry\"",
     "Not signed in any more: \"Sign in to continue\"",
     "No access: \"You do not have access to this content\"",
-    "A field is wrong, such as the receiver or the subject: \"Check the highlighted fields and try again\", with a text under the field",
+    "Planned: a field is wrong, such as the receiver or the subject: \"Check the highlighted fields and try again\", with a text under the field",
     "Too many mails: \"Too many requests — try again after the waiting period\", with the countdown \"Try again in 30 seconds\"",
     "No connection: \"Unable to connect — try again\"",
     "The mail is gone: \"This item is no longer available\"",
@@ -217,9 +217,14 @@
      "src": "pictures/messages-and-email/email-errors-03-computer.png",
      "caption": "The mail could not be sent. What the person wrote stays.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-errors-04-computer.png",
+     "caption": "A field is wrong: a text under the field and the bar at the bottom of the form.",
+     "device": "computer"
     }
    ],
-   "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again.",
+   "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again. Built today: an empty receiver or subject says \"This field is required\" under the field.",
    "size": "small",
    "kind": "message",
    "also": [
@@ -966,6 +971,11 @@
      "src": "pictures/messages-and-email/text-editor-states-03-phone.png",
      "caption": "The box on a phone.",
      "device": "phone"
+    },
+    {
+     "src": "pictures/messages-and-email/text-editor-states-04-computer.png",
+     "caption": "The box with an error text under it.",
+     "device": "computer"
     }
    ],
    "note": "",
@@ -1281,6 +1291,11 @@
     {
      "src": "pictures/messages-and-email/search-in-one-chat-02-computer.png",
      "caption": "Nothing found, with the searched word.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/search-in-one-chat-03-computer.png",
+     "caption": "A chosen result, with the arrows to the previous and the next one.",
      "device": "computer"
     }
    ],
@@ -1640,6 +1655,11 @@
      "src": "pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png",
      "caption": "Someone tries to write to a person who closed the account.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/deleted-user-and-unknown-person-04-computer.png",
+     "caption": "A \"Deleted user\" in a group chat and in its list of members.",
+     "device": "computer"
     }
    ],
    "note": "The product owner chose this on purpose: a person who closed the account is called \"Deleted user\" everywhere.",
@@ -1877,6 +1897,11 @@
     {
      "src": "pictures/messages-and-email/new-group-warnings-02-computer.png",
      "caption": "The drawer is closed before the group is made.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/new-group-warnings-03-computer.png",
+     "caption": "Changing the picture of a group: remove it or choose a new one.",
      "device": "computer"
     }
    ],

@@ -94,6 +94,10 @@
 
 <img src="../pictures/organisation-and-admin/csv-preview-states-02-computer.png" alt="The person closes the window with a changed cell that is not saved.">
 
+**A search in the uploaded people that finds nobody.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-preview-states-03-computer.png" alt="A search in the uploaded people that finds nobody.">
+
 ## [Adding people one by one, Add Roles and Review: messages](../sections/organisation-and-admin/add-people-one-by-one.md)
 
 **🟠 Not from Figma: our own design**

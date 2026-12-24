@@ -45,5 +45,13 @@ A table on the Security page with the latest sign-ins to the account, so a perso
 
 <img src="../../pictures/account-and-notifications/sign-in-history-02-phone.png" alt="Security page on a phone" width="300">
 
+**Several kinds of rows, with "Load more" at the end.** (computer)
+
+<img src="../../pictures/account-and-notifications/sign-in-history-03-computer.png" alt="Several kinds of rows, with 'Load more' at the end.">
+
+**No sign-ins yet.** (computer)
+
+<img src="../../pictures/account-and-notifications/sign-in-history-04-computer.png" alt="No sign-ins yet.">
+
 ---
 <sub>Our list number: ICE-01.18.20</sub>

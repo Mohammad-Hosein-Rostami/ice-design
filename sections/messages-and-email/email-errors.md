@@ -10,7 +10,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)
 
-> The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no "Retry" button; the person presses "Send" again.
+> The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no "Retry" button; the person presses "Send" again. Built today: an empty receiver or subject says "This field is required" under the field.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
@@ -20,7 +20,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Mail not sent: "Email could not be sent. Check your draft and try again." with the button "Retry"
 - Not signed in any more: "Sign in to continue"
 - No access: "You do not have access to this content"
-- A field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
+- Planned: a field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
 - Too many mails: "Too many requests — try again after the waiting period", with the countdown "Try again in 30 seconds"
 - No connection: "Unable to connect — try again"
 - The mail is gone: "This item is no longer available"
@@ -62,6 +62,10 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The mail could not be sent. What the person wrote stays.** (computer)
 
 <img src="../../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
+
+**A field is wrong: a text under the field and the bar at the bottom of the form.** (computer)
+
+<img src="../../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field and the bar at the bottom of the form.">
 
 ---
 <sub>Our list number: ICE-01.54.18, ICE-01.54.04.04</sub>

@@ -10,7 +10,7 @@ A parent pays for their child: they open a waiting payment, choose a card and pr
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20payment%20done%2C%20and%20payment%20failed&part=ICE-01.46.03%20School%3A%20payment%20done%2C%20and%20payment%20failed)
 
-> We looked for a frame by name only. If you already drew it, tell us where.
+> We looked for a frame by name only. If you already drew it, tell us where. There is no picture: School is hidden today.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
 

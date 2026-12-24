@@ -34,7 +34,19 @@ A Collab Group is a group of ICE users who work together. An announcement is a m
 - [Announcements tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-453650)
 - [Nearest frame: the same kind of question, for a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**After somebody has seen it, the announcement can no longer be edited.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-announcement-actions-01-computer.png" alt="After somebody has seen it, the announcement can no longer be edited.">
+
+**The person is asked before an announcement is deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-announcement-actions-02-computer.png" alt="The person is asked before an announcement is deleted.">
+
+**The archived announcements on a phone, with the way back in the menu.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-announcement-actions-03-phone.png" alt="The archived announcements on a phone, with the way back in the menu." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.25</sub>

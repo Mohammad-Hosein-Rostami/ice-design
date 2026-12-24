@@ -54,5 +54,9 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 
 <img src="../../pictures/portal-and-help/zones-and-modules-03-computer.png" alt="The page while the zones load.">
 
+**The page when the ecosystem offers no zones yet.** (computer)
+
+<img src="../../pictures/portal-and-help/zones-and-modules-04-computer.png" alt="The page when the ecosystem offers no zones yet.">
+
 ---
 <sub>Our list number: ICE-01.22.12, ICE-01.62.06</sub>

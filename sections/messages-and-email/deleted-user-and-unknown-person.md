@@ -48,5 +48,9 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 <img src="../../pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png" alt="Someone tries to write to a person who closed the account.">
 
+**A "Deleted user" in a group chat and in its list of members.** (computer)
+
+<img src="../../pictures/messages-and-email/deleted-user-and-unknown-person-04-computer.png" alt="A 'Deleted user' in a group chat and in its list of members.">
+
 ---
 <sub>Our list number: CHAT-NEW-06</sub>

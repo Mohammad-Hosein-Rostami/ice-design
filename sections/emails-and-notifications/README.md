@@ -14,7 +14,7 @@
 | [Security alert emails](security-alert-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Email: invitation with a calendar file](invitation-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Emails from ICE support](support-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Bell row: one look for every notice](shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 2 |
+| [Bell row: one look for every notice](shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [Bell: your membership](bell-membership.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
 | [Bell: you were removed from one zone](bell-removed-from-zone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Bell: messages, emails and support](bell-messages-files-support.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 1 |

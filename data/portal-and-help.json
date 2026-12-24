@@ -45,6 +45,11 @@
      "src": "pictures/portal-and-help/integrations-coming-soon-01-computer.png",
      "caption": "The Integrations page today.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/integrations-coming-soon-02-phone.png",
+     "caption": "The page on a phone.",
+     "device": "phone"
     }
    ],
    "note": "After launch.",
@@ -987,6 +992,11 @@
     {
      "src": "pictures/portal-and-help/zones-and-modules-03-computer.png",
      "caption": "The page while the zones load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/zones-and-modules-04-computer.png",
+     "caption": "The page when the ecosystem offers no zones yet.",
      "device": "computer"
     }
    ],

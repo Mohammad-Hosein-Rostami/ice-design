@@ -101,7 +101,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - Mail not sent: "Email could not be sent. Check your draft and try again." with the button "Retry"
 - Not signed in any more: "Sign in to continue"
 - No access: "You do not have access to this content"
-- A field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
+- Planned: a field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
 - Too many mails: "Too many requests — try again after the waiting period", with the countdown "Try again in 30 seconds"
 - No connection: "Unable to connect — try again"
 - The mail is gone: "This item is no longer available"
@@ -124,6 +124,10 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 **The mail could not be sent. What the person wrote stays.** (computer)
 
 <img src="../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
+
+**A field is wrong: a text under the field and the bar at the bottom of the form.** (computer)
+
+<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field and the bar at the bottom of the form.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)</sub>
 
@@ -304,6 +308,10 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 
 <img src="../pictures/messages-and-email/new-group-warnings-02-computer.png" alt="The drawer is closed before the group is made.">
 
+**Changing the picture of a group: remove it or choose a new one.** (computer)
+
+<img src="../pictures/messages-and-email/new-group-warnings-03-computer.png" alt="Changing the picture of a group: remove it or choose a new one.">
+
 <sub>[Rules and Figma links](../sections/messages-and-email/new-group-warnings.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20warnings%20while%20making%20a%20new%20group&part=ICE-01.55.24%20Messages%3A%20warnings%20while%20making%20a%20new%20group)</sub>
 
 ### 11. Old chat that can only be read
@@ -419,6 +427,10 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 **The box on a phone.** (phone)
 
 <img src="../pictures/messages-and-email/text-editor-states-03-phone.png" alt="The box on a phone." width="300">
+
+**The box with an error text under it.** (computer)
+
+<img src="../pictures/messages-and-email/text-editor-states-04-computer.png" alt="The box with an error text under it.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/text-editor-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Text%20editor%3A%20error%2C%20grey%20and%20narrow&part=EMAIL-NEW-01%20Text%20editor%3A%20error%2C%20grey%20and%20narrow)</sub>
 
@@ -593,6 +605,10 @@ What people see in ICE chats and emails in place of a person who closed the acco
 **Someone tries to write to a person who closed the account.** (computer)
 
 <img src="../pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png" alt="Someone tries to write to a person who closed the account.">
+
+**A "Deleted user" in a group chat and in its list of members.** (computer)
+
+<img src="../pictures/messages-and-email/deleted-user-and-unknown-person-04-computer.png" alt="A 'Deleted user' in a group chat and in its list of members.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/deleted-user-and-unknown-person.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22Deleted%20user%22%20and%20%22Unknown%20person%22&part=CHAT-NEW-06%20%22Deleted%20user%22%20and%20%22Unknown%20person%22)</sub>
 

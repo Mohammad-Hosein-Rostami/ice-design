@@ -46,6 +46,18 @@
 
 <img src="../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
+**Account settings while the address is still loading.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-04-computer.png" alt="Account settings while the address is still loading.">
+
+**Billings and plans when the page could not load.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-05-computer.png" alt="Billings and plans when the page could not load.">
+
+**The same message on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-06-phone.png" alt="The same message on a phone." width="300">
+
 ## [Change your phone number: the code window](../sections/account-and-notifications/phone-change-code.md)
 
 **🟠 Not from Figma: our own design**
@@ -158,6 +170,14 @@
 
 <img src="../pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png" alt="My Memberships on a phone for a person with one Innovation ECOSystem and its 'Admin Control' card." width="300">
 
+**My Memberships with the Admin Control card and a suspended organisation.** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-suspended-and-zone-04-computer.png" alt="My Memberships with the Admin Control card and a suspended organisation.">
+
+**The suspended organisation on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-suspended-and-zone-05-phone.png" alt="The suspended organisation on a phone." width="300">
+
 ## [My Memberships: loading, empty and could not load](../sections/account-and-notifications/memberships-loading-empty-error.md)
 
 **🟠 Not from Figma: our own design**
@@ -173,6 +193,10 @@
 **After Try again, on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/memberships-loading-empty-error-03-phone.png" alt="After Try again, on a phone" width="300">
+
+**My Memberships while it loads.** (computer)
+
+<img src="../pictures/account-and-notifications/memberships-loading-empty-error-04-computer.png" alt="My Memberships while it loads.">
 
 ## [Notifications tab: the Mute row](../sections/account-and-notifications/notifications-mute.md)
 
@@ -198,6 +222,10 @@
 
 <img src="../pictures/account-and-notifications/notifications-loading-error-02-phone.png" alt="Could not load, on a phone" width="300">
 
+**Notification settings while they load.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-loading-error-03-computer.png" alt="Notification settings while they load.">
+
 ## [Notifications tab: saved, reset and blocked browser](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md)
 
 **🟠 Not from Figma: our own design**
@@ -205,6 +233,22 @@
 **Notifications tab on a phone: "We need Permission from your Browser to Show Notifications" with "Request Permission", and "All Enabled" beside each zone.** (phone)
 
 <img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png" alt="Notifications tab on a phone: 'We need Permission from your Browser to Show Notifications' with 'Request Permission', and 'All Enabled' beside each zone." width="300">
+
+**Notification settings right after saving.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-02-computer.png" alt="Notification settings right after saving.">
+
+**While the settings are being saved, every switch is locked.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-03-computer.png" alt="While the settings are being saved, every switch is locked.">
+
+**The message after going back to the default settings.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-04-computer.png" alt="The message after going back to the default settings.">
+
+**The message in a browser that cannot show notifications.** (computer)
+
+<img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-05-computer.png" alt="The message in a browser that cannot show notifications.">
 
 ## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
 
@@ -217,6 +261,22 @@
 **Connections page on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
+
+**Two apps with access; the second one was never used.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-03-computer.png" alt="Two apps with access; the second one was never used.">
+
+**The question before access is removed.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-04-computer.png" alt="The question before access is removed.">
+
+**No apps have access.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-05-computer.png" alt="No apps have access.">
+
+**The list on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/apps-with-access-06-phone.png" alt="The list on a phone." width="300">
 
 ## [Reset your password while signed in](../sections/account-and-notifications/reset-password-signed-in.md)
 
@@ -302,6 +362,22 @@
 
 <img src="../pictures/account-and-notifications/two-step-sign-in-04-computer.png" alt="Turn it off: the code was not accepted">
 
+**Setting it up starts with the current password.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-05-computer.png" alt="Setting it up starts with the current password.">
+
+**The code to scan, the setup key (made up) and the six digits.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-06-computer.png" alt="The code to scan, the setup key (made up) and the six digits.">
+
+**The ten backup codes to save (made up).** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-07-computer.png" alt="The ten backup codes to save (made up).">
+
+**Turning it off with a backup code.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-08-computer.png" alt="Turning it off with a backup code.">
+
 ## [Recent Devices: sign out](../sections/account-and-notifications/recent-devices-actions.md)
 
 **🟠 Not from Figma: our own design**
@@ -314,6 +390,22 @@
 
 <img src="../pictures/account-and-notifications/recent-devices-actions-02-phone.png" alt="On a phone the table scrolls sideways" width="300">
 
+**The question before one device is signed out.** (computer)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-03-computer.png" alt="The question before one device is signed out.">
+
+**The message after a device was signed out.** (computer)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-04-computer.png" alt="The message after a device was signed out.">
+
+**The question before all other devices are signed out.** (computer)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-05-computer.png" alt="The question before all other devices are signed out.">
+
+**Three devices: this one, another one, and one ICE does not know.** (computer)
+
+<img src="../pictures/account-and-notifications/recent-devices-actions-06-computer.png" alt="Three devices: this one, another one, and one ICE does not know.">
+
 ## [Sign-in history](../sections/account-and-notifications/sign-in-history.md)
 
 **🟠 Not from Figma: our own design**
@@ -325,6 +417,14 @@
 **Security page on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/sign-in-history-02-phone.png" alt="Security page on a phone" width="300">
+
+**Several kinds of rows, with "Load more" at the end.** (computer)
+
+<img src="../pictures/account-and-notifications/sign-in-history-03-computer.png" alt="Several kinds of rows, with 'Load more' at the end.">
+
+**No sign-ins yet.** (computer)
+
+<img src="../pictures/account-and-notifications/sign-in-history-04-computer.png" alt="No sign-ins yet.">
 
 ## [Help: support requests](../sections/account-and-notifications/support-requests.md)
 
@@ -349,6 +449,18 @@
 **Conversation on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/support-requests-05-phone.png" alt="Conversation on a phone" width="300">
+
+**My requests, with the three status marks.** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-06-computer.png" alt="My requests, with the three status marks.">
+
+**No requests yet.** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-07-computer.png" alt="No requests yet.">
+
+**The form of a new request.** (computer)
+
+<img src="../pictures/account-and-notifications/support-requests-08-computer.png" alt="The form of a new request.">
 
 ## [Bell: loading, empty, could not load and more](../sections/account-and-notifications/bell-states.md)
 
@@ -429,6 +541,14 @@
 **Support requests today; the status is cut** (phone)
 
 <img src="../pictures/account-and-notifications/account-and-help-on-phone-08-phone.png" alt="Support requests today; the status is cut" width="300">
+
+## [Bell on a phone](../sections/account-and-notifications/bell-on-phone.md)
+
+**🟠 Not from Figma: planned by us**
+
+**What the bell opens on a phone today.** (phone)
+
+<img src="../pictures/account-and-notifications/bell-on-phone-01-phone.png" alt="What the bell opens on a phone today." width="300">
 
 ## [My Memberships without School](../sections/account-and-notifications/memberships-without-school.md)
 
@@ -573,3 +693,7 @@
 **The question before a social account is unlinked.** (computer)
 
 <img src="../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
+
+**Connected accounts on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-04-phone.png" alt="Connected accounts on a phone." width="300">

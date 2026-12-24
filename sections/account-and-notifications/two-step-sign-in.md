@@ -69,5 +69,21 @@ A person adds an authenticator app (an app on their phone that makes sign-in cod
 
 <img src="../../pictures/account-and-notifications/two-step-sign-in-04-computer.png" alt="Turn it off: the code was not accepted">
 
+**Setting it up starts with the current password.** (computer)
+
+<img src="../../pictures/account-and-notifications/two-step-sign-in-05-computer.png" alt="Setting it up starts with the current password.">
+
+**The code to scan, the setup key (made up) and the six digits.** (computer)
+
+<img src="../../pictures/account-and-notifications/two-step-sign-in-06-computer.png" alt="The code to scan, the setup key (made up) and the six digits.">
+
+**The ten backup codes to save (made up).** (computer)
+
+<img src="../../pictures/account-and-notifications/two-step-sign-in-07-computer.png" alt="The ten backup codes to save (made up).">
+
+**Turning it off with a backup code.** (computer)
+
+<img src="../../pictures/account-and-notifications/two-step-sign-in-08-computer.png" alt="Turning it off with a backup code.">
+
 ---
 <sub>Our list number: ICE-01.18.18, ICE-01.20.01</sub>

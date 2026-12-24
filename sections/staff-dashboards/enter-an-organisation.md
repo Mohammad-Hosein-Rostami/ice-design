@@ -52,5 +52,9 @@ Today ICE staff pick an organisation here and open it to help with its setup. Th
 
 <img src="../../pictures/staff-dashboards/enter-an-organisation-03-computer.png" alt="No organisation has this name.">
 
+**The results on a phone.** (phone)
+
+<img src="../../pictures/staff-dashboards/enter-an-organisation-04-phone.png" alt="The results on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.61.07</sub>

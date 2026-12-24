@@ -10,7 +10,7 @@ The notification list on a phone screen, in the browser.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%20on%20a%20phone&part=ICE-01.18.28%20Bell%20on%20a%20phone)
 
-> The phone app frame has parts we no longer use, such as Go To and Clear.
+> The phone app frame has parts we no longer use, such as Go To and Clear. The picture shows what the bell opens on a phone today: the same small window as on a computer.
 
 ## Screens and states to draw
 
@@ -29,7 +29,11 @@ The notification list on a phone screen, in the browser.
 - [Nearest frame only: phone app, an old first version](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-125379)
 - [Nearest frame only: bell on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*Not built yet, so there is no picture.*
+## What it looks like today
+
+**What the bell opens on a phone today.** (phone)
+
+<img src="../../pictures/account-and-notifications/bell-on-phone-01-phone.png" alt="What the bell opens on a phone today." width="300">
 
 ---
 <sub>Our list number: ICE-01.18.28</sub>

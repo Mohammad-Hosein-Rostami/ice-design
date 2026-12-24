@@ -42,6 +42,10 @@
 
 <img src="../pictures/staff-dashboards/enter-an-organisation-03-computer.png" alt="No organisation has this name.">
 
+**The results on a phone.** (phone)
+
+<img src="../pictures/staff-dashboards/enter-an-organisation-04-phone.png" alt="The results on a phone." width="300">
+
 ## [Staff: help someone who cannot sign in](../sections/staff-dashboards/support-reset-tool.md)
 
 **🟠 Not from Figma: planned by us**

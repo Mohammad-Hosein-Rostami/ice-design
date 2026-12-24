@@ -54,5 +54,13 @@ Every notice in the bell and on the All notifications page is one row. Figma dra
 
 <img src="../../pictures/emails-and-notifications/shared-bell-row-02-computer.png" alt="Rows with a very long organisation name, rows with no person (an email, a shared file, a support reply) and a row where we do not know the name.">
 
+**The same rows close up.** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-bell-row-03-computer.png" alt="The same rows close up.">
+
+**The bell on a phone.** (phone)
+
+<img src="../../pictures/emails-and-notifications/shared-bell-row-04-phone.png" alt="The bell on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.62.01</sub>
