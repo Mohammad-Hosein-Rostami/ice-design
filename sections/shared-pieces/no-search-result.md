@@ -45,7 +45,7 @@ What a person sees when a search or a filter finds nothing. One approved look he
 - [Nearest frame: the Add Quick Links window](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936)
 - [List with tick boxes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33513-437442)
 
-## What it looks like today
+## What it looks like
 
 **Add Quick Links: nothing found** (computer)
 

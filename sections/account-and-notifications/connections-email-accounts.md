@@ -42,7 +42,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Connections card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640)
 - [Connections page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)
 
-## What it looks like today
+## What it looks like
 
 **Connections page while these cards are not ready** (computer)
 

@@ -39,7 +39,7 @@ All of ICE in dark colours, and the switch that turns it on.
 - [Phone app: shared part, light and dark](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=53297-379991)
 - [Early idea with a Light/Dark choice](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
 
-## What it looks like today
+## What it looks like
 
 **Our first try: some text cannot be read** (computer)
 

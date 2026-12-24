@@ -41,7 +41,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The reason step](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26590-433292)
 - [The goodbye page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39649-459183)
 
-## What it looks like today
+## What it looks like
 
 **Wrong password in the delete window** (computer)
 

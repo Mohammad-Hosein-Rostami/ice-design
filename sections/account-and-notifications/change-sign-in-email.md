@@ -46,7 +46,7 @@ A person changes the email address they sign in with. They ask in Account Settin
 - [Phone app: Account Settings](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812)
 - [Nearest frame only: a sign-in window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232559)
 
-## What it looks like today
+## What it looks like
 
 **Today the email field cannot be changed** (computer)
 

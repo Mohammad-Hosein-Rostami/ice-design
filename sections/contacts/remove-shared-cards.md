@@ -39,7 +39,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [The question in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790)
 
-## What it looks like today
+## What it looks like
 
 **An accepted request with its "Remove Shared Cards" button.** (computer)
 

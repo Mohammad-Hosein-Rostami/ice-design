@@ -40,7 +40,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [First-use empty list, second frame, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)
 - [All first-use empty pages, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **No access** (computer)
 

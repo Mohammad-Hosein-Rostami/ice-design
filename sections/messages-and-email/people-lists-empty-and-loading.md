@@ -36,7 +36,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Add Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819)
 - [Forward to](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160)
 
-## What it looks like today
+## What it looks like
 
 **The person has no contacts yet.** (computer)
 

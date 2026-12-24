@@ -41,7 +41,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Bell with Mute](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254)
 - [Bell, another version](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530)
 
-## What it looks like today
+## What it looks like
 
 **Notifications tab with the Mute row** (computer)
 

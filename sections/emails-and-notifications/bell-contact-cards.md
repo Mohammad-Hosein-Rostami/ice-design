@@ -41,7 +41,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Older rows: new card request, request accepted, request declined](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-## What it looks like today
+## What it looks like
 
 **What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.** (computer)
 

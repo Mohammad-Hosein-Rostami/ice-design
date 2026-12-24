@@ -33,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-## What it looks like today
+## What it looks like
 
 **The same line while people only ring.** (computer)
 

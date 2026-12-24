@@ -29,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Added message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443551)
 - [Sent message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443574)
 
-## What it looks like today
+## What it looks like
 
 **The short message after a business card is uploaded.** (computer)
 

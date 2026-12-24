@@ -41,7 +41,7 @@ What a person sees when their sign-in has ended while they were in ICE, or when 
 - [Nearest frame: start of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 
-## What it looks like today
+## What it looks like
 
 **Today: a sign-in that ended while a code was asked** (computer)
 

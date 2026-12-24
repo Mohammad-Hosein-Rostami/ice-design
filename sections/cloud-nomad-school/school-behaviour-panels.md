@@ -29,7 +29,7 @@ Side panels on the Behaviour pages: one to add a note about a pupil, and a filte
 - [Add panel of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665)
 - [Filter of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9130-67682)
 
-## What it looks like today
+## What it looks like
 
 **The Add Notes panel as built today: only its Confirm button, no fields yet.** (computer)
 

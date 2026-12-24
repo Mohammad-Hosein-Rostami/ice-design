@@ -37,7 +37,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Another warning over the camera, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31143-458916)
 - [List of scan errors, a note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31085-443510)
 
-## What it looks like today
+## What it looks like
 
 **Scanning a business card with the camera blocked. Both frames, front and reverse side, say "Camera access is required to scan your business card. Allow camera permission in your browser settings."** (computer)
 

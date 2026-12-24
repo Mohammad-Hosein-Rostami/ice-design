@@ -37,7 +37,7 @@ Messages is the chat page of ICE. One search field sits above the chat list. It 
 - [Messages with the filter bar as drawn: three dropdowns and a search](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980)
 - [Rule for the search results](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)
 
-## What it looks like today
+## What it looks like
 
 **Search field above the chats** (computer)
 

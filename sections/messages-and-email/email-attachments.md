@@ -35,7 +35,7 @@ Files in an ICE Email, while writing and in a received mail. Each file is checke
 - [Note about attachments](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26786-441927)
 - [Reply with a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24582-450405)
 
-## What it looks like today
+## What it looks like
 
 **Two files in a new mail, each with its size and a remove button.** (computer)
 

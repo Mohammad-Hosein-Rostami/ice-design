@@ -32,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Version 2: Delete and Mute have moved](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43130-550254)
 - [Version 2, another state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530)
 
-## What it looks like today
+## What it looks like
 
 **The bell and its panel as they are built today, on a normal day.** (computer)
 

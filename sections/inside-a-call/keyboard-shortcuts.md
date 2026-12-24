@@ -35,7 +35,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - People find this window only by pressing "?". Should the More menu also have a line for it?
 
-## What it looks like today
+## What it looks like
 
 **The window with the keyboard shortcuts of a call.** (computer)
 

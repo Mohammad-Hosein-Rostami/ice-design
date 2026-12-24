@@ -49,7 +49,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [The list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392)
 - [Newer copy of the list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-517007)
 
-## What it looks like today
+## What it looks like
 
 **The filter panel of Data Contacts with nothing chosen.** (computer)
 

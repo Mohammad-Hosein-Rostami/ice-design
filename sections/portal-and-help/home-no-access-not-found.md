@@ -38,7 +38,7 @@ The plain pages a person meets when a link is wrong, when they may not open a pa
 - [Button rules](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657)
 - [Older "404" picture, for reference only](https://www.figma.com/design/IC8ZsQWUJscMaTycQddF5y/?node-id=5651-53735)
 
-## What it looks like today
+## What it looks like
 
 **No access, inside the header and menu** (computer)
 

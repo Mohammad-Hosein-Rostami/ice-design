@@ -44,7 +44,7 @@ All-day items and items over several days are in a row above the hours. In Figma
 - [The phone's day view with the row](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42688-311295)
 - [The phone's week view with the row](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42637-313546)
 
-## What it looks like today
+## What it looks like
 
 **The week view now, with no All-Day row** (computer)
 

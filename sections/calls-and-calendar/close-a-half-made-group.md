@@ -33,7 +33,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [This question, with "Continue Editing" and "Delete Group"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439046)
 
-## What it looks like today
+## What it looks like
 
 **Closing the drawer before the group is made asks if you are sure.** (computer)
 

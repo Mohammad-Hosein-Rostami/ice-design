@@ -37,7 +37,7 @@ The short screens between ICE and the sign-in page: "Do you want to sign out?", 
 - [Nearest: written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 - [Older sign-out question, for reference only](https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7485-483354)
 
-## What it looks like today
+## What it looks like
 
 **Confirm signing out** (computer)
 

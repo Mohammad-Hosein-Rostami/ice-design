@@ -33,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - "Invalid Request", "Call Conflict" and "Request Already Processed" are technical. Which plain words should replace them?
 
-## What it looks like today
+## What it looks like
 
 **The server had a problem.** (computer)
 

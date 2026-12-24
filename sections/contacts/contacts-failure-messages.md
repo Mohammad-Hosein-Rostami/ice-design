@@ -35,7 +35,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Message for a sent card, for the look only](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887)
 
-## What it looks like today
+## What it looks like
 
 **A contact action while there is no internet connection.** (computer)
 

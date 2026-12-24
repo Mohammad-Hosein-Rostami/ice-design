@@ -33,7 +33,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Early idea for a connections page, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596)
 - [Early idea for customisation and connections, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
 
-## What it looks like today
+## What it looks like
 
 **The Integrations page today.** (computer)
 

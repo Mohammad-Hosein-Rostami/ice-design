@@ -50,7 +50,7 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 - [Newer Fix Errors pages: partly fixed](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
 - [Newer Fix Errors pages: all records fixed](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
 
-## What it looks like today
+## What it looks like
 
 **The list of rows with a problem; the first two rows are the same person.** (computer)
 

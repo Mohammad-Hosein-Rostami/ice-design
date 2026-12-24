@@ -45,7 +45,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Card requests all handled, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 - [Card holder tabs switched off, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475443)
 
-## What it looks like today
+## What it looks like
 
 **ICE Contacts while the people are still loading.** (computer)
 

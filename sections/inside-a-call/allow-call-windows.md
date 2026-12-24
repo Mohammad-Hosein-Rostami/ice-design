@@ -32,7 +32,7 @@ The browser must allow small windows before an incoming call can open in one. Th
 
 - [Nearest frame, not this part itself: the calls page, where the offer stands at the top](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 
-## What it looks like today
+## What it looks like
 
 **The step that asks for call windows, blocked by the browser: "Pop-ups are blocked for this site" in red, how to allow them, and "Check again" (phone browser, October build).** (phone)
 

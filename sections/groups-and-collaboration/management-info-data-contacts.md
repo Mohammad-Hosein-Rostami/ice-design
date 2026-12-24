@@ -39,7 +39,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [Data contacts, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-382035)
 - [Data contacts, third frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798)
 
-## What it looks like today
+## What it looks like
 
 **The list to choose total, new or deleted data contacts.** (computer)
 

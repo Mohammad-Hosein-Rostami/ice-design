@@ -32,7 +32,7 @@ Switches in the call settings. You choose if calls make a sound, if you want to 
 
 - [Nearest frame, not this part itself: the call settings drawer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 
-## What it looks like today
+## What it looks like
 
 **Call settings on a phone: the switches "Call sounds" and "Do not disturb", and "Desktop call alerts" with red lines because the browser blocks alerts and pop-ups. The "Caption" tab is no longer there (October build).** (phone)
 

@@ -42,7 +42,7 @@ Opens from a call in the history, titled "Call Details". It shows how long the c
 - [Nearest frame, not this part itself: the call history](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16500-385036)
 - [Call details with the attendance list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415)
 
-## What it looks like today
+## What it looks like
 
 **The call details drawer as built, with made-up people. The "Room" line will go** (computer)
 

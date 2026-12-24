@@ -49,7 +49,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Loading, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
-## What it looks like today
+## What it looks like
 
 **No connection: the red bar above the mail list, with a button to try again.** (computer)
 

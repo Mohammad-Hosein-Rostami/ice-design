@@ -26,7 +26,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The text about access is only a sentence: no box, no "Try again" button and no full page.
 - The buttons come back by themselves.
 
-## What it looks like today
+## What it looks like
 
 **During work on ICE, Go To Call is gray on every planned call.** (computer)
 

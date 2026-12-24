@@ -33,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Invitations with the switch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802)
 - [Nearest frame: a list row for a request. A row for a group has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427989)
 
-## What it looks like today
+## What it looks like
 
 **New Requests as a list, one person in each row.** (computer)
 

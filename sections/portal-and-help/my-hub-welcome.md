@@ -38,7 +38,7 @@ My Hub is the first page after sign-in. Today everyone in an organisation sees o
 - [Tour of My Hub, second frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114498)
 - [My Hub on a phone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-109030)
 
-## What it looks like today
+## What it looks like
 
 **Welcome page in an organisation** (computer)
 

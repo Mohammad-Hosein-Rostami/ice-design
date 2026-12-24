@@ -44,7 +44,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The microphone and camera buttons, white and gray](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16228-392920)
 - [The bar on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268196)
 
-## What it looks like today
+## What it looks like
 
 **The bar with the microphone and the camera off.** (computer)
 

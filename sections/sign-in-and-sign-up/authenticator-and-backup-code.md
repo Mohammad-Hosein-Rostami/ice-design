@@ -28,7 +28,7 @@ The second step of sign-in, for people who use an authenticator app. If they los
 
 - [Nearest frame: the email code step](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180)
 
-## What it looks like today
+## What it looks like
 
 **Enter the app code** (computer)
 

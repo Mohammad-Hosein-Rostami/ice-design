@@ -32,7 +32,7 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 - [Nearest frame only: My Memberships, tree opened](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123)
 
-## What it looks like today
+## What it looks like
 
 **My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its "Admin Control" card.** (computer)
 

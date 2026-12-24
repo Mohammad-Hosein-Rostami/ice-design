@@ -30,7 +30,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [Arrivals page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551)
 
-## What it looks like today
+## What it looks like
 
 **The school door was opened from the Arrivals page.** (computer)
 

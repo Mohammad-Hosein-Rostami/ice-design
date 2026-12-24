@@ -46,7 +46,7 @@ What a person sees while ICE fetches something. Today there are four kinds: a fu
 
 - [Nearest frame for the full page: the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981)
 
-## What it looks like today
+## What it looks like
 
 **Grey bars: Help page** (computer)
 

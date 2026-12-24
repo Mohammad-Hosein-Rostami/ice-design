@@ -44,7 +44,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The panel that opens from a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 - [Your rule for closed groups](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23923-449059)
 
-## What it looks like today
+## What it looks like
 
 **Open groups show "Join Group" and closed groups show "Request to Join".** (computer)
 

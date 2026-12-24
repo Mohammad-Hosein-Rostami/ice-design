@@ -36,7 +36,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [The drawn row: invitation as Sponsored Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-## What it looks like today
+## What it looks like
 
 **Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with "View Invitation".** (computer)
 

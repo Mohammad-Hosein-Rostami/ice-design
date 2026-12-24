@@ -34,7 +34,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The month view, where the third item is cut off](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [The side list of a day with events](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=590-115592)
 
-## What it looks like today
+## What it looks like
 
 **A full day in the month view, with +2 more under its items.** (computer)
 

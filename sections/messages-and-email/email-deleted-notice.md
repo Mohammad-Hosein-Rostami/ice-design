@@ -30,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Deleted folder, nearest frame. It has no notice](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161)
 
-## What it looks like today
+## What it looks like
 
 **The Deleted folder (called Trash today) with the notice above the mails.** (computer)
 

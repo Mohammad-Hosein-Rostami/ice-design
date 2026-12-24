@@ -38,7 +38,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Edit panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590)
 - [The note "Sliders may change to this design"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19137-611915)
 
-## What it looks like today
+## What it looks like
 
 **A person's details still loading.** (computer)
 

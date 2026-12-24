@@ -40,7 +40,7 @@ A person changes their password on the Security page. The rules tick while they 
 - [Security page with the list of rules](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **Before typing** (computer)
 

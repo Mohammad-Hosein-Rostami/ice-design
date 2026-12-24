@@ -37,7 +37,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Nearest frame: the Terms pop-up at sign-up, whose style we used](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
 
-## What it looks like today
+## What it looks like
 
 **The page on a computer** (computer)
 

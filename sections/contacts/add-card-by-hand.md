@@ -35,7 +35,7 @@ People can type the details of a contact instead of scanning them. Today there a
 - [Form on the scan page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26494-470363)
 - [Form on the scan page, newer frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34132-440685)
 
-## What it looks like today
+## What it looks like
 
 **One of the two: the card form** (computer)
 

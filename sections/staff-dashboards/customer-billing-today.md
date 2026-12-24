@@ -54,7 +54,7 @@ The page Billings and Plans in Account Settings, as it is built now. This part l
 - [Early concept: upgrade](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138945)
 - [Nearest frame: list of invoices](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12407-456697)
 
-## What it looks like today
+## What it looks like
 
 **Billing page today, for someone in several organisations. The payment parts could not load** (computer)
 

@@ -45,7 +45,7 @@ The Help & Support page. A person reads common questions, or types a question an
 - [Nearest frame for the empty states](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 - [Older note about this page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40404-462353)
 
-## What it looks like today
+## What it looks like
 
 **An answer with matching articles** (computer)
 

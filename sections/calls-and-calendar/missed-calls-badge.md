@@ -27,7 +27,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - It also clears for a Nomad (a person with no organisation), whose calls page is empty.
 - It should match the counts on Messages and Emails.
 
-## What it looks like today
+## What it looks like
 
 **The side menu. Messages and Emails show the count style; ICE Calls is open, so it has no count.** (computer)
 

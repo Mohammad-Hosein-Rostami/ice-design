@@ -30,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [A file going up, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878)
 - [Upload panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504734)
 
-## What it looks like today
+## What it looks like
 
 **The CSV file is too large.** (computer)
 

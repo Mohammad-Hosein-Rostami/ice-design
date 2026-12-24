@@ -31,7 +31,7 @@ A light-blue box at the top of the calls page. It offers to show incoming calls 
 
 - [Nearest frame, not this part itself: the calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 
-## What it looks like today
+## What it looks like
 
 **The left end of the light-blue banner, behind the open calendar drawer. No full picture exists.** (computer)
 

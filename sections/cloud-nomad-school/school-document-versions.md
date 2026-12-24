@@ -28,7 +28,7 @@ A document card can say "3 versions". A click on it opens a window where the per
 - [Documents](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297)
 - [The window with the versions](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9165-446295)
 
-## What it looks like today
+## What it looks like
 
 **Choose which version of a document to open.** (computer)
 

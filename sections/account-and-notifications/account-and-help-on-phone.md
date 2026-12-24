@@ -48,7 +48,7 @@ All account pages and the Help page on a phone screen, in the browser. Figma has
 - [Phone app: Account Settings](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812)
 - [Phone app: one more account page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23466-158804)
 
-## What it looks like today
+## What it looks like
 
 **Ours: Account opens this list first, on screens under 600 px** (phone)
 
@@ -60,7 +60,7 @@ All account pages and the Help page on a phone screen, in the browser. Figma has
 
 **Account Settings today** (phone)
 
-<img src="../../pictures/account-and-notifications/account-and-help-on-phone-01-phone.png" alt="Account Settings today" width="300">
+<img src="../../pictures/account-and-notifications/account-and-help-on-phone-09-phone.png" alt="Account Settings today" width="300">
 
 **Billings and Plans today** (phone)
 

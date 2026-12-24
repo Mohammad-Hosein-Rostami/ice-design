@@ -41,7 +41,7 @@ A Collab Group is a group of ICE users who work together. The Shared Media tab h
 - [The question before deleting a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)
 - [The upload window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25960-477030)
 
-## What it looks like today
+## What it looks like
 
 **The files of a group, with the filter open.** (computer)
 

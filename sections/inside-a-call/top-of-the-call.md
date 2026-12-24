@@ -38,7 +38,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
 - [The line on a phone while someone shares](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268622)
 
-## What it looks like today
+## What it looks like
 
 **The top bar of a group call; nobody shares a screen.** (computer)
 

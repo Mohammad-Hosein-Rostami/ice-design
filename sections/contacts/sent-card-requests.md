@@ -38,7 +38,7 @@ A card request asks another ICE user for their card. This window lists the reque
 - [Empty requests, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073)
 - [Empty requests, second text, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 
-## What it looks like today
+## What it looks like
 
 **The card requests you sent, each with its answer and its buttons.** (computer)
 

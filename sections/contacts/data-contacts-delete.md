@@ -32,7 +32,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Message with Undo](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-181871)
 - [Message with Undo, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-183184)
 
-## What it looks like today
+## What it looks like
 
 **The question before a person is deleted from Data Contacts.** (computer)
 

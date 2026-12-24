@@ -30,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Should the choose-a-picture panel stay? If not, it needs no frame.
 
-## What it looks like today
+## What it looks like
 
 **The Settings tab of the contact card: how the person wants to be contacted.** (computer)
 

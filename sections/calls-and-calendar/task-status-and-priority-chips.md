@@ -28,7 +28,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [The month view with chips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 
-## What it looks like today
+## What it looks like
 
 **Five tasks of one day, with every status and every priority.** (computer)
 

@@ -32,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Nearest frame only: Member menu, another version](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10879-300113)
 - [Nearest frame only: mini sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2204-95891)
 
-## What it looks like today
+## What it looks like
 
 **Menu of a staff member** (computer)
 

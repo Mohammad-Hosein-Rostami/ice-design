@@ -50,7 +50,7 @@ A Collab Group is a group of ICE users who work together. In the edit panel, "Ad
 - [The window of one member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23656-436112)
 - [Your rule for the person who makes the group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434554)
 
-## What it looks like today
+## What it looks like
 
 **The menu of a member in the edit panel has only "Remove".** (computer)
 

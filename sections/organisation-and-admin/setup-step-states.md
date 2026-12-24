@@ -55,7 +55,7 @@ Setup is the set of steps a new organisation goes through before it starts using
 - [Invitations step, two empty groups](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2752-91920)
 - [Note about one admin at a time; the window itself has its own part](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34999)
 
-## What it looks like today
+## What it looks like
 
 **A step while loading (Security step)** (computer)
 

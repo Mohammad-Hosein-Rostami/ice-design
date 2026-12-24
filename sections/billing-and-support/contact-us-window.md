@@ -37,7 +37,7 @@ A person who is setting up an organisation as Admin Controller (the person who r
 
 - [Contact us, a side panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=1382-68325)
 
-## What it looks like today
+## What it looks like
 
 **The Contact Us panel at the side of My Hub, before the organisation is set up.** (computer)
 

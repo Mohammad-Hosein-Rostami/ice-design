@@ -37,7 +37,7 @@ People add something to the calendar with "Add New" at the top, or by resting th
 - [The window that asks for the type](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4027-103165)
 - [The menu](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1098-102377)
 
-## What it looks like today
+## What it looks like
 
 **The "Add New" menu as built** (computer)
 

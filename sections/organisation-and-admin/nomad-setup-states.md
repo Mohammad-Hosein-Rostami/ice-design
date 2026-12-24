@@ -36,7 +36,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Nomad setup: choosing zones](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296190)
 
-## What it looks like today
+## What it looks like
 
 **The page could not load; the person can try again.** (computer)
 

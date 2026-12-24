@@ -33,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Ask for the link](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-223988)
 - [Choose the new password](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224168)
 
-## What it looks like today
+## What it looks like
 
 **After asking for a new password: "Check your email".** (computer)
 

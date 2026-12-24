@@ -32,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [My Card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289)
 
-## What it looks like today
+## What it looks like
 
 **My Card while your cards are still loading.** (computer)
 

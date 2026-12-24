@@ -32,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Nearest frame, not this part itself: an older guest page with a password, not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234)
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-## What it looks like today
+## What it looks like
 
 **"Lock the meeting" in the menu at the top of the people list.** (computer)
 

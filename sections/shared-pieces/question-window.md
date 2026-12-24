@@ -53,7 +53,7 @@ A small window that asks "are you sure?" before something important happens. It 
 - [The drawn warning about the Primary Card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16432-384131)
 - [Button rules](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657)
 
-## What it looks like today
+## What it looks like
 
 **Quick Links: delete question** (computer)
 

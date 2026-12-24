@@ -29,7 +29,7 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27506-191796)
 
-## What it looks like today
+## What it looks like
 
 **The chat list with the zones open.** (phone)
 

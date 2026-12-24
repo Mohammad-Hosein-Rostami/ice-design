@@ -32,7 +32,7 @@ A Collab Group is a group of ICE users who work together. A click on a card open
 - [Panel of an open group, with Details and Members](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23146-420808)
 - [Panel of a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 
-## What it looks like today
+## What it looks like
 
 **The panel of a closed group for a person outside it.** (computer)
 

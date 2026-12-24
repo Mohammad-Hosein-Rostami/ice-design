@@ -35,7 +35,7 @@ The fields for a repeating event: how often, in which time zone and until when. 
 
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 
-## What it looks like today
+## What it looks like
 
 **The form of a weekly call, with the repeat settings and "Skip or Move One Occurrence"** (computer)
 

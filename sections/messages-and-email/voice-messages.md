@@ -34,7 +34,7 @@ A person presses the microphone in an ICE chat, records, listens and sends. Reco
 - [Phone app: voice message, step 3](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197673)
 - [Phone app: voice message, step 4](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28050-197727)
 
-## What it looks like today
+## What it looks like
 
 **Recording, with the button "Stop recording".** (computer)
 

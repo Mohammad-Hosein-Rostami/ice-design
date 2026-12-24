@@ -23,7 +23,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - One person is in a call in one tab only.
 
-## What it looks like today
+## What it looks like
 
 **The first tab after the call went on in another tab: a short message over the ICE Calls page.** (computer)
 

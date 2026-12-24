@@ -41,7 +41,7 @@ A question that comes when a person closes a form, a panel or a page before savi
 
 - ["Do You want to Save Changes?", drawn for a scanned card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935)
 
-## What it looks like today
+## What it looks like
 
 **Closing a card before saving: close without saving, or stay.** (computer)
 

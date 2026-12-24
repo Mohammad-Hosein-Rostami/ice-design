@@ -37,7 +37,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Card form, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26018-481937)
 
-## What it looks like today
+## What it looks like
 
 **A new card with a mobile number that is not valid.** (computer)
 

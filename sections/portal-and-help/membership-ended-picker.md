@@ -41,7 +41,7 @@ A message above the profile picker. It comes when an organisation suspended or r
 - [Nearest frame: My Memberships](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 - [Nearest frame: the profile menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 
-## What it looks like today
+## What it looks like
 
 **The organisation suspended the person and wrote why. Other profiles can still be chosen.** (computer)
 

@@ -41,7 +41,7 @@ Each card in the Scheduled and History lists shows a name, how many people take 
 - [A card with "70 Contacts"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439078)
 - [The small list of people on a card, drawn but not built](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9184-265740)
 
-## What it looks like today
+## What it looks like
 
 **The calls page as built, with two scheduled cards. The count still reads "Contacts"** (computer)
 

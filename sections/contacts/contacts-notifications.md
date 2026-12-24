@@ -32,7 +32,7 @@ A panel in ICE Contacts that lists news about cards, such as a new card request 
 - "Reciprocal Card Sharing Declined" means: the other person took your card but did not send theirs. Plainer words are welcome.
 - The line about a card taken back names nobody.
 
-## What it looks like today
+## What it looks like
 
 **The contact notifications panel with new lines and lines already seen.** (computer)
 

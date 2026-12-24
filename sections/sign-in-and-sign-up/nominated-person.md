@@ -25,7 +25,7 @@ An organisation can nominate its authorised person or an admin controller. They 
 
 - The Authorised Person is legally responsible for the organisation. An Admin Controller runs it in ICE.
 
-## What it looks like today
+## What it looks like
 
 **Authorised person** (computer)
 

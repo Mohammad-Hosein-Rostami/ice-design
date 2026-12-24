@@ -29,7 +29,7 @@ The notification list on a phone screen, in the browser.
 - [Nearest frame only: phone app, an old first version](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-125379)
 - [Nearest frame only: bell on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-## What it looks like today
+## What it looks like
 
 **What the bell opens on a phone today.** (phone)
 

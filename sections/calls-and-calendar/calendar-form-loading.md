@@ -32,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nearest frame, not this part itself: the form drawer](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 - [Nearest frame, not this part itself: the form of an event you change](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
-## What it looks like today
+## What it looks like
 
 **The form after it has loaded. The two new states use the same drawer.** (computer)
 

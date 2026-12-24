@@ -32,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [First-use page, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
 - [First-use page, second frame, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)
 
-## What it looks like today
+## What it looks like
 
 **A search in Data Contacts that finds nobody.** (computer)
 

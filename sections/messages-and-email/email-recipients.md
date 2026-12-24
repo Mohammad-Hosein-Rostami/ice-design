@@ -28,7 +28,7 @@ In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from
 
 - [To, Cc and Bcc fields. The list with help line is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26740-441634)
 
-## What it looks like today
+## What it looks like
 
 **The list of people under the To field. The help line stands at the top of the form today.** (computer)
 

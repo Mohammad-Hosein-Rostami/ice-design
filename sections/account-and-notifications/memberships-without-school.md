@@ -30,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [My Memberships with three cards](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 
-## What it looks like today
+## What it looks like
 
 **Today, with School still there** (phone)
 

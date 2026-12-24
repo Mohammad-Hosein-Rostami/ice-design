@@ -37,7 +37,7 @@ When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored an
 - [Email card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981)
 
-## What it looks like today
+## What it looks like
 
 **Account settings in Arabic, a first try** (computer)
 

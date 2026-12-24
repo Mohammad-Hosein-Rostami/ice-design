@@ -42,7 +42,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Phone app: unsaved Notes, second frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23371-154734)
 - [Older draft](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43448-772071)
 
-## What it looks like today
+## What it looks like
 
 **Closing "Edit My Card" before saving asks first.** (computer)
 

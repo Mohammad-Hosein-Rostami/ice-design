@@ -44,7 +44,7 @@ A red line under a field that is empty or wrong. The field gets a red outline an
 - [Nearest frame: fields of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 
-## What it looks like today
+## What it looks like
 
 **Wrong phone number** (computer)
 

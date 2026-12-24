@@ -39,7 +39,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Newer Fix Errors pages: Upload Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 - [Newer Fix Errors pages: Bulk Edit](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008)
 
-## What it looks like today
+## What it looks like
 
 **The red card is pressed: only the rows with a possible error show.** (computer)
 

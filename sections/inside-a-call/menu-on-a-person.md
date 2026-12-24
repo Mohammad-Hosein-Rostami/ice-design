@@ -38,7 +38,7 @@ The host presses three dots beside a name and chooses what to do with this perso
 - [The menu in Figma: "Send Email", "Mute", "Remove from Meeting"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730)
 - [The people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-## What it looks like today
+## What it looks like
 
 **The menu on a person, for the host.** (computer)
 

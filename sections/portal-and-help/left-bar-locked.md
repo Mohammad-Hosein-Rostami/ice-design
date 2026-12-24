@@ -43,7 +43,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The bar with all links on](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746)
 - [The organisation menu: nearest frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-71082)
 
-## What it looks like today
+## What it looks like
 
 **During setup: three links are faded** (computer)
 

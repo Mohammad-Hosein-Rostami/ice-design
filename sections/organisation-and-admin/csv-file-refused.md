@@ -48,7 +48,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
 - [Newer Fix Errors pages: Upload Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 
-## What it looks like today
+## What it looks like
 
 **The chosen file is not a CSV file.** (computer)
 

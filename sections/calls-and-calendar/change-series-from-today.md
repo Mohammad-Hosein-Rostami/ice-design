@@ -35,7 +35,7 @@ The owner changes the time of a series that began in the past. The new time coun
 
 - [Nearest frame, not this part itself: the drawer where you edit the series](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
-## What it looks like today
+## What it looks like
 
 **A weekly call that began on 2 December, opened on 17 December. The new line belongs in this form.** (computer)
 

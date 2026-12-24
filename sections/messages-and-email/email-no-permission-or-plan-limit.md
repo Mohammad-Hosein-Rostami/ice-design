@@ -35,7 +35,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 
-## What it looks like today
+## What it looks like
 
 **The person may not read mail.** (computer)
 

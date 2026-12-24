@@ -34,7 +34,7 @@ A card request asks another ICE user for their card. This page lists the request
 - [Received requests, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=835-117827)
 - [One request, nearest frame for the answered states](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=850-127244)
 
-## What it looks like today
+## What it looks like
 
 **The card requests you received, with one you declined before.** (computer)
 

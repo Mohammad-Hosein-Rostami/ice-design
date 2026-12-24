@@ -29,7 +29,7 @@ When someone signs in to the ICE phone app, this page asks whether the app may u
 
 - [The sign-in page, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 
-## What it looks like today
+## What it looks like
 
 **Asks for permission** (computer)
 

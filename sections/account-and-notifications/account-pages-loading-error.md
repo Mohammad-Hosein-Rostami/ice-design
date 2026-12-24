@@ -33,7 +33,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Account Settings, the filled form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 - [Billing page, filled](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-## What it looks like today
+## What it looks like
 
 **Account Settings on a computer when two parts could not load: "Support is not available right now. Try again later." with "Try again", and two red messages at the top.** (computer)
 

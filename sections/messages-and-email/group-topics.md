@@ -49,7 +49,7 @@ A Collab Group is a group of ICE users who work together. Inside its chat, peopl
 - [New Category](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-471458)
 - [Messages tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-452613)
 
-## What it looks like today
+## What it looks like
 
 **The "Topics" button in the head of the group chat opens the topics, with unread numbers.** (computer)
 

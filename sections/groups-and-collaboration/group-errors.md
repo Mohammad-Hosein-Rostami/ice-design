@@ -40,7 +40,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the card was sent. The failed state has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528)
 - [Nearest frame: the page where the red box shows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 
-## What it looks like today
+## What it looks like
 
 **The person has no access to this group.** (computer)
 

@@ -43,7 +43,7 @@ People add a picture to their card. Figma has a gallery of ready-made avatars fo
 - [Primary Card question, drawn for the account settings page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16432-384131)
 - [Rule about the picture size](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14294-396867)
 
-## What it looks like today
+## What it looks like
 
 **Card form with initials and only the upload button** (computer)
 

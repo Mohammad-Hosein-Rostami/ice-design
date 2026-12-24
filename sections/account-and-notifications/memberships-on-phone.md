@@ -38,7 +38,7 @@ The ECOSystem cards stand under each other, and the organisations open right und
 - [Phone app: memberships](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-106973)
 - [Phone app: memberships, another state](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42935-294298)
 
-## What it looks like today
+## What it looks like
 
 **Ours: three ECOSystems, nothing chosen** (phone)
 
@@ -62,7 +62,7 @@ The ECOSystem cards stand under each other, and the organisations open right und
 
 **My Memberships today** (phone)
 
-<img src="../../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="My Memberships today" width="300">
+<img src="../../pictures/account-and-notifications/memberships-on-phone-06-phone.png" alt="My Memberships today" width="300">
 
 ---
 <sub>Our list number: ICE-01.07.21.06</sub>

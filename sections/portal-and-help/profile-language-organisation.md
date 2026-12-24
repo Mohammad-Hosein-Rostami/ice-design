@@ -46,7 +46,7 @@ Three small screens: choose which of your profiles to use, choose the language, 
 - [Language choice in the public header](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=303-14703)
 - [Older language window, for reference only](https://www.figma.com/design/vPIDoUj6Sz706CASstJkOB/?node-id=7356-389225)
 
-## What it looks like today
+## What it looks like
 
 **The profile menu, with the language row** (computer)
 

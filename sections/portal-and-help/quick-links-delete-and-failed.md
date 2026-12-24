@@ -37,7 +37,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The drawn toasts](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37359)
 - [Add Quick Links window](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936)
 
-## What it looks like today
+## What it looks like
 
 **Delete question** (computer)
 

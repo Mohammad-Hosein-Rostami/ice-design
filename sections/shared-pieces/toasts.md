@@ -69,7 +69,7 @@ A small box that appears for a moment and tells a person what happened: done, wa
 - [Toasts of Quick Links](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37359)
 - [Toast after setting an in-person meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 
-## What it looks like today
+## What it looks like
 
 **Error toast on a computer** (computer)
 

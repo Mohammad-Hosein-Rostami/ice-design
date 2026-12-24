@@ -32,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [My Hub](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 
-## What it looks like today
+## What it looks like
 
 **My Hub with the window "Setting Up My Contact Card" open. Fields that are switched off say "Only Admin Control can edit disabled fields".** (computer)
 

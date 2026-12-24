@@ -47,7 +47,7 @@ People connect another calendar and see its items in ICE.
 - [Sync a calendar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1776-96132)
 - [The list of calendars](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=931-102330)
 
-## What it looks like today
+## What it looks like
 
 **The "Calendar" menu in the drawer, where the other calendars would appear** (computer)
 

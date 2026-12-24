@@ -41,7 +41,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Make your own role, not at launch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504111)
 - [Role window, newer copy, not at launch](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-312771)
 
-## What it looks like today
+## What it looks like
 
 **The form of a person in Data Contacts, with the Role field closed.** (computer)
 

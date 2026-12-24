@@ -52,7 +52,7 @@ AYA is the helper robot in the header. A person types or speaks a question and A
 - [AYA voice, fourth state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40506-477884)
 - [The AYA button in the header](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40422-460038)
 
-## What it looks like today
+## What it looks like
 
 **No matching answer** (computer)
 

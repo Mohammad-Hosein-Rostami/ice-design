@@ -40,7 +40,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 
-## What it looks like today
+## What it looks like
 
 **"In-person Meeting Updated" at the top of the calendar** (computer)
 

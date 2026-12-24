@@ -29,7 +29,7 @@ A dark card at the bottom right, anywhere in the zone, shortly before a planned 
 
 - [Nearest frame, not this part itself: the calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 
-## What it looks like today
+## What it looks like
 
 **The card ten minutes before a planned call.** (computer)
 

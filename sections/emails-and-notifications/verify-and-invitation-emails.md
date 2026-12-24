@@ -38,7 +38,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 - [Verify email for a Nomad, in the flow for removed staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9194-123581)
 
-## What it looks like today
+## What it looks like
 
 **Verify your email, for a Nomad.** (computer)
 

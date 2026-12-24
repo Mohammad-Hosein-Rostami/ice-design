@@ -36,7 +36,7 @@ An item from Friday to Tuesday shows on each of its five days in the month view,
 - [Nearest frame, not this part itself: the month view, one-day items only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [Nearest frame, not this part itself: the list view, one-day items only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775)
 
-## What it looks like today
+## What it looks like
 
 **The month view and the list beside it, with one-day items only** (computer)
 

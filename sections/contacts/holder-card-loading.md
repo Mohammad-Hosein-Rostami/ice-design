@@ -29,7 +29,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [The window with cards, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591)
 
-## What it looks like today
+## What it looks like
 
 **A card from your card holder while it is still loading.** (computer)
 

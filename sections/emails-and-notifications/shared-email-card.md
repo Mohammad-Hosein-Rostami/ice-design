@@ -43,7 +43,7 @@ Every email that ICE sends should look like one family. Figma has a card with a 
 - [On a phone: new password](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=38309-437162)
 - [On a phone: organisation verified](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45249-302560)
 
-## What it looks like today
+## What it looks like
 
 **The email card with one button (the email to set a new password).** (computer)
 

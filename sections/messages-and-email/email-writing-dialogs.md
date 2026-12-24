@@ -41,7 +41,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The question on closing a new mail. This one is drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25864-476791)
 - [The same question in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200401)
 
-## What it looks like today
+## What it looks like
 
 **The writing page with its buttons.** (computer)
 

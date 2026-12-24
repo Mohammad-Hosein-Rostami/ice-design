@@ -33,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Account menu, without these rows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468)
 - [Nearest frame only: pop-up menus of the top bar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-67629)
 
-## What it looks like today
+## What it looks like
 
 **Account menu of an ICE operator, with both support rows** (computer)
 

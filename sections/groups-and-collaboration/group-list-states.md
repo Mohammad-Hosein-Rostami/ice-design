@@ -54,7 +54,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [My Groups, second frame, with the hidden mark (a small ghost) on "Nanomedicine Lab"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916)
 - [The marks on a card: locked, unlocked and hidden](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387)
 
-## What it looks like today
+## What it looks like
 
 **All groups are loading, with grey card shapes.** (computer)
 

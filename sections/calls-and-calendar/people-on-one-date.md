@@ -35,7 +35,7 @@ The owner adds someone to just one date of a repeating event, for example a gues
 - [Nearest frame, not this part itself: the form that plans a meeting, with its people field](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 - [Nearest frame, not this part itself: the drawer of a meeting with its people](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
-## What it looks like today
+## What it looks like
 
 **The people field "Required Attendance" in the form for a whole series. The form for one date needs it too.** (computer)
 

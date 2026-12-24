@@ -29,7 +29,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Nearest frame, not this part itself: call details with the attendance list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415)
 
-## What it looks like today
+## What it looks like
 
 **The call's details, opened from the bell. The "Room" line will go** (computer)
 

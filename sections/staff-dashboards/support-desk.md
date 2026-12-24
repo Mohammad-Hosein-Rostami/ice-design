@@ -60,7 +60,7 @@ The page where ICE's own staff see everyone's requests for help, open one, answe
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
 - [Nearest frame only: common questions](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237)
 
-## What it looks like today
+## What it looks like
 
 **List could not load** (computer)
 

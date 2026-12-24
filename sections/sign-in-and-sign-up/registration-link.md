@@ -20,7 +20,7 @@ A person registering an organisation can send themselves a link and carry on fro
 - Opened, with a backup code: "Enter one of the backup codes you saved when you turned on the authenticator app.", field "Backup code", button "Continue Setup", links "Use the authenticator app", "Can’t use either? Contact support." and "Back to Login"
 - Link no longer works: "Setup link unavailable", "This link expired, was already used, or was replaced. Log in to continue setup or request a new link."
 
-## What it looks like today
+## What it looks like
 
 **Ask for the link** (computer)
 

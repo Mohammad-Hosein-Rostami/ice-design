@@ -42,7 +42,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Filter steps, newer copy](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-311683)
 - [Upload progress, nearest look for working](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878)
 
-## What it looks like today
+## What it looks like
 
 **The Export CSV button at the top right (the list itself is closed for this person)** (computer)
 

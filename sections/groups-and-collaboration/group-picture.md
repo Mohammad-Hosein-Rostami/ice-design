@@ -32,7 +32,7 @@ A Collab Group is a group of ICE users who work together. In the new-group and e
 - [Nearest frame: edit a group. The window has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23659-437029)
 - [Nearest frame: edit a group, a later step](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39376-457361)
 
-## What it looks like today
+## What it looks like
 
 **A new group has no picture yet and shows "Add Group Image".** (computer)
 

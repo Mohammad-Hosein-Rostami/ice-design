@@ -35,7 +35,7 @@ My Memberships shows where a person belongs, as a small tree. When they belong t
 - [My Memberships](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 - [My Memberships, tree opened](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123)
 
-## What it looks like today
+## What it looks like
 
 **Several organisations with different roles** (computer)
 

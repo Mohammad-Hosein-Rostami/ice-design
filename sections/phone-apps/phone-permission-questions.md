@@ -37,7 +37,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Should ICE explain why on its own page before the phone asks? It can help people say yes, but it is one more step.
 - Which clear words should the camera, microphone and photos lines have?
 
-## What it looks like today
+## What it looks like
 
 **The first question on an iPhone: "ICE" Would Like to Send You Notifications, in the phone's own window. ICE shows nothing before it to explain why.** (phone)
 

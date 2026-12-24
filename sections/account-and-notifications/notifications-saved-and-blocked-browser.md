@@ -35,7 +35,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The row that asks for permission](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **Notifications tab on a phone: "We need Permission from your Browser to Show Notifications" with "Request Permission", and "All Enabled" beside each zone.** (phone)
 

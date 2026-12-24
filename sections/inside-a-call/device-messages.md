@@ -27,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - These are short messages that go away by themselves. They never stay on the screen.
 
-## What it looks like today
+## What it looks like
 
 **A headset was plugged in: the microphone and the speaker change together.** (computer)
 

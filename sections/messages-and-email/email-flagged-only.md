@@ -38,7 +38,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Sort icon with All, Unread and Read](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19822-406618)
 - [The list with the flag on each row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-445105)
 
-## What it looks like today
+## What it looks like
 
 **"Flagged only" box, and Flagged in the folder list** (computer)
 

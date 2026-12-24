@@ -26,7 +26,7 @@ A small page for someone already signed in, and the public page with the legal t
 
 - [The Terms pop-up, already in Figma](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
 
-## What it looks like today
+## What it looks like
 
 **Already signed in** (computer)
 

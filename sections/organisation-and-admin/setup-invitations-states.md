@@ -46,7 +46,7 @@ In the Invitations step an admin puts people in groups and sets when each group 
 - [Choosing people](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2735-89783)
 - [Schedule window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2752-93265)
 
-## What it looks like today
+## What it looks like
 
 **Choosing people: nobody has this name, and three people are left out because of an open issue.** (computer)
 

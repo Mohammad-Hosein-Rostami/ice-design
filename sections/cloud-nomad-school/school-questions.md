@@ -31,7 +31,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Red for deleting, orange for a change that can be undone.
 - They use the shared question window in the section Shared pieces.
 
-## What it looks like today
+## What it looks like
 
 **A red question before a saved card is deleted.** (computer)
 

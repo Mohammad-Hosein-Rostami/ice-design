@@ -27,7 +27,7 @@ The link in an invitation opens one of these pages when the person already has a
 
 - [Confirm your details, for a person who has an account](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7042-173249)
 
-## What it looks like today
+## What it looks like
 
 **The invited person already has an account.** (computer)
 

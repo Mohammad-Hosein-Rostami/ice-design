@@ -89,7 +89,7 @@ Here a customer adds or changes a card, fills in the billing address, moves to a
 - [The page behind these windows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **Billing address form today, with test data** (computer)
 

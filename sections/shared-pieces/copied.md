@@ -41,7 +41,7 @@ A short sign that a text or a link was copied. One approved look here covers eve
 - [Toast sheet, with a Mobile and a Desktop column](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 - [The copied toast on the sheet, for the phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149806)
 
-## What it looks like today
+## What it looks like
 
 **"Answer copied" in AYA** (computer)
 

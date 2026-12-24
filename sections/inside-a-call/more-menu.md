@@ -33,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The panel "Report a problem", not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-219040)
 - [The panel "Help Center", not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5665-168375)
 
-## What it looks like today
+## What it looks like
 
 **The More menu on a computer.** (computer)
 

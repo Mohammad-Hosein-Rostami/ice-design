@@ -33,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Card details with the number](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14940-421653)
 
-## What it looks like today
+## What it looks like
 
 **My Card today: "Message" and "ICE Calls" are plain text on the person's own card, and the line for the number of contacts still shows only a dash.** (computer)
 

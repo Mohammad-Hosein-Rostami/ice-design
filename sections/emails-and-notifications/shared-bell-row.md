@@ -44,7 +44,7 @@ Every notice in the bell and on the All notifications page is one row. Figma dra
 - [Bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Older bell rows: meeting invitation, card requests, new message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-## What it looks like today
+## What it looks like
 
 **The bell open: unread and read rows, a person with and without a photo, an organisation, a row with a button and a long text.** (computer)
 

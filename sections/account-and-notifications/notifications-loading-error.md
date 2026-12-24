@@ -29,7 +29,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Nearest frame only: Notifications tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703)
 
-## What it looks like today
+## What it looks like
 
 **Could not load** (computer)
 

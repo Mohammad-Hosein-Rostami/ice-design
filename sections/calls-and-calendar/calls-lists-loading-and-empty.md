@@ -34,7 +34,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [The empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **Both lists of the calls page while they load.** (computer)
 

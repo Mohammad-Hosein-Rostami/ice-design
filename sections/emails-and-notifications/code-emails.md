@@ -33,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: new password email](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224023)
 
-## What it looks like today
+## What it looks like
 
 **The sign-in code email (plain text today, with no design).** (computer)
 

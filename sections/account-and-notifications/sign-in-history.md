@@ -35,7 +35,7 @@ A table on the Security page with the latest sign-ins to the account, so a perso
 - [Nearest frame only: Security page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 - [Nearest frame only: old Security placeholder](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-217976)
 
-## What it looks like today
+## What it looks like
 
 **Security page with the history** (computer)
 

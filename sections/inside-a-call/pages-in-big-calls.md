@@ -31,7 +31,7 @@ A big call does not fit on one screen, so people are spread over pages. A small 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-## What it looks like today
+## What it looks like
 
 **The second page of a big call, with the page buttons.** (computer)
 

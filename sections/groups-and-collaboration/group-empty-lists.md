@@ -47,7 +47,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - ["No Groups Joined"](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-720416)
 - [Phone app: an empty group page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 
-## What it looks like today
+## What it looks like
 
 **A search in all groups found nothing.** (computer)
 

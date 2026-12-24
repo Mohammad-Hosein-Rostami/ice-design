@@ -30,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The date picker](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25602-479207)
 - [The date picker, a second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25602-477717)
 
-## What it looks like today
+## What it looks like
 
 **Days before the first allowed date are gray** (computer)
 

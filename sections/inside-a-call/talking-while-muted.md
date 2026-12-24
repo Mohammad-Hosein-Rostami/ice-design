@@ -23,7 +23,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - What should the two texts be, and should the first one have an "Unmute" button?
 
-## What it looks like today
+## What it looks like
 
 **You talk while your microphone is off.** (computer)
 

@@ -31,7 +31,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Quick Links](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191)
 - [Add Quick Links window](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936)
 
-## What it looks like today
+## What it looks like
 
 **Nothing found** (computer)
 

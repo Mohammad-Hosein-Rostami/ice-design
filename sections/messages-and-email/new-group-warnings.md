@@ -33,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [After success: "New Group Created Successfully"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379)
 - [Picture of the group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-## What it looks like today
+## What it looks like
 
 **Only one person is picked: a group needs at least two.** (computer)
 

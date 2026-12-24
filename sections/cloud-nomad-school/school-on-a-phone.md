@@ -31,7 +31,7 @@ ICE also runs in a phone browser. The School pages are drawn for a computer; on 
 
 - [My Hub of a teacher, on a computer](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370586)
 
-## What it looks like today
+## What it looks like
 
 **My Hub of a school on a phone.** (phone)
 

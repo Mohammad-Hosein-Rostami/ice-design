@@ -58,7 +58,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - ["You have Joined the Group". Ours is the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-459389)
 - ["You have Re-Applied". Ours is almost the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478065)
 
-## What it looks like today
+## What it looks like
 
 **A short message says that the person joined an open group.** (computer)
 

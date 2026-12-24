@@ -40,7 +40,7 @@ A list of the apps a person has allowed to use their ICE account. They can remov
 - [Connections, without this card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)
 - [Connections, another state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640)
 
-## What it looks like today
+## What it looks like
 
 **Connections page** (computer)
 

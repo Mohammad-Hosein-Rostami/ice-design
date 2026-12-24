@@ -31,7 +31,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [Nearest frame only: delete account window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)
 
-## What it looks like today
+## What it looks like
 
 **The window that removes the phone number** (computer)
 

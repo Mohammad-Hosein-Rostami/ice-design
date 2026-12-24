@@ -33,7 +33,7 @@ The website's calls page, calendar, drawers and forms in a small window or in a 
 - [Nearest frame, not this part itself: the phone's calendar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=39752-274751)
 - [Nearest frame, not this part itself: the phone's call history card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37148-305678)
 
-## What it looks like today
+## What it looks like
 
 **The New Call menu open in a phone browser: "Individual Call", "Group Call", "Schedule Meeting" and "Calendar" (October build).** (phone)
 

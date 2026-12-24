@@ -31,7 +31,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [The report table](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15723-375342)
 - [Your note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31895-437549)
 
-## What it looks like today
+## What it looks like
 
 **The Report tab counts incidents for each year group, with one year open.** (computer)
 

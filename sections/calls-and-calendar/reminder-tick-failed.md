@@ -34,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The done switch on a task](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2053-93704)
 - [Nearest frame, not this part itself: the month view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 
-## What it looks like today
+## What it looks like
 
 **Reminders with an orange tick box, done and not done** (computer)
 

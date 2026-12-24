@@ -41,7 +41,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [A list opened from a card, with Back](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798)
 - [Analytics page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14186-392229)
 
-## What it looks like today
+## What it looks like
 
 **The Overview with its tabs, the timeline and eight counts.** (computer)
 

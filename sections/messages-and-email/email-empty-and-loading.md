@@ -34,7 +34,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
-## What it looks like today
+## What it looks like
 
 **ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
 

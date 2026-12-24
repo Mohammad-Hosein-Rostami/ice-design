@@ -32,7 +32,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-## What it looks like today
+## What it looks like
 
 **The email with the link to register an organisation (plain text today, with no design).** (computer)
 

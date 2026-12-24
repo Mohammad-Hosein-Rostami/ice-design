@@ -39,7 +39,7 @@ The panel "Setting" in the More menu. It has more rows for sound and picture tha
 - [The picture settings, with the rows that are drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-216550)
 - [The settings panel with the tab "Caption"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5504-217116)
 
-## What it looks like today
+## What it looks like
 
 **The sound part of the call settings on a phone: microphone, volume, speaker, the "Microphone level" bar and "Test speaker". The "Caption" tab is no longer there (October build).** (phone)
 

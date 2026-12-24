@@ -31,7 +31,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Form for typing a person, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505459)
 - [Added message, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505482)
 
-## What it looks like today
+## What it looks like
 
 **The people added by hand, before they are saved.** (computer)
 

@@ -59,7 +59,7 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 - [Zone Controller: empty lists](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-75043)
 - [Changing a person's zone access](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-61910)
 
-## What it looks like today
+## What it looks like
 
 **The people of two zones; nobody has joined the second one yet.** (computer)
 

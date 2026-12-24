@@ -39,7 +39,7 @@ A page or a button for something that is not ready yet. The page has a robot, a 
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **Inside the Collaboration Zone (with an error toast above it)** (computer)
 

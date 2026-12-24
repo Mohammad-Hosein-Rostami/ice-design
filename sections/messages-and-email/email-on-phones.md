@@ -31,7 +31,7 @@ ICE Email in a phone or tablet browser. The folders sit above the list. A mail o
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559)
 
-## What it looks like today
+## What it looks like
 
 **Mail list on a phone** (phone)
 

@@ -32,7 +32,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-## What it looks like today
+## What it looks like
 
 **You let a waiting person in.** (computer)
 

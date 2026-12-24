@@ -28,7 +28,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nearest frame only: My Sidebar design and flow](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387)
 - [Nearest frame only: My Sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4039-101468)
 
-## What it looks like today
+## What it looks like
 
 **Today: it could not load and nothing says so** (computer)
 

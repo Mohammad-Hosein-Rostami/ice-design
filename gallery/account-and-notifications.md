@@ -520,7 +520,7 @@
 
 **Account Settings today** (phone)
 
-<img src="../pictures/account-and-notifications/account-and-help-on-phone-01-phone.png" alt="Account Settings today" width="300">
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-09-phone.png" alt="Account Settings today" width="300">
 
 **Billings and Plans today** (phone)
 
@@ -592,7 +592,7 @@
 
 **My Memberships today** (phone)
 
-<img src="../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="My Memberships today" width="300">
+<img src="../pictures/account-and-notifications/memberships-on-phone-06-phone.png" alt="My Memberships today" width="300">
 
 ## [Bell on a phone](../sections/account-and-notifications/bell-on-phone.md)
 

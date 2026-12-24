@@ -30,7 +30,7 @@ Some cards in Figma have nothing real behind them yet: payment cards, connected 
 - [Connections](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)
 - [Billings and Plans](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-## What it looks like today
+## What it looks like
 
 **Billings and Plans today** (computer)
 

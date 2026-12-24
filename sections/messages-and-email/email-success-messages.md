@@ -40,7 +40,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Short message in Email, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606)
 
-## What it looks like today
+## What it looks like
 
 **The short message after a mail is sent.** (computer)
 

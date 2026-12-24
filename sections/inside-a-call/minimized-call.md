@@ -36,7 +36,7 @@ During a call you press "Minimize call" or Back. The call goes on in a small sep
 - [The minimized call card. Figma draws it inside the page, at the top right](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658)
 - [The note about the minimized call](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9198-265809)
 
-## What it looks like today
+## What it looks like
 
 **A minimized call that stays inside the page: a small card "Meeting with Adam Hanks" with two people, cameras off, and buttons for microphone, camera, share and end (phone browser, October build).** (phone)
 

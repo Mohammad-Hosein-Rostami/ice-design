@@ -35,7 +35,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nearest frame, not this part itself: the month view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [Nearest frame, not this part itself: the day view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95079)
 
-## What it looks like today
+## What it looks like
 
 **The calendar page as it is now. The new states replace the board.** (computer)
 

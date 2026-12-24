@@ -31,7 +31,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Account Settings, which has no such row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 
-## What it looks like today
+## What it looks like
 
 **The row in Account Settings** (computer)
 

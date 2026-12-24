@@ -36,7 +36,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Quick Links](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37191)
 - [My Sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387)
 
-## What it looks like today
+## What it looks like
 
 **Outline on an organisation tile** (computer)
 

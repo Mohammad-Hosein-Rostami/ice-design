@@ -30,7 +30,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Delete card question, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716)
 - [Card form with the Delete button](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-244409)
 
-## What it looks like today
+## What it looks like
 
 **The question before one of your cards is deleted.** (computer)
 

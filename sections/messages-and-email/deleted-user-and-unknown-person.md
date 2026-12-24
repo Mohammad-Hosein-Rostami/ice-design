@@ -34,7 +34,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [All states of a chat row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
 
-## What it looks like today
+## What it looks like
 
 **An open chat with a "Deleted user", and its row in the list.** (computer)
 

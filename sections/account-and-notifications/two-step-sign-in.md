@@ -51,7 +51,7 @@ A person adds an authenticator app (an app on their phone that makes sign-in cod
 - [Nearest frame only: code window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15192-522338)
 - [The copy message, short notices of the phone app](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 
-## What it looks like today
+## What it looks like
 
 **Two-step sign-in is off** (computer)
 

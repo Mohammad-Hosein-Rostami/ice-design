@@ -38,7 +38,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335)
 - [Your note: M.I. has no empty state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451736)
 
-## What it looks like today
+## What it looks like
 
 **The Overview waits for its counts, with grey shapes in the cards.** (computer)
 

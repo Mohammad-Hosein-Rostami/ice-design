@@ -48,7 +48,7 @@ What a person sees when a page, list, tab or panel has nothing in it yet. Today 
 - ["No Quick Links Yet"](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4049-104869)
 - [My Sidebar, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4044-102865)
 
-## What it looks like today
+## What it looks like
 
 **Messages before a chat is chosen, with its own robot** (computer)
 

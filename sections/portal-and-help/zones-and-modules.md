@@ -40,7 +40,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - [Nearest: activity card of a zone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542)
 - [Nearest: activity card of a zone, second one](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741)
 
-## What it looks like today
+## What it looks like
 
 **All zones and modules, each with its state.** (computer)
 

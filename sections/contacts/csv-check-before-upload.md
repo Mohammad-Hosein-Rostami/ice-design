@@ -48,7 +48,7 @@ Data Contacts are private records about people who may not use ICE. People can a
 - [Delete the whole file, nearest frame for deleting a row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505412)
 - [Unsaved changes, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505414)
 
-## What it looks like today
+## What it looks like
 
 **The rows of a CSV file checked before they are added, with a repeated person and a missing role.** (computer)
 

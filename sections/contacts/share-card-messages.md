@@ -34,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Message, second kind, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3357-382847)
 - [Question before sharing, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-## What it looks like today
+## What it looks like
 
 **Pressing "Share" before a card is chosen.** (computer)
 

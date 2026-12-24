@@ -34,7 +34,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [The AI Network tile in the apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591359)
 - [The whole apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)
 
-## What it looks like today
+## What it looks like
 
 **The AI Network page today.** (computer)
 

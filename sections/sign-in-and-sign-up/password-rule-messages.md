@@ -36,7 +36,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [The list of rules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-233179)
 
-## What it looks like today
+## What it looks like
 
 **The password rules before the user types.** (phone)
 

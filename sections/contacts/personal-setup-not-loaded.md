@@ -25,7 +25,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Other areas of ICE stay closed until the setup is finished, so "Try again" is the way on.
 
-## What it looks like today
+## What it looks like
 
 **Your personal setup could not load, with "Try again".** (computer)
 

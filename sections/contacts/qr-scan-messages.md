@@ -45,7 +45,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Code too old, the warning itself](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961)
 - [Share back after a scan, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-## What it looks like today
+## What it looks like
 
 **After a good scan, the question whether to share your own card back.** (phone)
 

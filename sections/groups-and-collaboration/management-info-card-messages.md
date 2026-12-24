@@ -47,7 +47,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The question before deleting a card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14751-439603)
 - [Your note about sending a request again](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775)
 
-## What it looks like today
+## What it looks like
 
 **The person is asked before a request is sent again, and told that it works only once.** (computer)
 

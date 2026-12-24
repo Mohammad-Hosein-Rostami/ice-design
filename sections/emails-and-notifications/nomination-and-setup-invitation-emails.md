@@ -31,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: the drawn invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 
-## What it looks like today
+## What it looks like
 
 **Nomination as the Authorised Person.** (computer)
 

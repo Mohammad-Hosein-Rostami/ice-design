@@ -41,7 +41,7 @@ A Collab Group is a group of ICE users who work together. My Group Holder is the
 - [Your rule: 7 days](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449414)
 - [Your rule: 1 hour](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449416)
 
-## What it looks like today
+## What it looks like
 
 **Waiting cards show the date of the request and "Cancel Request".** (computer)
 

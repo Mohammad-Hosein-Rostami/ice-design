@@ -27,7 +27,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Writing box in Email. The toolbar is drawn, these states are not](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=38132-645126)
 
-## What it looks like today
+## What it looks like
 
 **The empty box with its buttons.** (computer)
 

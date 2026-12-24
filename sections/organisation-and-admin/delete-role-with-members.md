@@ -37,7 +37,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The plain question, drawn, with No and Delete](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 - [Newer Fix Errors pages: Select Staff Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 
-## What it looks like today
+## What it looks like
 
 **People hold this role, so ICE asks which role they move to before it is deleted.** (computer)
 

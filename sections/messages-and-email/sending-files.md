@@ -39,7 +39,7 @@ What a person sees after sending a photo, video or file in an ICE chat. Each fil
 - [Attachment with text](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46955-509594)
 - [Window before sending](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=37998-442658)
 
-## What it looks like today
+## What it looks like
 
 **The file is being uploaded and checked: the field is grey.** (computer)
 

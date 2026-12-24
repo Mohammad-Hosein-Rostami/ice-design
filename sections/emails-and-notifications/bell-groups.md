@@ -44,7 +44,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Written rules for group activity](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552)
 
-## What it looks like today
+## What it looks like
 
 **Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.** (computer)
 

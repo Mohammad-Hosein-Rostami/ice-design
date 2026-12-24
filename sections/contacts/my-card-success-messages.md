@@ -28,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Message sheet of the phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
-## What it looks like today
+## What it looks like
 
 **The short message after a card is changed.** (computer)
 

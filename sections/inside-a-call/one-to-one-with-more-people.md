@@ -30,7 +30,7 @@ You talk with one person and invite a third. The call keeps its one-to-one look,
 
 - [Nearest frame, not this part itself: a one-to-one call with both cameras on](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5005-142716)
 
-## What it looks like today
+## What it looks like
 
 **A one-to-one call that one more person joined: a small card at the side.** (computer)
 

@@ -33,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Sign-in page with the closed button](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Nearest frame: language list on the public pages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2019-90338)
 
-## What it looks like today
+## What it looks like
 
 **The sign-in page with the closed language button, top right** (computer)
 

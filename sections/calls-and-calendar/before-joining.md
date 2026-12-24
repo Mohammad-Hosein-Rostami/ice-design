@@ -54,7 +54,7 @@ The steps before you enter a call. You set your camera and microphone and press 
 - [Ready to Join?](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412571)
 - [Ready to Join?, with the button at rest](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24303-451246)
 
-## What it looks like today
+## What it looks like
 
 **"Join Request Denied" on a phone: a host said no, "You can ask again in 26 s." counts down, with "Return to ICE Calls" (October build).** (phone)
 

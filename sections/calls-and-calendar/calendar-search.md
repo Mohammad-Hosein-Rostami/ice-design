@@ -30,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Nearest frame, not this part itself: the week view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)
 - [Nearest frame, not this part itself: the list view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775)
 
-## What it looks like today
+## What it looks like
 
 **The search box above the calendar. No picture of the results exists.** (computer)
 

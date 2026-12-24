@@ -41,7 +41,7 @@ When a person changes their phone number and saves, this window asks for a 6-dig
 - [Nearest frame only: delete account window, for the window style](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **Code window over the edit drawer** (computer)
 

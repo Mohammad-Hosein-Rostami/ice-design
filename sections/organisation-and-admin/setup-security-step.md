@@ -47,7 +47,7 @@ The setup step where an organisation sees who manages it and chooses what each k
 - [Early idea for the same step, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10254-562738)
 - [The Security page for admins after setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882)
 
-## What it looks like today
+## What it looks like
 
 **The step, ready** (computer)
 

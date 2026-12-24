@@ -35,7 +35,7 @@ A list beside the calendar where people choose what they see. We added a short n
 - [The month view with the side list](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [Nearest frame, not this part itself: the month in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21016-105372)
 
-## What it looks like today
+## What it looks like
 
 **The filter list as built, with stand-in icons** (computer)
 

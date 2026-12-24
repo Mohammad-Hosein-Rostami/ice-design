@@ -32,7 +32,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-## What it looks like today
+## What it looks like
 
 **A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.** (computer)
 

@@ -28,7 +28,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Scan page with three panels, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642)
 
-## What it looks like today
+## What it looks like
 
 **Two panels only; the QR code is still loading** (computer)
 

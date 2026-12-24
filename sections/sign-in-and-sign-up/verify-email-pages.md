@@ -33,7 +33,7 @@ After sign-up a person presses the link in the email. These are the page that co
 - [Check your inbox, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232562)
 - [The page after it worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222302)
 
-## What it looks like today
+## What it looks like
 
 **Confirm that the email address is yours.** (computer)
 

@@ -33,7 +33,7 @@ The day view shows the items of one day. We draw each card as tall as the item l
 - [The day view, with stacked rows](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95081)
 - [The week view, where cards sit at their real time](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)
 
-## What it looks like today
+## What it looks like
 
 **The day view as built: items at the same time lie close together and cover some text** (computer)
 

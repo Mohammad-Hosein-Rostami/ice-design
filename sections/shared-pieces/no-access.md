@@ -43,7 +43,7 @@ What a person sees when they may not open a page, a list or an item. One approve
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **Full page, inside the header and menu** (computer)
 

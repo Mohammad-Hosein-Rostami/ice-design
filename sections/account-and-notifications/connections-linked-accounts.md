@@ -41,7 +41,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Tiles of the providers](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19053-509406)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **Connected accounts: the services on the page and the social accounts, some linked.** (computer)
 

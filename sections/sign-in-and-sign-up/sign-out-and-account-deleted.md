@@ -34,7 +34,7 @@ The pages around leaving ICE.
 
 - [Account deleted: this frame is already in Figma](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=39649-459183)
 
-## What it looks like today
+## What it looks like
 
 **Asks before signing out** (computer)
 

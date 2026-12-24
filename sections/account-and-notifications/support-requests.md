@@ -56,7 +56,7 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 - [Nearest frame only: common questions](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-## What it looks like today
+## What it looks like
 
 **List could not load** (computer)
 

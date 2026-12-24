@@ -35,7 +35,7 @@ A Collab Group is a group of ICE users who work together. In the About tab, a pe
 - [Choose a Symbol](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31050-442929)
 - [Choose a Symbol, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=30979-442628)
 
-## What it looks like today
+## What it looks like
 
 **The list to choose a category, with New Category, Edit and Delete beside it.** (computer)
 

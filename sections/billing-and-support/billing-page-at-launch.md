@@ -40,7 +40,7 @@ In account settings, a person opens Billings and Plans to see their plan and how
 - [Nearest frame: Billings and Plans with payments. The free version has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 - [Early concept: usage overview](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138348)
 
-## What it looks like today
+## What it looks like
 
 **Billing page today, for someone in several organisations. The payment parts will be hidden at launch** (computer)
 

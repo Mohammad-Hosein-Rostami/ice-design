@@ -43,7 +43,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [The sign-up form: nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232559)
 
-## What it looks like today
+## What it looks like
 
 **Nomad sign-up today** (computer)
 

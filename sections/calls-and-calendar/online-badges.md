@@ -36,7 +36,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [Nearest frame, not this part itself: the drawer where you call one person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15917-408131)
 
-## What it looks like today
+## What it looks like
 
 **Gray dots on the call list, and the green dot on your own picture at the top right** (computer)
 

@@ -34,7 +34,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 - [Nearest frame, not this part itself: another question window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439840)
 
-## What it looks like today
+## What it looks like
 
 **The question "Edit repeating event"** (computer)
 

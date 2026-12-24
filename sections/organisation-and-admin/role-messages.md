@@ -41,7 +41,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Newer Fix Errors pages: Select Staff Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 - [Newer Fix Errors pages: Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 
-## What it looks like today
+## What it looks like
 
 **The new role has a name that is already in the list; the message shows as a red toast.** (computer)
 

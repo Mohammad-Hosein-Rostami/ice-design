@@ -30,7 +30,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Picture of a group, nearest frame. The red panel is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-## What it looks like today
+## What it looks like
 
 **A file that is too large is refused: a red panel gives its name and the reason.** (computer)
 

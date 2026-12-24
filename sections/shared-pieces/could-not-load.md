@@ -48,7 +48,7 @@ What a person sees when ICE could not get the data. It says what went wrong and 
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **Full page: a setup step** (computer)
 

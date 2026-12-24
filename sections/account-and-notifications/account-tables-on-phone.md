@@ -36,7 +36,7 @@ Signed-in devices, sign-in history, support requests and invoices on a narrow sc
 
 - [Phone app: account pages](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42924-280001)
 
-## What it looks like today
+## What it looks like
 
 **Ours: signed-in devices, each row is a block with its button** (phone)
 

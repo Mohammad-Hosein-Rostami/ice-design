@@ -37,7 +37,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Rule for long lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27864-444045)
 - [Rule for long lists, second note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27862-443551)
 
-## What it looks like today
+## What it looks like
 
 **The Company field open, with "Add New Company" at the end.** (computer)
 

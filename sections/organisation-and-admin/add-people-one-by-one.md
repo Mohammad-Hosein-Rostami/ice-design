@@ -36,7 +36,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Newer Fix Errors pages: Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 - [Newer Fix Errors pages: Review Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
 
-## What it looks like today
+## What it looks like
 
 **On the Review page a person was deleted.** (computer)
 

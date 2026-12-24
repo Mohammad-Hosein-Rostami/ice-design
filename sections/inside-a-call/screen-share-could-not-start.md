@@ -31,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
 
-## What it looks like today
+## What it looks like
 
 **The browser or the computer does not allow sharing.** (computer)
 

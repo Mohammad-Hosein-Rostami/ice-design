@@ -33,7 +33,7 @@ A card that tells a person how they sign in: their email and whether it is verif
 
 - [Security page, without this card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 
-## What it looks like today
+## What it looks like
 
 **Sign-in card with codes by email** (computer)
 

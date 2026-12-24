@@ -34,7 +34,7 @@ The info drawer of an ICE chat has a list of all pictures, videos, files and aud
 - [Attachments list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271)
 - [Attachments list, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061)
 
-## What it looks like today
+## What it looks like
 
 **The pictures of the chat. Each has a button to delete and to open it.** (computer)
 

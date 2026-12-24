@@ -45,7 +45,7 @@ How people reach older mails in ICE Email. Figma scrolls. Our version has Previo
 - [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 - [Select All and Unselect All](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19699-447188)
 
-## What it looks like today
+## What it looks like
 
 **Previous, page number and Next under the list** (computer)
 

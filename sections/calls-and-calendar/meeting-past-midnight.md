@@ -34,7 +34,7 @@ A meeting can go from 23:00 to 01:00. The form says that it ends the next day, a
 - [Nearest frame, not this part itself: Schedule New Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27144-459351)
 - [Nearest frame, not this part itself: Schedule a Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447423)
 
-## What it looks like today
+## What it looks like
 
 **The date, start and end fields of a call. The words go under the end time.** (computer)
 

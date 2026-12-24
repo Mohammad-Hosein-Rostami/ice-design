@@ -37,7 +37,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **The page when a part of ICE did not arrive. Today it has no header or side menu.** (computer)
 

@@ -31,7 +31,7 @@ A Collab Group is a group of ICE users who work together. M.I. (Management Infor
 
 - [Nearest frame: an empty group page in the phone app. We found no phone frame for M.I.](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 
-## What it looks like today
+## What it looks like
 
 **My Groups on a phone, with the cards in one column.** (phone)
 

@@ -27,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [A written list of errors, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 
-## What it looks like today
+## What it looks like
 
 **With the last date** (computer)
 

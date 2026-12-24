@@ -32,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Billings and Plans, no Refresh](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 - [Connections, no Refresh](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)
 
-## What it looks like today
+## What it looks like
 
 **Connections with Refresh at the top right** (computer)
 

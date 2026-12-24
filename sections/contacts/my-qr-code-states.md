@@ -29,7 +29,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Scan page with the panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642)
 
-## What it looks like today
+## What it looks like
 
 **The panel on the left while the code loads** (computer)
 

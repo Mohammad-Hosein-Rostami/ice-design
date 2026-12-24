@@ -34,7 +34,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Email page with the "Search" field, top right](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Search with many results in Messages, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)
 
-## What it looks like today
+## What it looks like
 
 **Search field at the top of the mail list** (computer)
 

@@ -32,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Contact Info](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3133-186025)
 - [Contact Info, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=951-139165)
 
-## What it looks like today
+## What it looks like
 
 **Most details are missing: each empty row says "No Set" today.** (computer)
 

@@ -204,7 +204,7 @@ def page(section: dict, part: dict, folder: str) -> str:
     out += bullets("Questions for you", part.get("questions", []))
     out += bullets("In Figma" if part["origin"] == "partly" else "Nearest frames in Figma (not this part itself)", [f"[{f['label']}]({f['url']})" for f in part.get("figma", [])])
     shots = images(part, ROOT / "sections" / folder)
-    out += ["## What it looks like today", "", *shots] if shots else [no_picture(part), ""]
+    out += ["## What it looks like", "", *shots] if shots else [no_picture(part), ""]
     ids = ", ".join(i for i in [part.get("id"), *part.get("also", [])] if i)
     return "\n".join([*out, *(["---", f"<sub>Our list number: {ids}</sub>"] if ids else []), ""])
 
@@ -217,13 +217,17 @@ def main() -> None:
         slugs = [p["slug"] for p in section["parts"]]
         if len(slugs) != len(set(slugs)):
             sys.exit(f"{file}: two parts share a slug")
+        taken = {s["src"] for p in section["parts"] for s in p.get("pictures", [])}
         for part in section["parts"]:
-            for number, shot in enumerate(part.get("pictures", []), 1):
+            for shot in part.get("pictures", []):
                 source = Path(shot["src"]).expanduser()
                 if source.is_absolute():
-                    target = Path("pictures") / folder / f"{part['slug']}-{number:02d}-{shot['device']}.png"
+                    # The next free number: a picture never takes the file of another one.
+                    names = (f"pictures/{folder}/{part['slug']}-{n:02d}-{shot['device']}.png" for n in range(1, 1000))
+                    target = next(name for name in names if name not in taken)
+                    taken.add(target)
                     slim(source, ROOT / target, shot["device"])
-                    shot["src"] = str(target)
+                    shot["src"] = target
                 elif not (ROOT / source).exists():
                     sys.exit(f"{file}: {source} is missing")
         Path(file).write_text(json.dumps(section, indent=1, ensure_ascii=False) + "\n")

@@ -41,7 +41,7 @@ A Nomad is a person who uses ICE without an organisation. This part is the first
 - [Header and step bar in the Nomad setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8773-76321)
 - [Nearest frame: Collaboration for the staff of an organisation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=17491-451516)
 
-## What it looks like today
+## What it looks like
 
 **My Hub of a Nomad today, with the Nomad Member pop-up open** (computer)
 

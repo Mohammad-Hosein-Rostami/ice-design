@@ -60,7 +60,7 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 - [Phone app profile menu](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=47453-313469)
 - [The chosen header: three zones, then Zone Selection](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591094)
 
-## What it looks like today
+## What it looks like
 
 **Header, wide screen** (computer)
 

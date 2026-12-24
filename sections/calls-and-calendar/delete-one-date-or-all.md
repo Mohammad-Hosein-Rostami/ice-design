@@ -44,7 +44,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 - [Nearest frame, not this part itself: the form of an event, with its Delete button](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 
-## What it looks like today
+## What it looks like
 
 **Today's Delete button on a repeating call. It deletes the whole series.** (computer)
 

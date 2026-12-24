@@ -53,7 +53,7 @@ The ICE operator (a member of ICE's own staff) uses this when a person has lost 
 - [Nearest frame: Help page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
 - [Nearest frame: questions and answers page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40505-473237)
 
-## What it looks like today
+## What it looks like
 
 **The support desk today, when it cannot load. The reset tool is not in it yet** (computer)
 

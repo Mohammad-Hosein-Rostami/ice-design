@@ -43,7 +43,7 @@ A card on the admin dashboard with the title "Organisation", the organisation's 
 - [Nearest frame for the logo: the Organisation step in setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118)
 - [Style for the question: a drawn delete window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 
-## What it looks like today
+## What it looks like
 
 **The organisation card with a logo.** (computer)
 

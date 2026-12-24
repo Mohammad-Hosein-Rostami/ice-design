@@ -41,7 +41,7 @@ From the Security page a person who forgot their password can set a new one: ask
 - [Reset password, next step](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15216-524231)
 - [Security page: its password rules are out of date](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 
-## What it looks like today
+## What it looks like
 
 **Enter the code** (computer)
 

@@ -34,7 +34,7 @@ My Card is a person's own contact card in ICE. The Settings tab of the card form
 - [Settings tab, all switches off: follow this frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835)
 - [Settings tab, second state: follow this frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474)
 
-## What it looks like today
+## What it looks like
 
 **The Settings tab of a contact card, with a switch for each detail other people may see.** (computer)
 

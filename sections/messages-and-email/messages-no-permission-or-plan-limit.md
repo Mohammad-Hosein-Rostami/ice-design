@@ -34,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 
-## What it looks like today
+## What it looks like
 
 **The plan is used up: the button stays, and a message comes after the click.** (computer)
 

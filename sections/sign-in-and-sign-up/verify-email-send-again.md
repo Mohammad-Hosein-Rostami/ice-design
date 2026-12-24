@@ -35,7 +35,7 @@ After sign-up a page tells the person to check their inbox. They can ask for the
 - [Sending again, drawn for a phone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076)
 - [The written rule for sending again](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222661)
 
-## What it looks like today
+## What it looks like
 
 **We know the mail service: "Go to Gmail", with the wait before sending again.** (computer)
 

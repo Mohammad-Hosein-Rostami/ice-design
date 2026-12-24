@@ -31,7 +31,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [New Group Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1903-153517)
 - [The same drawer, a second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447244)
 
-## What it looks like today
+## What it looks like
 
 **The group is made, and New Group Meeting opens with its name and people.** (computer)
 

@@ -30,7 +30,7 @@ The window where an organisation picks a bigger plan. Figma has only the buttons
 
 - [Billings and Plans: only the buttons that open the window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-## What it looks like today
+## What it looks like
 
 **The current plan of an organisation, with the button to upgrade it.** (computer)
 

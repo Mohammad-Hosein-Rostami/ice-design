@@ -37,7 +37,7 @@ People open the links from our emails on their phone, so these pages are often s
 - [The phone app's sign-in, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320)
 - [Sending the email again, drawn for a phone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076)
 
-## What it looks like today
+## What it looks like
 
 **Sign up as a Nomad** (phone)
 

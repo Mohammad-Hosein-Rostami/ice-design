@@ -30,7 +30,7 @@ A host can keep someone out of a call. Blocked people are in a list, where the h
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-## What it looks like today
+## What it looks like
 
 **"Block from Call" in the menu on a person.** (computer)
 

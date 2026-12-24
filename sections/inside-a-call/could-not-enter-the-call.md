@@ -44,7 +44,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?
 
-## What it looks like today
+## What it looks like
 
 **You may not enter this call.** (computer)
 

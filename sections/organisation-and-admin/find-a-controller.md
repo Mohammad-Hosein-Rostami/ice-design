@@ -36,7 +36,7 @@ In the Zones step an admin searches for the person who will run a zone or a modu
 - [Search for a Zone Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6840-171441)
 
-## What it looks like today
+## What it looks like
 
 **The people ICE found: one is already chosen, two have not accepted yet.** (computer)
 

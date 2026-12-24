@@ -32,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nearest frame, not this part itself: the calls page with its lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 - [Nearest frame, not this part itself: the empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **The calls page when your calls could not be loaded, with Retry.** (computer)
 

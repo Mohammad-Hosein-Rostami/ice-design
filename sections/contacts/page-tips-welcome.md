@@ -37,7 +37,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The tour, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4224-107158)
 - [The tour, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4972-140377)
 
-## What it looks like today
+## What it looks like
 
 **The welcome window of the page tips on Data Contacts.** (computer)
 

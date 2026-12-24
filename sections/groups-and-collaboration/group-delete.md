@@ -38,7 +38,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Phone app: the short message "The 'MMI Group' has been Deleted Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149835)
 - [Nearest frame: the question before leaving a group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240)
 
-## What it looks like today
+## What it looks like
 
 **The person is asked before the group is deleted.** (computer)
 

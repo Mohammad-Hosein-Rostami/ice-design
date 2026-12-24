@@ -30,7 +30,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nomad My Hub, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145)
 - [All empty pages](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-## What it looks like today
+## What it looks like
 
 **A Nomad opens Collaboration Groups and sees that the page is coming soon.** (computer)
 

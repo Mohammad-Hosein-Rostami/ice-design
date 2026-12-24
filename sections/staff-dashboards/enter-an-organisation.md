@@ -38,7 +38,7 @@ Today ICE staff pick an organisation here and open it to help with its setup. Th
 
 - [Nearest frame: the profile picker next to it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 
-## What it looks like today
+## What it looks like
 
 **The page before an ecosystem is chosen.** (computer)
 

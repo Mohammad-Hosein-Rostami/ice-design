@@ -41,7 +41,7 @@ When someone calls you, a small separate window opens at the bottom right of you
 - [The note about calls that come while you are in another section](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-527878)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-## What it looks like today
+## What it looks like
 
 **An incoming call when the browser does not allow a separate window: the card shows inside the page, with "is calling you", "Accept with video", "Accept with audio" and "Decline Call" (phone browser, October build).** (phone)
 

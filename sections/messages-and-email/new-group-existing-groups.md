@@ -30,7 +30,7 @@ The drawer "New Group Messages" in the ICE chat has a tab with the person's Coll
 
 - [The drawer with its list. The second step is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-441566)
 
-## What it looks like today
+## What it looks like
 
 **The person's groups, with the two tabs and "Load More" at the end.** (computer)
 
