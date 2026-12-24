@@ -9,7 +9,7 @@ what we designed ourselves, what we will design next, and everything we want to 
 
 | | What it is | How many |
 |---|---|---|
-| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->214<!-- /n --> |
+| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->213<!-- /n --> |
 | 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->216<!-- /n --> |
 | 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->297<!-- /n --> |
 | 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->1031<!-- /n --> |

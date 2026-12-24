@@ -10,7 +10,7 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Uploading%20people%3A%20the%20file%20is%20not%20right&part=ICE-01.09.31%20Uploading%20people%3A%20the%20file%20is%20not%20right)
 
-> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB. We checked the newer page Upload Staff on 24 December: no refusal is drawn.
+> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is still 2 MB; 25 MB is decided and comes. We checked the newer page Upload Staff on 24 December: no refusal is drawn.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 
@@ -34,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The whole file is refused; nothing from it is saved.
 - A wrong name or email in a row is no reason to refuse the file: it goes to Fix Errors.
 - Limits: 10,000 rows a file, 100 files, 20,000 rows in all, 1,000 characters a cell.
-- The largest file size is not final; 5 MB is planned.
+- A member list file can be up to 25 MB, as on your newer Upload Staff page.
 - The Sponsored Members step has the same screens, with "Sponsored Member" in place of "Staff Member".
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
@@ -42,7 +42,6 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 ## Questions for you
 
 - Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
-- Your newer Upload Staff page says "Maximum file size 25 MB"; ICE accepts 2 MB today. Was 25 MB a decision, or only an example?
 
 ## Nearest frames in Figma (not this part itself)
 
