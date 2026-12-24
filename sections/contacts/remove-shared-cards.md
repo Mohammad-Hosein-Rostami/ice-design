@@ -33,7 +33,15 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [The question in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=33420-461790)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**An accepted request with its "Remove Shared Cards" button.** (computer)
+
+<img src="../../pictures/contacts/remove-shared-cards-01-computer.png" alt="An accepted request with its 'Remove Shared Cards' button.">
+
+**The question before your shared cards are taken back.** (computer)
+
+<img src="../../pictures/contacts/remove-shared-cards-02-computer.png" alt="The question before your shared cards are taken back.">
 
 ---
 <sub>Our list number: ICE-01.52.24</sub>

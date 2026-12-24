@@ -33,7 +33,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Message for a sent card, for the look only](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A contact action while there is no internet connection.** (computer)
+
+<img src="../../pictures/contacts/contacts-failure-messages-01-computer.png" alt="A contact action while there is no internet connection.">
 
 ---
 <sub>Our list number: ICE-01.52.48, ICE-01.52.46</sub>

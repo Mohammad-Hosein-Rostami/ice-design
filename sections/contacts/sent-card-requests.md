@@ -36,7 +36,23 @@ A card request asks another ICE user for their card. This window lists the reque
 - [Empty requests, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14846-421073)
 - [Empty requests, second text, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The card requests you sent, each with its answer and its buttons.** (computer)
+
+<img src="../../pictures/contacts/sent-card-requests-01-computer.png" alt="The card requests you sent, each with its answer and its buttons.">
+
+**The short message after a card request is sent again.** (computer)
+
+<img src="../../pictures/contacts/sent-card-requests-02-computer.png" alt="The short message after a card request is sent again.">
+
+**No card requests sent yet.** (computer)
+
+<img src="../../pictures/contacts/sent-card-requests-03-computer.png" alt="No card requests sent yet.">
+
+**The card requests you sent, on a phone.** (phone)
+
+<img src="../../pictures/contacts/sent-card-requests-04-phone.png" alt="The card requests you sent, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.42, ICE-01.52.18, ICE-01.52.09.04</sub>

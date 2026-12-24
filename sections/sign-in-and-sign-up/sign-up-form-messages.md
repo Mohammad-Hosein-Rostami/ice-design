@@ -46,5 +46,37 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [A written list of errors](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 - [The sign-up form](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-221276)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Next was pressed on an empty form: a message under every field.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-01-computer.png" alt="Next was pressed on an empty form: a message under every field.">
+
+**Next was pressed on an empty form: a message under every field.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-02-phone.png" alt="Next was pressed on an empty form: a message under every field." width="300">
+
+**A mobile number that is too short, a wrong email and terms not accepted.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-03-computer.png" alt="A mobile number that is too short, a wrong email and terms not accepted.">
+
+**The account type was not chosen.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-04-computer.png" alt="The account type was not chosen.">
+
+**An account with this email already exists.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-05-computer.png" alt="An account with this email already exists.">
+
+**Yes or No was not chosen for the Authorised Person.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-06-computer.png" alt="Yes or No was not chosen for the Authorised Person.">
+
+**The Authorised Person has the same email as the user.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-07-computer.png" alt="The Authorised Person has the same email as the user.">
+
+**The email and mobile number could not be checked: "Try again".** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/sign-up-form-messages-08-computer.png" alt="The email and mobile number could not be checked: 'Try again'.">
 

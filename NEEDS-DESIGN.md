@@ -29,9 +29,9 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [Verify your email: the pages behind the link](sections/sign-in-and-sign-up/verify-email-pages.md) | Please redesign | Built with our own simple design |  |
-| [Verify your email: sending it again](sections/sign-in-and-sign-up/verify-email-send-again.md) | Please redesign | Built with our own simple design |  |
-| [Invitation: you already have an account, or are already a member](sections/sign-in-and-sign-up/invitation-existing-account.md) | Please redesign | Built with our own simple design |  |
+| [Verify your email: the pages behind the link](sections/sign-in-and-sign-up/verify-email-pages.md) | Please redesign | Built with our own simple design | 8 |
+| [Verify your email: sending it again](sections/sign-in-and-sign-up/verify-email-send-again.md) | Please redesign | Built with our own simple design | 8 |
+| [Invitation: you already have an account, or are already a member](sections/sign-in-and-sign-up/invitation-existing-account.md) | Please redesign | Built with our own simple design | 5 |
 | [The main sign-in and sign-up pages on a phone](sections/sign-in-and-sign-up/sign-in-pages-on-phone.md) | Please draw | Built with our own simple design | 2 |
 | [Authenticator app code and backup code](sections/sign-in-and-sign-up/authenticator-and-backup-code.md) | Please redesign | Built with our own simple design | 8 |
 | [Signing out, the hand-off screen and account deleted](sections/sign-in-and-sign-up/sign-out-and-account-deleted.md) | Please redesign | Built with our own simple design | 16 |
@@ -116,21 +116,21 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [My Card: what other people can see](sections/contacts/my-card-sharing-settings.md) | Please draw | Built with our own simple design |  |
+| [My Card: what other people can see](sections/contacts/my-card-sharing-settings.md) | Please draw | Built with our own simple design | 1 |
 | [A colleague's card before they share it](sections/contacts/colleague-card-not-shared.md) | Please draw | Not built yet |  |
 | [Data Contacts: the Role field](sections/contacts/data-contacts-role-field.md) | Please choose | Built with our own simple design |  |
 | [Data Contacts: filter panel](sections/contacts/data-contacts-filters.md) | Please redesign | Built with our own simple design |  |
 | [Contacts pages and windows on a phone](sections/contacts/contacts-windows-on-phones.md) | Please draw | Not built yet |  |
-| [Contacts notifications panel](sections/contacts/contacts-notifications.md) | Please redesign | Built with our own simple design |  |
+| [Contacts notifications panel](sections/contacts/contacts-notifications.md) | Please redesign | Built with our own simple design | 2 |
 | [ICE Contacts: organisation filters](sections/contacts/contacts-organisation-filters.md) | Please redesign | Built with our own simple design | 1 |
 | [Card picture: upload, crop and remove](sections/contacts/card-picture.md) | Please choose | Built with our own simple design | 1 |
 | [Add a card by hand](sections/contacts/add-card-by-hand.md) | Please choose | Waits for a decision | 1 |
-| [Card requests I sent](sections/contacts/sent-card-requests.md) | Please redesign | Built with our own simple design |  |
+| [Card requests I sent](sections/contacts/sent-card-requests.md) | Please redesign | Built with our own simple design | 4 |
 | [Data Contacts: check a file before upload](sections/contacts/csv-check-before-upload.md) | Please redesign | Built with our own simple design |  |
 | [Data Contacts: Company field and new company](sections/contacts/data-contacts-company.md) | Please redesign | Built with our own simple design |  |
 | [My Hub cards: loading, empty, failed and the small moments](sections/contacts/my-hub-card-states.md) | Please draw | Not built yet |  |
-| [Card requests I got: switch, loading and answered](sections/contacts/received-card-requests.md) | Please redesign | Built with our own simple design |  |
-| [Data Contacts: fix or delete a person before upload](sections/contacts/fix-person-before-upload.md) | Please redesign | Built with our own simple design |  |
+| [Card requests I got: switch, loading and answered](sections/contacts/received-card-requests.md) | Please redesign | Built with our own simple design | 3 |
+| [Data Contacts: fix or delete a person before upload](sections/contacts/fix-person-before-upload.md) | Please redesign | Built with our own simple design | 1 |
 
 ### ICE Calls and calendar
 
@@ -166,14 +166,14 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
 | [Incoming call in its own small window](sections/inside-a-call/incoming-call-window.md) | Please check and approve | Built with our own simple design | 3 |
-| [Allow call windows: the pop-up permission step](sections/inside-a-call/allow-call-windows.md) | Please redesign | Built with our own simple design | 1 |
+| [Allow call windows: the pop-up permission step](sections/inside-a-call/allow-call-windows.md) | Please redesign | Built with our own simple design | 4 |
 | [Minimized call in its own small window](sections/inside-a-call/minimized-call.md) | Please check and approve | Built with our own simple design | 1 |
-| [Change the layout of a call](sections/inside-a-call/call-layouts.md) | Please redesign | Built with our own simple design |  |
-| [A one-to-one call that others join, and a group call with nobody else](sections/inside-a-call/one-to-one-with-more-people.md) | Please redesign | Built with our own simple design |  |
+| [Change the layout of a call](sections/inside-a-call/call-layouts.md) | Please redesign | Built with our own simple design | 2 |
+| [A one-to-one call that others join, and a group call with nobody else](sections/inside-a-call/one-to-one-with-more-people.md) | Please redesign | Built with our own simple design | 2 |
 | [Pages in big calls](sections/inside-a-call/pages-in-big-calls.md) | Please redesign | Built with our own simple design |  |
 | [Menu on a person's video: pin, full screen, fit or fill](sections/inside-a-call/video-tile-menu.md) | Please draw | Not built yet |  |
 | [Spotlight a person for everyone](sections/inside-a-call/spotlight-for-everyone.md) | Please draw | Not built yet |  |
-| [Raise hand and reactions](sections/inside-a-call/raise-hand-and-reactions.md) | Please redesign | Built with our own simple design |  |
+| [Raise hand and reactions](sections/inside-a-call/raise-hand-and-reactions.md) | Please redesign | Built with our own simple design | 3 |
 | [The place and look of notices during a call](sections/inside-a-call/place-for-notices.md) | Please redesign | Built with our own simple design |  |
 | [Ask someone to unmute](sections/inside-a-call/ask-to-unmute.md) | Please draw | Not built yet |  |
 | [You cannot be in this call: removed, blocked, ended](sections/inside-a-call/removed-from-call.md) | Please redesign | Built with our own simple design | 2 |
@@ -289,7 +289,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [Email card: one look for every email](sections/emails-and-notifications/shared-email-card.md) | Please draw | Built with our own simple design |  |
+| [Email card: one look for every email](sections/emails-and-notifications/shared-email-card.md) | Please draw | Built with our own simple design | 8 |
 | [Emails about what you missed](sections/emails-and-notifications/missed-activity-emails.md) | Please draw | Not built yet |  |
 | [Email: invitation with a calendar file](sections/emails-and-notifications/invitation-email.md) | Please draw | Not built yet |  |
 | [Bell row: one look for every notice](sections/emails-and-notifications/shared-bell-row.md) | Please redesign | Built with our own simple design |  |

@@ -35,7 +35,11 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The tour, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4224-107158)
 - [The tour, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4972-140377)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The welcome window of the page tips on Data Contacts.** (computer)
+
+<img src="../../pictures/contacts/page-tips-welcome-01-computer.png" alt="The welcome window of the page tips on Data Contacts.">
 
 ---
 <sub>Our list number: ICE-01.56.06, ICE-01.58.03, ICE-01.58.03.01</sub>

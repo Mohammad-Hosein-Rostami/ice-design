@@ -8,7 +8,7 @@ The browser must allow small windows before an incoming call can open in one. Th
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Allow%20call%20windows%3A%20the%20pop-up%20permission%20step&part=Allow%20call%20windows%3A%20the%20pop-up%20permission%20step)
 
-> The product owner chose this on purpose: there is a step "Enable call windows" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch. More pictures of this part are coming.
+> The product owner chose this on purpose: there is a step "Enable call windows" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch.
 
 ## Screens and states to draw
 
@@ -35,4 +35,16 @@ The browser must allow small windows before an incoming call can open in one. Th
 **The step that asks for call windows, blocked by the browser: "Pop-ups are blocked for this site" in red, how to allow them, and "Check again" (phone browser, October build).** (phone)
 
 <img src="../../pictures/inside-a-call/allow-call-windows-01-phone.png" alt="The step that asks for call windows, blocked by the browser: 'Pop-ups are blocked for this site' in red, how to allow them, and 'Check again' (phone browser, October build)." width="300">
+
+**The offer to turn on call windows, on the ICE Calls page.** (computer)
+
+<img src="../../pictures/inside-a-call/allow-call-windows-02-computer.png" alt="The offer to turn on call windows, on the ICE Calls page.">
+
+**The browser blocks pop-ups: how to allow them, with "Check again".** (computer)
+
+<img src="../../pictures/inside-a-call/allow-call-windows-03-computer.png" alt="The browser blocks pop-ups: how to allow them, with 'Check again'.">
+
+**The offer on a phone, stacked.** (phone)
+
+<img src="../../pictures/inside-a-call/allow-call-windows-04-phone.png" alt="The offer on a phone, stacked." width="300">
 

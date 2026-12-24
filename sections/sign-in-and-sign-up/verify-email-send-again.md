@@ -33,5 +33,37 @@ After sign-up a page tells the person to check their inbox. They can ask for the
 - [Sending again, drawn for a phone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7608-219076)
 - [The written rule for sending again](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222661)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**We know the mail service: "Go to Gmail", with the wait before sending again.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-01-computer.png" alt="We know the mail service: 'Go to Gmail', with the wait before sending again.">
+
+**We know the mail service: "Go to Gmail", with the wait before sending again.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-02-phone.png" alt="We know the mail service: 'Go to Gmail', with the wait before sending again." width="300">
+
+**We do not know the mail service: "Open your inbox".** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-03-computer.png" alt="We do not know the mail service: 'Open your inbox'.">
+
+**The wait is over: "Resend".** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-04-phone.png" alt="The wait is over: 'Resend'." width="300">
+
+**A new link was sent.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-05-computer.png" alt="A new link was sent.">
+
+**On a phone: "Sending email…".** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-06-phone.png" alt="On a phone: 'Sending email…'." width="300">
+
+**On a phone: the message "Email has been Resent Successfully".** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-07-phone.png" alt="On a phone: the message 'Email has been Resent Successfully'." width="300">
+
+**On a phone: the email could not be sent.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-send-again-08-phone.png" alt="On a phone: the email could not be sent." width="300">
 

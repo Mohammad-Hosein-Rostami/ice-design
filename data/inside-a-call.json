@@ -142,9 +142,24 @@
      "src": "pictures/inside-a-call/allow-call-windows-01-phone.png",
      "caption": "The step that asks for call windows, blocked by the browser: \"Pop-ups are blocked for this site\" in red, how to allow them, and \"Check again\" (phone browser, October build).",
      "device": "phone"
+    },
+    {
+     "src": "pictures/inside-a-call/allow-call-windows-02-computer.png",
+     "caption": "The offer to turn on call windows, on the ICE Calls page.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/allow-call-windows-03-computer.png",
+     "caption": "The browser blocks pop-ups: how to allow them, with \"Check again\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/allow-call-windows-04-phone.png",
+     "caption": "The offer on a phone, stacked.",
+     "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: there is a step \"Enable call windows\" that asks the browser for permission, with an alert of the computer when the permission is refused. Figma has no frame for it. The banner on the calls page that starts this step also has a part in the section about calls and calendar. Ships as built; the new design can come after launch.",
    "size": "full"
   },
   {
@@ -263,7 +278,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/call-layouts-01-computer.png",
+     "caption": "The list of layouts in a group call.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/call-layouts-02-computer.png",
+     "caption": "Speaker: one big person, the others small.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the layout button is in the top bar, in the same icon style as its neighbours, and inviting people never changes the layout. In Figma there is no such button; the layout follows who speaks. Our choice so far: the six layouts for groups, the four for one-to-one calls with \"One-to-one\" as the first, the number of pinned people, and the small own card in Spotlight. Figma has one big, two big and grid; the button, the list and the other layouts have no frame. Ships as built; the new design can come after launch.",
    "size": "full"
   },
@@ -294,7 +320,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/one-to-one-with-more-people-01-computer.png",
+     "caption": "A one-to-one call that one more person joined: a small card at the side.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/one-to-one-with-more-people-02-computer.png",
+     "caption": "A one-to-one call that several people joined.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: a one-to-one call stays one-to-one when others are added. The screen must not turn into a group call. Figma does not show what happens when a third person joins. Ships as built; the new design can come after launch.",
    "size": "full"
   },
@@ -463,7 +500,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/raise-hand-and-reactions-01-computer.png",
+     "caption": "The picker with six reactions and \"Raise Hand\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/raise-hand-and-reactions-02-computer.png",
+     "caption": "Reactions and a raised hand on the videos of the people who sent them.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/raise-hand-and-reactions-03-computer.png",
+     "caption": "Reactions of people who are not on this page: their names at the side.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: reactions and the raised hand are on the sender's own video, at the top left, and never over a name. The bar in Figma has no button for them. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
@@ -542,7 +595,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/lock-the-meeting-01-computer.png",
+     "caption": "\"Lock the meeting\" in the menu at the top of the people list.",
+     "device": "computer"
+    }
+   ],
    "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "detail"
@@ -582,7 +641,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/call-buttons-bar-01-computer.png",
+     "caption": "The bar with the microphone and the camera off.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/call-buttons-bar-02-computer.png",
+     "caption": "The bar with the microphone and the camera on.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/call-buttons-bar-03-computer.png",
+     "caption": "You share your screen: the share button is on.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the microphone button is white when it is on and gray when it is off, as in Figma. An open point for the product owner: the camera button is white in both states now. Should it follow the same rule as the microphone, white for on and gray for off?",
    "size": "small",
    "kind": "detail"
@@ -660,7 +735,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/audio-only-01-computer.png",
+     "caption": "Audio only is on: pictures in place of all videos.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/audio-only-02-computer.png",
+     "caption": "The camera button is off, and says why under the pointer.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: audio only is only in the More menu, and the note \"Audio only: you are not sending or receiving video\" was taken out. Please do not add it back. Figma's More menu does not have this line. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
@@ -732,7 +818,13 @@
    "questions": [
     "People find this window only by pressing \"?\". Should the More menu also have a line for it?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/keyboard-shortcuts-01-computer.png",
+     "caption": "The window with the keyboard shortcuts of a call.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame found. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "detail"
@@ -840,7 +932,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/someone-declined-01-computer.png",
+     "caption": "The other person declined your call, with \"Call again\".",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: declining only sends a small notice, with \"Call again\" in one-to-one calls, and the caller stays in the call. Figma has no frame for it. Our choice so far: no \"Call again\" for a group. An open point for the product owner: there is also a full screen \"... declined the call\" (in the section about calls and calendar). When should people see the full screen, and when the small notice? The results \"busy\" and \"unavailable\" are not connected yet. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -869,7 +967,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/second-call-01-computer.png",
+     "caption": "Someone calls while you are in a call.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: there is a small notice for a second call, and a do-not-disturb setting. Figma has neither. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -930,7 +1034,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/reconnecting-banner-01-computer.png",
+     "caption": "The line dropped: \"Reconnecting to Call…\" over the videos.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/reconnecting-banner-02-computer.png",
+     "caption": "Your screen share stopped while reconnecting, with \"Resume sharing\".",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: no notice says that the video quality is lower. It changes by itself, and people should not be told. Figma has no frame for reconnecting. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -992,7 +1107,13 @@
    ],
    "figma": [],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/device-messages-01-computer.png",
+     "caption": "A headset was plugged in: the microphone and the speaker change together.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: there is no lasting notice for a lost microphone or camera. These short messages stayed. No frame found. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -1014,7 +1135,13 @@
    "questions": [
     "What should the two texts be, and should the first one have an \"Unmute\" button?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/talking-while-muted-01-computer.png",
+     "caption": "You talk while your microphone is off.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame found. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -1234,7 +1361,18 @@
    "questions": [
     "\"Call Authentication Failed\" and \"Could Not Enter Call Room\" mean little to people. Which plain words should replace them?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/could-not-enter-the-call-01-computer.png",
+     "caption": "You may not enter this call.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/could-not-enter-the-call-02-computer.png",
+     "caption": "The page could not reach the call.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar.",
    "size": "small",
    "kind": "message"
@@ -1440,7 +1578,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/messages-after-host-actions-01-computer.png",
+     "caption": "You let a waiting person in.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame found for these messages. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -1830,7 +1974,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/inside-a-call/screen-share-could-not-start-01-computer.png",
+     "caption": "The browser or the computer does not allow sharing.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame found for these messages. Taking over a share has its own part. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"

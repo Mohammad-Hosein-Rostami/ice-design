@@ -28,7 +28,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The line dropped: "Reconnecting to Call…" over the videos.** (computer)
+
+<img src="../../pictures/inside-a-call/reconnecting-banner-01-computer.png" alt="The line dropped: 'Reconnecting to Call…' over the videos.">
+
+**Your screen share stopped while reconnecting, with "Resume sharing".** (computer)
+
+<img src="../../pictures/inside-a-call/reconnecting-banner-02-computer.png" alt="Your screen share stopped while reconnecting, with 'Resume sharing'.">
 
 ---
 <sub>Our list number: ICE-01.22.02.25</sub>

@@ -40,5 +40,13 @@ A button at the top right of the call opens a list of layouts. Each person choos
 - [The grid](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-387018)
 - [The written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The list of layouts in a group call.** (computer)
+
+<img src="../../pictures/inside-a-call/call-layouts-01-computer.png" alt="The list of layouts in a group call.">
+
+**Speaker: one big person, the others small.** (computer)
+
+<img src="../../pictures/inside-a-call/call-layouts-02-computer.png" alt="Speaker: one big person, the others small.">
 

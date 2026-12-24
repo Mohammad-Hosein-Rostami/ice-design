@@ -36,7 +36,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/my-card-sharing-settings-01-computer.png",
+     "caption": "The Settings tab of a contact card, with a switch for each detail other people may see.",
+     "device": "computer"
+    }
+   ],
    "note": "Built from the two frames linked here, so the tab needs no new drawing. The rules marked Planned still wait for a final yes from the product owner.",
    "size": "full"
   },
@@ -287,7 +293,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/contacts-list-loading-and-no-results-01-computer.png",
+     "caption": "ICE Contacts while the people are still loading.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-list-loading-and-no-results-02-computer.png",
+     "caption": "ICE Contacts when the list could not load, with \"Try again\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-list-loading-and-no-results-03-computer.png",
+     "caption": "A search in ICE Contacts that finds nobody.",
+     "device": "computer"
+    }
+   ],
    "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built.",
    "size": "small",
    "kind": "state"
@@ -720,7 +742,18 @@
    ],
    "figma": [],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/contacts-notifications-01-computer.png",
+     "caption": "The contact notifications panel with new lines and lines already seen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-notifications-02-computer.png",
+     "caption": "The contact notifications panel with nothing in it.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma has no frame for this panel. The bell in the page header is another part. Built today: the panel has four kinds of line: \"New Card Request\", \"Card Request Accepted\", \"Card Request Declined\" and \"Reciprocal Card Sharing Declined\". A request sent again and a card taken back have no line of their own.",
    "size": "full"
   },
@@ -896,7 +929,23 @@
    "questions": [
     "The error text says \"contacts\", but this page shows the person's own cards. Which words fit better?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/my-card-loading-01-computer.png",
+     "caption": "My Card while your cards are still loading.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-loading-02-computer.png",
+     "caption": "My Card when your cards could not load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-loading-03-phone.png",
+     "caption": "My Card still loading on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma has no frame for this state.",
    "size": "small",
    "kind": "state"
@@ -1021,7 +1070,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/sent-card-requests-01-computer.png",
+     "caption": "The card requests you sent, each with its answer and its buttons.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/sent-card-requests-02-computer.png",
+     "caption": "The short message after a card request is sent again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/sent-card-requests-03-computer.png",
+     "caption": "No card requests sent yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/sent-card-requests-04-phone.png",
+     "caption": "The card requests you sent, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures. Built today: a waiting request can be sent again straight away, once. After that the \"Resend\" button is gone. There is no switched-off button with a date.",
    "also": [
     "ICE-01.52.18",
@@ -1144,7 +1214,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-no-results-01-computer.png",
+     "caption": "A search in Data Contacts that finds nobody.",
+     "device": "computer"
+    }
+   ],
    "note": "The first-use page is drawn already, so it needs no work here.",
    "also": [
     "ICE-01.52.09.05"
@@ -1182,7 +1258,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-delete-01-computer.png",
+     "caption": "The question before a person is deleted from Data Contacts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-delete-02-computer.png",
+     "caption": "The person could not be deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-delete-03-computer.png",
+     "caption": "The person was deleted, and \"Undo\" did not work.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours. Built today: when Undo fails, the button still says \"Undo\", and the reason is in a red box under the message.",
    "size": "small",
    "kind": "question"
@@ -1317,7 +1409,18 @@
    ],
    "figma": [],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/personal-setup-not-loaded-01-computer.png",
+     "caption": "Your personal setup could not load, with \"Try again\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/personal-setup-not-loaded-02-computer.png",
+     "caption": "The last step of the tour could not be saved.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma has no frame for these. The message for a failed step has no fixed words yet.",
    "size": "small",
    "kind": "state"
@@ -1359,7 +1462,13 @@
     "What are the final words of each step, and which part of the page does each step point at?",
     "What should the first line say to a Nomad (a person with no organisation)? It names an organisation today."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/page-tips-welcome-01-computer.png",
+     "caption": "The welcome window of the page tips on Data Contacts.",
+     "device": "computer"
+    }
+   ],
    "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones. Built today: on Data Contacts the first pop-up does not open by itself; it opens when the person presses T in the header. On My Hub it does open by itself.",
    "size": "small",
    "kind": "detail"
@@ -1399,7 +1508,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/share-card-messages-01-computer.png",
+     "caption": "Pressing \"Share\" before a card is chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/share-card-messages-02-computer.png",
+     "caption": "The card could not be shared.",
+     "device": "computer"
+    }
+   ],
    "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
    "size": "small",
    "kind": "message"
@@ -1437,7 +1557,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/contacts-failure-messages-01-computer.png",
+     "caption": "A contact action while there is no internet connection.",
+     "device": "computer"
+    }
+   ],
    "note": "The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section.",
    "size": "small",
    "kind": "message"
@@ -1529,7 +1655,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/received-card-requests-01-computer.png",
+     "caption": "The card requests you received, with one you declined before.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/received-card-requests-02-computer.png",
+     "caption": "Received card requests could not load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/received-card-requests-03-phone.png",
+     "caption": "The card requests you received, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma draws only the received list, without the switch. All of this is built. The list of sent requests, and the empty pages, are in other parts.",
    "size": "full"
   },
@@ -1561,7 +1703,18 @@
    "questions": [
     "Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/remove-shared-cards-01-computer.png",
+     "caption": "An accepted request with its \"Remove Shared Cards\" button.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/remove-shared-cards-02-computer.png",
+     "caption": "The question before your shared cards are taken back.",
+     "device": "computer"
+    }
+   ],
    "note": "Built with our own words.",
    "size": "small",
    "kind": "question"
@@ -1592,7 +1745,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/my-card-success-messages-01-computer.png",
+     "caption": "The short message after a card is changed.",
+     "device": "computer"
+    }
+   ],
    "note": "All are built. They may already be on the message sheet of the phone app; that is being checked.",
    "size": "small",
    "kind": "message"
@@ -1644,7 +1803,13 @@
    "questions": [
     "Which buttons should every form use: \"Save Changes\" and \"Discard Changes\", or \"Continue editing\" and \"Delete Selection\"? Figma has both. The first pair lets people save on the way out."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/leave-with-unsaved-edits-01-computer.png",
+     "caption": "Closing \"Edit My Card\" before saving asks first.",
+     "device": "computer"
+    }
+   ],
    "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.52.17.02"
@@ -1719,7 +1884,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/holder-card-loading-01-computer.png",
+     "caption": "A card from your card holder while it is still loading.",
+     "device": "computer"
+    }
+   ],
    "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.",
    "size": "small",
    "kind": "state"
@@ -1803,7 +1974,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/scan-short-messages-01-computer.png",
+     "caption": "The short message after a business card is uploaded.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/scan-short-messages-02-computer.png",
+     "caption": "The short message when the chosen picture holds a QR code.",
+     "device": "computer"
+    }
+   ],
    "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
    "size": "small",
    "kind": "message"
@@ -1911,7 +2093,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/csv-file-refused-01-computer.png",
+     "caption": "The CSV file is too large.",
+     "device": "computer"
+    }
+   ],
    "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number. Built today: when ICE refuses the file, the message is in a red box at the top of the panel, above the tabs. A file over 5 MB or of the wrong kind is stopped earlier, with other words in a red box under the file field.",
    "size": "small",
    "kind": "message"
@@ -1982,7 +2170,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/fix-person-before-upload-01-computer.png",
+     "caption": "The people added by hand, before they are saved.",
+     "device": "computer"
+    }
+   ],
    "note": "All are built. The form and the \"added\" message are drawn; the ones above are not.",
    "size": "full"
   },
@@ -2023,7 +2217,18 @@
     "One text says \"Refresh and try again\", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.",
     "A note in Figma says \"Sliders may change to this design\". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contact-record-states-01-computer.png",
+     "caption": "A person's details still loading.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contact-record-states-02-computer.png",
+     "caption": "The person was deleted by somebody else.",
+     "device": "computer"
+    }
+   ],
    "note": "All are built.",
    "size": "small",
    "kind": "state"

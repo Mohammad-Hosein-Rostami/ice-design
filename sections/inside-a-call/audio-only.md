@@ -31,7 +31,15 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Audio only is on: pictures in place of all videos.** (computer)
+
+<img src="../../pictures/inside-a-call/audio-only-01-computer.png" alt="Audio only is on: pictures in place of all videos.">
+
+**The camera button is off, and says why under the pointer.** (computer)
+
+<img src="../../pictures/inside-a-call/audio-only-02-computer.png" alt="The camera button is off, and says why under the pointer.">
 
 ---
 <sub>Our list number: ICE-01.22.02.13, ICE-01.22.02</sub>

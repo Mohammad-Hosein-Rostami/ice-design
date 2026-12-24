@@ -25,5 +25,25 @@ The link in an invitation opens one of these pages when the person already has a
 
 - [Confirm your details, for a person who has an account](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=7042-173249)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The invited person already has an account.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/invitation-existing-account-01-computer.png" alt="The invited person already has an account.">
+
+**The invited person already has an account.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/invitation-existing-account-02-phone.png" alt="The invited person already has an account." width="300">
+
+**The person is already a member.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/invitation-existing-account-03-computer.png" alt="The person is already a member.">
+
+**The person is already a member.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/invitation-existing-account-04-phone.png" alt="The person is already a member." width="300">
+
+**The invitation with a very long organisation name.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/invitation-existing-account-05-computer.png" alt="The invitation with a very long organisation name.">
 

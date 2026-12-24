@@ -28,7 +28,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [A file going up, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878)
 - [Upload panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504734)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The CSV file is too large.** (computer)
+
+<img src="../../pictures/contacts/csv-file-refused-01-computer.png" alt="The CSV file is too large.">
 
 ---
 <sub>Our list number: ICE-01.56.03</sub>

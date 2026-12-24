@@ -31,5 +31,29 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Ask for the link](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-223988)
 - [Choose the new password](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224168)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**After asking for a new password: "Check your email".** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-01-computer.png" alt="After asking for a new password: 'Check your email'.">
+
+**After asking for a new password: "Check your email".** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-02-phone.png" alt="After asking for a new password: 'Check your email'." width="300">
+
+**Asked too often: try again in 15 minutes.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-03-computer.png" alt="Asked too often: try again in 15 minutes.">
+
+**The page to choose a new password.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-04-computer.png" alt="The page to choose a new password.">
+
+**The new password is the same as the current one.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-05-computer.png" alt="The new password is the same as the current one.">
+
+**The new password is the same as the current one.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/new-password-asked-and-refused-06-phone.png" alt="The new password is the same as the current one." width="300">
 

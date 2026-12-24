@@ -32,7 +32,19 @@ A card request asks another ICE user for their card. This page lists the request
 - [Received requests, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=835-117827)
 - [One request, nearest frame for the answered states](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=850-127244)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The card requests you received, with one you declined before.** (computer)
+
+<img src="../../pictures/contacts/received-card-requests-01-computer.png" alt="The card requests you received, with one you declined before.">
+
+**Received card requests could not load.** (computer)
+
+<img src="../../pictures/contacts/received-card-requests-02-computer.png" alt="Received card requests could not load.">
+
+**The card requests you received, on a phone.** (phone)
+
+<img src="../../pictures/contacts/received-card-requests-03-phone.png" alt="The card requests you received, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.34, ICE-01.52.23</sub>

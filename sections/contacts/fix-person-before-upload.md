@@ -29,7 +29,11 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Form for typing a person, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505459)
 - [Added message, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505482)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The people added by hand, before they are saved.** (computer)
+
+<img src="../../pictures/contacts/fix-person-before-upload-01-computer.png" alt="The people added by hand, before they are saved.">
 
 ---
 <sub>Our list number: ICE-01.56.03.02</sub>

@@ -27,5 +27,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the incoming call card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Someone calls while you are in a call.** (computer)
+
+<img src="../../pictures/inside-a-call/second-call-01-computer.png" alt="Someone calls while you are in a call.">
 

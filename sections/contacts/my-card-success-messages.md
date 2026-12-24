@@ -26,7 +26,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Message sheet of the phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The short message after a card is changed.** (computer)
+
+<img src="../../pictures/contacts/my-card-success-messages-01-computer.png" alt="The short message after a card is changed.">
 
 ---
 <sub>Our list number: ICE-01.52.30, ICE-01.52.43</sub>

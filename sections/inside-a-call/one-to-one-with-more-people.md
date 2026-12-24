@@ -28,5 +28,13 @@ You talk with one person and invite a third. The call keeps its one-to-one look,
 
 - [Nearest frame, not this part itself: a one-to-one call with both cameras on](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5005-142716)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A one-to-one call that one more person joined: a small card at the side.** (computer)
+
+<img src="../../pictures/inside-a-call/one-to-one-with-more-people-01-computer.png" alt="A one-to-one call that one more person joined: a small card at the side.">
+
+**A one-to-one call that several people joined.** (computer)
+
+<img src="../../pictures/inside-a-call/one-to-one-with-more-people-02-computer.png" alt="A one-to-one call that several people joined.">
 

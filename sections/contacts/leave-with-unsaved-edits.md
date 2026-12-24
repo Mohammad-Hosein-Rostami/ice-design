@@ -40,7 +40,11 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Phone app: unsaved Notes, second frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23371-154734)
 - [Older draft](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43448-772071)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Closing "Edit My Card" before saving asks first.** (computer)
+
+<img src="../../pictures/contacts/leave-with-unsaved-edits-01-computer.png" alt="Closing 'Edit My Card' before saving asks first.">
 
 ---
 <sub>Our list number: ICE-01.52.17, ICE-01.52.17.02</sub>

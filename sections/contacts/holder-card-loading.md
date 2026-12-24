@@ -27,7 +27,11 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [The window with cards, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A card from your card holder while it is still loading.** (computer)
+
+<img src="../../pictures/contacts/holder-card-loading-01-computer.png" alt="A card from your card holder while it is still loading.">
 
 ---
 <sub>Our list number: ICE-01.52.33</sub>

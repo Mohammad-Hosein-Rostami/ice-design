@@ -4,12 +4,12 @@
 
 | Part | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|
-| [Email card: one look for every email](shared-email-card.md) | Please draw | Built with our own simple design | yes |  |
-| [Verify and invitation emails: the forms Figma does not show](verify-and-invitation-emails.md) | Please check and approve | Built with our own simple design | yes |  |
-| [Nomination and set-up invitation emails](nomination-and-setup-invitation-emails.md) | Please check and approve | Built with our own simple design | yes |  |
-| [Emails with a code](code-emails.md) | Please redesign | Built with our own simple design | yes |  |
-| [Emails: password changed and account closed](account-change-emails.md) | Please redesign | Built with our own simple design | yes |  |
-| [Emails while an organisation is set up](organisation-setup-emails.md) | Please redesign | Built with our own simple design | yes |  |
+| [Email card: one look for every email](shared-email-card.md) | Please draw | Built with our own simple design | yes | 8 |
+| [Verify and invitation emails: the forms Figma does not show](verify-and-invitation-emails.md) | Please check and approve | Built with our own simple design | yes | 7 |
+| [Nomination and set-up invitation emails](nomination-and-setup-invitation-emails.md) | Please check and approve | Built with our own simple design | yes | 6 |
+| [Emails with a code](code-emails.md) | Please redesign | Built with our own simple design | yes | 4 |
+| [Emails: password changed and account closed](account-change-emails.md) | Please redesign | Built with our own simple design | yes | 3 |
+| [Emails while an organisation is set up](organisation-setup-emails.md) | Please redesign | Built with our own simple design | yes | 6 |
 | [Emails about what you missed](missed-activity-emails.md) | Please draw | Not built yet | yes |  |
 | [Security alert emails](security-alert-emails.md) | Please draw | Not built yet | yes |  |
 | [Email: invitation with a calendar file](invitation-email.md) | Please draw | Not built yet | yes |  |

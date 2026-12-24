@@ -30,7 +30,19 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Message with Undo](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-181871)
 - [Message with Undo, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3391-183184)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The question before a person is deleted from Data Contacts.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-delete-01-computer.png" alt="The question before a person is deleted from Data Contacts.">
+
+**The person could not be deleted.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-delete-02-computer.png" alt="The person could not be deleted.">
+
+**The person was deleted, and "Undo" did not work.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-delete-03-computer.png" alt="The person was deleted, and 'Undo' did not work.">
 
 ---
 <sub>Our list number: ICE-01.56.13</sub>

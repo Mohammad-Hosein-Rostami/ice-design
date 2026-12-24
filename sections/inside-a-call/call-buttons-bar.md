@@ -32,5 +32,17 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The microphone and camera buttons, white and gray](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16228-392920)
 - [The bar on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268196)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The bar with the microphone and the camera off.** (computer)
+
+<img src="../../pictures/inside-a-call/call-buttons-bar-01-computer.png" alt="The bar with the microphone and the camera off.">
+
+**The bar with the microphone and the camera on.** (computer)
+
+<img src="../../pictures/inside-a-call/call-buttons-bar-02-computer.png" alt="The bar with the microphone and the camera on.">
+
+**You share your screen: the share button is on.** (computer)
+
+<img src="../../pictures/inside-a-call/call-buttons-bar-03-computer.png" alt="You share your screen: the share button is on.">
 

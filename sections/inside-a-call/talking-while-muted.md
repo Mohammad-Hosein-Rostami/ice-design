@@ -21,5 +21,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - What should the two texts be, and should the first one have an "Unmute" button?
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**You talk while your microphone is off.** (computer)
+
+<img src="../../pictures/inside-a-call/talking-while-muted-01-computer.png" alt="You talk while your microphone is off.">
 

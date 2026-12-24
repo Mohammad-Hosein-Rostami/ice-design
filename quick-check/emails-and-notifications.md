@@ -27,7 +27,33 @@ Two emails are drawn in Figma: "verify your email address" and "you are invited"
 
 - Which invitation title do you want: Figma's, or ours with the role? Ours tells the person what they will be.
 
-*Built. The picture is still to come.*
+**Verify your email, for a Nomad.** (computer)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-01-computer.png" alt="Verify your email, for a Nomad.">
+
+**Verify your email, for a Nomad.** (phone)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-02-phone.png" alt="Verify your email, for a Nomad." width="300">
+
+**Invitation for a new person: "Create Account".** (computer)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-03-computer.png" alt="Invitation for a new person: 'Create Account'.">
+
+**Invitation for a new person: "Create Account".** (phone)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-04-phone.png" alt="Invitation for a new person: 'Create Account'." width="300">
+
+**Invitation for a person who has an account: "Confirm".** (computer)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-05-computer.png" alt="Invitation for a person who has an account: 'Confirm'.">
+
+**Invitation when we do not know if the person has an account: "Accept Invitation".** (computer)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-06-computer.png" alt="Invitation when we do not know if the person has an account: 'Accept Invitation'.">
+
+**Invitation without a role: the title ends after "within the ICE Platform".** (computer)
+
+<img src="../pictures/emails-and-notifications/verify-and-invitation-emails-07-computer.png" alt="Invitation without a role: the title ends after 'within the ICE Platform'.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/verify-and-invitation-emails.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Verify%20and%20invitation%20emails%3A%20the%20forms%20Figma%20does%20not%20show&part=MSG-NEW-02%20Verify%20and%20invitation%20emails%3A%20the%20forms%20Figma%20does%20not%20show)</sub>
 
@@ -40,7 +66,29 @@ When an organisation joins ICE, some people are named for a job. The Authorised 
 - Set-up invitation, our text: subject "You're invited to join [organisation] on ICE"; title "This is an invitation to Join [organisation] within the ICE Platform"; text "ICE brings our chat, email, calls and shared files into one place. Use the button below to accept the invitation and set up your account."; button "Accept Invitation"
 - Set-up invitation, the admin's own subject and text, with the same button; a long text of several paragraphs
 
-*Built. The picture is still to come.*
+**Nomination as the Authorised Person.** (computer)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-01-computer.png" alt="Nomination as the Authorised Person.">
+
+**Nomination as an Admin Controller.** (computer)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-02-computer.png" alt="Nomination as an Admin Controller.">
+
+**Nomination as an Admin Controller.** (phone)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-03-phone.png" alt="Nomination as an Admin Controller." width="300">
+
+**Set-up invitation with our own text.** (computer)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-04-computer.png" alt="Set-up invitation with our own text.">
+
+**Set-up invitation with a long text the admin wrote.** (computer)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-05-computer.png" alt="Set-up invitation with a long text the admin wrote.">
+
+**Set-up invitation with a long text the admin wrote.** (phone)
+
+<img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-06-phone.png" alt="Set-up invitation with a long text the admin wrote." width="300">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/nomination-and-setup-invitation-emails.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomination%20and%20set-up%20invitation%20emails&part=MSG-NEW-03%20Nomination%20and%20set-up%20invitation%20emails)</sub>
 
@@ -53,7 +101,21 @@ A person asks for something that needs a check, and ICE sends a 6-digit code. Th
 - Phone number code: subject "Your ICE code to confirm your phone number"; text "Your code to confirm [phone number] as the phone number on your ICE account is [code]. It expires in 10 minutes. If you did not ask for it, ignore this email: your phone number stays as it is."
 - Each on a phone
 
-*Built. The picture is still to come.*
+**The sign-in code email (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/code-emails-01-computer.png" alt="The sign-in code email (plain text today, with no design).">
+
+**The sign-in code email (plain text today, with no design).** (phone)
+
+<img src="../pictures/emails-and-notifications/code-emails-02-phone.png" alt="The sign-in code email (plain text today, with no design)." width="300">
+
+**The email with the code for a new password (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/code-emails-03-computer.png" alt="The email with the code for a new password (plain text today, with no design).">
+
+**The email with the code to confirm a phone number (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/code-emails-04-computer.png" alt="The email with the code to confirm a phone number (plain text today, with no design).">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/code-emails.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%20with%20a%20code&part=MSG-NEW-04%20Emails%20with%20a%20code)</sub>
 
@@ -66,7 +128,17 @@ Two emails tell a person that something important happened to their own account.
 - Account closed: subject "Your ICE account is closed"; text "Your ICE account was deleted and is now closed. All its data will be permanently erased on [date]. If you did not ask for this, contact ICE support before that date: only support can stop the erasure."
 - Each on a phone
 
-*Built. The picture is still to come.*
+**The email after a password change (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/account-change-emails-01-computer.png" alt="The email after a password change (plain text today, with no design).">
+
+**The email after an account is deleted (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/account-change-emails-02-computer.png" alt="The email after an account is deleted (plain text today, with no design).">
+
+**The email after an account is deleted (plain text today, with no design).** (phone)
+
+<img src="../pictures/emails-and-notifications/account-change-emails-03-phone.png" alt="The email after an account is deleted (plain text today, with no design)." width="300">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/account-change-emails.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%3A%20password%20changed%20and%20account%20closed&part=MSG-NEW-05%20Emails%3A%20password%20changed%20and%20account%20closed)</sub>
 
@@ -80,7 +152,29 @@ Setting up an organisation needs a computer or a tablet, so a person can send th
 - Nomination expired: subject "Admin Controller nomination expired for [organisation]"; text "Hello [name], the Admin Controller nomination for [person] ([email]) on [organisation] expired."; Planned: a button that opens the page "Waiting for the first Admin Controller", where the person can invite someone again
 - Nobody nominated: subject "No pending Admin Controller nominations for [organisation]"; text "Hello [name], [organisation] has no pending Admin Controller nominations and still no live Admin Controller."; Planned: a button that opens the page "Waiting for the first Admin Controller", where the person can invite someone
 
-*Built. The picture is still to come.*
+**The email with the link to register an organisation (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-01-computer.png" alt="The email with the link to register an organisation (plain text today, with no design).">
+
+**The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-02-computer.png" alt="The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).">
+
+**The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).** (phone)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-03-phone.png" alt="The email with the link to continue the set-up on a computer or tablet (plain text today, with no design)." width="300">
+
+**The email that says the Admin Controller is active (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-04-computer.png" alt="The email that says the Admin Controller is active (plain text today, with no design).">
+
+**The email that says the nomination expired (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-05-computer.png" alt="The email that says the nomination expired (plain text today, with no design).">
+
+**The email that says nobody is nominated (plain text today, with no design).** (computer)
+
+<img src="../pictures/emails-and-notifications/organisation-setup-emails-06-computer.png" alt="The email that says nobody is nominated (plain text today, with no design).">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/organisation-setup-emails.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%20while%20an%20organisation%20is%20set%20up&part=MSG-NEW-06%20Emails%20while%20an%20organisation%20is%20set%20up)</sub>
 

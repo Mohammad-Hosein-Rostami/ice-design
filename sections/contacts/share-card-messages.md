@@ -32,7 +32,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Message, second kind, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3357-382847)
 - [Question before sharing, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Pressing "Share" before a card is chosen.** (computer)
+
+<img src="../../pictures/contacts/share-card-messages-01-computer.png" alt="Pressing 'Share' before a card is chosen.">
+
+**The card could not be shared.** (computer)
+
+<img src="../../pictures/contacts/share-card-messages-02-computer.png" alt="The card could not be shared.">
 
 ---
 <sub>Our list number: ICE-01.52.22</sub>

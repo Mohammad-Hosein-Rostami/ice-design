@@ -41,7 +41,39 @@ Every email that ICE sends should look like one family. Figma has a card with a 
 - [On a phone: new password](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=38309-437162)
 - [On a phone: organisation verified](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45249-302560)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The email card with one button (the email to set a new password).** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-01-computer.png" alt="The email card with one button (the email to set a new password).">
+
+**The email card with one button (the email to set a new password).** (phone)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-02-phone.png" alt="The email card with one button (the email to set a new password)." width="300">
+
+**The same card in a wide window: the picture stands beside the text.** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-03-computer.png" alt="The same card in a wide window: the picture stands beside the text.">
+
+**The card with two buttons.** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-04-computer.png" alt="The card with two buttons.">
+
+**The card with two buttons side by side in a wide window.** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-05-computer.png" alt="The card with two buttons side by side in a wide window.">
+
+**The greeting when we do not know the name: "Hi there".** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-06-computer.png" alt="The greeting when we do not know the name: 'Hi there'.">
+
+**A very long organisation name in the title.** (computer)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-07-computer.png" alt="A very long organisation name in the title.">
+
+**A very long organisation name in the title.** (phone)
+
+<img src="../../pictures/emails-and-notifications/shared-email-card-08-phone.png" alt="A very long organisation name in the title." width="300">
 
 ---
 <sub>Our list number: MSG-NEW-01</sub>

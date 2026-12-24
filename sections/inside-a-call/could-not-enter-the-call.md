@@ -42,7 +42,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**You may not enter this call.** (computer)
+
+<img src="../../pictures/inside-a-call/could-not-enter-the-call-01-computer.png" alt="You may not enter this call.">
+
+**The page could not reach the call.** (computer)
+
+<img src="../../pictures/inside-a-call/could-not-enter-the-call-02-computer.png" alt="The page could not reach the call.">
 
 ---
 <sub>Our list number: ICE-01.53.07</sub>

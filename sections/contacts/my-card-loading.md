@@ -30,7 +30,19 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [My Card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**My Card while your cards are still loading.** (computer)
+
+<img src="../../pictures/contacts/my-card-loading-01-computer.png" alt="My Card while your cards are still loading.">
+
+**My Card when your cards could not load.** (computer)
+
+<img src="../../pictures/contacts/my-card-loading-02-computer.png" alt="My Card when your cards could not load.">
+
+**My Card still loading on a phone.** (phone)
+
+<img src="../../pictures/contacts/my-card-loading-03-phone.png" alt="My Card still loading on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.39</sub>

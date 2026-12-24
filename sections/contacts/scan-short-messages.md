@@ -27,7 +27,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Added message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443551)
 - [Sent message, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443574)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The short message after a business card is uploaded.** (computer)
+
+<img src="../../pictures/contacts/scan-short-messages-01-computer.png" alt="The short message after a business card is uploaded.">
+
+**The short message when the chosen picture holds a QR code.** (computer)
+
+<img src="../../pictures/contacts/scan-short-messages-02-computer.png" alt="The short message when the chosen picture holds a QR code.">
 
 ---
 <sub>Our list number: ICE-01.52.04.02</sub>

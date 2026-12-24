@@ -32,7 +32,11 @@ My Card is a person's own contact card in ICE. The Settings tab of the card form
 - [Settings tab, all switches off: follow this frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835)
 - [Settings tab, second state: follow this frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Settings tab of a contact card, with a switch for each detail other people may see.** (computer)
+
+<img src="../../pictures/contacts/my-card-sharing-settings-01-computer.png" alt="The Settings tab of a contact card, with a switch for each detail other people may see.">
 
 ---
 <sub>Our list number: ICE-01.52.01.01</sub>

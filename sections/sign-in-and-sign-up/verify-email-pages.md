@@ -31,5 +31,37 @@ After sign-up a person presses the link in the email. These are the page that co
 - [Check your inbox, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232562)
 - [The page after it worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222302)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Confirm that the email address is yours.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-01-computer.png" alt="Confirm that the email address is yours.">
+
+**Confirm that the email address is yours.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-02-phone.png" alt="Confirm that the email address is yours." width="300">
+
+**The link is too old or not right.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-03-computer.png" alt="The link is too old or not right.">
+
+**The link was used before.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-04-computer.png" alt="The link was used before.">
+
+**The link is not whole.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-05-computer.png" alt="The link is not whole.">
+
+**It worked: "Your Account has been Verified".** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-06-computer.png" alt="It worked: 'Your Account has been Verified'.">
+
+**It worked: "Your Account has been Verified".** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-07-phone.png" alt="It worked: 'Your Account has been Verified'." width="300">
+
+**It worked, but the email to the Authorised Person was not sent.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/verify-email-pages-08-computer.png" alt="It worked, but the email to the Authorised Person was not sent.">
 

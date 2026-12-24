@@ -43,7 +43,19 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Card requests all handled, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475520)
 - [Card holder tabs switched off, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-475443)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**ICE Contacts while the people are still loading.** (computer)
+
+<img src="../../pictures/contacts/contacts-list-loading-and-no-results-01-computer.png" alt="ICE Contacts while the people are still loading.">
+
+**ICE Contacts when the list could not load, with "Try again".** (computer)
+
+<img src="../../pictures/contacts/contacts-list-loading-and-no-results-02-computer.png" alt="ICE Contacts when the list could not load, with 'Try again'.">
+
+**A search in ICE Contacts that finds nobody.** (computer)
+
+<img src="../../pictures/contacts/contacts-list-loading-and-no-results-03-computer.png" alt="A search in ICE Contacts that finds nobody.">
 
 ---
 <sub>Our list number: ICE-01.52.09.02, ICE-01.52.09, ICE-01.52.09.04</sub>

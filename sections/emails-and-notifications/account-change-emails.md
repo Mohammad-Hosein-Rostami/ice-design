@@ -31,7 +31,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The email after a password change (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/account-change-emails-01-computer.png" alt="The email after a password change (plain text today, with no design).">
+
+**The email after an account is deleted (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/account-change-emails-02-computer.png" alt="The email after an account is deleted (plain text today, with no design).">
+
+**The email after an account is deleted (plain text today, with no design).** (phone)
+
+<img src="../../pictures/emails-and-notifications/account-change-emails-03-phone.png" alt="The email after an account is deleted (plain text today, with no design)." width="300">
 
 ---
 <sub>Our list number: MSG-NEW-05</sub>

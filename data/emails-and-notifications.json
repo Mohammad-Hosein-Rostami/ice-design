@@ -46,7 +46,48 @@
     "Which picture goes with which kind of email? Today there are two: the plane and the robot. A warning may need a calmer one, or none.",
     "Should a code be large and stand alone, or stay inside the sentence? Large is easier to read and copy."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-01-computer.png",
+     "caption": "The email card with one button (the email to set a new password).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-02-phone.png",
+     "caption": "The email card with one button (the email to set a new password).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-03-computer.png",
+     "caption": "The same card in a wide window: the picture stands beside the text.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-04-computer.png",
+     "caption": "The card with two buttons.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-05-computer.png",
+     "caption": "The card with two buttons side by side in a wide window.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-06-computer.png",
+     "caption": "The greeting when we do not know the name: \"Hi there\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-07-computer.png",
+     "caption": "A very long organisation name in the title.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-email-card-08-phone.png",
+     "caption": "A very long organisation name in the title.",
+     "device": "phone"
+    }
+   ],
    "note": "Some emails are part of a bigger piece and stay in their own section, but they use this card too: your data is ready (Download my data), both emails about a new sign-in address (Change the email you sign in with), your membership has ended (When a membership ends), and the two warnings before data is deleted (Failed payment and blocked organisation).",
    "size": "full"
   },
@@ -89,7 +130,43 @@
    "questions": [
     "Which invitation title do you want: Figma's, or ours with the role? Ours tells the person what they will be."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-01-computer.png",
+     "caption": "Verify your email, for a Nomad.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-02-phone.png",
+     "caption": "Verify your email, for a Nomad.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-03-computer.png",
+     "caption": "Invitation for a new person: \"Create Account\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-04-phone.png",
+     "caption": "Invitation for a new person: \"Create Account\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-05-computer.png",
+     "caption": "Invitation for a person who has an account: \"Confirm\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-06-computer.png",
+     "caption": "Invitation when we do not know if the person has an account: \"Accept Invitation\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/verify-and-invitation-emails-07-computer.png",
+     "caption": "Invitation without a role: the title ends after \"within the ICE Platform\".",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "message"
@@ -125,7 +202,38 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-01-computer.png",
+     "caption": "Nomination as the Authorised Person.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-02-computer.png",
+     "caption": "Nomination as an Admin Controller.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-03-phone.png",
+     "caption": "Nomination as an Admin Controller.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-04-computer.png",
+     "caption": "Set-up invitation with our own text.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-05-computer.png",
+     "caption": "Set-up invitation with a long text the admin wrote.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/nomination-and-setup-invitation-emails-06-phone.png",
+     "caption": "Set-up invitation with a long text the admin wrote.",
+     "device": "phone"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "message"
@@ -163,7 +271,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/code-emails-01-computer.png",
+     "caption": "The sign-in code email (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/code-emails-02-phone.png",
+     "caption": "The sign-in code email (plain text today, with no design).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/code-emails-03-computer.png",
+     "caption": "The email with the code for a new password (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/code-emails-04-computer.png",
+     "caption": "The email with the code to confirm a phone number (plain text today, with no design).",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "message"
@@ -196,7 +325,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/account-change-emails-01-computer.png",
+     "caption": "The email after a password change (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/account-change-emails-02-computer.png",
+     "caption": "The email after an account is deleted (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/account-change-emails-03-phone.png",
+     "caption": "The email after an account is deleted (plain text today, with no design).",
+     "device": "phone"
+    }
+   ],
    "note": "Built today: the account closed email starts with \"Hello,\" and also gives the email address of ICE support.",
    "size": "small",
    "kind": "message"
@@ -230,7 +375,38 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-01-computer.png",
+     "caption": "The email with the link to register an organisation (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-02-computer.png",
+     "caption": "The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-03-phone.png",
+     "caption": "The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-04-computer.png",
+     "caption": "The email that says the Admin Controller is active (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-05-computer.png",
+     "caption": "The email that says the nomination expired (plain text today, with no design).",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/organisation-setup-emails-06-computer.png",
+     "caption": "The email that says nobody is nominated (plain text today, with no design).",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "message"

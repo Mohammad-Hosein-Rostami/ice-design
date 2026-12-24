@@ -36,7 +36,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Edit panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590)
 - [The note "Sliders may change to this design"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19137-611915)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A person's details still loading.** (computer)
+
+<img src="../../pictures/contacts/data-contact-record-states-01-computer.png" alt="A person's details still loading.">
+
+**The person was deleted by somebody else.** (computer)
+
+<img src="../../pictures/contacts/data-contact-record-states-02-computer.png" alt="The person was deleted by somebody else.">
 
 ---
 <sub>Our list number: ICE-01.56.11</sub>

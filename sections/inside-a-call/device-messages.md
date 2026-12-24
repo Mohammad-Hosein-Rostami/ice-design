@@ -25,5 +25,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - These are short messages that go away by themselves. They never stay on the screen.
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A headset was plugged in: the microphone and the speaker change together.** (computer)
+
+<img src="../../pictures/inside-a-call/device-messages-01-computer.png" alt="A headset was plugged in: the microphone and the speaker change together.">
 

@@ -53,7 +53,17 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Undo did not work: the reason in the same message, with "Retry"
 - Undo has to wait: "Too many requests. Try again in <number> seconds"
 
-*Built. The picture is still to come.*
+**The question before a person is deleted from Data Contacts.** (computer)
+
+<img src="../pictures/contacts/data-contacts-delete-01-computer.png" alt="The question before a person is deleted from Data Contacts.">
+
+**The person could not be deleted.** (computer)
+
+<img src="../pictures/contacts/data-contacts-delete-02-computer.png" alt="The person could not be deleted.">
+
+**The person was deleted, and "Undo" did not work.** (computer)
+
+<img src="../pictures/contacts/data-contacts-delete-03-computer.png" alt="The person was deleted, and 'Undo' did not work.">
 
 <sub>[Rules and Figma links](../sections/contacts/data-contacts-delete.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo&part=ICE-01.56.13%20Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo)</sub>
 
@@ -70,7 +80,13 @@ After somebody accepted your card, you can take it back out of their card holder
 
 - Which question stays? Figma's names the person, which is clearer. Ours also fits when several cards go at once.
 
-*Built. The picture is still to come.*
+**An accepted request with its "Remove Shared Cards" button.** (computer)
+
+<img src="../pictures/contacts/remove-shared-cards-01-computer.png" alt="An accepted request with its 'Remove Shared Cards' button.">
+
+**The question before your shared cards are taken back.** (computer)
+
+<img src="../pictures/contacts/remove-shared-cards-02-computer.png" alt="The question before your shared cards are taken back.">
 
 <sub>[Rules and Figma links](../sections/contacts/remove-shared-cards.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Take%20back%20a%20card%20you%20shared&part=ICE-01.52.24%20Take%20back%20a%20card%20you%20shared)</sub>
 
@@ -88,7 +104,9 @@ A question that comes up when a person closes a card or a record before saving. 
 
 - Which buttons should every form use: "Save Changes" and "Discard Changes", or "Continue editing" and "Delete Selection"? Figma has both. The first pair lets people save on the way out.
 
-*Built. The picture is still to come.*
+**Closing "Edit My Card" before saving asks first.** (computer)
+
+<img src="../pictures/contacts/leave-with-unsaved-edits-01-computer.png" alt="Closing 'Edit My Card' before saving asks first.">
 
 <sub>[Rules and Figma links](../sections/contacts/leave-with-unsaved-edits.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Leave%20a%20form%20with%20unsaved%20edits&part=ICE-01.52.17%20Leave%20a%20form%20with%20unsaved%20edits)</sub>
 
@@ -168,7 +186,13 @@ When a person shares their card or accepts one, a short message says what happen
 - Two cards chosen, one still to check: "Now you need to Edit Permissions on Your other Card"
 - You did not take the other person's card: "'<Name>' will be Notified that you Declined to Accept"
 
-*Built. The picture is still to come.*
+**Pressing "Share" before a card is chosen.** (computer)
+
+<img src="../pictures/contacts/share-card-messages-01-computer.png" alt="Pressing 'Share' before a card is chosen.">
+
+**The card could not be shared.** (computer)
+
+<img src="../pictures/contacts/share-card-messages-02-computer.png" alt="The card could not be shared.">
 
 <sub>[Rules and Figma links](../sections/contacts/share-card-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Share%20a%20card%3A%20short%20messages&part=ICE-01.52.22%20Share%20a%20card%3A%20short%20messages)</sub>
 
@@ -186,7 +210,9 @@ A short message shows when something a person did in ICE Contacts could not be d
 - The person has left: "This person is no longer available on ICE"
 - Plan limit reached: "You have reached your plan's limit for this. See Billing in your account."
 
-*Built. The picture is still to come.*
+**A contact action while there is no internet connection.** (computer)
+
+<img src="../pictures/contacts/contacts-failure-messages-01-computer.png" alt="A contact action while there is no internet connection.">
 
 <sub>[Rules and Figma links](../sections/contacts/contacts-failure-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=ICE%20Contacts%3A%20when%20an%20action%20fails&part=ICE-01.52.48%20ICE%20Contacts%3A%20when%20an%20action%20fails)</sub>
 
@@ -198,7 +224,9 @@ Short messages that show after a person changes, adds or chooses one of their ow
 - After a new card: "New Card Added"
 - After choosing the default card: "New Card Set as Your First Default Card" (or Second, and so on)
 
-*Built. The picture is still to come.*
+**The short message after a card is changed.** (computer)
+
+<img src="../pictures/contacts/my-card-success-messages-01-computer.png" alt="The short message after a card is changed.">
 
 <sub>[Rules and Figma links](../sections/contacts/my-card-success-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Card%3A%20short%20success%20messages&part=ICE-01.52.30%20My%20Card%3A%20short%20success%20messages)</sub>
 
@@ -245,7 +273,13 @@ Short messages that come and go while a person scans or uploads a card.
 - "QR code detected on the captured image"
 - "Unable to share your Contact Card. Please try again."
 
-*Built. The picture is still to come.*
+**The short message after a business card is uploaded.** (computer)
+
+<img src="../pictures/contacts/scan-short-messages-01-computer.png" alt="The short message after a business card is uploaded.">
+
+**The short message when the chosen picture holds a QR code.** (computer)
+
+<img src="../pictures/contacts/scan-short-messages-02-computer.png" alt="The short message when the chosen picture holds a QR code.">
 
 <sub>[Rules and Figma links](../sections/contacts/scan-short-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Scanning%3A%20short%20messages&part=ICE-01.52.04.02%20Scanning%3A%20short%20messages)</sub>
 
@@ -258,7 +292,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Offline: "Unable to connect. Check your connection and try again"
 - The same on a phone
 
-*Built. The picture is still to come.*
+**The CSV file is too large.** (computer)
+
+<img src="../pictures/contacts/csv-file-refused-01-computer.png" alt="The CSV file is too large.">
 
 <sub>[Rules and Figma links](../sections/contacts/csv-file-refused.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20the%20file%20cannot%20be%20used&part=ICE-01.56.03%20Data%20Contacts%3A%20the%20file%20cannot%20be%20used)</sub>
 
@@ -309,7 +345,17 @@ ICE Contacts is where people find other ICE users and keep the cards they shared
 - Search or filter with no result, in every list: "No results for "<search>"" with "Clear search and filters"
 - All of these on a phone
 
-*Built. The picture is still to come.*
+**ICE Contacts while the people are still loading.** (computer)
+
+<img src="../pictures/contacts/contacts-list-loading-and-no-results-01-computer.png" alt="ICE Contacts while the people are still loading.">
+
+**ICE Contacts when the list could not load, with "Try again".** (computer)
+
+<img src="../pictures/contacts/contacts-list-loading-and-no-results-02-computer.png" alt="ICE Contacts when the list could not load, with 'Try again'.">
+
+**A search in ICE Contacts that finds nobody.** (computer)
+
+<img src="../pictures/contacts/contacts-list-loading-and-no-results-03-computer.png" alt="A search in ICE Contacts that finds nobody.">
 
 <sub>[Rules and Figma links](../sections/contacts/contacts-list-loading-and-no-results.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=ICE%20Contacts%20lists%3A%20loading%2C%20error%20and%20nothing%20found&part=ICE-01.52.09.02%20ICE%20Contacts%20lists%3A%20loading%2C%20error%20and%20nothing%20found)</sub>
 
@@ -359,7 +405,17 @@ My Card shows the person's own cards on the left and the chosen card on the righ
 
 - The error text says "contacts", but this page shows the person's own cards. Which words fit better?
 
-*Built. The picture is still to come.*
+**My Card while your cards are still loading.** (computer)
+
+<img src="../pictures/contacts/my-card-loading-01-computer.png" alt="My Card while your cards are still loading.">
+
+**My Card when your cards could not load.** (computer)
+
+<img src="../pictures/contacts/my-card-loading-02-computer.png" alt="My Card when your cards could not load.">
+
+**My Card still loading on a phone.** (phone)
+
+<img src="../pictures/contacts/my-card-loading-03-phone.png" alt="My Card still loading on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/contacts/my-card-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Card%3A%20loading&part=ICE-01.52.39%20My%20Card%3A%20loading)</sub>
 
@@ -371,7 +427,9 @@ Data Contacts are private records a person keeps about people who may not use IC
 - Filters match nothing: "No results found", with the button "Clear search and filters"
 - Both on a phone
 
-*Built. The picture is still to come.*
+**A search in Data Contacts that finds nobody.** (computer)
+
+<img src="../pictures/contacts/data-contacts-no-results-01-computer.png" alt="A search in Data Contacts that finds nobody.">
 
 <sub>[Rules and Figma links](../sections/contacts/data-contacts-no-results.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20search%20finds%20nothing&part=ICE-01.56.12%20Data%20Contacts%3A%20search%20finds%20nothing)</sub>
 
@@ -384,7 +442,13 @@ On the first sign-in, My Hub (the home page) leads a person through setting up t
 - A step could not be saved: a red short message with the reason
 - The same on a phone
 
-*Built. The picture is still to come.*
+**Your personal setup could not load, with "Try again".** (computer)
+
+<img src="../pictures/contacts/personal-setup-not-loaded-01-computer.png" alt="Your personal setup could not load, with 'Try again'.">
+
+**The last step of the tour could not be saved.** (computer)
+
+<img src="../pictures/contacts/personal-setup-not-loaded-02-computer.png" alt="The last step of the tour could not be saved.">
 
 <sub>[Rules and Figma links](../sections/contacts/personal-setup-not-loaded.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Personal%20setup%20could%20not%20load&part=Personal%20setup%20could%20not%20load)</sub>
 
@@ -397,7 +461,9 @@ In the card holder (the cards other people shared with you), a click on a person
 - The person has left: "This person is no longer available on ICE"
 - The same on a phone
 
-*Built. The picture is still to come.*
+**A card from your card holder while it is still loading.** (computer)
+
+<img src="../pictures/contacts/holder-card-loading-01-computer.png" alt="A card from your card holder while it is still loading.">
 
 <sub>[Rules and Figma links](../sections/contacts/holder-card-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20holder%3A%20one%20person%27s%20cards%20are%20loading&part=ICE-01.52.33%20Card%20holder%3A%20one%20person%27s%20cards%20are%20loading)</sub>
 
@@ -432,7 +498,13 @@ Data Contacts are private records a person keeps about people who may not use IC
 - One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.
 - A note in Figma says "Sliders may change to this design". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go.
 
-*Built. The picture is still to come.*
+**A person's details still loading.** (computer)
+
+<img src="../pictures/contacts/data-contact-record-states-01-computer.png" alt="A person's details still loading.">
+
+**The person was deleted by somebody else.** (computer)
+
+<img src="../pictures/contacts/data-contact-record-states-02-computer.png" alt="The person was deleted by somebody else.">
 
 <sub>[Rules and Figma links](../sections/contacts/data-contact-record-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20loading%20and%20errors%20in%20one%20record&part=ICE-01.56.11%20Data%20Contacts%3A%20loading%20and%20errors%20in%20one%20record)</sub>
 
@@ -473,7 +545,9 @@ ICE has short tours that explain a page. They start from the T button in the hea
 - What are the final words of each step, and which part of the page does each step point at?
 - What should the first line say to a Nomad (a person with no organisation)? It names an organisation today.
 
-*Built. The picture is still to come.*
+**The welcome window of the page tips on Data Contacts.** (computer)
+
+<img src="../pictures/contacts/page-tips-welcome-01-computer.png" alt="The welcome window of the page tips on Data Contacts.">
 
 <sub>[Rules and Figma links](../sections/contacts/page-tips-welcome.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Page%20tips%3A%20the%20first%20pop-up&part=ICE-01.56.06%20Page%20tips%3A%20the%20first%20pop-up)</sub>
 

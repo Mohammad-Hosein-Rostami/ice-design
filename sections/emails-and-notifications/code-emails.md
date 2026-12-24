@@ -31,7 +31,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: new password email](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224023)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The sign-in code email (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/code-emails-01-computer.png" alt="The sign-in code email (plain text today, with no design).">
+
+**The sign-in code email (plain text today, with no design).** (phone)
+
+<img src="../../pictures/emails-and-notifications/code-emails-02-phone.png" alt="The sign-in code email (plain text today, with no design)." width="300">
+
+**The email with the code for a new password (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/code-emails-03-computer.png" alt="The email with the code for a new password (plain text today, with no design).">
+
+**The email with the code to confirm a phone number (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/code-emails-04-computer.png" alt="The email with the code to confirm a phone number (plain text today, with no design).">
 
 ---
 <sub>Our list number: MSG-NEW-04</sub>

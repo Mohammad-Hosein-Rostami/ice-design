@@ -23,5 +23,13 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Other areas of ICE stay closed until the setup is finished, so "Try again" is the way on.
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Your personal setup could not load, with "Try again".** (computer)
+
+<img src="../../pictures/contacts/personal-setup-not-loaded-01-computer.png" alt="Your personal setup could not load, with 'Try again'.">
+
+**The last step of the tour could not be saved.** (computer)
+
+<img src="../../pictures/contacts/personal-setup-not-loaded-02-computer.png" alt="The last step of the tour could not be saved.">
 

@@ -119,7 +119,29 @@ Someone who forgot their password asks for a link by email and then chooses a ne
 - Error: "Your new password must be different from your current password."
 - Each case on a phone too
 
-*Built. The picture is still to come.*
+**After asking for a new password: "Check your email".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-01-computer.png" alt="After asking for a new password: 'Check your email'.">
+
+**After asking for a new password: "Check your email".** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-02-phone.png" alt="After asking for a new password: 'Check your email'." width="300">
+
+**Asked too often: try again in 15 minutes.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-03-computer.png" alt="Asked too often: try again in 15 minutes.">
+
+**The page to choose a new password.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-04-computer.png" alt="The page to choose a new password.">
+
+**The new password is the same as the current one.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-05-computer.png" alt="The new password is the same as the current one.">
+
+**The new password is the same as the current one.** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-06-phone.png" alt="The new password is the same as the current one." width="300">
 
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/new-password-asked-and-refused.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused&part=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused)</sub>
 
@@ -146,6 +168,30 @@ After the password, a person chooses where the sign-in code goes and types it. T
 
 <img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-02-computer.png" alt="The code step of sign-in: six empty boxes for the code and a line that counts down to 'Resend Code'.">
 
+**The code step with the countdown to send the code again.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-03-computer.png" alt="The code step with the countdown to send the code again.">
+
+**The code step with the countdown to send the code again.** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-04-phone.png" alt="The code step with the countdown to send the code again." width="300">
+
+**The code is too short: "Enter the 6-digit code."** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-05-computer.png" alt="The code is too short: 'Enter the 6-digit code.'">
+
+**No way to get the code was chosen.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-06-computer.png" alt="No way to get the code was chosen.">
+
+**The chosen way is not possible yet.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-07-computer.png" alt="The chosen way is not possible yet.">
+
+**Codes cannot be sent right now.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-in-code-problems-08-computer.png" alt="Codes cannot be sent right now.">
+
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/sign-in-code-problems.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code&part=ICE-01.63.33%20Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code)</sub>
 
 ### 4. Sign-up: messages on the forms
@@ -171,7 +217,37 @@ What people read under the fields when something is missing or wrong at sign-up,
 - A form with several messages at once
 - Each case on a phone too
 
-*Built. The picture is still to come.*
+**Next was pressed on an empty form: a message under every field.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-01-computer.png" alt="Next was pressed on an empty form: a message under every field.">
+
+**Next was pressed on an empty form: a message under every field.** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-02-phone.png" alt="Next was pressed on an empty form: a message under every field." width="300">
+
+**A mobile number that is too short, a wrong email and terms not accepted.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-03-computer.png" alt="A mobile number that is too short, a wrong email and terms not accepted.">
+
+**The account type was not chosen.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-04-computer.png" alt="The account type was not chosen.">
+
+**An account with this email already exists.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-05-computer.png" alt="An account with this email already exists.">
+
+**Yes or No was not chosen for the Authorised Person.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-06-computer.png" alt="Yes or No was not chosen for the Authorised Person.">
+
+**The Authorised Person has the same email as the user.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-07-computer.png" alt="The Authorised Person has the same email as the user.">
+
+**The email and mobile number could not be checked: "Try again".** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-08-computer.png" alt="The email and mobile number could not be checked: 'Try again'.">
 
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/sign-up-form-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-up%3A%20messages%20on%20the%20forms&part=Sign-up%3A%20messages%20on%20the%20forms)</sub>
 
@@ -189,7 +265,37 @@ Wherever a person chooses a password before they are in ICE: sign-up, invitation
 - Error, more things missing: "Use 12 to 128 characters with an upper-case letter, a number and a symbol."
 - Each case on a phone too
 
-*Built. The picture is still to come.*
+**The password rules before the user types.** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-01-phone.png" alt="The password rules before the user types." width="300">
+
+**Two rules are met and two are not.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-02-computer.png" alt="Two rules are met and two are not.">
+
+**All rules are met, and the eye button shows the password.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-03-computer.png" alt="All rules are met, and the eye button shows the password.">
+
+**Caps Lock is on.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-04-computer.png" alt="Caps Lock is on.">
+
+**The two passwords are not the same.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-05-computer.png" alt="The two passwords are not the same.">
+
+**More things are missing: one sentence for each.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-06-computer.png" alt="More things are missing: one sentence for each.">
+
+**More things are missing: one sentence for each.** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-07-phone.png" alt="More things are missing: one sentence for each." width="300">
+
+**The password appeared in a data leak.** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/password-rule-messages-08-computer.png" alt="The password appeared in a data leak.">
 
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/password-rule-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused&part=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused)</sub>
 

@@ -222,7 +222,38 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-01-computer.png",
+     "caption": "After asking for a new password: \"Check your email\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-02-phone.png",
+     "caption": "After asking for a new password: \"Check your email\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-03-computer.png",
+     "caption": "Asked too often: try again in 15 minutes.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-04-computer.png",
+     "caption": "The page to choose a new password.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-05-computer.png",
+     "caption": "The new password is the same as the current one.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/new-password-asked-and-refused-06-phone.png",
+     "caption": "The new password is the same as the current one.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists. Built today: the line \"You will be signed out on every device.\" is not on the screen; only a screen reader reads it out.",
    "size": "small",
    "kind": "message"
@@ -281,9 +312,39 @@
      "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-02-computer.png",
      "caption": "The code step of sign-in: six empty boxes for the code and a line that counts down to \"Resend Code\".",
      "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-03-computer.png",
+     "caption": "The code step with the countdown to send the code again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-04-phone.png",
+     "caption": "The code step with the countdown to send the code again.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-05-computer.png",
+     "caption": "The code is too short: \"Enter the 6-digit code.\"",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-06-computer.png",
+     "caption": "No way to get the code was chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-07-computer.png",
+     "caption": "The chosen way is not possible yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-in-code-problems-08-computer.png",
+     "caption": "Codes cannot be sent right now.",
+     "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. More pictures of this part are coming. Built today: the code step says \"We've sent a Code on your Email [email]\" and \"Resend Code in 53 Second\".",
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. Built today: the code step says \"We've sent a Code on your Email [email]\" and \"Resend Code in 53 Second\".",
    "size": "small",
    "kind": "message"
   },
@@ -367,7 +428,48 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-01-computer.png",
+     "caption": "Next was pressed on an empty form: a message under every field.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-02-phone.png",
+     "caption": "Next was pressed on an empty form: a message under every field.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-03-computer.png",
+     "caption": "A mobile number that is too short, a wrong email and terms not accepted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-04-computer.png",
+     "caption": "The account type was not chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-05-computer.png",
+     "caption": "An account with this email already exists.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-06-computer.png",
+     "caption": "Yes or No was not chosen for the Authorised Person.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-07-computer.png",
+     "caption": "The Authorised Person has the same email as the user.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/sign-up-form-messages-08-computer.png",
+     "caption": "The email and mobile number could not be checked: \"Try again\".",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists.",
    "size": "small",
    "kind": "message"
@@ -403,7 +505,48 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-01-phone.png",
+     "caption": "The password rules before the user types.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-02-computer.png",
+     "caption": "Two rules are met and two are not.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-03-computer.png",
+     "caption": "All rules are met, and the eye button shows the password.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-04-computer.png",
+     "caption": "Caps Lock is on.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-05-computer.png",
+     "caption": "The two passwords are not the same.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-06-computer.png",
+     "caption": "More things are missing: one sentence for each.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-07-phone.png",
+     "caption": "More things are missing: one sentence for each.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/password-rule-messages-08-computer.png",
+     "caption": "The password appeared in a data leak.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists. Built today: when several things are missing, the error has one short sentence for each, such as \"Add an upper-case letter. Add a number. Add a symbol.\"",
    "size": "small",
    "kind": "message"
@@ -441,7 +584,48 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-01-computer.png",
+     "caption": "Confirm that the email address is yours.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-02-phone.png",
+     "caption": "Confirm that the email address is yours.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-03-computer.png",
+     "caption": "The link is too old or not right.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-04-computer.png",
+     "caption": "The link was used before.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-05-computer.png",
+     "caption": "The link is not whole.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-06-computer.png",
+     "caption": "It worked: \"Your Account has been Verified\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-07-phone.png",
+     "caption": "It worked: \"Your Account has been Verified\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-pages-08-computer.png",
+     "caption": "It worked, but the email to the Authorised Person was not sent.",
+     "device": "computer"
+    }
+   ],
    "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too. No picture exists.",
    "size": "full"
   },
@@ -480,7 +664,48 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-01-computer.png",
+     "caption": "We know the mail service: \"Go to Gmail\", with the wait before sending again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-02-phone.png",
+     "caption": "We know the mail service: \"Go to Gmail\", with the wait before sending again.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-03-computer.png",
+     "caption": "We do not know the mail service: \"Open your inbox\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-04-phone.png",
+     "caption": "The wait is over: \"Resend\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-05-computer.png",
+     "caption": "A new link was sent.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-06-phone.png",
+     "caption": "On a phone: \"Sending email…\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-07-phone.png",
+     "caption": "On a phone: the message \"Email has been Resent Successfully\".",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/verify-email-send-again-08-phone.png",
+     "caption": "On a phone: the email could not be sent.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists. Built today: \"Sending email…\", \"Email has been Resent Successfully\" and \"We could not send the email. Try again.\" show on phones only. On a computer the page loads again and says \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
    "size": "full"
   },
@@ -508,7 +733,33 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/sign-in-and-sign-up/invitation-existing-account-01-computer.png",
+     "caption": "The invited person already has an account.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/invitation-existing-account-02-phone.png",
+     "caption": "The invited person already has an account.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/invitation-existing-account-03-computer.png",
+     "caption": "The person is already a member.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/invitation-existing-account-04-phone.png",
+     "caption": "The person is already a member.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/sign-in-and-sign-up/invitation-existing-account-05-computer.png",
+     "caption": "The invitation with a very long organisation name.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma draws only the step after this one. No picture exists.",
    "size": "full"
   },

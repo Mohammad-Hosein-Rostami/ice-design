@@ -30,7 +30,31 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The email with the link to register an organisation (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-01-computer.png" alt="The email with the link to register an organisation (plain text today, with no design).">
+
+**The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-02-computer.png" alt="The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).">
+
+**The email with the link to continue the set-up on a computer or tablet (plain text today, with no design).** (phone)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-03-phone.png" alt="The email with the link to continue the set-up on a computer or tablet (plain text today, with no design)." width="300">
+
+**The email that says the Admin Controller is active (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-04-computer.png" alt="The email that says the Admin Controller is active (plain text today, with no design).">
+
+**The email that says the nomination expired (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-05-computer.png" alt="The email that says the nomination expired (plain text today, with no design).">
+
+**The email that says nobody is nominated (plain text today, with no design).** (computer)
+
+<img src="../../pictures/emails-and-notifications/organisation-setup-emails-06-computer.png" alt="The email that says nobody is nominated (plain text today, with no design).">
 
 ---
 <sub>Our list number: MSG-NEW-06</sub>

@@ -33,5 +33,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The other person declined your call, with "Call again".** (computer)
+
+<img src="../../pictures/inside-a-call/someone-declined-01-computer.png" alt="The other person declined your call, with 'Call again'.">
 

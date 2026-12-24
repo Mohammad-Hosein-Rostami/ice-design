@@ -29,7 +29,31 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: the drawn invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Nomination as the Authorised Person.** (computer)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-01-computer.png" alt="Nomination as the Authorised Person.">
+
+**Nomination as an Admin Controller.** (computer)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-02-computer.png" alt="Nomination as an Admin Controller.">
+
+**Nomination as an Admin Controller.** (phone)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-03-phone.png" alt="Nomination as an Admin Controller." width="300">
+
+**Set-up invitation with our own text.** (computer)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-04-computer.png" alt="Set-up invitation with our own text.">
+
+**Set-up invitation with a long text the admin wrote.** (computer)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-05-computer.png" alt="Set-up invitation with a long text the admin wrote.">
+
+**Set-up invitation with a long text the admin wrote.** (phone)
+
+<img src="../../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-06-phone.png" alt="Set-up invitation with a long text the admin wrote." width="300">
 
 ---
 <sub>Our list number: MSG-NEW-03</sub>

@@ -30,7 +30,11 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [First-use page, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
 - [First-use page, second frame, for the difference](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A search in Data Contacts that finds nobody.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-no-results-01-computer.png" alt="A search in Data Contacts that finds nobody.">
 
 ---
 <sub>Our list number: ICE-01.56.12, ICE-01.52.09.05</sub>

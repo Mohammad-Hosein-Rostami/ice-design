@@ -34,5 +34,37 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [The list of rules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-233179)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The password rules before the user types.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-01-phone.png" alt="The password rules before the user types." width="300">
+
+**Two rules are met and two are not.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-02-computer.png" alt="Two rules are met and two are not.">
+
+**All rules are met, and the eye button shows the password.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-03-computer.png" alt="All rules are met, and the eye button shows the password.">
+
+**Caps Lock is on.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-04-computer.png" alt="Caps Lock is on.">
+
+**The two passwords are not the same.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-05-computer.png" alt="The two passwords are not the same.">
+
+**More things are missing: one sentence for each.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-06-computer.png" alt="More things are missing: one sentence for each.">
+
+**More things are missing: one sentence for each.** (phone)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-07-phone.png" alt="More things are missing: one sentence for each." width="300">
+
+**The password appeared in a data leak.** (computer)
+
+<img src="../../pictures/sign-in-and-sign-up/password-rule-messages-08-computer.png" alt="The password appeared in a data leak.">
 

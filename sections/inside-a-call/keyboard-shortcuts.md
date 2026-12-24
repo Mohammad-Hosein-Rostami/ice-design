@@ -27,5 +27,9 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - People find this window only by pressing "?". Should the More menu also have a line for it?
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The window with the keyboard shortcuts of a call.** (computer)
+
+<img src="../../pictures/inside-a-call/keyboard-shortcuts-01-computer.png" alt="The window with the keyboard shortcuts of a call.">
 

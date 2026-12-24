@@ -36,7 +36,35 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Invitation card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6998-210428)
 - [Verify email for a Nomad, in the flow for removed staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9194-123581)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Verify your email, for a Nomad.** (computer)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-01-computer.png" alt="Verify your email, for a Nomad.">
+
+**Verify your email, for a Nomad.** (phone)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-02-phone.png" alt="Verify your email, for a Nomad." width="300">
+
+**Invitation for a new person: "Create Account".** (computer)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-03-computer.png" alt="Invitation for a new person: 'Create Account'.">
+
+**Invitation for a new person: "Create Account".** (phone)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-04-phone.png" alt="Invitation for a new person: 'Create Account'." width="300">
+
+**Invitation for a person who has an account: "Confirm".** (computer)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-05-computer.png" alt="Invitation for a person who has an account: 'Confirm'.">
+
+**Invitation when we do not know if the person has an account: "Accept Invitation".** (computer)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-06-computer.png" alt="Invitation when we do not know if the person has an account: 'Accept Invitation'.">
+
+**Invitation without a role: the title ends after "within the ICE Platform".** (computer)
+
+<img src="../../pictures/emails-and-notifications/verify-and-invitation-emails-07-computer.png" alt="Invitation without a role: the title ends after 'within the ICE Platform'.">
 
 ---
 <sub>Our list number: MSG-NEW-02</sub>

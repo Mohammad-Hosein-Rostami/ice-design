@@ -30,5 +30,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**You let a waiting person in.** (computer)
+
+<img src="../../pictures/inside-a-call/messages-after-host-actions-01-computer.png" alt="You let a waiting person in.">
 

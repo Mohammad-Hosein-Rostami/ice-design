@@ -88,7 +88,9 @@ You called someone and wait in the call. A small notice says that they declined 
 - Group: "... and 1 other declined" and "... and 2 others declined"
 - The phone layout, full width
 
-*Built. The picture is still to come.*
+**The other person declined your call, with "Call again".** (computer)
+
+<img src="../pictures/inside-a-call/someone-declined-01-computer.png" alt="The other person declined your call, with 'Call again'.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/someone-declined.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Someone%20declined%20your%20call%2C%20or%20is%20busy&part=Someone%20declined%20your%20call%2C%20or%20is%20busy)</sub>
 
@@ -100,7 +102,9 @@ You are in a call and another person calls you. A small notice lets you decline,
 - The short form, because the notice must be small
 - The phone layout, full width
 
-*Built. The picture is still to come.*
+**Someone calls while you are in a call.** (computer)
+
+<img src="../pictures/inside-a-call/second-call-01-computer.png" alt="Someone calls while you are in a call.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/second-call.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Someone%20calls%20while%20you%20are%20in%20a%20call&part=Someone%20calls%20while%20you%20are%20in%20a%20call)</sub>
 
@@ -129,7 +133,13 @@ A notice while the connection comes back. If your screen share stopped meanwhile
 - The videos while the connection is away
 - Both notices on a phone
 
-*Built. The picture is still to come.*
+**The line dropped: "Reconnecting to Call…" over the videos.** (computer)
+
+<img src="../pictures/inside-a-call/reconnecting-banner-01-computer.png" alt="The line dropped: 'Reconnecting to Call…' over the videos.">
+
+**Your screen share stopped while reconnecting, with "Resume sharing".** (computer)
+
+<img src="../pictures/inside-a-call/reconnecting-banner-02-computer.png" alt="Your screen share stopped while reconnecting, with 'Resume sharing'.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/reconnecting-banner.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Reconnecting%20to%20the%20call&part=ICE-01.22.02.25%20Reconnecting%20to%20the%20call)</sub>
 
@@ -158,7 +168,9 @@ You plug in a headset, pull it out, or another program takes the camera. A short
 - "Speaker Switch Failed"
 - Two of them at once, because a headset is a microphone and a speaker
 
-*Built. The picture is still to come.*
+**A headset was plugged in: the microphone and the speaker change together.** (computer)
+
+<img src="../pictures/inside-a-call/device-messages-01-computer.png" alt="A headset was plugged in: the microphone and the speaker change together.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/device-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20microphone%2C%20camera%20or%20speaker%20changed&part=Messages%3A%20microphone%2C%20camera%20or%20speaker%20changed)</sub>
 
@@ -173,7 +185,9 @@ You speak but your microphone is off, or your microphone sends a lot of noise. A
 
 - What should the two texts be, and should the first one have an "Unmute" button?
 
-*Built. The picture is still to come.*
+**You talk while your microphone is off.** (computer)
+
+<img src="../pictures/inside-a-call/talking-while-muted-01-computer.png" alt="You talk while your microphone is off.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/talking-while-muted.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20you%20talk%20while%20muted%2C%20noisy%20microphone&part=Messages%3A%20you%20talk%20while%20muted%2C%20noisy%20microphone)</sub>
 
@@ -234,7 +248,13 @@ The call room does not open, or the connection ends for good. A short message sa
 
 - "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?
 
-*Built. The picture is still to come.*
+**You may not enter this call.** (computer)
+
+<img src="../pictures/inside-a-call/could-not-enter-the-call-01-computer.png" alt="You may not enter this call.">
+
+**The page could not reach the call.** (computer)
+
+<img src="../pictures/inside-a-call/could-not-enter-the-call-02-computer.png" alt="The page could not reach the call.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/could-not-enter-the-call.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20you%20could%20not%20enter%20the%20call&part=ICE-01.53.07%20Messages%3A%20you%20could%20not%20enter%20the%20call)</sub>
 
@@ -270,7 +290,9 @@ The host presses a button in the people list or the waiting room. A short messag
 - Meeting: "Meeting Locked", "Meeting Unlocked"
 - Any of them did not work: "Action failed. Please try again."
 
-*Built. The picture is still to come.*
+**You let a waiting person in.** (computer)
+
+<img src="../pictures/inside-a-call/messages-after-host-actions-01-computer.png" alt="You let a waiting person in.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/messages-after-host-actions.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%20after%20a%20host%27s%20action&part=Messages%20after%20a%20host%27s%20action)</sub>
 
@@ -284,7 +306,9 @@ You press "Share Screen" and it does not start. A short message says why.
 - "Screen Share Failed"
 - You are not allowed to share in this call
 
-*Built. The picture is still to come.*
+**The browser or the computer does not allow sharing.** (computer)
+
+<img src="../pictures/inside-a-call/screen-share-could-not-start-01-computer.png" alt="The browser or the computer does not allow sharing.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/screen-share-could-not-start.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Screen%20share%20could%20not%20start&part=Screen%20share%20could%20not%20start)</sub>
 
@@ -345,7 +369,9 @@ The host closes the meeting to new people, from the menu at the top of the peopl
 - The messages "Meeting Locked" and "Meeting Unlocked"
 - The phone layout
 
-*Built. The picture is still to come.*
+**"Lock the meeting" in the menu at the top of the people list.** (computer)
+
+<img src="../pictures/inside-a-call/lock-the-meeting-01-computer.png" alt="'Lock the meeting' in the menu at the top of the people list.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/lock-the-meeting.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Lock%20and%20unlock%20a%20meeting&part=ICE-01.22.02.18%20Lock%20and%20unlock%20a%20meeting)</sub>
 
@@ -361,7 +387,17 @@ The bar at the bottom has microphone, camera, share screen, reactions, people, c
 - The place of the chat button, which is empty now
 - The bar on a phone
 
-*Built. The picture is still to come.*
+**The bar with the microphone and the camera off.** (computer)
+
+<img src="../pictures/inside-a-call/call-buttons-bar-01-computer.png" alt="The bar with the microphone and the camera off.">
+
+**The bar with the microphone and the camera on.** (computer)
+
+<img src="../pictures/inside-a-call/call-buttons-bar-02-computer.png" alt="The bar with the microphone and the camera on.">
+
+**You share your screen: the share button is on.** (computer)
+
+<img src="../pictures/inside-a-call/call-buttons-bar-03-computer.png" alt="You share your screen: the share button is on.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/call-buttons-bar.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=The%20buttons%20under%20the%20call%3A%20microphone%20and%20camera%20colours&part=The%20buttons%20under%20the%20call%3A%20microphone%20and%20camera%20colours)</sub>
 
@@ -388,7 +424,13 @@ A choice in the call's More menu that stops all video, for a weak connection.
 - The camera button switched off, with "Camera is off while audio only is on"
 - The call while audio only is on: pictures in place of all videos
 
-*Built. The picture is still to come.*
+**Audio only is on: pictures in place of all videos.** (computer)
+
+<img src="../pictures/inside-a-call/audio-only-01-computer.png" alt="Audio only is on: pictures in place of all videos.">
+
+**The camera button is off, and says why under the pointer.** (computer)
+
+<img src="../pictures/inside-a-call/audio-only-02-computer.png" alt="The camera button is off, and says why under the pointer.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/audio-only.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Audio%20only&part=ICE-01.22.02.13%20Audio%20only)</sub>
 
@@ -404,6 +446,8 @@ Press "?" during a call. A small window lists the keys.
 
 - People find this window only by pressing "?". Should the More menu also have a line for it?
 
-*Built. The picture is still to come.*
+**The window with the keyboard shortcuts of a call.** (computer)
+
+<img src="../pictures/inside-a-call/keyboard-shortcuts-01-computer.png" alt="The window with the keyboard shortcuts of a call.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/keyboard-shortcuts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Keyboard%20shortcuts%20in%20a%20call&part=Keyboard%20shortcuts%20in%20a%20call)</sub>
