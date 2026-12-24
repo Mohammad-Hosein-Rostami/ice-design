@@ -10,7 +10,7 @@ In ICE Email, a person deletes one or more drafts from the Drafts list. A small 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20delete%20a%20draft&part=ICE-01.54.21%20Email%3A%20delete%20a%20draft)
 
-> Today a draft can only be thrown away from inside the writing page, with "Discard Draft". After that "Draft discarded" shows. The texts for the list are not written yet.
+> Today a draft can only be thrown away from inside the writing page, with "Discard Draft". After that "Draft discarded" shows. The planned texts are ours.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
@@ -21,6 +21,10 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - The question before deleting, for one draft and for several
 - The short message (toast) after
 - The draft could not be deleted
+- Planned, the question for one: "Are You sure You want to Delete this Draft? It cannot be brought back."
+- Planned, for several: "Are You sure You want to Delete these Drafts? They cannot be brought back."
+- Planned, short messages after: "Draft discarded", "Drafts discarded"
+- Planned, when it stops half way: "Some drafts were deleted. The others are still selected."
 
 ## Rules the design must follow
 
@@ -41,4 +45,4 @@ Small: small windows that ask something. It is also on the [quick check page](..
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.54.21, ICE-01.54.04</sub>
+<sub>Our list number: ICE-01.54.21, ICE-01.54.04, ICE-01.54.04.01</sub>

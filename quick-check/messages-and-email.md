@@ -47,18 +47,19 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-writing-dialogs.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20dialogs%20while%20writing&part=ICE-01.54.20%20Email%3A%20dialogs%20while%20writing)</sub>
 
-### 2. Email: questions for several mails
+### 2. Email: questions and menu entries for several mails
 
 **🟡 Partly from Figma: the states listed here are ours**
 
-In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours.
+In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours. A few entries in the menu of the list are ours too.
 
 - Planned: "Are You sure You want to Move these Emails to Spam?"
 - Planned: "Are You sure You want to Move these emails to Inbox?"
 - Planned: "Are You sure You want to Delete these Emails?"
 - Planned: "Are You sure You want to Delete these emails Permanently?"
 - Planned: the same question to Inbox when mails come back from the Deleted folder; you drew it from Spam only
-- Planned: "Flag" and "Remove Flag" in the three-dot menu of the list, after your entries
+- Planned, more entries in your three-dot menu of the list, because people have them today. Inbox: "Flag" and "Remove Flag". Sent: "Mark as Read", "Flag" and "Remove Flag"
+- Planned, the same in Flagged: "Mark as Read", "Mark as Unread", "Move to Spam" and "Remove Flag". In Deleted: "Move to Inbox"
 
 **We ask you:**
 
@@ -66,7 +67,7 @@ In ICE Email, a small question comes before mails are moved or deleted. You drew
 
 *Not built yet, so there is no picture.*
 
-<sub>[Rules and Figma links](../sections/messages-and-email/email-questions-for-several.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20questions%20for%20several%20mails&part=ICE-01.54.04.02%20Email%3A%20questions%20for%20several%20mails)</sub>
+<sub>[Rules and Figma links](../sections/messages-and-email/email-questions-for-several.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20questions%20and%20menu%20entries%20for%20several%20mails&part=ICE-01.54.04.02%20Email%3A%20questions%20and%20menu%20entries%20for%20several%20mails)</sub>
 
 ### 3. Email: delete a draft
 
@@ -79,6 +80,10 @@ In ICE Email, a person deletes one or more drafts from the Drafts list. A small 
 - The question before deleting, for one draft and for several
 - The short message (toast) after
 - The draft could not be deleted
+- Planned, the question for one: "Are You sure You want to Delete this Draft? It cannot be brought back."
+- Planned, for several: "Are You sure You want to Delete these Drafts? They cannot be brought back."
+- Planned, short messages after: "Draft discarded", "Drafts discarded"
+- Planned, when it stops half way: "Some drafts were deleted. The others are still selected."
 
 *Not built yet, so there is no picture.*
 

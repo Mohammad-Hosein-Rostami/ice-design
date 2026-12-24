@@ -10,7 +10,7 @@
 | [Email: error messages](email-errors.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Email: moving through a long list](email-long-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 2 |
 | [Email: dialogs while writing](email-writing-dialogs.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
-| [Email: questions for several mails](email-questions-for-several.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Not built yet | yes |  |
+| [Email: questions and menu entries for several mails](email-questions-for-several.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Not built yet | yes |  |
 | [Email: delete a draft](email-delete-draft.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
 | [Email on phones and tablets](email-on-phones.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
 | [Email: empty and loading](email-empty-and-loading.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |

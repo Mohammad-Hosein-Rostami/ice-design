@@ -379,8 +379,8 @@
   {
    "id": "ICE-01.54.04.02",
    "slug": "email-questions-for-several",
-   "title": "Email: questions for several mails",
-   "what": "In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours.",
+   "title": "Email: questions and menu entries for several mails",
+   "what": "In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours. A few entries in the menu of the list are ours too.",
    "state": "not-built",
    "origin": "partly",
    "need": "approve",
@@ -391,11 +391,13 @@
     "Planned: \"Are You sure You want to Delete these Emails?\"",
     "Planned: \"Are You sure You want to Delete these emails Permanently?\"",
     "Planned: the same question to Inbox when mails come back from the Deleted folder; you drew it from Spam only",
-    "Planned: \"Flag\" and \"Remove Flag\" in the three-dot menu of the list, after your entries"
+    "Planned, more entries in your three-dot menu of the list, because people have them today. Inbox: \"Flag\" and \"Remove Flag\". Sent: \"Mark as Read\", \"Flag\" and \"Remove Flag\"",
+    "Planned, the same in Flagged: \"Mark as Read\", \"Mark as Unread\", \"Move to Spam\" and \"Remove Flag\". In Deleted: \"Move to Inbox\""
    ],
    "rules": [
     "Your words are used for one mail, with the button \"Move to Spam\", \"Move to Inbox\" or \"Delete\", and \"Cancel\".",
-    "The question does not close while the mails are being moved or deleted."
+    "The question does not close while the mails are being moved or deleted.",
+    "Delete stays the last entry of the menu in every folder."
    ],
    "figma": [
     {
@@ -429,7 +431,8 @@
   {
    "id": "ICE-01.54.21",
    "also": [
-    "ICE-01.54.04"
+    "ICE-01.54.04",
+    "ICE-01.54.04.01"
    ],
    "slug": "email-delete-draft",
    "title": "Email: delete a draft",
@@ -443,7 +446,11 @@
     "Several drafts selected, with Delete",
     "The question before deleting, for one draft and for several",
     "The short message (toast) after",
-    "The draft could not be deleted"
+    "The draft could not be deleted",
+    "Planned, the question for one: \"Are You sure You want to Delete this Draft? It cannot be brought back.\"",
+    "Planned, for several: \"Are You sure You want to Delete these Drafts? They cannot be brought back.\"",
+    "Planned, short messages after: \"Draft discarded\", \"Drafts discarded\"",
+    "Planned, when it stops half way: \"Some drafts were deleted. The others are still selected.\""
    ],
    "rules": [
     "A draft can be deleted from the list, without opening it.",
@@ -485,7 +492,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Today a draft can only be thrown away from inside the writing page, with \"Discard Draft\". After that \"Draft discarded\" shows. The texts for the list are not written yet.",
+   "note": "Today a draft can only be thrown away from inside the writing page, with \"Discard Draft\". After that \"Draft discarded\" shows. The planned texts are ours.",
    "size": "small",
    "kind": "question"
   },
