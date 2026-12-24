@@ -32,7 +32,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-missed-and-refused-calls-01-computer.png" alt="A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.">
+
+**Several refused calls in one row, and the same notices when we do not know the name.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-missed-and-refused-calls-02-computer.png" alt="Several refused calls in one row, and the same notices when we do not know the name.">
 
 ---
 <sub>Our list number: MSG-NEW-11</sub>

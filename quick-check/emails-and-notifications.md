@@ -232,7 +232,17 @@ The bell tells a person when something changes between them and an organisation:
 - "Membership Removed": "You were removed from [organisation]. Reason: [reason]"
 - The message after "View Invitation": "Check your email to view and accept the invitation."
 
-*Built. The picture is still to come.*
+**Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with "View Invitation".** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-01-computer.png" alt="Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with 'View Invitation'.">
+
+**Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-02-computer.png" alt="Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.">
+
+**The message after "View Invitation": check your email to view and accept the invitation.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-03-computer.png" alt="The message after 'View Invitation': check your email to view and accept the invitation.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-membership.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20your%20membership&part=MSG-NEW-08%20Bell%3A%20your%20membership)</sub>
 
@@ -265,7 +275,9 @@ The bell tells a person that something new arrived: a chat message, an email ins
 
 - Should the row for an email say who sent it? Today it does not.
 
-*Built. The picture is still to come.*
+**One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-messages-files-support-01-computer.png" alt="One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-messages-files-support.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20messages%2C%20emails%20and%20support&part=MSG-NEW-09%20Bell%3A%20messages%2C%20emails%20and%20support)</sub>
 
@@ -287,7 +299,13 @@ People in ICE share contact cards. The bell tells a person about new requests an
 - Figma draws "Request declined 😐" with another face, and "Emma had decline your request". We corrected the grammar and used 🙁. Which face do you want?
 - "Reciprocal Card Sharing Declined" is long and stiff. Is there a friendlier title?
 
-*Built. The picture is still to come.*
+**What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-contact-cards-01-computer.png" alt="What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.">
+
+**The same card notices when we do not know the name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-contact-cards-02-computer.png" alt="The same card notices when we do not know the name.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-contact-cards.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20contact%20cards&part=MSG-NEW-10%20Bell%3A%20contact%20cards)</sub>
 
@@ -311,7 +329,13 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 
 - Should "Group Deleted" say the name of the group? Today it does not.
 
-*Built. The picture is still to come.*
+**Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-groups-01-computer.png" alt="Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.">
+
+**A group was deleted: the row gives no name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-groups-02-computer.png" alt="A group was deleted: the row gives no name.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-groups.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20groups&part=ICE-01.57.09%20Bell%3A%20groups)</sub>
 
@@ -328,7 +352,13 @@ An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and 
 - Several in one row: "Declined [number] times, the latest by [name]" and "Not taken [number] times, the latest by [name]"
 - With no name: "You missed an ICE Call" and "Times your call was turned down: [number]"
 
-*Built. The picture is still to come.*
+**A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-missed-and-refused-calls-01-computer.png" alt="A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.">
+
+**Several refused calls in one row, and the same notices when we do not know the name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-missed-and-refused-calls-02-computer.png" alt="Several refused calls in one row, and the same notices when we do not know the name.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-missed-and-refused-calls.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20missed%20and%20refused%20calls&part=MSG-NEW-11%20Bell%3A%20missed%20and%20refused%20calls)</sub>
 
@@ -361,7 +391,9 @@ The bell tells a person about a planned ICE Call: an invitation, a change, a rem
 - Figma writes "Marry had invited you to a meeting"; we corrected it to "has invited you". Is that right for you?
 - Should the rows show the name and the time of the call? Today they do not, so a person must open them to know which call it is.
 
-*Built. The picture is still to come.*
+**A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-calendar-and-scheduled-calls-01-computer.png" alt="A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.">
 
 <sub>[Rules and Figma links](../sections/emails-and-notifications/bell-calendar-and-scheduled-calls.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20scheduled%20calls%20and%20calendar%20reminders&part=ICE-01.53.24%20Bell%3A%20scheduled%20calls%20and%20calendar%20reminders)</sub>
 

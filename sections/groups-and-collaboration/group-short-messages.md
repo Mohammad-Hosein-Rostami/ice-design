@@ -58,7 +58,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - ["You have Joined the Group". Ours is the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-459389)
 - ["You have Re-Applied". Ours is almost the same](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23766-478065)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A short message says that the person joined an open group.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-short-messages-01-computer.png" alt="A short message says that the person joined an open group.">
+
+**An orange message after the person says no to an invitation.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-short-messages-02-computer.png" alt="An orange message after the person says no to an invitation.">
+
+**An orange message after the admin says no to a request.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-short-messages-03-computer.png" alt="An orange message after the admin says no to a request.">
+
+**A short message says that the new group is made and the invitations are sent.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-short-messages-04-computer.png" alt="A short message says that the new group is made and the invitations are sent.">
 
 ---
 <sub>Our list number: GROUP-NEW-01</sub>

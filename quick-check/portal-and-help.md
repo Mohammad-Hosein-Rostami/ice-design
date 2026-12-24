@@ -123,7 +123,13 @@ What a person sees when they open a page and it does not arrive, for example on 
 
 - Should this look the same as the crash page, with other words, or calmer, because only the connection failed?
 
-*Built. The picture is still to come.*
+**The page when a part of ICE did not arrive. Today it has no header or side menu.** (computer)
+
+<img src="../pictures/portal-and-help/part-did-not-load-01-computer.png" alt="The page when a part of ICE did not arrive. Today it has no header or side menu.">
+
+**The same message on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/part-did-not-load-02-phone.png" alt="The same message on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/portal-and-help/part-did-not-load.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20part%20of%20ICE%20did%20not%20load&part=ICE-01.62.11%20A%20part%20of%20ICE%20did%20not%20load)</sub>
 
@@ -194,7 +200,9 @@ A page that will list the outside services an account can connect to. For now it
 - Later: the list of services, each marked "coming soon" until it works
 - Texts today: "Integrations is coming soon"; "We're working on it. You'll find it here when it's ready."
 
-*Built. The picture is still to come.*
+**The Integrations page today.** (computer)
+
+<img src="../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
 
 <sub>[Rules and Figma links](../sections/portal-and-help/integrations-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Integrations%20page%20%28coming%20soon%29&part=ICE-01.22.05%20Integrations%20page%20%28coming%20soon%29)</sub>
 
@@ -211,7 +219,13 @@ A page behind the AI Network tile in the apps menu. For now it only says it is c
 
 - What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond "coming soon" until this is known.
 
-*Built. The picture is still to come.*
+**The AI Network page today.** (computer)
+
+<img src="../pictures/portal-and-help/ai-network-coming-soon-01-computer.png" alt="The AI Network page today.">
+
+**The page on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/ai-network-coming-soon-02-phone.png" alt="The page on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/portal-and-help/ai-network-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=AI%20Network%20page%20%28coming%20soon%29&part=ICE-01.22.06%20AI%20Network%20page%20%28coming%20soon%29)</sub>
 
@@ -296,6 +310,14 @@ Three small parts around the contact card on My Hub: a side panel to choose a pr
 **The Settings tab of the contact card: how the person wants to be contacted.** (computer)
 
 <img src="../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
+
+**The contact card while it loads.** (computer)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-02-computer.png" alt="The contact card while it loads.">
+
+**The same tab on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-03-phone.png" alt="The same tab on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/portal-and-help/avatar-and-card-extras.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading&part=ICE-01.22.15%20Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading)</sub>
 

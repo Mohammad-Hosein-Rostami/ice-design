@@ -43,7 +43,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Written rules for group activity](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-groups-01-computer.png" alt="Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.">
+
+**A group was deleted: the row gives no name.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-groups-02-computer.png" alt="A group was deleted: the row gives no name.">
 
 ---
 <sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39</sub>

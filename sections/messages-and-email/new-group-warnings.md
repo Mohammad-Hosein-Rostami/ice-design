@@ -33,7 +33,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [After success: "New Group Created Successfully"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379)
 - [Picture of the group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Only one person is picked: a group needs at least two.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-warnings-01-computer.png" alt="Only one person is picked: a group needs at least two.">
+
+**The drawer is closed before the group is made.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-warnings-02-computer.png" alt="The drawer is closed before the group is made.">
 
 ---
 <sub>Our list number: ICE-01.55.24</sub>

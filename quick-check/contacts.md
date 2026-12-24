@@ -645,6 +645,10 @@ In the card holder (the cards other people shared with you), a click on a person
 
 <img src="../pictures/contacts/holder-card-loading-03-computer.png" alt="A card from your card holder could not load.">
 
+**A card of a person who is no longer on ICE.** (computer)
+
+<img src="../pictures/contacts/holder-card-loading-04-computer.png" alt="A card of a person who is no longer on ICE.">
+
 <sub>[Rules and Figma links](../sections/contacts/holder-card-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20holder%3A%20one%20person%27s%20cards%20are%20loading&part=ICE-01.52.33%20Card%20holder%3A%20one%20person%27s%20cards%20are%20loading)</sub>
 
 ### 25. My QR code: loading, failed and too old

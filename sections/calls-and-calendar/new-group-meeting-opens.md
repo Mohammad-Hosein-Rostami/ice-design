@@ -31,5 +31,13 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [New Group Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1903-153517)
 - [The same drawer, a second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447244)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The group is made, and New Group Meeting opens with its name and people.** (computer)
+
+<img src="../../pictures/calls-and-calendar/new-group-meeting-opens-01-computer.png" alt="The group is made, and New Group Meeting opens with its name and people.">
+
+**The group could not be made: a short message, and the drawer stays open.** (computer)
+
+<img src="../../pictures/calls-and-calendar/new-group-meeting-opens-02-computer.png" alt="The group could not be made: a short message, and the drawer stays open.">
 

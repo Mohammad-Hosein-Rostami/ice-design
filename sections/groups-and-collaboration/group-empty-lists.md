@@ -47,7 +47,19 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - ["No Groups Joined"](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2200-720416)
 - [Phone app: an empty group page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A search in all groups found nothing.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-empty-lists-01-computer.png" alt="A search in all groups found nothing.">
+
+**The group has no current announcements.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-empty-lists-02-computer.png" alt="The group has no current announcements.">
+
+**My Group Holder with no joined groups, on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-empty-lists-03-phone.png" alt="My Group Holder with no joined groups, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.06, ICE-01.57.06.02, ICE-01.57.06.03, ICE-01.57.08.09</sub>

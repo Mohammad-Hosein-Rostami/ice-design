@@ -34,7 +34,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/nomad-empty-collaboration-01-computer.png",
+     "caption": "A Nomad opens Collaboration Groups and sees that the page is coming soon.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/nomad-empty-collaboration-02-phone.png",
+     "caption": "The same page on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: after the setup, Collaboration is the only zone a Nomad has, and a page that is not ready says \"This page is coming soon\". Figma has no frame for this page.",
    "size": "small",
    "kind": "state"
@@ -82,7 +93,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-states-01-computer.png",
+     "caption": "The Overview waits for its counts, with grey shapes in the cards.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-states-02-computer.png",
+     "caption": "The Overview could not load, and the person can try again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-states-03-computer.png",
+     "caption": "After too many tries, \"Try again\" is grey until the waiting time is over.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-states-04-phone.png",
+     "caption": "Data Contacts could not load on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.49.04"
@@ -158,7 +190,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-list-states-01-computer.png",
+     "caption": "All groups are loading, with grey card shapes.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-list-states-02-computer.png",
+     "caption": "The page of one group is loading, with grey shapes.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-list-states-03-computer.png",
+     "caption": "The people to choose for a new group are loading, with grey rows.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-list-states-04-computer.png",
+     "caption": "The marks on the cards, with the help text \"Closed Group\" under the mouse.",
+     "device": "computer"
+    }
+   ],
    "note": "Correction: Figma does draw the mark for a hidden group. It is the small ghost on the card \"Nanomedicine Lab\" in the frame \"My Groups, second frame\". Only the three help texts are ours. Loading and refreshing are built. When more groups cannot load, the error takes the place of the groups already on the page today. The groups must stay, with the message under them; that is not built yet.",
    "size": "small",
    "kind": "state"
@@ -296,7 +349,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-delete-01-computer.png",
+     "caption": "The person is asked before the group is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-delete-02-computer.png",
+     "caption": "The Delete button waits while the group is being deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-delete-03-computer.png",
+     "caption": "A short message says that the group is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-delete-04-phone.png",
+     "caption": "The same question on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours.",
    "size": "small",
    "kind": "question",
@@ -357,7 +431,23 @@
    "questions": [
     "Two of your frames disagree about a closed group: one shows \"Group Locked\", the other \"Request to Join\". Which one is current? \"Group Locked\" means nobody can ask to join. \"Request to Join\" lets them ask."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-join-button-01-computer.png",
+     "caption": "Open groups show \"Join Group\" and closed groups show \"Request to Join\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-join-button-02-computer.png",
+     "caption": "The panel of a closed group has the button \"Request to Join\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-join-button-03-phone.png",
+     "caption": "The join buttons on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Built today: \"Join Group\", \"Request to Join\" and \"Joined\". A join button still shows on groups the person is already in, asked to join or is invited to; that is being changed. \"Request Sent\" and \"Group Locked\" are in Figma but do not show yet. \"View Group\" and \"View Invitation\" are our own words. Open for the product owner: does a person enter an open group at once or after a yes from its owner, and is a closed group by invitation only?",
    "size": "small",
    "kind": "detail"
@@ -453,7 +543,28 @@
    "questions": [
     "Please check our short words against yours. Are they fine as they are?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-short-messages-01-computer.png",
+     "caption": "A short message says that the person joined an open group.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-short-messages-02-computer.png",
+     "caption": "An orange message after the person says no to an invitation.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-short-messages-03-computer.png",
+     "caption": "An orange message after the admin says no to a request.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-short-messages-04-computer.png",
+     "caption": "A short message says that the new group is made and the invitations are sent.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the person who makes a new group gets no notice about it in the bell. We found no frame for joining an open group, asking to join, or saying no to an invitation. \"Invitations Sent to the New Members\" does not show yet.",
    "size": "small",
    "kind": "message"
@@ -497,7 +608,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-errors-01-computer.png",
+     "caption": "The person has no access to this group.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-errors-02-computer.png",
+     "caption": "The groups could not load, and the person can try again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-errors-03-computer.png",
+     "caption": "The server found a mistake in the group name and the form marks it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-errors-04-phone.png",
+     "caption": "There is no connection, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "All of this is our own design; we found no frame for it. \"Something went wrong\" says little; please suggest better words.",
    "also": [
     "ICE-01.57.36"
@@ -578,7 +710,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-empty-lists-01-computer.png",
+     "caption": "A search in all groups found nothing.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-empty-lists-02-computer.png",
+     "caption": "The group has no current announcements.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-empty-lists-03-phone.png",
+     "caption": "My Group Holder with no joined groups, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.",
    "size": "small",
    "kind": "state",
@@ -626,7 +774,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-grid-and-list-01-computer.png",
+     "caption": "New Requests as a list, one person in each row.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-grid-and-list-02-computer.png",
+     "caption": "New Requests as cards in a grid.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-grid-and-list-03-phone.png",
+     "caption": "On a phone the switch is gone and only cards show.",
+     "device": "phone"
+    }
+   ],
    "note": "The switch itself is drawn. Only the row for a group is missing.",
    "size": "small",
    "kind": "detail"
@@ -668,7 +832,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-panel-not-a-member-01-computer.png",
+     "caption": "The panel of a closed group for a person outside it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-panel-not-a-member-02-computer.png",
+     "caption": "An open group does not show its members to a person outside it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-panel-not-a-member-03-computer.png",
+     "caption": "When the members load, the panel has the tabs Details and Members.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-panel-not-a-member-04-phone.png",
+     "caption": "The panel of a closed group on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Our choice so far: a person outside the group sees the details, and the Members tab is hidden for them. Figma shows them the Members tab too. Today the panel says \"You do not have access to this Group\" in place of the details; that changes. Open for the product owner: may a person see who is in an open group before joining?",
    "size": "full"
   },
@@ -720,7 +905,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-category-01-computer.png",
+     "caption": "The list to choose a category, with New Category, Edit and Delete beside it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-category-02-computer.png",
+     "caption": "The window to make a new category.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-category-03-computer.png",
+     "caption": "The person is asked before a category is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-category-04-computer.png",
+     "caption": "A short message says that the category is deleted.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma has a panel with recommended symbols, emoji and \"Choose a Symbol\", and opens it from the messages of the group. Ours is a list and a small window with four symbols. The question if a category is the same as a topic is in the part \"Groups: topics in a group chat\" of the Messages section.",
    "size": "full"
   },
@@ -823,7 +1029,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-shared-media-01-computer.png",
+     "caption": "The files of a group, with the filter open.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-shared-media-02-computer.png",
+     "caption": "The person is asked before a file is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-shared-media-03-computer.png",
+     "caption": "A member who is not an admin can only download files.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-shared-media-04-phone.png",
+     "caption": "Shared Media on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma has small pictures, readable sizes, a viewer and an upload window. Ours shows plain rows of text today and will follow Figma. Only the states above are missing there. Open for the product owner: may every member upload? The plan says yes.",
    "size": "full"
   },
@@ -860,7 +1087,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-picture-01-computer.png",
+     "caption": "A new group has no picture yet and shows \"Add Group Image\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-picture-02-computer.png",
+     "caption": "The person chooses to upload a new image or remove the image.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-picture-03-computer.png",
+     "caption": "The Save Changes button waits while the new picture goes up.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-picture-04-phone.png",
+     "caption": "The same choice on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: who can rename the group can change its picture, and the size is only advice. The Messages section has the same window for a chat group, in \"Messages: warnings while making a new group\". One drawing serves both.",
    "size": "full"
   },
@@ -921,7 +1169,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-edit-members-01-computer.png",
+     "caption": "The menu of a member in the edit panel has only \"Remove\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-edit-members-02-computer.png",
+     "caption": "The person chooses new members for a group that exists.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-edit-members-03-computer.png",
+     "caption": "In a new group, the menu of a member has \"Set as Admin\" and \"Remove\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-edit-members-04-phone.png",
+     "caption": "The members in the edit panel on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Decided: only the owner makes admins.",
    "size": "full",
    "also": [
@@ -981,7 +1250,28 @@
     "Should the card tell the person that it goes away after 7 days? With a line they know why it is gone. Without it the card stays simpler.",
     "What is \"Re-Apply\" on a waiting card for, when the request has no answer yet? If it sends the request again, we add it. If not, we leave it out."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/group-holder-cards-01-computer.png",
+     "caption": "Waiting cards show the date of the request and \"Cancel Request\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-holder-cards-02-computer.png",
+     "caption": "Declined cards show the date and the button to apply again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-holder-cards-03-computer.png",
+     "caption": "Joined cards show the date when the person joined.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/group-holder-cards-04-phone.png",
+     "caption": "Waiting cards on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma has \"Re-Apply\" on a waiting card. Ours has only \"Cancel Request\" there. The two planned times still wait for a final yes from the product owner.",
    "size": "full"
   },
@@ -1036,7 +1326,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-overview-01-computer.png",
+     "caption": "The Overview with its tabs, the timeline and eight counts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-overview-02-computer.png",
+     "caption": "The person picks a custom range for the counts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-overview-03-computer.png",
+     "caption": "A person who sees only their own figures gets the same page, counting one person.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-overview-04-phone.png",
+     "caption": "The Overview on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Our page and your page are different. Figma has the tabs \"Statistics\" and \"Analytics\" and nine cards: Total, New and Deleted Data Contacts, My Card Holder, Accepted, Pending, New Requests, Declined and You Declined. Each has an eye that opens its list and a mark for up or down. Figma also has lists to pick the organisation, the menu section and the members. Our choice so far: plain counts at launch, with no trends and no Analytics. Open for the product owner: which page leads, ours or the one in Figma? Please wait for that answer before you draw.",
    "size": "full"
   },
@@ -1070,7 +1381,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-whose-card-01-computer.png",
+     "caption": "Each card shows whose card it is, or \"Unknown member\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-whose-card-02-computer.png",
+     "caption": "The owner of each card in the list view.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-whose-card-03-computer.png",
+     "caption": "The table of data contacts has a column with the owner, and \"You\" for the person's own.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-whose-card-04-phone.png",
+     "caption": "The owner on the cards on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Our choice so far: managers see the records of their organisation, with the name of the owner on each. Figma has no frame for that.",
    "size": "full"
   },
@@ -1109,7 +1441,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-report-tab-01-computer.png",
+     "caption": "The Report tab counts incidents for each year group, with one year open.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-report-tab-02-computer.png",
+     "caption": "The report is loading.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-report-tab-03-computer.png",
+     "caption": "The report has no rows.",
+     "device": "computer"
+    }
+   ],
    "note": "Your note says no report is needed in phase 1, so nothing needs a new design now. We hide the tab outside schools. The states without rows and while loading have no frame.",
    "size": "full"
   },
@@ -1154,7 +1502,28 @@
    "questions": [
     "Which words do you want for bringing a contact back? \"Change back to total\" is hard to understand. \"Restore\" is shorter and says what happens."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-data-contacts-01-computer.png",
+     "caption": "The list to choose total, new or deleted data contacts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-data-contacts-02-computer.png",
+     "caption": "The menu of a row has \"Remove\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-data-contacts-03-computer.png",
+     "caption": "The person is asked before a contact is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-data-contacts-04-computer.png",
+     "caption": "A short message says that a deleted contact is back.",
+     "device": "computer"
+    }
+   ],
    "note": "Figma has three boxes with a count and a mark for up or down above the table. Ours has a plain list to choose from. The two questions and the two short messages have no frame.",
    "size": "full"
   },
@@ -1208,7 +1577,28 @@
    "questions": [
     "What should an empty card list show, since M.I. has no empty state in Figma: a short sentence, or only the count 0 at the top? A sentence is clearer. The count keeps the page calm."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/management-info-card-messages-01-computer.png",
+     "caption": "The person is asked before a request is sent again, and told that it works only once.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-card-messages-02-computer.png",
+     "caption": "A short message says that the request is cancelled.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-card-messages-03-computer.png",
+     "caption": "A red box above the cards says that the action failed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/management-info-card-messages-04-phone.png",
+     "caption": "A list with no cards on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty.",
    "size": "small",
    "kind": "message",
@@ -1301,7 +1691,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/groups-and-collaboration/groups-and-management-info-phone-01-phone.png",
+     "caption": "My Groups on a phone, with the cards in one column.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/groups-and-management-info-phone-02-phone.png",
+     "caption": "The form of a new group on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/groups-and-management-info-phone-03-phone.png",
+     "caption": "Contact Cards of Management Information on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/groups-and-collaboration/groups-and-management-info-phone-04-phone.png",
+     "caption": "The wide table of Data Contacts on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: ICE works in a phone browser down to 360 pixels at launch. We have not checked these pages by eye on a phone. In M.I., the switch between grid and list goes away on screens under 1520 pixels.",
    "size": "full"
   }

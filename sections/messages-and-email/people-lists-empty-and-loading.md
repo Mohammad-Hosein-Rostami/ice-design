@@ -36,7 +36,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Add Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819)
 - [Forward to](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20479-407160)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person has no contacts yet.** (computer)
+
+<img src="../../pictures/messages-and-email/people-lists-empty-and-loading-01-computer.png" alt="The person has no contacts yet.">
+
+**The search finds nobody. Today the text is the same as for no contacts.** (computer)
+
+<img src="../../pictures/messages-and-email/people-lists-empty-and-loading-02-computer.png" alt="The search finds nobody. Today the text is the same as for no contacts.">
+
+**Grey rows while the people load.** (computer)
+
+<img src="../../pictures/messages-and-email/people-lists-empty-and-loading-03-computer.png" alt="Grey rows while the people load.">
+
+**Three people are picked. Their number does not show today.** (computer)
+
+<img src="../../pictures/messages-and-email/people-lists-empty-and-loading-04-computer.png" alt="Three people are picked. Their number does not show today.">
 
 ---
 <sub>Our list number: CHAT-NEW-04</sub>

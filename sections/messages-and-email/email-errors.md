@@ -49,7 +49,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Loading, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**No connection: the red bar above the mail list, with a button to try again.** (computer)
+
+<img src="../../pictures/messages-and-email/email-errors-01-computer.png" alt="No connection: the red bar above the mail list, with a button to try again.">
+
+**Too many requests in an open mail: the button waits until the countdown ends.** (computer)
+
+<img src="../../pictures/messages-and-email/email-errors-02-computer.png" alt="Too many requests in an open mail: the button waits until the countdown ends.">
+
+**The mail could not be sent. What the person wrote stays.** (computer)
+
+<img src="../../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
 
 ---
 <sub>Our list number: ICE-01.54.18, ICE-01.54.04.04</sub>

@@ -7,7 +7,7 @@
 | [Billing page during the free period](billing-page-at-launch.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes | 5 |
 | [Free-period notice and the request to add a card](free-period-notice-and-card-prompt.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Maintenance notice](maintenance-notice.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Contact us window](contact-us-window.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes |  |
+| [Contact us window](contact-us-window.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [Download the data of the whole organisation](organisation-data-export.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Payment method, billing address and plan windows](payment-and-plan-windows.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later | 2 |
 | [Failed payment and blocked organisation](unpaid-and-blocked-organisation.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |

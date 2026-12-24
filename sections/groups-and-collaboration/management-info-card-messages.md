@@ -47,7 +47,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The question before deleting a card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14751-439603)
 - [Your note about sending a request again](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14745-408775)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person is asked before a request is sent again, and told that it works only once.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-card-messages-01-computer.png" alt="The person is asked before a request is sent again, and told that it works only once.">
+
+**A short message says that the request is cancelled.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-card-messages-02-computer.png" alt="A short message says that the request is cancelled.">
+
+**A red box above the cards says that the action failed.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-card-messages-03-computer.png" alt="A red box above the cards says that the action failed.">
+
+**A list with no cards on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/management-info-card-messages-04-phone.png" alt="A list with no cards on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.49.10, ICE-01.52.02.02</sub>

@@ -36,7 +36,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [The drawn row: invitation as Sponsored Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with "View Invitation".** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-membership-01-computer.png" alt="Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with 'View Invitation'.">
+
+**Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-membership-02-computer.png" alt="Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.">
+
+**The message after "View Invitation": check your email to view and accept the invitation.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-membership-03-computer.png" alt="The message after 'View Invitation': check your email to view and accept the invitation.">
 
 ---
 <sub>Our list number: MSG-NEW-08</sub>

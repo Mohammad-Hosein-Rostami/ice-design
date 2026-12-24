@@ -40,8 +40,14 @@
     }
    ],
    "questions": [],
-   "pictures": [],
-   "note": "After launch. No picture of this page was found.",
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/integrations-coming-soon-01-computer.png",
+     "caption": "The Integrations page today.",
+     "device": "computer"
+    }
+   ],
+   "note": "After launch.",
    "also": [
     "ICE-01.47"
    ],
@@ -79,8 +85,19 @@
    "questions": [
     "What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond \"coming soon\" until this is known."
    ],
-   "pictures": [],
-   "note": "After launch. No picture of this page was found.",
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/ai-network-coming-soon-01-computer.png",
+     "caption": "The AI Network page today.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/ai-network-coming-soon-02-phone.png",
+     "caption": "The page on a phone.",
+     "device": "phone"
+    }
+   ],
+   "note": "After launch.",
    "also": [
     "ICE-01.48"
    ],
@@ -353,7 +370,18 @@
    "questions": [
     "Should this look the same as the crash page, with other words, or calmer, because only the connection failed?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/part-did-not-load-01-computer.png",
+     "caption": "The page when a part of ICE did not arrive. Today it has no header or side menu.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/part-did-not-load-02-phone.png",
+     "caption": "The same message on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "No picture was found.",
    "size": "small",
    "kind": "state"
@@ -601,7 +629,28 @@
    "questions": [
     "When the person has no other profile, what should be the main button: write to support, or sign out?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/membership-ended-picker-01-computer.png",
+     "caption": "The organisation suspended the person and wrote why. Other profiles can still be chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/membership-ended-picker-02-computer.png",
+     "caption": "The organisation removed the person and wrote no reason.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/membership-ended-picker-03-computer.png",
+     "caption": "Suspended, and the person has no other profile to choose.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/membership-ended-picker-04-phone.png",
+     "caption": "Removed, with the reason, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: a suspended or removed person gets a page of their own, and a suspended organisation stays in My Memberships. No picture was found.",
    "size": "full"
   },
@@ -924,8 +973,24 @@
    "questions": [
     "Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub."
    ],
-   "pictures": [],
-   "note": "No picture of this page was found. Built today: no zone or module says \"coming soon\" yet; the label is \"Active\", \"Suspended\" or \"Not subscribed\".",
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/zones-and-modules-01-computer.png",
+     "caption": "All zones and modules, each with its state.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/zones-and-modules-02-phone.png",
+     "caption": "Zones and modules on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/portal-and-help/zones-and-modules-03-computer.png",
+     "caption": "The page while the zones load.",
+     "device": "computer"
+    }
+   ],
+   "note": "Built today: no zone or module says \"coming soon\" yet; the label is \"Active\", \"Suspended\" or \"Not subscribed\".",
    "also": [
     "ICE-01.62.06"
    ],
@@ -1079,6 +1144,16 @@
      "src": "pictures/portal-and-help/avatar-and-card-extras-card-permissions.png",
      "caption": "The Settings tab of the contact card: how the person wants to be contacted.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/avatar-and-card-extras-02-computer.png",
+     "caption": "The contact card while it loads.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/portal-and-help/avatar-and-card-extras-03-phone.png",
+     "caption": "The same tab on a phone.",
+     "device": "phone"
     }
    ],
    "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section \"ICE Contacts and Data Contacts\".",

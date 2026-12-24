@@ -28,7 +28,15 @@ A document card can say "3 versions". A click on it opens a window where the per
 - [Documents](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297)
 - [Documents, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Choose which version of a document to open.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-document-versions-01-computer.png" alt="Choose which version of a document to open.">
+
+**The versions of a document on a phone.** (phone)
+
+<img src="../../pictures/cloud-nomad-school/school-document-versions-02-phone.png" alt="The versions of a document on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.46.03</sub>

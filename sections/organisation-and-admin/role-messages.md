@@ -41,7 +41,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 - [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The new role has a name that is already in the list; the message shows as a red toast.** (computer)
+
+<img src="../../pictures/organisation-and-admin/role-messages-01-computer.png" alt="The new role has a name that is already in the list; the message shows as a red toast.">
+
+**The Edit Role panel when there are only default roles.** (computer)
+
+<img src="../../pictures/organisation-and-admin/role-messages-02-computer.png" alt="The Edit Role panel when there are only default roles.">
+
+**The person took a role out of the selection, but uploaded people still use it.** (computer)
+
+<img src="../../pictures/organisation-and-admin/role-messages-03-computer.png" alt="The person took a role out of the selection, but uploaded people still use it.">
 
 ---
 <sub>Our list number: SETUP-NEW-03</sub>

@@ -10,7 +10,7 @@ The steps before you enter a call. You set your camera and microphone and press 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Before%20joining%3A%20get%20ready%2C%20wait%20to%20be%20let%20in&part=ICE-01.22.02.08%20Before%20joining%3A%20get%20ready%2C%20wait%20to%20be%20let%20in)
 
-> The product owner chose this on purpose: the "Audio only" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word "WebRTC"; a simpler text is welcome. Ships as built; the new design can come after launch. More pictures of this part are coming.
+> The product owner chose this on purpose: the "Audio only" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word "WebRTC"; a simpler text is welcome. Ships as built; the new design can come after launch.
 
 ## Screens and states to draw
 
@@ -63,6 +63,22 @@ The steps before you enter a call. You set your camera and microphone and press 
 **"You Cannot Join" on a phone: a host blocked the person from joining this call, with "Return to ICE Calls" (October build).** (phone)
 
 <img src="../../pictures/calls-and-calendar/before-joining-02-phone.png" alt="'You Cannot Join' on a phone: a host blocked the person from joining this call, with 'Return to ICE Calls' (October build)." width="300">
+
+**Get ready: your own picture, the camera and microphone buttons, and Join Now.** (computer)
+
+<img src="../../pictures/calls-and-calendar/before-joining-03-computer.png" alt="Get ready: your own picture, the camera and microphone buttons, and Join Now.">
+
+**On a phone, See all opens the list of people who are in the call.** (phone)
+
+<img src="../../pictures/calls-and-calendar/before-joining-04-phone.png" alt="On a phone, See all opens the list of people who are in the call." width="300">
+
+**Waiting until a host lets you in.** (computer)
+
+<img src="../../pictures/calls-and-calendar/before-joining-05-computer.png" alt="Waiting until a host lets you in.">
+
+**A host refused the request; you can ask again after a short wait.** (computer)
+
+<img src="../../pictures/calls-and-calendar/before-joining-06-computer.png" alt="A host refused the request; you can ask again after a short wait.">
 
 ---
 <sub>Our list number: ICE-01.22.02.08, ICE-01.53.71</sub>

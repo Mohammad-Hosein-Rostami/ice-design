@@ -41,5 +41,21 @@ A question that comes when a person closes a form, a panel or a page before savi
 
 - ["Do You want to Save Changes?", drawn for a scanned card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Closing a card before saving: close without saving, or stay.** (computer)
+
+<img src="../../pictures/shared-pieces/unsaved-changes-01-computer.png" alt="Closing a card before saving: close without saving, or stay.">
+
+**Leaving a scanned card: save the changes or throw them away.** (computer)
+
+<img src="../../pictures/shared-pieces/unsaved-changes-02-computer.png" alt="Leaving a scanned card: save the changes or throw them away.">
+
+**Closing a new email: the person can save it as a draft on the way out.** (computer)
+
+<img src="../../pictures/shared-pieces/unsaved-changes-03-computer.png" alt="Closing a new email: the person can save it as a draft on the way out.">
+
+**The same question on a phone.** (phone)
+
+<img src="../../pictures/shared-pieces/unsaved-changes-04-phone.png" alt="The same question on a phone." width="300">
 

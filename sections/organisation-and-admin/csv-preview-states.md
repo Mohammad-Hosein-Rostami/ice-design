@@ -39,7 +39,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 - [Newer Fix Errors pages: Bulk Edit. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-641008)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The red card is pressed: only the rows with a possible error show.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-preview-states-01-computer.png" alt="The red card is pressed: only the rows with a possible error show.">
+
+**The person closes the window with a changed cell that is not saved.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-preview-states-02-computer.png" alt="The person closes the window with a changed cell that is not saved.">
 
 ---
 <sub>Our list number: SETUP-NEW-04</sub>

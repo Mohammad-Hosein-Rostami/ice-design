@@ -29,7 +29,21 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 
 - The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma.
 
-*Built. The picture is still to come.*
+**The writing page with its buttons.** (computer)
+
+<img src="../pictures/messages-and-email/email-writing-dialogs-01-computer.png" alt="The writing page with its buttons.">
+
+**The draft was changed in another window. The person can reload it.** (computer)
+
+<img src="../pictures/messages-and-email/email-writing-dialogs-02-computer.png" alt="The draft was changed in another window. The person can reload it.">
+
+**It is not certain that the mail was sent. The send button becomes "Retry send".** (computer)
+
+<img src="../pictures/messages-and-email/email-writing-dialogs-03-computer.png" alt="It is not certain that the mail was sent. The send button becomes 'Retry send'.">
+
+**The question before a draft is thrown away.** (computer)
+
+<img src="../pictures/messages-and-email/email-writing-dialogs-04-computer.png" alt="The question before a draft is thrown away.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-writing-dialogs.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20dialogs%20while%20writing&part=ICE-01.54.20%20Email%3A%20dialogs%20while%20writing)</sub>
 
@@ -63,7 +77,17 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 - Empty Deleted folder
 - The notice on a phone
 
-*Built. The picture is still to come.*
+**The Deleted folder (called Trash today) with the notice above the mails.** (computer)
+
+<img src="../pictures/messages-and-email/email-deleted-notice-01-computer.png" alt="The Deleted folder (called Trash today) with the notice above the mails.">
+
+**The same folder with no mail in it.** (computer)
+
+<img src="../pictures/messages-and-email/email-deleted-notice-02-computer.png" alt="The same folder with no mail in it.">
+
+**The notice on a phone.** (phone)
+
+<img src="../pictures/messages-and-email/email-deleted-notice-03-phone.png" alt="The notice on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-deleted-notice.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20notice%20in%20the%20Deleted%20folder&part=ICE-01.54.17%20Email%3A%20notice%20in%20the%20Deleted%20folder)</sub>
 
@@ -89,7 +113,17 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - Planned: two receivers refused, both named
 - Planned: the error bar above the writing form with only the general text, when the detail stands at the field
 
-*Built. The picture is still to come.*
+**No connection: the red bar above the mail list, with a button to try again.** (computer)
+
+<img src="../pictures/messages-and-email/email-errors-01-computer.png" alt="No connection: the red bar above the mail list, with a button to try again.">
+
+**Too many requests in an open mail: the button waits until the countdown ends.** (computer)
+
+<img src="../pictures/messages-and-email/email-errors-02-computer.png" alt="Too many requests in an open mail: the button waits until the countdown ends.">
+
+**The mail could not be sent. What the person wrote stays.** (computer)
+
+<img src="../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)</sub>
 
@@ -112,7 +146,21 @@ A short message (toast) in ICE Email that says an action worked.
 
 - Should the text change when several mails are moved or deleted, for example with a number?
 
-*Built. The picture is still to come.*
+**The short message after a mail is sent.** (computer)
+
+<img src="../pictures/messages-and-email/email-success-messages-01-computer.png" alt="The short message after a mail is sent.">
+
+**The short message after a draft is saved.** (computer)
+
+<img src="../pictures/messages-and-email/email-success-messages-02-computer.png" alt="The short message after a draft is saved.">
+
+**The short message after mails are marked as read.** (computer)
+
+<img src="../pictures/messages-and-email/email-success-messages-03-computer.png" alt="The short message after mails are marked as read.">
+
+**The short message after mails are moved to the Deleted folder.** (computer)
+
+<img src="../pictures/messages-and-email/email-success-messages-04-computer.png" alt="The short message after mails are moved to the Deleted folder.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-success-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20short%20messages%20after%20an%20action&part=ICE-01.54.14%20Email%3A%20short%20messages%20after%20an%20action)</sub>
 
@@ -132,7 +180,21 @@ What people see in ICE Email when their role does not allow something, or when t
 
 - When a button is grey, should a short text say why?
 
-*Built. The picture is still to come.*
+**The person may not read mail.** (computer)
+
+<img src="../pictures/messages-and-email/email-no-permission-or-plan-limit-01-computer.png" alt="The person may not read mail.">
+
+**The person may read but not write: the buttons to write, move and delete are gone.** (computer)
+
+<img src="../pictures/messages-and-email/email-no-permission-or-plan-limit-02-computer.png" alt="The person may read but not write: the buttons to write, move and delete are gone.">
+
+**The plan is used up: the button stays, and a message comes after the click.** (computer)
+
+<img src="../pictures/messages-and-email/email-no-permission-or-plan-limit-03-computer.png" alt="The plan is used up: the button stays, and a message comes after the click.">
+
+**The server refuses the send: "This action is not allowed".** (computer)
+
+<img src="../pictures/messages-and-email/email-no-permission-or-plan-limit-04-computer.png" alt="The server refuses the send: 'This action is not allowed'.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-no-permission-or-plan-limit.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=ICE-01.54.07%20Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)</sub>
 
@@ -162,7 +224,21 @@ What people see in the ICE chat when something goes wrong. A red bar comes above
 
 - What should the two buttons in the bar say? We suggest "Try again" and "Sign in".
 
-*Built. The picture is still to come.*
+**No connection: the red bar above the chat, with a button to try again.** (computer)
+
+<img src="../pictures/messages-and-email/messages-errors-01-computer.png" alt="No connection: the red bar above the chat, with a button to try again.">
+
+**A message was not sent. The text stays in the field.** (computer)
+
+<img src="../pictures/messages-and-email/messages-errors-02-computer.png" alt="A message was not sent. The text stays in the field.">
+
+**The same bar inside the New Messages drawer: too many requests.** (computer)
+
+<img src="../pictures/messages-and-email/messages-errors-03-computer.png" alt="The same bar inside the New Messages drawer: too many requests.">
+
+**The bar on a phone: the person closed the account.** (phone)
+
+<img src="../pictures/messages-and-email/messages-errors-04-phone.png" alt="The bar on a phone: the person closed the account." width="300">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/messages-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20error%20messages&part=ICE-01.55.22%20Messages%3A%20error%20messages)</sub>
 
@@ -181,7 +257,17 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 - When a button is grey, should a short text say why?
 
-*Built. The picture is still to come.*
+**The plan is used up: the button stays, and a message comes after the click.** (computer)
+
+<img src="../pictures/messages-and-email/messages-no-permission-or-plan-limit-01-computer.png" alt="The plan is used up: the button stays, and a message comes after the click.">
+
+**The person may read but not write: the field is grey, and buttons are hidden.** (computer)
+
+<img src="../pictures/messages-and-email/messages-no-permission-or-plan-limit-02-computer.png" alt="The person may read but not write: the field is grey, and buttons are hidden.">
+
+**No access to the chats.** (computer)
+
+<img src="../pictures/messages-and-email/messages-no-permission-or-plan-limit-03-computer.png" alt="No access to the chats.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/messages-no-permission-or-plan-limit.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=CHAT-NEW-02%20Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)</sub>
 
@@ -210,7 +296,13 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 - Changing the picture: "How would you like to Edit the Image?" with "Remove Image" and "Upload New Image"
 - The group exists, but its picture was refused. The text says that the group exists, and the person tries only the picture again
 
-*Built. The picture is still to come.*
+**Only one person is picked: a group needs at least two.** (computer)
+
+<img src="../pictures/messages-and-email/new-group-warnings-01-computer.png" alt="Only one person is picked: a group needs at least two.">
+
+**The drawer is closed before the group is made.** (computer)
+
+<img src="../pictures/messages-and-email/new-group-warnings-02-computer.png" alt="The drawer is closed before the group is made.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/new-group-warnings.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20warnings%20while%20making%20a%20new%20group&part=ICE-01.55.24%20Messages%3A%20warnings%20while%20making%20a%20new%20group)</sub>
 
@@ -287,6 +379,22 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 <img src="../pictures/messages-and-email/email-empty-and-loading-01-computer.png" alt="ICE Email with no mail chosen yet: the list of mails, and on the right side 'Select a conversation to read its messages'.">
 
+**A folder or search with no mails. Both show the same text today.** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-02-computer.png" alt="A folder or search with no mails. Both show the same text today.">
+
+**The Drafts folder with no drafts.** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-03-computer.png" alt="The Drafts folder with no drafts.">
+
+**An open conversation that has no messages.** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-04-computer.png" alt="An open conversation that has no messages.">
+
+**The mail list and the open mail while they load.** (computer)
+
+<img src="../pictures/messages-and-email/email-empty-and-loading-05-computer.png" alt="The mail list and the open mail while they load.">
+
 <sub>[Rules and Figma links](../sections/messages-and-email/email-empty-and-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)</sub>
 
 ### 15. Text editor: error, grey and narrow
@@ -300,7 +408,17 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 - Box in grey, when it cannot be used
 - Narrow box: how the buttons fit on a phone
 
-*Built. The picture is still to come.*
+**The empty box with its buttons.** (computer)
+
+<img src="../pictures/messages-and-email/text-editor-states-01-computer.png" alt="The empty box with its buttons.">
+
+**The box in grey: it cannot be used while the mail is being sent.** (computer)
+
+<img src="../pictures/messages-and-email/text-editor-states-02-computer.png" alt="The box in grey: it cannot be used while the mail is being sent.">
+
+**The box on a phone.** (phone)
+
+<img src="../pictures/messages-and-email/text-editor-states-03-phone.png" alt="The box on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/text-editor-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Text%20editor%3A%20error%2C%20grey%20and%20narrow&part=EMAIL-NEW-01%20Text%20editor%3A%20error%2C%20grey%20and%20narrow)</sub>
 
@@ -318,7 +436,21 @@ A box where people drop or choose files. It is used for the picture of a new cha
 - A file of the wrong type
 - The box on a phone
 
-*Built. The picture is still to come.*
+**A file that is too large is refused: a red panel gives its name and the reason.** (computer)
+
+<img src="../pictures/messages-and-email/file-uploader-states-01-computer.png" alt="A file that is too large is refused: a red panel gives its name and the reason.">
+
+**A file of the wrong type is refused.** (computer)
+
+<img src="../pictures/messages-and-email/file-uploader-states-02-computer.png" alt="A file of the wrong type is refused.">
+
+**A file is dragged over the box.** (computer)
+
+<img src="../pictures/messages-and-email/file-uploader-states-03-computer.png" alt="A file is dragged over the box.">
+
+**The box on a phone, with the chosen file and its remove button.** (phone)
+
+<img src="../pictures/messages-and-email/file-uploader-states-04-phone.png" alt="The box on a phone, with the chosen file and its remove button." width="300">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/file-uploader-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=File%20upload%20box%3A%20refused%20files%20and%20loading&part=CHAT-NEW-01%20File%20upload%20box%3A%20refused%20files%20and%20loading)</sub>
 
@@ -338,7 +470,21 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 
 - For a person without contacts, should the empty list have a button that leads to finding contacts?
 
-*Built. The picture is still to come.*
+**The person has no contacts yet.** (computer)
+
+<img src="../pictures/messages-and-email/people-lists-empty-and-loading-01-computer.png" alt="The person has no contacts yet.">
+
+**The search finds nobody. Today the text is the same as for no contacts.** (computer)
+
+<img src="../pictures/messages-and-email/people-lists-empty-and-loading-02-computer.png" alt="The search finds nobody. Today the text is the same as for no contacts.">
+
+**Grey rows while the people load.** (computer)
+
+<img src="../pictures/messages-and-email/people-lists-empty-and-loading-03-computer.png" alt="Grey rows while the people load.">
+
+**Three people are picked. Their number does not show today.** (computer)
+
+<img src="../pictures/messages-and-email/people-lists-empty-and-loading-04-computer.png" alt="Three people are picked. Their number does not show today.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/people-lists-empty-and-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading&part=CHAT-NEW-04%20Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading)</sub>
 
@@ -412,7 +558,13 @@ The "Contact Info" drawer of an ICE chat shows a person's details. The phone num
 
 - Should an empty row show a text such as "Not set", or should the row be hidden?
 
-*Built. The picture is still to come.*
+**Most details are missing: each empty row says "No Set" today.** (computer)
+
+<img src="../pictures/messages-and-email/contact-info-empty-row-01-computer.png" alt="Most details are missing: each empty row says 'No Set' today.">
+
+**Only the phone number has no value.** (computer)
+
+<img src="../pictures/messages-and-email/contact-info-empty-row-02-computer.png" alt="Only the phone number has no value.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/contact-info-empty-row.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20empty%20row%20in%20Contact%20Info&part=ICE-01.55.03%20Messages%3A%20empty%20row%20in%20Contact%20Info)</sub>
 
@@ -430,7 +582,17 @@ What people see in ICE chats and emails in place of a person who closed the acco
 - Someone tries to write: "This person is no longer available on ICE"
 - The stand-in picture
 
-*Built. The picture is still to come.*
+**An open chat with a "Deleted user", and its row in the list.** (computer)
+
+<img src="../pictures/messages-and-email/deleted-user-and-unknown-person-01-computer.png" alt="An open chat with a 'Deleted user', and its row in the list.">
+
+**A "Deleted user" as the sender of an email, and an "Unknown person" as one of its receivers.** (computer)
+
+<img src="../pictures/messages-and-email/deleted-user-and-unknown-person-02-computer.png" alt="A 'Deleted user' as the sender of an email, and an 'Unknown person' as one of its receivers.">
+
+**Someone tries to write to a person who closed the account.** (computer)
+
+<img src="../pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png" alt="Someone tries to write to a person who closed the account.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/deleted-user-and-unknown-person.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22Deleted%20user%22%20and%20%22Unknown%20person%22&part=CHAT-NEW-06%20%22Deleted%20user%22%20and%20%22Unknown%20person%22)</sub>
 

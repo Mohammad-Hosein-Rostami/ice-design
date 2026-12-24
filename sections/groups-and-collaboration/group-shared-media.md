@@ -41,7 +41,23 @@ A Collab Group is a group of ICE users who work together. The Shared Media tab h
 - [The question before deleting a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)
 - [The upload window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25960-477030)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The files of a group, with the filter open.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-shared-media-01-computer.png" alt="The files of a group, with the filter open.">
+
+**The person is asked before a file is deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-shared-media-02-computer.png" alt="The person is asked before a file is deleted.">
+
+**A member who is not an admin can only download files.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-shared-media-03-computer.png" alt="A member who is not an admin can only download files.">
+
+**Shared Media on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-shared-media-04-phone.png" alt="Shared Media on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.05</sub>

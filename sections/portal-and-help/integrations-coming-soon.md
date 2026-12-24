@@ -10,7 +10,7 @@ A page that will list the outside services an account can connect to. For now it
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Integrations%20page%20%28coming%20soon%29&part=ICE-01.22.05%20Integrations%20page%20%28coming%20soon%29)
 
-> After launch. No picture of this page was found.
+> After launch.
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/portal-and-help.md) of this section.
 
@@ -33,7 +33,11 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Early idea for a connections page, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596)
 - [Early idea for customisation and connections, a concept only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8642-22036)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Integrations page today.** (computer)
+
+<img src="../../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
 
 ---
 <sub>Our list number: ICE-01.22.05, ICE-01.47</sub>

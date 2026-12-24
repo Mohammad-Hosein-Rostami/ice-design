@@ -54,7 +54,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Older bell rows: meeting invitation, card requests, new message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-calendar-and-scheduled-calls-01-computer.png" alt="A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.">
 
 ---
 <sub>Our list number: ICE-01.53.24, ICE-01.53.107</sub>

@@ -31,7 +31,23 @@ ICE also runs in a phone browser. The School pages are drawn for a computer; on 
 
 - [My Hub of a teacher, on a computer](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7187-370586)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**My Hub of a school on a phone.** (phone)
+
+<img src="../../pictures/cloud-nomad-school/school-on-a-phone-01-phone.png" alt="My Hub of a school on a phone." width="300">
+
+**The points list on a phone: the wide table scrolls sideways.** (phone)
+
+<img src="../../pictures/cloud-nomad-school/school-on-a-phone-02-phone.png" alt="The points list on a phone: the wide table scrolls sideways." width="300">
+
+**The seating plan on a phone.** (phone)
+
+<img src="../../pictures/cloud-nomad-school/school-on-a-phone-03-phone.png" alt="The seating plan on a phone." width="300">
+
+**The School menu opened on a phone.** (phone)
+
+<img src="../../pictures/cloud-nomad-school/school-on-a-phone-04-phone.png" alt="The School menu opened on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.46.09</sub>

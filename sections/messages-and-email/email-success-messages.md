@@ -39,7 +39,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Short message in Email, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The short message after a mail is sent.** (computer)
+
+<img src="../../pictures/messages-and-email/email-success-messages-01-computer.png" alt="The short message after a mail is sent.">
+
+**The short message after a draft is saved.** (computer)
+
+<img src="../../pictures/messages-and-email/email-success-messages-02-computer.png" alt="The short message after a draft is saved.">
+
+**The short message after mails are marked as read.** (computer)
+
+<img src="../../pictures/messages-and-email/email-success-messages-03-computer.png" alt="The short message after mails are marked as read.">
+
+**The short message after mails are moved to the Deleted folder.** (computer)
+
+<img src="../../pictures/messages-and-email/email-success-messages-04-computer.png" alt="The short message after mails are moved to the Deleted folder.">
 
 ---
 <sub>Our list number: ICE-01.54.14</sub>

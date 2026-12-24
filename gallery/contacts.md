@@ -458,6 +458,10 @@
 
 <img src="../pictures/contacts/holder-card-loading-03-computer.png" alt="A card from your card holder could not load.">
 
+**A card of a person who is no longer on ICE.** (computer)
+
+<img src="../pictures/contacts/holder-card-loading-04-computer.png" alt="A card of a person who is no longer on ICE.">
+
 ## [Scanning: camera blocked, no picture, and hints](../sections/contacts/scan-camera-messages.md)
 
 **🟠 Not from Figma: our own design**

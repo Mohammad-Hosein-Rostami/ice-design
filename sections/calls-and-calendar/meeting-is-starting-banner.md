@@ -29,7 +29,19 @@ A dark card at the bottom right, anywhere in the zone, shortly before a planned 
 
 - [Nearest frame, not this part itself: the calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The card ten minutes before a planned call.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-is-starting-banner-01-computer.png" alt="The card ten minutes before a planned call.">
+
+**The card when the planned call starts.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-is-starting-banner-02-computer.png" alt="The card when the planned call starts.">
+
+**The card on a phone.** (phone)
+
+<img src="../../pictures/calls-and-calendar/meeting-is-starting-banner-03-phone.png" alt="The card on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.10</sub>

@@ -44,7 +44,19 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The panel that opens from a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 - [Your rule for closed groups](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23923-449059)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Open groups show "Join Group" and closed groups show "Request to Join".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-join-button-01-computer.png" alt="Open groups show 'Join Group' and closed groups show 'Request to Join'.">
+
+**The panel of a closed group has the button "Request to Join".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-join-button-02-computer.png" alt="The panel of a closed group has the button 'Request to Join'.">
+
+**The join buttons on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-join-button-03-phone.png" alt="The join buttons on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.02, ICE-01.57.22</sub>

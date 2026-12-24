@@ -139,7 +139,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/setup-save-messages-01-computer.png",
+     "caption": "Orange: the person pressed again while ICE was still saving.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-save-messages-02-computer.png",
+     "caption": "Blue: a save of the invitations is still running.",
+     "device": "computer"
+    }
+   ],
    "note": "Only messages for success are drawn. Most of all we need the look of the red, orange and blue ones. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
    "size": "small",
    "kind": "message"
@@ -231,7 +242,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/delete-role-with-members-01-computer.png",
+     "caption": "People hold this role, so ICE asks which role they move to before it is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/delete-role-with-members-02-computer.png",
+     "caption": "Two roles go at once; the open list shows the roles their people can move to.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/delete-role-with-members-03-computer.png",
+     "caption": "Someone got the role while it was being deleted, so nothing changed.",
+     "device": "computer"
+    }
+   ],
    "note": "Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
    "size": "small",
    "kind": "question"
@@ -282,7 +309,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/role-messages-01-computer.png",
+     "caption": "The new role has a name that is already in the list; the message shows as a red toast.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/role-messages-02-computer.png",
+     "caption": "The Edit Role panel when there are only default roles.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/role-messages-03-computer.png",
+     "caption": "The person took a role out of the selection, but uploaded people still use it.",
+     "device": "computer"
+    }
+   ],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the messages about a role name show as a red short message (toast), not under the field.",
    "size": "small",
    "kind": "message"
@@ -332,7 +375,23 @@
    "questions": [
     "Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/csv-file-refused-01-computer.png",
+     "caption": "The chosen file is not a CSV file.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/csv-file-refused-02-computer.png",
+     "caption": "ICE names the column that it does not know.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/csv-file-refused-03-computer.png",
+     "caption": "The longest message: the file would add too many roles.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB.",
    "size": "small",
    "kind": "message"
@@ -381,7 +440,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/csv-preview-states-01-computer.png",
+     "caption": "The red card is pressed: only the rows with a possible error show.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/csv-preview-states-02-computer.png",
+     "caption": "The person closes the window with a changed cell that is not saved.",
+     "device": "computer"
+    }
+   ],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
    "size": "small",
    "kind": "state"
@@ -427,7 +497,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/add-people-one-by-one-01-computer.png",
+     "caption": "On the Review page a person was deleted.",
+     "device": "computer"
+    }
+   ],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
    "size": "small",
    "kind": "message"
@@ -503,7 +579,28 @@
    "questions": [
     "Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/fix-errors-states-01-computer.png",
+     "caption": "The list of rows with a problem; the first two rows are the same person.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/fix-errors-states-02-computer.png",
+     "caption": "The side panel for the same person twice, while it saves.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/fix-errors-states-03-computer.png",
+     "caption": "Every row is ready: the Errors tab is empty.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/fix-errors-states-04-phone.png",
+     "caption": "The list of rows with a problem on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the word \"Saving…\" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the \"Save\" button.",
    "size": "full"
   },
@@ -584,7 +681,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/find-a-controller-01-computer.png",
+     "caption": "The people ICE found: one is already chosen, two have not accepted yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/find-a-controller-02-phone.png",
+     "caption": "Nobody has this name; ICE says where to add the person.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/organisation-and-admin/find-a-controller-03-computer.png",
+     "caption": "The search did not work.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/find-a-controller-04-computer.png",
+     "caption": "Roles & Permissions: no role or person has this name.",
+     "device": "computer"
+    }
+   ],
    "note": "No picture was found.",
    "size": "full"
   },
@@ -704,7 +822,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/setup-invitations-states-01-computer.png",
+     "caption": "Choosing people: nobody has this name, and three people are left out because of an open issue.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/setup-invitations-states-02-computer.png",
+     "caption": "The saved date has passed, and it was saved in another time zone.",
+     "device": "computer"
+    }
+   ],
    "note": "Open for the product owner: today an admin sees only how many invitations failed. Should they also see for whom? Leave room for a list. No picture was found.",
    "also": [
     "ICE-01.09.02.05"
@@ -933,7 +1062,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/nomad-setup-states-01-computer.png",
+     "caption": "The page could not load; the person can try again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/nomad-setup-states-02-computer.png",
+     "caption": "The person goes on without the zones that everybody needs.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/nomad-setup-states-03-computer.png",
+     "caption": "Go Live was refused because a mandatory zone is missing.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/nomad-setup-states-04-phone.png",
+     "caption": "Choosing zones on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: the text on Go Live is \"All Steps Completed, Click Go Live to activate your NOMAD Membership\". No picture was found.",
    "size": "small",
    "kind": "state"
@@ -1113,7 +1263,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/dashboard-organisation-card-01-computer.png",
+     "caption": "The organisation card with a logo.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/dashboard-organisation-card-02-computer.png",
+     "caption": "The chosen picture is larger than 2 MB, so the old logo stays.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/dashboard-organisation-card-03-computer.png",
+     "caption": "The question before the logo is removed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/dashboard-organisation-card-04-phone.png",
+     "caption": "The card without a logo, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "No picture was found. The rest of the dashboard is the part \"Admin dashboard: number cards and progress\".",
    "size": "full"
   },
@@ -1569,7 +1740,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/organisation-and-admin/zone-members-01-computer.png",
+     "caption": "The people of two zones; nobody has joined the second one yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/zone-members-02-computer.png",
+     "caption": "The invited person is already in the organisation.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/zone-members-03-computer.png",
+     "caption": "The question before a person is removed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/zone-members-04-phone.png",
+     "caption": "The page on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words \"Name not available\" and \"Invited person\" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found. Built today: the list also has the column \"Email\", between \"Name\" and \"Membership\".",
    "size": "full"
   },
@@ -2618,9 +2810,24 @@
      "src": "pictures/organisation-and-admin/my-hub-small-states-01-computer.png",
      "caption": "My Hub with the window \"Setting Up My Contact Card\" open. Fields that are switched off say \"Only Admin Control can edit disabled fields\".",
      "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/my-hub-small-states-02-computer.png",
+     "caption": "Some fields of the contact card can only be changed by Admin Control.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/my-hub-small-states-03-computer.png",
+     "caption": "The contact card was saved.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/organisation-and-admin/my-hub-small-states-04-phone.png",
+     "caption": "The contact card window on a phone.",
+     "device": "phone"
     }
    ],
-   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\". More pictures of this part are coming.",
+   "note": "Loading and failed cards of My Hub are in the section \"ICE Contacts and Data Contacts\". The picture panel and the view that sets who may edit the card are in the section \"Portal shell, My Hub and Help\".",
    "size": "small",
    "kind": "state"
   },

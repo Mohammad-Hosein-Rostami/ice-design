@@ -43,7 +43,23 @@ A card on the admin dashboard with the title "Organisation", the organisation's 
 - [Nearest frame for the logo: the Organisation step in setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118)
 - [Style for the question: a drawn delete window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The organisation card with a logo.** (computer)
+
+<img src="../../pictures/organisation-and-admin/dashboard-organisation-card-01-computer.png" alt="The organisation card with a logo.">
+
+**The chosen picture is larger than 2 MB, so the old logo stays.** (computer)
+
+<img src="../../pictures/organisation-and-admin/dashboard-organisation-card-02-computer.png" alt="The chosen picture is larger than 2 MB, so the old logo stays.">
+
+**The question before the logo is removed.** (computer)
+
+<img src="../../pictures/organisation-and-admin/dashboard-organisation-card-03-computer.png" alt="The question before the logo is removed.">
+
+**The card without a logo, on a phone.** (phone)
+
+<img src="../../pictures/organisation-and-admin/dashboard-organisation-card-04-phone.png" alt="The card without a logo, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.01.05, ICE-01.60.01, ICE-01.22.01</sub>

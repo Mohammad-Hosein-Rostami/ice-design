@@ -32,7 +32,23 @@ A Collab Group is a group of ICE users who work together. A click on a card open
 - [Panel of an open group, with Details and Members](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23146-420808)
 - [Panel of a closed group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23144-420490)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The panel of a closed group for a person outside it.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-panel-not-a-member-01-computer.png" alt="The panel of a closed group for a person outside it.">
+
+**An open group does not show its members to a person outside it.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-panel-not-a-member-02-computer.png" alt="An open group does not show its members to a person outside it.">
+
+**When the members load, the panel has the tabs Details and Members.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-panel-not-a-member-03-computer.png" alt="When the members load, the panel has the tabs Details and Members.">
+
+**The panel of a closed group on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-panel-not-a-member-04-phone.png" alt="The panel of a closed group on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.35, ICE-01.57.34, ICE-01.57.03.02</sub>

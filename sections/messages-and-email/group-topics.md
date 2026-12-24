@@ -49,7 +49,23 @@ A Collab Group is a group of ICE users who work together. Inside its chat, peopl
 - [New Category](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-471458)
 - [Messages tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-452613)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The "Topics" button in the head of the group chat opens the topics, with unread numbers.** (computer)
+
+<img src="../../pictures/messages-and-email/group-topics-01-computer.png" alt="The 'Topics' button in the head of the group chat opens the topics, with unread numbers.">
+
+**A new topic: its name is the only field.** (computer)
+
+<img src="../../pictures/messages-and-email/group-topics-02-computer.png" alt="A new topic: its name is the only field.">
+
+**The question before a topic is deleted.** (computer)
+
+<img src="../../pictures/messages-and-email/group-topics-03-computer.png" alt="The question before a topic is deleted.">
+
+**A member who may not make, rename or delete topics sees only the list.** (computer)
+
+<img src="../../pictures/messages-and-email/group-topics-04-computer.png" alt="A member who may not make, rename or delete topics sees only the list.">
 
 ---
 <sub>Our list number: ICE-01.57.04.01</sub>

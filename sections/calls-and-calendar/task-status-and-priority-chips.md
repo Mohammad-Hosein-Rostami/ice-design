@@ -28,5 +28,13 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - [The month view with chips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Five tasks of one day, with every status and every priority.** (computer)
+
+<img src="../../pictures/calls-and-calendar/task-status-and-priority-chips-01-computer.png" alt="Five tasks of one day, with every status and every priority.">
+
+**Tasks with both chips on the cards of the day view.** (computer)
+
+<img src="../../pictures/calls-and-calendar/task-status-and-priority-chips-02-computer.png" alt="Tasks with both chips on the cards of the day view.">
 

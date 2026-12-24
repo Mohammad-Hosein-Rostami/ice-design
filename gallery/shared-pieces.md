@@ -30,6 +30,26 @@
 
 <img src="../pictures/shared-pieces/question-window-06-phone.png" alt="The same on a phone: the button text is cut" width="300">
 
+## [Warning before leaving with unsaved changes](../sections/shared-pieces/unsaved-changes.md)
+
+**🟠 Not from Figma: our own design**
+
+**Closing a card before saving: close without saving, or stay.** (computer)
+
+<img src="../pictures/shared-pieces/unsaved-changes-01-computer.png" alt="Closing a card before saving: close without saving, or stay.">
+
+**Leaving a scanned card: save the changes or throw them away.** (computer)
+
+<img src="../pictures/shared-pieces/unsaved-changes-02-computer.png" alt="Leaving a scanned card: save the changes or throw them away.">
+
+**Closing a new email: the person can save it as a draft on the way out.** (computer)
+
+<img src="../pictures/shared-pieces/unsaved-changes-03-computer.png" alt="Closing a new email: the person can save it as a draft on the way out.">
+
+**The same question on a phone.** (phone)
+
+<img src="../pictures/shared-pieces/unsaved-changes-04-phone.png" alt="The same question on a phone." width="300">
+
 ## [Toast: the short message at the top](../sections/shared-pieces/toasts.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -177,6 +197,18 @@
 **"Answer copied" in AYA** (computer)
 
 <img src="../pictures/shared-pieces/copied-01-computer.png" alt="'Answer copied' in AYA">
+
+## [Upload and download: progress and refused file](../sections/shared-pieces/upload-download-and-refused-file.md)
+
+**🟠 Not from Figma: our own design**
+
+**A file comes down: the card at the bottom right.** (computer)
+
+<img src="../pictures/shared-pieces/upload-download-and-refused-file-01-computer.png" alt="A file comes down: the card at the bottom right.">
+
+**The window that crops a picture, with its zoom.** (computer)
+
+<img src="../pictures/shared-pieces/upload-download-and-refused-file-02-computer.png" alt="The window that crops a picture, with its zoom.">
 
 ## [Coming soon](../sections/shared-pieces/coming-soon.md)
 

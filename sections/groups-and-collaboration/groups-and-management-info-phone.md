@@ -31,7 +31,23 @@ A Collab Group is a group of ICE users who work together. M.I. (Management Infor
 
 - [Nearest frame: an empty group page in the phone app. We found no phone frame for M.I.](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**My Groups on a phone, with the cards in one column.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/groups-and-management-info-phone-01-phone.png" alt="My Groups on a phone, with the cards in one column." width="300">
+
+**The form of a new group on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/groups-and-management-info-phone-02-phone.png" alt="The form of a new group on a phone." width="300">
+
+**Contact Cards of Management Information on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/groups-and-management-info-phone-03-phone.png" alt="Contact Cards of Management Information on a phone." width="300">
+
+**The wide table of Data Contacts on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/groups-and-management-info-phone-04-phone.png" alt="The wide table of Data Contacts on a phone." width="300">
 
 ---
 <sub>Our list number: GROUP-NEW-06</sub>

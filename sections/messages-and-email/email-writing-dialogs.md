@@ -41,7 +41,23 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The question on closing a new mail. This one is drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25864-476791)
 - [The same question in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200401)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The writing page with its buttons.** (computer)
+
+<img src="../../pictures/messages-and-email/email-writing-dialogs-01-computer.png" alt="The writing page with its buttons.">
+
+**The draft was changed in another window. The person can reload it.** (computer)
+
+<img src="../../pictures/messages-and-email/email-writing-dialogs-02-computer.png" alt="The draft was changed in another window. The person can reload it.">
+
+**It is not certain that the mail was sent. The send button becomes "Retry send".** (computer)
+
+<img src="../../pictures/messages-and-email/email-writing-dialogs-03-computer.png" alt="It is not certain that the mail was sent. The send button becomes 'Retry send'.">
+
+**The question before a draft is thrown away.** (computer)
+
+<img src="../../pictures/messages-and-email/email-writing-dialogs-04-computer.png" alt="The question before a draft is thrown away.">
 
 ---
 <sub>Our list number: ICE-01.54.20</sub>

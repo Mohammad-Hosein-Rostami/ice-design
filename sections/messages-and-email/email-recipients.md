@@ -28,7 +28,23 @@ In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from
 
 - [To, Cc and Bcc fields. The list with help line is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26740-441634)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The list of people under the To field. The help line stands at the top of the form today.** (computer)
+
+<img src="../../pictures/messages-and-email/email-recipients-01-computer.png" alt="The list of people under the To field. The help line stands at the top of the form today.">
+
+**Two people picked, and the button to load more people.** (computer)
+
+<img src="../../pictures/messages-and-email/email-recipients-02-computer.png" alt="Two people picked, and the button to load more people.">
+
+**The person typed a name that nobody has.** (computer)
+
+<img src="../../pictures/messages-and-email/email-recipients-03-computer.png" alt="The person typed a name that nobody has.">
+
+**The list of people on a phone.** (phone)
+
+<img src="../../pictures/messages-and-email/email-recipients-04-phone.png" alt="The list of people on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.54.09</sub>

@@ -33,5 +33,13 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [This question, with "Continue Editing" and "Delete Group"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439046)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Closing the drawer before the group is made asks if you are sure.** (computer)
+
+<img src="../../pictures/calls-and-calendar/close-a-half-made-group-01-computer.png" alt="Closing the drawer before the group is made asks if you are sure.">
+
+**The half-made group: its name and the chosen people.** (computer)
+
+<img src="../../pictures/calls-and-calendar/close-a-half-made-group-02-computer.png" alt="The half-made group: its name and the chosen people.">
 

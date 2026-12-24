@@ -36,7 +36,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
 - [Newer Fix Errors pages: Review Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**On the Review page a person was deleted.** (computer)
+
+<img src="../../pictures/organisation-and-admin/add-people-one-by-one-01-computer.png" alt="On the Review page a person was deleted.">
 
 ---
 <sub>Our list number: ICE-01.09.22</sub>

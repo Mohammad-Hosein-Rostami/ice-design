@@ -237,6 +237,11 @@
      "src": "pictures/inside-a-call/minimized-call-04-computer.png",
      "caption": "The line dropped: a loader covers the small call.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/inside-a-call/minimized-call-05-computer.png",
+     "caption": "Leaving a group call from the small call: \"How would you like to leave the meeting?\"",
+     "device": "computer"
     }
    ],
    "note": "The product owner chose this on purpose: the minimized call is a real separate window that floats over other programs, with exactly the card that Figma draws, and with no rounded top. Figma shows the card inside the page. He called the built window perfect, so please keep it. Figma does not draw the shared screen, the lost connection or the line for other browsers. Ships as built; the new design can come after launch.",

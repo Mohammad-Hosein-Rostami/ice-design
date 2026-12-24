@@ -38,7 +38,23 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Phone app: the short message "The 'MMI Group' has been Deleted Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149835)
 - [Nearest frame: the question before leaving a group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23784-452240)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person is asked before the group is deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-delete-01-computer.png" alt="The person is asked before the group is deleted.">
+
+**The Delete button waits while the group is being deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-delete-02-computer.png" alt="The Delete button waits while the group is being deleted.">
+
+**A short message says that the group is deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-delete-03-computer.png" alt="A short message says that the group is deleted.">
+
+**The same question on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-delete-04-phone.png" alt="The same question on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.32, ICE-01.57.03.02</sub>

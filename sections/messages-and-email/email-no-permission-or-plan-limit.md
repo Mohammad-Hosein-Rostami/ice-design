@@ -35,7 +35,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person may not read mail.** (computer)
+
+<img src="../../pictures/messages-and-email/email-no-permission-or-plan-limit-01-computer.png" alt="The person may not read mail.">
+
+**The person may read but not write: the buttons to write, move and delete are gone.** (computer)
+
+<img src="../../pictures/messages-and-email/email-no-permission-or-plan-limit-02-computer.png" alt="The person may read but not write: the buttons to write, move and delete are gone.">
+
+**The plan is used up: the button stays, and a message comes after the click.** (computer)
+
+<img src="../../pictures/messages-and-email/email-no-permission-or-plan-limit-03-computer.png" alt="The plan is used up: the button stays, and a message comes after the click.">
+
+**The server refuses the send: "This action is not allowed".** (computer)
+
+<img src="../../pictures/messages-and-email/email-no-permission-or-plan-limit-04-computer.png" alt="The server refuses the send: 'This action is not allowed'.">
 
 ---
 <sub>Our list number: ICE-01.54.07</sub>

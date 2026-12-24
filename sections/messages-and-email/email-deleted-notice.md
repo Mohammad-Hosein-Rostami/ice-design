@@ -29,7 +29,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Deleted folder, nearest frame. It has no notice](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Deleted folder (called Trash today) with the notice above the mails.** (computer)
+
+<img src="../../pictures/messages-and-email/email-deleted-notice-01-computer.png" alt="The Deleted folder (called Trash today) with the notice above the mails.">
+
+**The same folder with no mail in it.** (computer)
+
+<img src="../../pictures/messages-and-email/email-deleted-notice-02-computer.png" alt="The same folder with no mail in it.">
+
+**The notice on a phone.** (phone)
+
+<img src="../../pictures/messages-and-email/email-deleted-notice-03-phone.png" alt="The notice on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.54.17</sub>

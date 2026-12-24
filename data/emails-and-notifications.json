@@ -710,7 +710,18 @@
     "Which picture or icon does each kind get when there is no person? Today a new email, a shared file and a reply from support all show the same grey figure.",
     "Some drawn titles end with an emoji (🤝 🎉 👋🏻), most of ours do not. Should every kind have one, or only the drawn ones?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/shared-bell-row-01-computer.png",
+     "caption": "The bell open: unread and read rows, a person with and without a photo, an organisation, a row with a button and a long text.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/shared-bell-row-02-computer.png",
+     "caption": "Rows with a very long organisation name, rows with no person (an email, a shared file, a support reply) and a row where we do not know the name.",
+     "device": "computer"
+    }
+   ],
    "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner.",
    "size": "full"
   },
@@ -746,7 +757,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-membership-01-computer.png",
+     "caption": "Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with \"View Invitation\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/bell-membership-02-computer.png",
+     "caption": "Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/bell-membership-03-computer.png",
+     "caption": "The message after \"View Invitation\": check your email to view and accept the invitation.",
+     "device": "computer"
+    }
+   ],
    "note": "Where a click leads is its own part, \"Where a membership notice leads\", in the section Organisation setup and Admin Control. Today these rows open no page.",
    "size": "small",
    "kind": "message"
@@ -854,7 +881,13 @@
    "questions": [
     "Should the row for an email say who sent it? Today it does not."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-messages-files-support-01-computer.png",
+     "caption": "One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "message"
@@ -894,7 +927,18 @@
     "Figma draws \"Request declined 😐\" with another face, and \"Emma had decline your request\". We corrected the grammar and used 🙁. Which face do you want?",
     "\"Reciprocal Card Sharing Declined\" is long and stiff. Is there a friendlier title?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-contact-cards-01-computer.png",
+     "caption": "What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/bell-contact-cards-02-computer.png",
+     "caption": "The same card notices when we do not know the name.",
+     "device": "computer"
+    }
+   ],
    "note": "The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts.",
    "size": "small",
    "kind": "message",
@@ -946,7 +990,18 @@
    "questions": [
     "Should \"Group Deleted\" say the name of the group? Today it does not."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-groups-01-computer.png",
+     "caption": "Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/bell-groups-02-computer.png",
+     "caption": "A group was deleted: the row gives no name.",
+     "device": "computer"
+    }
+   ],
    "note": "The seven notices without the word Planned are built. The two about a deleted account are not.",
    "size": "small",
    "kind": "message"
@@ -979,7 +1034,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-missed-and-refused-calls-01-computer.png",
+     "caption": "A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/emails-and-notifications/bell-missed-and-refused-calls-02-computer.png",
+     "caption": "Several refused calls in one row, and the same notices when we do not know the name.",
+     "device": "computer"
+    }
+   ],
    "note": "The notes that show on the call screen itself are in the section ICE Calls and calendar.",
    "size": "small",
    "kind": "message"
@@ -1035,7 +1101,13 @@
     "Figma writes \"Marry had invited you to a meeting\"; we corrected it to \"has invited you\". Is that right for you?",
     "Should the rows show the name and the time of the call? Today they do not, so a person must open them to know which call it is."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/emails-and-notifications/bell-calendar-and-scheduled-calls-01-computer.png",
+     "caption": "A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.",
+     "device": "computer"
+    }
+   ],
    "note": "The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet.",
    "size": "small",
    "kind": "message",

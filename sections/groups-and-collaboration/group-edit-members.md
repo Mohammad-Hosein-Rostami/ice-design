@@ -50,7 +50,23 @@ A Collab Group is a group of ICE users who work together. In the edit panel, "Ad
 - [The window of one member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23656-436112)
 - [Your rule for the person who makes the group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434554)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The menu of a member in the edit panel has only "Remove".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-edit-members-01-computer.png" alt="The menu of a member in the edit panel has only 'Remove'.">
+
+**The person chooses new members for a group that exists.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-edit-members-02-computer.png" alt="The person chooses new members for a group that exists.">
+
+**In a new group, the menu of a member has "Set as Admin" and "Remove".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-edit-members-03-computer.png" alt="In a new group, the menu of a member has 'Set as Admin' and 'Remove'.">
+
+**The members in the edit panel on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-edit-members-04-phone.png" alt="The members in the edit panel on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.03, ICE-01.57.03.02, ICE-01.57.08.08</sub>

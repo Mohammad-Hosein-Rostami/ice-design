@@ -52,7 +52,15 @@ What a person sees while a file goes up or comes down, and when ICE does not acc
 - [Upload a new photo, the drawn flow; not compared with our crop window one by one](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26388-478854)
 - [Nearest frame for the download card: the button that starts it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A file comes down: the card at the bottom right.** (computer)
+
+<img src="../../pictures/shared-pieces/upload-download-and-refused-file-01-computer.png" alt="A file comes down: the card at the bottom right.">
+
+**The window that crops a picture, with its zoom.** (computer)
+
+<img src="../../pictures/shared-pieces/upload-download-and-refused-file-02-computer.png" alt="The window that crops a picture, with its zoom.">
 
 ---
 <sub>Our list number: ICE-01.61.10</sub>

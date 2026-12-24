@@ -29,7 +29,19 @@ Side panels on the Behaviour pages: one to add a note about a pupil, and a filte
 - [Add panel of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665)
 - [Filter of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9130-67682)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Add Notes panel as built today: only its Confirm button, no fields yet.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-behaviour-panels-01-computer.png" alt="The Add Notes panel as built today: only its Confirm button, no fields yet.">
+
+**The filter panel of Notes: a start date and an end date.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-behaviour-panels-02-computer.png" alt="The filter panel of Notes: a start date and an end date.">
+
+**The filter panel of Positive Incidents, with academic years and demographics too.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-behaviour-panels-03-computer.png" alt="The filter panel of Positive Incidents, with academic years and demographics too.">
 
 ---
 <sub>Our list number: ICE-01.46.02</sub>

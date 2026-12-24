@@ -26,6 +26,22 @@
 
 <img src="../pictures/account-and-notifications/support-desk-05-phone.png" alt="A conversation on a phone" width="300">
 
+## [Enter an organisation (until the staff dashboard is ready)](../sections/staff-dashboards/enter-an-organisation.md)
+
+**🟠 Not from Figma: our own design**
+
+**The page before an ecosystem is chosen.** (computer)
+
+<img src="../pictures/staff-dashboards/enter-an-organisation-01-computer.png" alt="The page before an ecosystem is chosen.">
+
+**The organisations that match, with the state of each one.** (computer)
+
+<img src="../pictures/staff-dashboards/enter-an-organisation-02-computer.png" alt="The organisations that match, with the state of each one.">
+
+**No organisation has this name.** (computer)
+
+<img src="../pictures/staff-dashboards/enter-an-organisation-03-computer.png" alt="No organisation has this name.">
+
 ## [Staff: help someone who cannot sign in](../sections/staff-dashboards/support-reset-tool.md)
 
 **🟠 Not from Figma: planned by us**

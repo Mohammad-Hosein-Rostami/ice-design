@@ -161,3 +161,83 @@
 **The email that says nobody is nominated (plain text today, with no design).** (computer)
 
 <img src="../pictures/emails-and-notifications/organisation-setup-emails-06-computer.png" alt="The email that says nobody is nominated (plain text today, with no design).">
+
+## [Bell row: one look for every notice](../sections/emails-and-notifications/shared-bell-row.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**The bell open: unread and read rows, a person with and without a photo, an organisation, a row with a button and a long text.** (computer)
+
+<img src="../pictures/emails-and-notifications/shared-bell-row-01-computer.png" alt="The bell open: unread and read rows, a person with and without a photo, an organisation, a row with a button and a long text.">
+
+**Rows with a very long organisation name, rows with no person (an email, a shared file, a support reply) and a row where we do not know the name.** (computer)
+
+<img src="../pictures/emails-and-notifications/shared-bell-row-02-computer.png" alt="Rows with a very long organisation name, rows with no person (an email, a shared file, a support reply) and a row where we do not know the name.">
+
+## [Bell: your membership](../sections/emails-and-notifications/bell-membership.md)
+
+**🟠 Not from Figma: our own design**
+
+**Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with "View Invitation".** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-01-computer.png" alt="Membership invitations: as Staff Member, as Nomad, without a role and without a name, each with 'View Invitation'.">
+
+**Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-02-computer.png" alt="Join requests, a nomination, and a membership that is suspended, reinstated or removed with a reason.">
+
+**The message after "View Invitation": check your email to view and accept the invitation.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-membership-03-computer.png" alt="The message after 'View Invitation': check your email to view and accept the invitation.">
+
+## [Bell: messages, emails and support](../sections/emails-and-notifications/bell-messages-files-support.md)
+
+**🟠 Not from Figma: our own design**
+
+**One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-messages-files-support-01-computer.png" alt="One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.">
+
+## [Bell: contact cards](../sections/emails-and-notifications/bell-contact-cards.md)
+
+**🟠 Not from Figma: our own design**
+
+**What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-contact-cards-01-computer.png" alt="What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.">
+
+**The same card notices when we do not know the name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-contact-cards-02-computer.png" alt="The same card notices when we do not know the name.">
+
+## [Bell: groups](../sections/emails-and-notifications/bell-groups.md)
+
+**🟠 Not from Figma: our own design**
+
+**Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-groups-01-computer.png" alt="Collab Group notices: an invitation, a request to join, accepted, declined, an announcement and removed.">
+
+**A group was deleted: the row gives no name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-groups-02-computer.png" alt="A group was deleted: the row gives no name.">
+
+## [Bell: missed and refused calls](../sections/emails-and-notifications/bell-missed-and-refused-calls.md)
+
+**🟠 Not from Figma: our own design**
+
+**A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-missed-and-refused-calls-01-computer.png" alt="A missed call and calls that were declined, not taken because busy, and not taken because of Do Not Disturb.">
+
+**Several refused calls in one row, and the same notices when we do not know the name.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-missed-and-refused-calls-02-computer.png" alt="Several refused calls in one row, and the same notices when we do not know the name.">
+
+## [Bell: scheduled calls and calendar reminders](../sections/emails-and-notifications/bell-calendar-and-scheduled-calls.md)
+
+**🟠 Not from Figma: our own design**
+
+**A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.** (computer)
+
+<img src="../pictures/emails-and-notifications/bell-calendar-and-scheduled-calls-01-computer.png" alt="A meeting invitation, a changed and a cancelled call, the reminder 10 minutes before, and the start.">

@@ -29,7 +29,19 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27506-191796)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The chat list with the zones open.** (phone)
+
+<img src="../../pictures/messages-and-email/messages-on-phones-01-phone.png" alt="The chat list with the zones open." width="300">
+
+**An open chat on a phone, with its writing field.** (phone)
+
+<img src="../../pictures/messages-and-email/messages-on-phones-02-phone.png" alt="An open chat on a phone, with its writing field." width="300">
+
+**The chat details at the smallest width, 360 pixels.** (phone)
+
+<img src="../../pictures/messages-and-email/messages-on-phones-03-phone.png" alt="The chat details at the smallest width, 360 pixels." width="300">
 
 ---
 <sub>Our list number: ICE-01.55.23</sub>

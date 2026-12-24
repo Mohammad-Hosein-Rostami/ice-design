@@ -34,5 +34,21 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [The empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Both lists of the calls page while they load.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-lists-loading-and-empty-01-computer.png" alt="Both lists of the calls page while they load.">
+
+**No planned calls, while the history has calls.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-lists-loading-and-empty-02-computer.png" alt="No planned calls, while the history has calls.">
+
+**The page of a person who has no calls at all.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-lists-loading-and-empty-03-computer.png" alt="The page of a person who has no calls at all.">
+
+**No calls at all, on a phone.** (phone)
+
+<img src="../../pictures/calls-and-calendar/calls-lists-loading-and-empty-04-phone.png" alt="No calls at all, on a phone." width="300">
 

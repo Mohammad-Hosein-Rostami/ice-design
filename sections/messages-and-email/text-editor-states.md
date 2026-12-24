@@ -27,7 +27,19 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Writing box in Email. The toolbar is drawn, these states are not](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=38132-645126)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The empty box with its buttons.** (computer)
+
+<img src="../../pictures/messages-and-email/text-editor-states-01-computer.png" alt="The empty box with its buttons.">
+
+**The box in grey: it cannot be used while the mail is being sent.** (computer)
+
+<img src="../../pictures/messages-and-email/text-editor-states-02-computer.png" alt="The box in grey: it cannot be used while the mail is being sent.">
+
+**The box on a phone.** (phone)
+
+<img src="../../pictures/messages-and-email/text-editor-states-03-phone.png" alt="The box on a phone." width="300">
 
 ---
 <sub>Our list number: EMAIL-NEW-01</sub>

@@ -34,7 +34,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The plan is used up: the button stays, and a message comes after the click.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-no-permission-or-plan-limit-01-computer.png" alt="The plan is used up: the button stays, and a message comes after the click.">
+
+**The person may read but not write: the field is grey, and buttons are hidden.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-no-permission-or-plan-limit-02-computer.png" alt="The person may read but not write: the field is grey, and buttons are hidden.">
+
+**No access to the chats.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-no-permission-or-plan-limit-03-computer.png" alt="No access to the chats.">
 
 ---
 <sub>Our list number: CHAT-NEW-02</sub>

@@ -43,5 +43,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 <img src="../../pictures/contacts/holder-card-loading-03-computer.png" alt="A card from your card holder could not load.">
 
+**A card of a person who is no longer on ICE.** (computer)
+
+<img src="../../pictures/contacts/holder-card-loading-04-computer.png" alt="A card of a person who is no longer on ICE.">
+
 ---
 <sub>Our list number: ICE-01.52.33</sub>

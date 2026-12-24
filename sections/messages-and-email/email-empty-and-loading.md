@@ -10,8 +10,6 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)
 
-> More pictures of this part are coming.
-
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
 ## Texts and states to check
@@ -42,6 +40,22 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
 
 <img src="../../pictures/messages-and-email/email-empty-and-loading-01-computer.png" alt="ICE Email with no mail chosen yet: the list of mails, and on the right side 'Select a conversation to read its messages'.">
+
+**A folder or search with no mails. Both show the same text today.** (computer)
+
+<img src="../../pictures/messages-and-email/email-empty-and-loading-02-computer.png" alt="A folder or search with no mails. Both show the same text today.">
+
+**The Drafts folder with no drafts.** (computer)
+
+<img src="../../pictures/messages-and-email/email-empty-and-loading-03-computer.png" alt="The Drafts folder with no drafts.">
+
+**An open conversation that has no messages.** (computer)
+
+<img src="../../pictures/messages-and-email/email-empty-and-loading-04-computer.png" alt="An open conversation that has no messages.">
+
+**The mail list and the open mail while they load.** (computer)
+
+<img src="../../pictures/messages-and-email/email-empty-and-loading-05-computer.png" alt="The mail list and the open mail while they load.">
 
 ---
 <sub>Our list number: ICE-01.54.01</sub>

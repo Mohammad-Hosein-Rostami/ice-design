@@ -38,6 +38,46 @@
 
 <img src="../pictures/calls-and-calendar/call-opened-from-the-bell-02-computer.png" alt="The call no longer exists: the plain calls page, with no message">
 
+## [Calls page could not load](../sections/calls-and-calendar/calls-page-load-error.md)
+
+**🟠 Not from Figma: our own design**
+
+**The calls page when your calls could not be loaded, with Retry.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-01-computer.png" alt="The calls page when your calls could not be loaded, with Retry.">
+
+**The same message in the drawer where you call one person.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-02-computer.png" alt="The same message in the drawer where you call one person.">
+
+**The same message in Call Details, opened from a notice.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-03-computer.png" alt="The same message in Call Details, opened from a notice.">
+
+**With no access there is a message and no Retry button.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-04-computer.png" alt="With no access there is a message and no Retry button.">
+
+## [Calls lists: loading, nothing found, no calls yet](../sections/calls-and-calendar/calls-lists-loading-and-empty.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**Both lists of the calls page while they load.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-01-computer.png" alt="Both lists of the calls page while they load.">
+
+**No planned calls, while the history has calls.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-02-computer.png" alt="No planned calls, while the history has calls.">
+
+**The page of a person who has no calls at all.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-03-computer.png" alt="The page of a person who has no calls at all.">
+
+**No calls at all, on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-04-phone.png" alt="No calls at all, on a phone." width="300">
+
 ## [Calls cards: number of people and buttons](../sections/calls-and-calendar/call-cards-people-and-buttons.md)
 
 **🟠 Not from Figma: planned by us**
@@ -66,6 +106,42 @@
 
 <img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-04-phone.png" alt="The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build)." width="300">
 
+**The calls page at 360 pixels, with planned calls and history stacked.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-05-phone.png" alt="The calls page at 360 pixels, with planned calls and history stacked." width="300">
+
+**The Individual Call drawer at 360 pixels.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-06-phone.png" alt="The Individual Call drawer at 360 pixels." width="300">
+
+**The details of a past call at 360 pixels.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-07-phone.png" alt="The details of a past call at 360 pixels." width="300">
+
+**The calendar in the day view at 360 pixels.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-in-a-narrow-window-08-phone.png" alt="The calendar in the day view at 360 pixels." width="300">
+
+## [Connecting, with the camera and microphone check](../sections/calls-and-calendar/camera-and-microphone-check.md)
+
+**🟠 Not from Figma: our own design**
+
+**Calling a person, with Cancel.** (computer)
+
+<img src="../pictures/calls-and-calendar/camera-and-microphone-check-01-computer.png" alt="Calling a person, with Cancel.">
+
+**The browser blocks the camera or microphone; you can call anyway.** (computer)
+
+<img src="../pictures/calls-and-calendar/camera-and-microphone-check-02-computer.png" alt="The browser blocks the camera or microphone; you can call anyway.">
+
+**No camera or microphone was found.** (computer)
+
+<img src="../pictures/calls-and-calendar/camera-and-microphone-check-03-computer.png" alt="No camera or microphone was found.">
+
+**The blocked camera or microphone message on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/camera-and-microphone-check-04-phone.png" alt="The blocked camera or microphone message on a phone." width="300">
+
 ## [Before joining: get ready, wait to be let in](../sections/calls-and-calendar/before-joining.md)
 
 **🟠 Not from Figma: our own design**
@@ -77,6 +153,58 @@
 **"You Cannot Join" on a phone: a host blocked the person from joining this call, with "Return to ICE Calls" (October build).** (phone)
 
 <img src="../pictures/calls-and-calendar/before-joining-02-phone.png" alt="'You Cannot Join' on a phone: a host blocked the person from joining this call, with 'Return to ICE Calls' (October build)." width="300">
+
+**Get ready: your own picture, the camera and microphone buttons, and Join Now.** (computer)
+
+<img src="../pictures/calls-and-calendar/before-joining-03-computer.png" alt="Get ready: your own picture, the camera and microphone buttons, and Join Now.">
+
+**On a phone, See all opens the list of people who are in the call.** (phone)
+
+<img src="../pictures/calls-and-calendar/before-joining-04-phone.png" alt="On a phone, See all opens the list of people who are in the call." width="300">
+
+**Waiting until a host lets you in.** (computer)
+
+<img src="../pictures/calls-and-calendar/before-joining-05-computer.png" alt="Waiting until a host lets you in.">
+
+**A host refused the request; you can ask again after a short wait.** (computer)
+
+<img src="../pictures/calls-and-calendar/before-joining-06-computer.png" alt="A host refused the request; you can ask again after a short wait.">
+
+## [Banner: your meeting is starting](../sections/calls-and-calendar/meeting-is-starting-banner.md)
+
+**🟠 Not from Figma: our own design**
+
+**The card ten minutes before a planned call.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-is-starting-banner-01-computer.png" alt="The card ten minutes before a planned call.">
+
+**The card when the planned call starts.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-is-starting-banner-02-computer.png" alt="The card when the planned call starts.">
+
+**The card on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/meeting-is-starting-banner-03-phone.png" alt="The card on a phone." width="300">
+
+## [Messages: a meeting you are invited to changed or was cancelled](../sections/calls-and-calendar/meeting-changed-or-cancelled.md)
+
+**🟠 Not from Figma: our own design**
+
+**A meeting you are invited to was changed.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-01-computer.png" alt="A meeting you are invited to was changed.">
+
+**A meeting you are invited to was cancelled.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-02-computer.png" alt="A meeting you are invited to was cancelled.">
+
+**The message when the meeting has no name.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-03-computer.png" alt="The message when the meeting has no name.">
+
+**The message with a very long meeting name.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-04-computer.png" alt="The message with a very long meeting name.">
 
 ## [Badge on a picture: online, in a call, offline](../sections/calls-and-calendar/online-badges.md)
 
@@ -90,6 +218,50 @@
 
 <img src="../pictures/calls-and-calendar/online-badges-02-computer.png" alt="The gray dot on your own picture at the top right, when not connected">
 
+## [Close a group before it is made](../sections/calls-and-calendar/close-a-half-made-group.md)
+
+**🟠 Not from Figma: our own design**
+
+**Closing the drawer before the group is made asks if you are sure.** (computer)
+
+<img src="../pictures/calls-and-calendar/close-a-half-made-group-01-computer.png" alt="Closing the drawer before the group is made asks if you are sure.">
+
+**The half-made group: its name and the chosen people.** (computer)
+
+<img src="../pictures/calls-and-calendar/close-a-half-made-group-02-computer.png" alt="The half-made group: its name and the chosen people.">
+
+## [After making a group: "New Group Meeting" opens by itself](../sections/calls-and-calendar/new-group-meeting-opens.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**The group is made, and New Group Meeting opens with its name and people.** (computer)
+
+<img src="../pictures/calls-and-calendar/new-group-meeting-opens-01-computer.png" alt="The group is made, and New Group Meeting opens with its name and people.">
+
+**The group could not be made: a short message, and the drawer stays open.** (computer)
+
+<img src="../pictures/calls-and-calendar/new-group-meeting-opens-02-computer.png" alt="The group could not be made: a short message, and the drawer stays open.">
+
+## [Call buttons that are switched off for a while](../sections/calls-and-calendar/call-buttons-switched-off.md)
+
+**🟠 Not from Figma: our own design**
+
+**During work on ICE, Go To Call is gray on every planned call.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-01-computer.png" alt="During work on ICE, Go To Call is gray on every planned call.">
+
+**During work on ICE, the Call buttons in the drawer are gray.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-02-computer.png" alt="During work on ICE, the Call buttons in the drawer are gray.">
+
+**The sentence you see when ICE cannot check what you may do.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-03-computer.png" alt="The sentence you see when ICE cannot check what you may do.">
+
+**A call that still runs offers Rejoin in its details.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-04-computer.png" alt="A call that still runs offers Rejoin in its details.">
+
 ## [Calendar: loading, could not load, Today](../sections/calls-and-calendar/calendar-loading-and-error.md)
 
 **🟠 Not from Figma: planned by us**
@@ -101,6 +273,38 @@
 **The calendar drawer, which needs the same states** (computer)
 
 <img src="../pictures/calls-and-calendar/calendar-loading-and-error-02-computer.png" alt="The calendar drawer, which needs the same states">
+
+## [Month view: a full day and an empty day](../sections/calls-and-calendar/month-full-and-empty-days.md)
+
+**🟠 Not from Figma: our own design**
+
+**A full day in the month view, with +2 more under its items.** (computer)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-01-computer.png" alt="A full day in the month view, with +2 more under its items.">
+
+**A press on a day with nothing in it says so at the side.** (computer)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-02-computer.png" alt="A press on a day with nothing in it says so at the side.">
+
+**The full day on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-03-phone.png" alt="The full day on a phone." width="300">
+
+**The empty day on a phone, below the calendar.** (phone)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-04-phone.png" alt="The empty day on a phone, below the calendar." width="300">
+
+## [Status and priority chips on tasks](../sections/calls-and-calendar/task-status-and-priority-chips.md)
+
+**🟠 Not from Figma: our own design**
+
+**Five tasks of one day, with every status and every priority.** (computer)
+
+<img src="../pictures/calls-and-calendar/task-status-and-priority-chips-01-computer.png" alt="Five tasks of one day, with every status and every priority.">
+
+**Tasks with both chips on the cards of the day view.** (computer)
+
+<img src="../pictures/calls-and-calendar/task-status-and-priority-chips-02-computer.png" alt="Tasks with both chips on the cards of the day view.">
 
 ## [Calendar filters: note, groups and icons; holidays later](../sections/calls-and-calendar/calendar-filter-list.md)
 

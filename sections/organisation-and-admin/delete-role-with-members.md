@@ -37,7 +37,19 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [The plain question, drawn, with No and Delete](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 - [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**People hold this role, so ICE asks which role they move to before it is deleted.** (computer)
+
+<img src="../../pictures/organisation-and-admin/delete-role-with-members-01-computer.png" alt="People hold this role, so ICE asks which role they move to before it is deleted.">
+
+**Two roles go at once; the open list shows the roles their people can move to.** (computer)
+
+<img src="../../pictures/organisation-and-admin/delete-role-with-members-02-computer.png" alt="Two roles go at once; the open list shows the roles their people can move to.">
+
+**Someone got the role while it was being deleted, so nothing changed.** (computer)
+
+<img src="../../pictures/organisation-and-admin/delete-role-with-members-03-computer.png" alt="Someone got the role while it was being deleted, so nothing changed.">
 
 ---
 <sub>Our list number: SETUP-NEW-02</sub>

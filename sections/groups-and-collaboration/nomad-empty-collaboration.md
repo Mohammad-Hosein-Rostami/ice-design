@@ -30,7 +30,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nomad My Hub, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145)
 - [All empty pages](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A Nomad opens Collaboration Groups and sees that the page is coming soon.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/nomad-empty-collaboration-01-computer.png" alt="A Nomad opens Collaboration Groups and sees that the page is coming soon.">
+
+**The same page on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/nomad-empty-collaboration-02-phone.png" alt="The same page on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.12.15</sub>

@@ -208,7 +208,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calls-page-load-error-01-computer.png",
+     "caption": "The calls page when your calls could not be loaded, with Retry.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-page-load-error-02-computer.png",
+     "caption": "The same message in the drawer where you call one person.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-page-load-error-03-computer.png",
+     "caption": "The same message in Call Details, opened from a notice.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-page-load-error-04-computer.png",
+     "caption": "With no access there is a message and no Retry button.",
+     "device": "computer"
+    }
+   ],
    "note": "Ships as built; the new design can come after launch. Built today: the message reads \"Unable to connect — try again\".",
    "size": "small",
    "kind": "state"
@@ -279,7 +300,28 @@
    "questions": [
     "Should \"nothing found\" name what was searched, for example \"No calls found\"? The text now is the same as in many other lists."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/calls-lists-loading-and-empty-01-computer.png",
+     "caption": "Both lists of the calls page while they load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-lists-loading-and-empty-02-computer.png",
+     "caption": "No planned calls, while the history has calls.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-lists-loading-and-empty-03-computer.png",
+     "caption": "The page of a person who has no calls at all.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-lists-loading-and-empty-04-phone.png",
+     "caption": "No calls at all, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The empty page is drawn. The spinner and the \"nothing found\" text are ours. Ships as built; the new design can come after launch. Built today: a search or filter that empties both lists shows the big page \"No Call history found!\".",
    "size": "small",
    "kind": "state"
@@ -394,9 +436,29 @@
      "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-04-phone.png",
      "caption": "The calendar in a phone browser, month view: three days fit across the screen, and small lines show the meetings of a day (October build).",
      "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-05-phone.png",
+     "caption": "The calls page at 360 pixels, with planned calls and history stacked.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-06-phone.png",
+     "caption": "The Individual Call drawer at 360 pixels.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-07-phone.png",
+     "caption": "The details of a past call at 360 pixels.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/calls-in-a-narrow-window-08-phone.png",
+     "caption": "The calendar in the day view at 360 pixels.",
+     "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal.",
    "size": "full"
   },
   {
@@ -533,7 +595,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/camera-and-microphone-check-01-computer.png",
+     "caption": "Calling a person, with Cancel.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/camera-and-microphone-check-02-computer.png",
+     "caption": "The browser blocks the camera or microphone; you can call anyway.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/camera-and-microphone-check-03-computer.png",
+     "caption": "No camera or microphone was found.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/camera-and-microphone-check-04-phone.png",
+     "caption": "The blocked camera or microphone message on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: there is no \"Calling… Cancel call\" layer inside the call. The caller just waits in the call. Our own page is dark and Figma's is light. Ships as built; the new design can come after launch.",
    "also": [
     "ICE-01.22.02"
@@ -640,9 +723,29 @@
      "src": "pictures/calls-and-calendar/before-joining-02-phone.png",
      "caption": "\"You Cannot Join\" on a phone: a host blocked the person from joining this call, with \"Return to ICE Calls\" (October build).",
      "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/before-joining-03-computer.png",
+     "caption": "Get ready: your own picture, the camera and microphone buttons, and Join Now.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/before-joining-04-phone.png",
+     "caption": "On a phone, See all opens the list of people who are in the call.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/before-joining-05-computer.png",
+     "caption": "Waiting until a host lets you in.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/before-joining-06-computer.png",
+     "caption": "A host refused the request; you can ask again after a short wait.",
+     "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch.",
    "size": "full",
    "also": [
     "ICE-01.53.71"
@@ -706,7 +809,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/meeting-is-starting-banner-01-computer.png",
+     "caption": "The card ten minutes before a planned call.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/meeting-is-starting-banner-02-computer.png",
+     "caption": "The card when the planned call starts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/meeting-is-starting-banner-03-phone.png",
+     "caption": "The card on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Ships as built; the new design can come after launch. What happens after \"Join\" has its own part.",
    "size": "full"
   },
@@ -737,7 +856,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/meeting-changed-or-cancelled-01-computer.png",
+     "caption": "A meeting you are invited to was changed.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/meeting-changed-or-cancelled-02-computer.png",
+     "caption": "A meeting you are invited to was cancelled.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/meeting-changed-or-cancelled-03-computer.png",
+     "caption": "The message when the meeting has no name.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/meeting-changed-or-cancelled-04-computer.png",
+     "caption": "The message with a very long meeting name.",
+     "device": "computer"
+    }
+   ],
    "note": "The spelling \"Canceled\" or \"Cancelled\" is asked in the part about call results. Ships as built; the new design can come after launch.",
    "size": "small",
    "kind": "message"
@@ -986,7 +1126,18 @@
     "Should the buttons be \"Continue Editing\" and \"Delete Group\" as in Figma, or \"No\" and \"Yes\"? We suggest Figma's, because they say what happens.",
     "The text is hard to read. We have a clearer one: \"If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?\" May we use it?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/close-a-half-made-group-01-computer.png",
+     "caption": "Closing the drawer before the group is made asks if you are sure.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/close-a-half-made-group-02-computer.png",
+     "caption": "The half-made group: its name and the chosen people.",
+     "device": "computer"
+    }
+   ],
    "note": "Nobody chose \"No\" and \"Yes\" on purpose; they are the usual buttons of our question windows. Built today: the question comes only on the second step, where the group gets its name. On the first step the panel closes at once and the chosen people are dropped.",
    "size": "small",
    "kind": "question"
@@ -1021,7 +1172,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/new-group-meeting-opens-01-computer.png",
+     "caption": "The group is made, and New Group Meeting opens with its name and people.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/new-group-meeting-opens-02-computer.png",
+     "caption": "The group could not be made: a short message, and the drawer stays open.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and \"Meeting Type\" has no star. The drawer itself is drawn; that it opens by itself is ours. Built today: when the group cannot be made, the message usually says \"Something went wrong. Try again.\"",
    "size": "small",
    "kind": "detail"
@@ -1110,7 +1272,28 @@
    ],
    "figma": [],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/call-buttons-switched-off-01-computer.png",
+     "caption": "During work on ICE, Go To Call is gray on every planned call.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/call-buttons-switched-off-02-computer.png",
+     "caption": "During work on ICE, the Call buttons in the drawer are gray.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/call-buttons-switched-off-03-computer.png",
+     "caption": "The sentence you see when ICE cannot check what you may do.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/call-buttons-switched-off-04-computer.png",
+     "caption": "A call that still runs offers Rejoin in its details.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now: that was also chosen. Ships as built; the new design can come after launch. Built today: the New Call button keeps its colour and its menu shrinks to \"Calendar\". The \"Call\" and \"Go To Call\" buttons do turn gray.",
    "size": "small",
    "kind": "detail"
@@ -1204,7 +1387,28 @@
    "questions": [
     "\"+2 more\" is only text now. Should a press on it open the day's full list?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/month-full-and-empty-days-01-computer.png",
+     "caption": "A full day in the month view, with +2 more under its items.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/month-full-and-empty-days-02-computer.png",
+     "caption": "A press on a day with nothing in it says so at the side.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/month-full-and-empty-days-03-phone.png",
+     "caption": "The full day on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/calls-and-calendar/month-full-and-empty-days-04-phone.png",
+     "caption": "The empty day on a phone, below the calendar.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma cuts the third item off; we show \"+2 more\" in its place. Ships as built; the new design can come after launch. Built today: the side list also says \"No events on this day\" while the calendar loads and after a failure.",
    "size": "small",
    "kind": "detail"
@@ -1275,7 +1479,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/calls-and-calendar/task-status-and-priority-chips-01-computer.png",
+     "caption": "Five tasks of one day, with every status and every priority.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/calls-and-calendar/task-status-and-priority-chips-02-computer.png",
+     "caption": "Tasks with both chips on the cards of the day view.",
+     "device": "computer"
+    }
+   ],
    "note": "\"New\", \"Done\", \"Overdue\" and \"Medium\" are in the frames. We found none for \"In Progress\", \"On Hold\", \"Low\" and \"High\". Ships as built; the new design can come after launch. Built today: the task form says \"Over Due\", while the chip says \"Overdue\".",
    "size": "small",
    "kind": "detail"

@@ -41,7 +41,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Older rows: new card request, request accepted, request declined](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-contact-cards-01-computer.png" alt="What others did with a contact card: sent again, saved, accepted, declined, and a scan with no card back.">
+
+**The same card notices when we do not know the name.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-contact-cards-02-computer.png" alt="The same card notices when we do not know the name.">
 
 ---
 <sub>Our list number: MSG-NEW-10, ICE-01.52.02.02</sub>

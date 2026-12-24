@@ -46,7 +46,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 - [All states of a chat row, with one for failed to send](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**No connection: the red bar above the chat, with a button to try again.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-errors-01-computer.png" alt="No connection: the red bar above the chat, with a button to try again.">
+
+**A message was not sent. The text stays in the field.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-errors-02-computer.png" alt="A message was not sent. The text stays in the field.">
+
+**The same bar inside the New Messages drawer: too many requests.** (computer)
+
+<img src="../../pictures/messages-and-email/messages-errors-03-computer.png" alt="The same bar inside the New Messages drawer: too many requests.">
+
+**The bar on a phone: the person closed the account.** (phone)
+
+<img src="../../pictures/messages-and-email/messages-errors-04-phone.png" alt="The bar on a phone: the person closed the account." width="300">
 
 ---
 <sub>Our list number: ICE-01.55.22</sub>

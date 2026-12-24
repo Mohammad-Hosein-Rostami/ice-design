@@ -38,7 +38,7 @@
 | [Take back a card you shared](remove-shared-cards.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 4 |
 | [My Card: short success messages](my-card-success-messages.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
 | [Data Contacts: "this may be a duplicate" before saving](duplicate-warning-while-typing.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Card holder: one person's cards are loading](holder-card-loading.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
+| [Card holder: one person's cards are loading](holder-card-loading.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Scanning: camera blocked, no picture, and hints](scan-camera-messages.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |
 | [Scanning: short messages](scan-short-messages.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
 | [My QR code: loading, failed and too old](my-qr-code-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 1 |

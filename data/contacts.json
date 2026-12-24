@@ -2189,6 +2189,11 @@
      "src": "pictures/contacts/holder-card-loading-03-computer.png",
      "caption": "A card from your card holder could not load.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/holder-card-loading-04-computer.png",
+     "caption": "A card of a person who is no longer on ICE.",
+     "device": "computer"
     }
    ],
    "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.",

@@ -39,7 +39,23 @@ What a person sees after sending a photo, video or file in an ICE chat. Each fil
 - [Attachment with text](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46955-509594)
 - [Window before sending](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=37998-442658)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The file is being uploaded and checked: the field is grey.** (computer)
+
+<img src="../../pictures/messages-and-email/sending-files-01-computer.png" alt="The file is being uploaded and checked: the field is grey.">
+
+**The file did not pass the check. The text stays in the field.** (computer)
+
+<img src="../../pictures/messages-and-email/sending-files-02-computer.png" alt="The file did not pass the check. The text stays in the field.">
+
+**The file is too large.** (computer)
+
+<img src="../../pictures/messages-and-email/sending-files-03-computer.png" alt="The file is too large.">
+
+**The type of the file is not supported, on a phone.** (phone)
+
+<img src="../../pictures/messages-and-email/sending-files-04-phone.png" alt="The type of the file is not supported, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.55.15</sub>

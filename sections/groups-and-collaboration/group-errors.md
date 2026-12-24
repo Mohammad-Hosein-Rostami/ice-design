@@ -40,7 +40,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Nearest frame: the card was sent. The failed state has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528)
 - [Nearest frame: the page where the red box shows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person has no access to this group.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-errors-01-computer.png" alt="The person has no access to this group.">
+
+**The groups could not load, and the person can try again.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-errors-02-computer.png" alt="The groups could not load, and the person can try again.">
+
+**The server found a mistake in the group name and the form marks it.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-errors-03-computer.png" alt="The server found a mistake in the group name and the form marks it.">
+
+**There is no connection, on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-errors-04-phone.png" alt="There is no connection, on a phone." width="300">
 
 ---
 <sub>Our list number: GROUP-NEW-02, ICE-01.57.36</sub>

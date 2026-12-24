@@ -38,7 +38,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335)
 - [Your note: M.I. has no empty state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451736)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Overview waits for its counts, with grey shapes in the cards.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-states-01-computer.png" alt="The Overview waits for its counts, with grey shapes in the cards.">
+
+**The Overview could not load, and the person can try again.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-states-02-computer.png" alt="The Overview could not load, and the person can try again.">
+
+**After too many tries, "Try again" is grey until the waiting time is over.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-states-03-computer.png" alt="After too many tries, 'Try again' is grey until the waiting time is over.">
+
+**Data Contacts could not load on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/management-info-states-04-phone.png" alt="Data Contacts could not load on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.49.12, ICE-01.49.04</sub>

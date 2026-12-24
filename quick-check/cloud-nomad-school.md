@@ -27,7 +27,13 @@ A small window asks the person to confirm before something is deleted or changed
 - Planned: decline a parent's request
 - Planned: leave a half-filled form or seating plan
 
-*Built. The picture is still to come.*
+**A red question before a saved card is deleted.** (computer)
+
+<img src="../pictures/cloud-nomad-school/school-questions-01-computer.png" alt="A red question before a saved card is deleted.">
+
+**An orange question before a card becomes the default.** (computer)
+
+<img src="../pictures/cloud-nomad-school/school-questions-02-computer.png" alt="An orange question before a card becomes the default.">
 
 <sub>[Rules and Figma links](../sections/cloud-nomad-school/school-questions.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20questions%20before%20something%20is%20deleted%20or%20changed&part=ICE-01.46.03%20School%3A%20questions%20before%20something%20is%20deleted%20or%20changed)</sub>
 
@@ -42,7 +48,9 @@ On the Arrivals page a staff member presses "Door Access" to open the school doo
 - Planned: opening, please wait
 - Planned: the door could not be opened
 
-*Built. The picture is still to come.*
+**The school door was opened from the Arrivals page.** (computer)
+
+<img src="../pictures/cloud-nomad-school/school-door-opened-01-computer.png" alt="The school door was opened from the Arrivals page.">
 
 <sub>[Rules and Figma links](../sections/cloud-nomad-school/school-door-opened.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20open%20the%20school%20door&part=ICE-01.46.02%20School%3A%20open%20the%20school%20door)</sub>
 

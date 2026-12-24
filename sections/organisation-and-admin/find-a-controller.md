@@ -36,7 +36,23 @@ In the Zones step an admin searches for the person who will run a zone or a modu
 - [Search for a Zone Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6840-171441)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The people ICE found: one is already chosen, two have not accepted yet.** (computer)
+
+<img src="../../pictures/organisation-and-admin/find-a-controller-01-computer.png" alt="The people ICE found: one is already chosen, two have not accepted yet.">
+
+**Nobody has this name; ICE says where to add the person.** (phone)
+
+<img src="../../pictures/organisation-and-admin/find-a-controller-02-phone.png" alt="Nobody has this name; ICE says where to add the person." width="300">
+
+**The search did not work.** (computer)
+
+<img src="../../pictures/organisation-and-admin/find-a-controller-03-computer.png" alt="The search did not work.">
+
+**Roles & Permissions: no role or person has this name.** (computer)
+
+<img src="../../pictures/organisation-and-admin/find-a-controller-04-computer.png" alt="Roles & Permissions: no role or person has this name.">
 
 ---
 <sub>Our list number: ICE-01.09.24</sub>

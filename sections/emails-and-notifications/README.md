@@ -14,14 +14,14 @@
 | [Security alert emails](security-alert-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Email: invitation with a calendar file](invitation-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Emails from ICE support](support-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Bell row: one look for every notice](shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes |  |
-| [Bell: your membership](bell-membership.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
+| [Bell row: one look for every notice](shared-bell-row.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 2 |
+| [Bell: your membership](bell-membership.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 3 |
 | [Bell: you were removed from one zone](bell-removed-from-zone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Bell: messages, emails and support](bell-messages-files-support.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
-| [Bell: contact cards](bell-contact-cards.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
-| [Bell: groups](bell-groups.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
-| [Bell: missed and refused calls](bell-missed-and-refused-calls.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
-| [Bell: scheduled calls and calendar reminders](bell-calendar-and-scheduled-calls.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
+| [Bell: messages, emails and support](bell-messages-files-support.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 1 |
+| [Bell: contact cards](bell-contact-cards.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 2 |
+| [Bell: groups](bell-groups.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 2 |
+| [Bell: missed and refused calls](bell-missed-and-refused-calls.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 2 |
+| [Bell: scheduled calls and calendar reminders](bell-calendar-and-scheduled-calls.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 1 |
 | [Alerts on the computer while ICE is in the background](computer-alerts.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes |  |
 | [Billing emails](billing-emails.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [Email: you have a new ICE email](new-ice-email-outside-notice.md) | 🟠 Not from Figma: planned by us | Please draw | Waits for a decision | ? |  |

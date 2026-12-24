@@ -30,7 +30,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Picture of a group, nearest frame. The red panel is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A file that is too large is refused: a red panel gives its name and the reason.** (computer)
+
+<img src="../../pictures/messages-and-email/file-uploader-states-01-computer.png" alt="A file that is too large is refused: a red panel gives its name and the reason.">
+
+**A file of the wrong type is refused.** (computer)
+
+<img src="../../pictures/messages-and-email/file-uploader-states-02-computer.png" alt="A file of the wrong type is refused.">
+
+**A file is dragged over the box.** (computer)
+
+<img src="../../pictures/messages-and-email/file-uploader-states-03-computer.png" alt="A file is dragged over the box.">
+
+**The box on a phone, with the chosen file and its remove button.** (phone)
+
+<img src="../../pictures/messages-and-email/file-uploader-states-04-phone.png" alt="The box on a phone, with the chosen file and its remove button." width="300">
 
 ---
 <sub>Our list number: CHAT-NEW-01</sub>

@@ -26,7 +26,13 @@ You choose people for a new group call and close the drawer before the group exi
 - Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.
 - The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?
 
-*Built. The picture is still to come.*
+**Closing the drawer before the group is made asks if you are sure.** (computer)
+
+<img src="../pictures/calls-and-calendar/close-a-half-made-group-01-computer.png" alt="Closing the drawer before the group is made asks if you are sure.">
+
+**The half-made group: its name and the chosen people.** (computer)
+
+<img src="../pictures/calls-and-calendar/close-a-half-made-group-02-computer.png" alt="The half-made group: its name and the chosen people.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/close-a-half-made-group.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Close%20a%20group%20before%20it%20is%20made&part=Close%20a%20group%20before%20it%20is%20made)</sub>
 
@@ -138,7 +144,21 @@ The organiser changes or cancels a meeting while you use ICE. A short message te
 - With no name: "A Scheduled Meeting Was Canceled"
 - A very long meeting name
 
-*Built. The picture is still to come.*
+**A meeting you are invited to was changed.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-01-computer.png" alt="A meeting you are invited to was changed.">
+
+**A meeting you are invited to was cancelled.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-02-computer.png" alt="A meeting you are invited to was cancelled.">
+
+**The message when the meeting has no name.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-03-computer.png" alt="The message when the meeting has no name.">
+
+**The message with a very long meeting name.** (computer)
+
+<img src="../pictures/calls-and-calendar/meeting-changed-or-cancelled-04-computer.png" alt="The message with a very long meeting name.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/meeting-changed-or-cancelled.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled&part=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled)</sub>
 
@@ -231,7 +251,21 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 - "Retry" switched off for a moment, when the person must wait
 - No access: a message with no "Retry"
 
-*Built. The picture is still to come.*
+**The calls page when your calls could not be loaded, with Retry.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-01-computer.png" alt="The calls page when your calls could not be loaded, with Retry.">
+
+**The same message in the drawer where you call one person.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-02-computer.png" alt="The same message in the drawer where you call one person.">
+
+**The same message in Call Details, opened from a notice.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-03-computer.png" alt="The same message in Call Details, opened from a notice.">
+
+**With no access there is a message and no Retry button.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-page-load-error-04-computer.png" alt="With no access there is a message and no Retry button.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/calls-page-load-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20page%20could%20not%20load&part=ICE-01.22.02.04%20Calls%20page%20could%20not%20load)</sub>
 
@@ -250,7 +284,21 @@ What the calls page shows while its lists load, when a search or filter finds no
 
 - Should "nothing found" name what was searched, for example "No calls found"? The text now is the same as in many other lists.
 
-*Built. The picture is still to come.*
+**Both lists of the calls page while they load.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-01-computer.png" alt="Both lists of the calls page while they load.">
+
+**No planned calls, while the history has calls.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-02-computer.png" alt="No planned calls, while the history has calls.">
+
+**The page of a person who has no calls at all.** (computer)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-03-computer.png" alt="The page of a person who has no calls at all.">
+
+**No calls at all, on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/calls-lists-loading-and-empty-04-phone.png" alt="No calls at all, on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/calls-lists-loading-and-empty.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20lists%3A%20loading%2C%20nothing%20found%2C%20no%20calls%20yet&part=Calls%20lists%3A%20loading%2C%20nothing%20found%2C%20no%20calls%20yet)</sub>
 
@@ -382,7 +430,13 @@ You press "Create" for a new group. The drawer "New Group Meeting" opens at once
 - The drawer "New Group Meeting", filled in
 - The group could not be made: "Action failed. Please try again."
 
-*Built. The picture is still to come.*
+**The group is made, and New Group Meeting opens with its name and people.** (computer)
+
+<img src="../pictures/calls-and-calendar/new-group-meeting-opens-01-computer.png" alt="The group is made, and New Group Meeting opens with its name and people.">
+
+**The group could not be made: a short message, and the drawer stays open.** (computer)
+
+<img src="../pictures/calls-and-calendar/new-group-meeting-opens-02-computer.png" alt="The group could not be made: a short message, and the drawer stays open.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/new-group-meeting-opens.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself&part=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself)</sub>
 
@@ -396,7 +450,21 @@ Sometimes nobody can start a call for a short time, for example during work on I
 - We cannot check what the person may do: "We can't check your access right now, so actions are paused. Try again in a moment."
 - You changed to another profile during a call: the call is left. Back in the first profile, "Rejoin" is offered
 
-*Built. The picture is still to come.*
+**During work on ICE, Go To Call is gray on every planned call.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-01-computer.png" alt="During work on ICE, Go To Call is gray on every planned call.">
+
+**During work on ICE, the Call buttons in the drawer are gray.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-02-computer.png" alt="During work on ICE, the Call buttons in the drawer are gray.">
+
+**The sentence you see when ICE cannot check what you may do.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-03-computer.png" alt="The sentence you see when ICE cannot check what you may do.">
+
+**A call that still runs offers Rejoin in its details.** (computer)
+
+<img src="../pictures/calls-and-calendar/call-buttons-switched-off-04-computer.png" alt="A call that still runs offers Rejoin in its details.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/call-buttons-switched-off.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while&part=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while)</sub>
 
@@ -414,7 +482,21 @@ In the month view a day has room for only a few items. A full day says how many 
 
 - "+2 more" is only text now. Should a press on it open the day's full list?
 
-*Built. The picture is still to come.*
+**A full day in the month view, with +2 more under its items.** (computer)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-01-computer.png" alt="A full day in the month view, with +2 more under its items.">
+
+**A press on a day with nothing in it says so at the side.** (computer)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-02-computer.png" alt="A press on a day with nothing in it says so at the side.">
+
+**The full day on a phone.** (phone)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-03-phone.png" alt="The full day on a phone." width="300">
+
+**The empty day on a phone, below the calendar.** (phone)
+
+<img src="../pictures/calls-and-calendar/month-full-and-empty-days-04-phone.png" alt="The empty day on a phone, below the calendar." width="300">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/month-full-and-empty-days.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Month%20view%3A%20a%20full%20day%20and%20an%20empty%20day&part=Month%20view%3A%20a%20full%20day%20and%20an%20empty%20day)</sub>
 
@@ -428,7 +510,13 @@ Small coloured chips on a task in the calendar and in its details. One says how 
 - Priority: "Low", "Medium", "High"
 - A task with both chips on a small calendar card
 
-*Built. The picture is still to come.*
+**Five tasks of one day, with every status and every priority.** (computer)
+
+<img src="../pictures/calls-and-calendar/task-status-and-priority-chips-01-computer.png" alt="Five tasks of one day, with every status and every priority.">
+
+**Tasks with both chips on the cards of the day view.** (computer)
+
+<img src="../pictures/calls-and-calendar/task-status-and-priority-chips-02-computer.png" alt="Tasks with both chips on the cards of the day view.">
 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/task-status-and-priority-chips.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Status%20and%20priority%20chips%20on%20tasks&part=Status%20and%20priority%20chips%20on%20tasks)</sub>
 

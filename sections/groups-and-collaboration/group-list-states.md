@@ -54,7 +54,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [My Groups, second frame, with the hidden mark (a small ghost) on "Nanomedicine Lab"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23177-455916)
 - [The marks on a card: locked, unlocked and hidden](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**All groups are loading, with grey card shapes.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-list-states-01-computer.png" alt="All groups are loading, with grey card shapes.">
+
+**The page of one group is loading, with grey shapes.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-list-states-02-computer.png" alt="The page of one group is loading, with grey shapes.">
+
+**The people to choose for a new group are loading, with grey rows.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-list-states-03-computer.png" alt="The people to choose for a new group are loading, with grey rows.">
+
+**The marks on the cards, with the help text "Closed Group" under the mouse.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-list-states-04-computer.png" alt="The marks on the cards, with the help text 'Closed Group' under the mouse.">
 
 ---
 <sub>Our list number: ICE-01.57.29, ICE-01.57.08, ICE-01.57.08.03, ICE-01.57.08.05, ICE-01.57.08.06, ICE-01.57.08.09, ICE-01.57.06.02, ICE-01.57.06.03</sub>

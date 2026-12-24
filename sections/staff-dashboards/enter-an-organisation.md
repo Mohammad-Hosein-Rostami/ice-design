@@ -38,7 +38,19 @@ Today ICE staff pick an organisation here and open it to help with its setup. Th
 
 - [Nearest frame: the profile picker next to it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The page before an ecosystem is chosen.** (computer)
+
+<img src="../../pictures/staff-dashboards/enter-an-organisation-01-computer.png" alt="The page before an ecosystem is chosen.">
+
+**The organisations that match, with the state of each one.** (computer)
+
+<img src="../../pictures/staff-dashboards/enter-an-organisation-02-computer.png" alt="The organisations that match, with the state of each one.">
+
+**No organisation has this name.** (computer)
+
+<img src="../../pictures/staff-dashboards/enter-an-organisation-03-computer.png" alt="No organisation has this name.">
 
 ---
 <sub>Our list number: ICE-01.61.07</sub>

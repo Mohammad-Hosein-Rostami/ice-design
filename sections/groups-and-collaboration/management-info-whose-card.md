@@ -29,7 +29,23 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [Nearest frame: the table of data contacts, without this column](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12666-380605)
 - [Nearest frame: a card list, without this line](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14127-387898)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Each card shows whose card it is, or "Unknown member".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-whose-card-01-computer.png" alt="Each card shows whose card it is, or 'Unknown member'.">
+
+**The owner of each card in the list view.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-whose-card-02-computer.png" alt="The owner of each card in the list view.">
+
+**The table of data contacts has a column with the owner, and "You" for the person's own.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-whose-card-03-computer.png" alt="The table of data contacts has a column with the owner, and 'You' for the person's own.">
+
+**The owner on the cards on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/management-info-whose-card-04-phone.png" alt="The owner on the cards on a phone." width="300">
 
 ---
 <sub>Our list number: GROUP-NEW-04</sub>

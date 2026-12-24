@@ -345,7 +345,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/staff-dashboards/enter-an-organisation-01-computer.png",
+     "caption": "The page before an ecosystem is chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/staff-dashboards/enter-an-organisation-02-computer.png",
+     "caption": "The organisations that match, with the state of each one.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/staff-dashboards/enter-an-organisation-03-computer.png",
+     "caption": "No organisation has this name.",
+     "device": "computer"
+    }
+   ],
    "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. It is temporary. Waits for the product owner: whether ICE staff keep helping organisations to finish their setup, and where. There is no picture yet.",
    "size": "full"
   },

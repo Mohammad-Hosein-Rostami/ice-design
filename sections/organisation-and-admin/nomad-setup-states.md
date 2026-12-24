@@ -36,7 +36,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Nomad setup: choosing zones](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296190)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The page could not load; the person can try again.** (computer)
+
+<img src="../../pictures/organisation-and-admin/nomad-setup-states-01-computer.png" alt="The page could not load; the person can try again.">
+
+**The person goes on without the zones that everybody needs.** (computer)
+
+<img src="../../pictures/organisation-and-admin/nomad-setup-states-02-computer.png" alt="The person goes on without the zones that everybody needs.">
+
+**Go Live was refused because a mandatory zone is missing.** (computer)
+
+<img src="../../pictures/organisation-and-admin/nomad-setup-states-03-computer.png" alt="Go Live was refused because a mandatory zone is missing.">
+
+**Choosing zones on a phone.** (phone)
+
+<img src="../../pictures/organisation-and-admin/nomad-setup-states-04-phone.png" alt="Choosing zones on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.12.09, ICE-01.12.11</sub>

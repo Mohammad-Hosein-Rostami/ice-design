@@ -32,7 +32,15 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Contact Info](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3133-186025)
 - [Contact Info, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=951-139165)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Most details are missing: each empty row says "No Set" today.** (computer)
+
+<img src="../../pictures/messages-and-email/contact-info-empty-row-01-computer.png" alt="Most details are missing: each empty row says 'No Set' today.">
+
+**Only the phone number has no value.** (computer)
+
+<img src="../../pictures/messages-and-email/contact-info-empty-row-02-computer.png" alt="Only the phone number has no value.">
 
 ---
 <sub>Our list number: ICE-01.55.03</sub>

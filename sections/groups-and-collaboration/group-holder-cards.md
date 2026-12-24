@@ -41,7 +41,23 @@ A Collab Group is a group of ICE users who work together. My Group Holder is the
 - [Your rule: 7 days](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449414)
 - [Your rule: 1 hour](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24348-449416)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Waiting cards show the date of the request and "Cancel Request".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-holder-cards-01-computer.png" alt="Waiting cards show the date of the request and 'Cancel Request'.">
+
+**Declined cards show the date and the button to apply again.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-holder-cards-02-computer.png" alt="Declined cards show the date and the button to apply again.">
+
+**Joined cards show the date when the person joined.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-holder-cards-03-computer.png" alt="Joined cards show the date when the person joined.">
+
+**Waiting cards on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-holder-cards-04-phone.png" alt="Waiting cards on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.10</sub>

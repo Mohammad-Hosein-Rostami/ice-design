@@ -35,7 +35,15 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [Small window in Payments, perhaps one of these](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A red question before a saved card is deleted.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-questions-01-computer.png" alt="A red question before a saved card is deleted.">
+
+**An orange question before a card becomes the default.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-questions-02-computer.png" alt="An orange question before a card becomes the default.">
 
 ---
 <sub>Our list number: ICE-01.46.03</sub>

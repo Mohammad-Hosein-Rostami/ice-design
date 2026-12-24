@@ -254,7 +254,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/school-on-a-phone-01-phone.png",
+     "caption": "My Hub of a school on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-on-a-phone-02-phone.png",
+     "caption": "The points list on a phone: the wide table scrolls sideways.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-on-a-phone-03-phone.png",
+     "caption": "The seating plan on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-on-a-phone-04-phone.png",
+     "caption": "The School menu opened on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "We found no phone frame of a School page.",
    "size": "full"
   },
@@ -323,7 +344,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/school-questions-01-computer.png",
+     "caption": "A red question before a saved card is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-questions-02-computer.png",
+     "caption": "An orange question before a card becomes the default.",
+     "device": "computer"
+    }
+   ],
    "note": "We looked for a frame by name only. If you already drew it, tell us where.",
    "size": "small",
    "kind": "question"
@@ -354,7 +386,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/school-door-opened-01-computer.png",
+     "caption": "The school door was opened from the Arrivals page.",
+     "device": "computer"
+    }
+   ],
    "note": "We looked for a frame by name only. If you already drew it, tell us where.",
    "size": "small",
    "kind": "question"
@@ -421,7 +459,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/school-behaviour-panels-01-computer.png",
+     "caption": "The Add Notes panel as built today: only its Confirm button, no fields yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-behaviour-panels-02-computer.png",
+     "caption": "The filter panel of Notes: a start date and an end date.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-behaviour-panels-03-computer.png",
+     "caption": "The filter panel of Positive Incidents, with academic years and demographics too.",
+     "device": "computer"
+    }
+   ],
    "note": "We looked for a frame by name only. If you already drew it, tell us where.",
    "size": "full"
   },
@@ -492,7 +546,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/cloud-nomad-school/school-document-versions-01-computer.png",
+     "caption": "Choose which version of a document to open.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/cloud-nomad-school/school-document-versions-02-phone.png",
+     "caption": "The versions of a document on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "We looked for a frame by name only. If you already drew it, tell us where.",
    "size": "full"
   },

@@ -26,7 +26,17 @@ In the Staff step an admin deletes a role that uploaded people already have. ICE
 - Red, changed meanwhile: "Someone was given this Role while it was being deleted, so nothing changed. Try again."
 - Phone layout
 
-*Built. The picture is still to come.*
+**People hold this role, so ICE asks which role they move to before it is deleted.** (computer)
+
+<img src="../pictures/organisation-and-admin/delete-role-with-members-01-computer.png" alt="People hold this role, so ICE asks which role they move to before it is deleted.">
+
+**Two roles go at once; the open list shows the roles their people can move to.** (computer)
+
+<img src="../pictures/organisation-and-admin/delete-role-with-members-02-computer.png" alt="Two roles go at once; the open list shows the roles their people can move to.">
+
+**Someone got the role while it was being deleted, so nothing changed.** (computer)
+
+<img src="../pictures/organisation-and-admin/delete-role-with-members-03-computer.png" alt="Someone got the role while it was being deleted, so nothing changed.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/delete-role-with-members.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20delete%20a%20role%20that%20people%20hold&part=SETUP-NEW-02%20Staff%20step%3A%20delete%20a%20role%20that%20people%20hold)</sub>
 
@@ -73,7 +83,13 @@ In any setup step a person presses Save, Delete, Upload or Go Live. When it does
 - Red, naming an Admin Controller: "This email already has an ICE account, so it can't be nominated as an Admin Controller", "We couldn't check your session. Please try again."
 - A long message on a phone
 
-*Built. The picture is still to come.*
+**Orange: the person pressed again while ICE was still saving.** (computer)
+
+<img src="../pictures/organisation-and-admin/setup-save-messages-01-computer.png" alt="Orange: the person pressed again while ICE was still saving.">
+
+**Blue: a save of the invitations is still running.** (computer)
+
+<img src="../pictures/organisation-and-admin/setup-save-messages-02-computer.png" alt="Blue: a save of the invitations is still running.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/setup-save-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Organisation%20setup%3A%20messages%20when%20a%20save%20fails%20or%20must%20wait&part=SETUP-NEW-01%20Organisation%20setup%3A%20messages%20when%20a%20save%20fails%20or%20must%20wait)</sub>
 
@@ -93,7 +109,17 @@ Small messages and notes while an admin chooses, adds, renames or deletes roles 
 - Message, fixed role: "This Role cannot be changed or deleted"
 - The window and the edit panel on a phone
 
-*Built. The picture is still to come.*
+**The new role has a name that is already in the list; the message shows as a red toast.** (computer)
+
+<img src="../pictures/organisation-and-admin/role-messages-01-computer.png" alt="The new role has a name that is already in the list; the message shows as a red toast.">
+
+**The Edit Role panel when there are only default roles.** (computer)
+
+<img src="../pictures/organisation-and-admin/role-messages-02-computer.png" alt="The Edit Role panel when there are only default roles.">
+
+**The person took a role out of the selection, but uploaded people still use it.** (computer)
+
+<img src="../pictures/organisation-and-admin/role-messages-03-computer.png" alt="The person took a role out of the selection, but uploaded people still use it.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/role-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed&part=SETUP-NEW-03%20Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed)</sub>
 
@@ -120,7 +146,17 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 - Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
 
-*Built. The picture is still to come.*
+**The chosen file is not a CSV file.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-file-refused-01-computer.png" alt="The chosen file is not a CSV file.">
+
+**ICE names the column that it does not know.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-file-refused-02-computer.png" alt="ICE names the column that it does not know.">
+
+**The longest message: the file would add too many roles.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-file-refused-03-computer.png" alt="The longest message: the file would add too many roles.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/csv-file-refused.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Uploading%20people%3A%20the%20file%20is%20not%20right&part=ICE-01.09.31%20Uploading%20people%3A%20the%20file%20is%20not%20right)</sub>
 
@@ -137,7 +173,9 @@ Besides a file, an admin can type people in one by one, then give them roles and
 - Add Roles and Review: a role with nobody in it, "Empty!"
 - Phone layout of the form, Add Roles and Review
 
-*Built. The picture is still to come.*
+**On the Review page a person was deleted.** (computer)
+
+<img src="../pictures/organisation-and-admin/add-people-one-by-one-01-computer.png" alt="On the Review page a person was deleted.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/add-people-one-by-one.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages&part=ICE-01.09.22%20Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages)</sub>
 
@@ -160,7 +198,13 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 - The rows while loading
 - The window on a phone
 
-*Built. The picture is still to come.*
+**The red card is pressed: only the rows with a possible error show.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-preview-states-01-computer.png" alt="The red card is pressed: only the rows with a possible error show.">
+
+**The person closes the window with a changed cell that is not saved.** (computer)
+
+<img src="../pictures/organisation-and-admin/csv-preview-states-02-computer.png" alt="The person closes the window with a changed cell that is not saved.">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/csv-preview-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22&part=SETUP-NEW-04%20Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22)</sub>
 
@@ -198,7 +242,21 @@ A Nomad (a person with no organisation) has a short setup of their own: choose z
 - Too early: "Finish the setup and Go Live first"
 - Phone layout
 
-*Built. The picture is still to come.*
+**The page could not load; the person can try again.** (computer)
+
+<img src="../pictures/organisation-and-admin/nomad-setup-states-01-computer.png" alt="The page could not load; the person can try again.">
+
+**The person goes on without the zones that everybody needs.** (computer)
+
+<img src="../pictures/organisation-and-admin/nomad-setup-states-02-computer.png" alt="The person goes on without the zones that everybody needs.">
+
+**Go Live was refused because a mandatory zone is missing.** (computer)
+
+<img src="../pictures/organisation-and-admin/nomad-setup-states-03-computer.png" alt="Go Live was refused because a mandatory zone is missing.">
+
+**Choosing zones on a phone.** (phone)
+
+<img src="../pictures/organisation-and-admin/nomad-setup-states-04-phone.png" alt="Choosing zones on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/nomad-setup-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomad%20setup%3A%20loading%2C%20failed%20and%20refused&part=ICE-01.12.09%20Nomad%20setup%3A%20loading%2C%20failed%20and%20refused)</sub>
 
@@ -237,6 +295,18 @@ Two small moments on My Hub, the first page after sign-in: a zone card with noth
 **My Hub with the window "Setting Up My Contact Card" open. Fields that are switched off say "Only Admin Control can edit disabled fields".** (computer)
 
 <img src="../pictures/organisation-and-admin/my-hub-small-states-01-computer.png" alt="My Hub with the window 'Setting Up My Contact Card' open. Fields that are switched off say 'Only Admin Control can edit disabled fields'.">
+
+**Some fields of the contact card can only be changed by Admin Control.** (computer)
+
+<img src="../pictures/organisation-and-admin/my-hub-small-states-02-computer.png" alt="Some fields of the contact card can only be changed by Admin Control.">
+
+**The contact card was saved.** (computer)
+
+<img src="../pictures/organisation-and-admin/my-hub-small-states-03-computer.png" alt="The contact card was saved.">
+
+**The contact card window on a phone.** (phone)
+
+<img src="../pictures/organisation-and-admin/my-hub-small-states-04-phone.png" alt="The contact card window on a phone." width="300">
 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/my-hub-small-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved&part=SETUP-NEW-05%20My%20Hub%3A%20empty%20zone%20card%2C%20and%20contact%20card%20saved)</sub>
 

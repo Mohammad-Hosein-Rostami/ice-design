@@ -41,7 +41,23 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [A list opened from a card, with Back](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798)
 - [Analytics page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14186-392229)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Overview with its tabs, the timeline and eight counts.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-overview-01-computer.png" alt="The Overview with its tabs, the timeline and eight counts.">
+
+**The person picks a custom range for the counts.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-overview-02-computer.png" alt="The person picks a custom range for the counts.">
+
+**A person who sees only their own figures gets the same page, counting one person.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-overview-03-computer.png" alt="A person who sees only their own figures gets the same page, counting one person.">
+
+**The Overview on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/management-info-overview-04-phone.png" alt="The Overview on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.49.05, ICE-01.49</sub>

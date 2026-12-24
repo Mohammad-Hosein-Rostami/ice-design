@@ -48,7 +48,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
 - [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The chosen file is not a CSV file.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-file-refused-01-computer.png" alt="The chosen file is not a CSV file.">
+
+**ICE names the column that it does not know.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-file-refused-02-computer.png" alt="ICE names the column that it does not know.">
+
+**The longest message: the file would add too many roles.** (computer)
+
+<img src="../../pictures/organisation-and-admin/csv-file-refused-03-computer.png" alt="The longest message: the file would add too many roles.">
 
 ---
 <sub>Our list number: ICE-01.09.31</sub>

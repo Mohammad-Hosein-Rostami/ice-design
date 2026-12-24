@@ -32,7 +32,23 @@ A Collab Group is a group of ICE users who work together. In the new-group and e
 - [Nearest frame: edit a group. The window has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23659-437029)
 - [Nearest frame: edit a group, a later step](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39376-457361)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A new group has no picture yet and shows "Add Group Image".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-picture-01-computer.png" alt="A new group has no picture yet and shows 'Add Group Image'.">
+
+**The person chooses to upload a new image or remove the image.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-picture-02-computer.png" alt="The person chooses to upload a new image or remove the image.">
+
+**The Save Changes button waits while the new picture goes up.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-picture-03-computer.png" alt="The Save Changes button waits while the new picture goes up.">
+
+**The same choice on a phone.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-picture-04-phone.png" alt="The same choice on a phone." width="300">
 
 ---
 <sub>Our list number: GROUP-NEW-03</sub>

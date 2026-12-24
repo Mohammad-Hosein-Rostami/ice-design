@@ -41,5 +41,21 @@ A message above the profile picker. It comes when an organisation suspended or r
 - [Nearest frame: My Memberships](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 - [Nearest frame: the profile menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The organisation suspended the person and wrote why. Other profiles can still be chosen.** (computer)
+
+<img src="../../pictures/portal-and-help/membership-ended-picker-01-computer.png" alt="The organisation suspended the person and wrote why. Other profiles can still be chosen.">
+
+**The organisation removed the person and wrote no reason.** (computer)
+
+<img src="../../pictures/portal-and-help/membership-ended-picker-02-computer.png" alt="The organisation removed the person and wrote no reason.">
+
+**Suspended, and the person has no other profile to choose.** (computer)
+
+<img src="../../pictures/portal-and-help/membership-ended-picker-03-computer.png" alt="Suspended, and the person has no other profile to choose.">
+
+**Removed, with the reason, on a phone.** (phone)
+
+<img src="../../pictures/portal-and-help/membership-ended-picker-04-phone.png" alt="Removed, with the reason, on a phone." width="300">
 

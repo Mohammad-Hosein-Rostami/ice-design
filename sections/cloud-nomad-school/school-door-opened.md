@@ -30,7 +30,11 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - [Arrivals page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The school door was opened from the Arrivals page.** (computer)
+
+<img src="../../pictures/cloud-nomad-school/school-door-opened-01-computer.png" alt="The school door was opened from the Arrivals page.">
 
 ---
 <sub>Our list number: ICE-01.46.02</sub>

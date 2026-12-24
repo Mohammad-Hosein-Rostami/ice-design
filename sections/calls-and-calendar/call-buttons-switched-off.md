@@ -26,5 +26,21 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The text about access is only a sentence: no box, no "Try again" button and no full page.
 - The buttons come back by themselves.
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**During work on ICE, Go To Call is gray on every planned call.** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-buttons-switched-off-01-computer.png" alt="During work on ICE, Go To Call is gray on every planned call.">
+
+**During work on ICE, the Call buttons in the drawer are gray.** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-buttons-switched-off-02-computer.png" alt="During work on ICE, the Call buttons in the drawer are gray.">
+
+**The sentence you see when ICE cannot check what you may do.** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-buttons-switched-off-03-computer.png" alt="The sentence you see when ICE cannot check what you may do.">
+
+**A call that still runs offers Rejoin in its details.** (computer)
+
+<img src="../../pictures/calls-and-calendar/call-buttons-switched-off-04-computer.png" alt="A call that still runs offers Rejoin in its details.">
 

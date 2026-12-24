@@ -129,7 +129,28 @@
    "questions": [
     "Which form should every screen use: \"Save Changes\" and \"Discard Changes\", or \"Cancel\" and \"Discard\"? The first lets a person save on the way out; the second is shorter."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/unsaved-changes-01-computer.png",
+     "caption": "Closing a card before saving: close without saving, or stay.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/unsaved-changes-02-computer.png",
+     "caption": "Leaving a scanned card: save the changes or throw them away.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/unsaved-changes-03-computer.png",
+     "caption": "Closing a new email: the person can save it as a draft on the way out.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/unsaved-changes-04-phone.png",
+     "caption": "The same question on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found. Built today: in Setup, the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
    "size": "full"
   },
@@ -800,7 +821,18 @@
    "questions": [
     "Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/shared-pieces/upload-download-and-refused-file-01-computer.png",
+     "caption": "A file comes down: the card at the bottom right.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/shared-pieces/upload-download-and-refused-file-02-computer.png",
+     "caption": "The window that crops a picture, with its zoom.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: 1000 x 1000 pixels is advice, not a limit. For the product owner: the crop window says that a picture may be 2 MB, but ICE accepts more. Which size should people read? No picture of these pieces was found.",
    "size": "full"
   },

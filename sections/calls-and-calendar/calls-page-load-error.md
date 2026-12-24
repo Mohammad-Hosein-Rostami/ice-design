@@ -32,7 +32,23 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - [Nearest frame, not this part itself: the calls page with its lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 - [Nearest frame, not this part itself: the empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The calls page when your calls could not be loaded, with Retry.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-page-load-error-01-computer.png" alt="The calls page when your calls could not be loaded, with Retry.">
+
+**The same message in the drawer where you call one person.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-page-load-error-02-computer.png" alt="The same message in the drawer where you call one person.">
+
+**The same message in Call Details, opened from a notice.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-page-load-error-03-computer.png" alt="The same message in Call Details, opened from a notice.">
+
+**With no access there is a message and no Retry button.** (computer)
+
+<img src="../../pictures/calls-and-calendar/calls-page-load-error-04-computer.png" alt="With no access there is a message and no Retry button.">
 
 ---
 <sub>Our list number: ICE-01.22.02.04</sub>

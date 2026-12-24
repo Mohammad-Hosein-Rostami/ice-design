@@ -10,7 +10,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zones%20%26%20Modules%20page&part=ICE-01.22.12%20Zones%20%26%20Modules%20page)
 
-> No picture of this page was found. Built today: no zone or module says "coming soon" yet; the label is "Active", "Suspended" or "Not subscribed".
+> Built today: no zone or module says "coming soon" yet; the label is "Active", "Suspended" or "Not subscribed".
 
 ## Screens and states to draw
 
@@ -40,7 +40,19 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 - [Nearest: activity card of a zone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542)
 - [Nearest: activity card of a zone, second one](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1698-109741)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**All zones and modules, each with its state.** (computer)
+
+<img src="../../pictures/portal-and-help/zones-and-modules-01-computer.png" alt="All zones and modules, each with its state.">
+
+**Zones and modules on a phone.** (phone)
+
+<img src="../../pictures/portal-and-help/zones-and-modules-02-phone.png" alt="Zones and modules on a phone." width="300">
+
+**The page while the zones load.** (computer)
+
+<img src="../../pictures/portal-and-help/zones-and-modules-03-computer.png" alt="The page while the zones load.">
 
 ---
 <sub>Our list number: ICE-01.22.12, ICE-01.62.06</sub>

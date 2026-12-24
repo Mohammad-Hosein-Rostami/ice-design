@@ -34,7 +34,23 @@ The info drawer of an ICE chat has a list of all pictures, videos, files and aud
 - [Attachments list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1014-210271)
 - [Attachments list, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The pictures of the chat. Each has a button to delete and to open it.** (computer)
+
+<img src="../../pictures/messages-and-email/shared-media-01-computer.png" alt="The pictures of the chat. Each has a button to delete and to open it.">
+
+**An empty list.** (computer)
+
+<img src="../../pictures/messages-and-email/shared-media-02-computer.png" alt="An empty list.">
+
+**The question before a picture is deleted.** (computer)
+
+<img src="../../pictures/messages-and-email/shared-media-03-computer.png" alt="The question before a picture is deleted.">
+
+**The "Share File" drawer with people to pick.** (computer)
+
+<img src="../../pictures/messages-and-email/shared-media-04-computer.png" alt="The 'Share File' drawer with people to pick.">
 
 ---
 <sub>Our list number: ICE-01.53.34</sub>

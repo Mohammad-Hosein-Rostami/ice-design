@@ -59,7 +59,23 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 - [Zone Controller: empty lists](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-75043)
 - [Changing a person's zone access](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10235-61910)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The people of two zones; nobody has joined the second one yet.** (computer)
+
+<img src="../../pictures/organisation-and-admin/zone-members-01-computer.png" alt="The people of two zones; nobody has joined the second one yet.">
+
+**The invited person is already in the organisation.** (computer)
+
+<img src="../../pictures/organisation-and-admin/zone-members-02-computer.png" alt="The invited person is already in the organisation.">
+
+**The question before a person is removed.** (computer)
+
+<img src="../../pictures/organisation-and-admin/zone-members-03-computer.png" alt="The question before a person is removed.">
+
+**The page on a phone.** (phone)
+
+<img src="../../pictures/organisation-and-admin/zone-members-04-phone.png" alt="The page on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.01.07, ICE-01.84.04, ICE-01.60.24, ICE-01.22.01, ICE-01.60.06.12, ICE-01.60.06.13</sub>

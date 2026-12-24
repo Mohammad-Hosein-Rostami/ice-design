@@ -34,5 +34,21 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [The month view, where the third item is cut off](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [The side list of a day with events](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=590-115592)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A full day in the month view, with +2 more under its items.** (computer)
+
+<img src="../../pictures/calls-and-calendar/month-full-and-empty-days-01-computer.png" alt="A full day in the month view, with +2 more under its items.">
+
+**A press on a day with nothing in it says so at the side.** (computer)
+
+<img src="../../pictures/calls-and-calendar/month-full-and-empty-days-02-computer.png" alt="A press on a day with nothing in it says so at the side.">
+
+**The full day on a phone.** (phone)
+
+<img src="../../pictures/calls-and-calendar/month-full-and-empty-days-03-phone.png" alt="The full day on a phone." width="300">
+
+**The empty day on a phone, below the calendar.** (phone)
+
+<img src="../../pictures/calls-and-calendar/month-full-and-empty-days-04-phone.png" alt="The empty day on a phone, below the calendar." width="300">
 

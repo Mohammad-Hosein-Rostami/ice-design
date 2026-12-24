@@ -133,7 +133,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-deleted-notice-01-computer.png",
+     "caption": "The Deleted folder (called Trash today) with the notice above the mails.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-deleted-notice-02-computer.png",
+     "caption": "The same folder with no mail in it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-deleted-notice-03-phone.png",
+     "caption": "The notice on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma.",
    "size": "small",
    "kind": "message"
@@ -186,7 +202,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-errors-01-computer.png",
+     "caption": "No connection: the red bar above the mail list, with a button to try again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-errors-02-computer.png",
+     "caption": "Too many requests in an open mail: the button waits until the countdown ends.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-errors-03-computer.png",
+     "caption": "The mail could not be sent. What the person wrote stays.",
+     "device": "computer"
+    }
+   ],
    "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again.",
    "size": "small",
    "kind": "message",
@@ -299,7 +331,28 @@
    "questions": [
     "The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-writing-dialogs-01-computer.png",
+     "caption": "The writing page with its buttons.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-writing-dialogs-02-computer.png",
+     "caption": "The draft was changed in another window. The person can reload it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-writing-dialogs-03-computer.png",
+     "caption": "It is not certain that the mail was sent. The send button becomes \"Retry send\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-writing-dialogs-04-computer.png",
+     "caption": "The question before a draft is thrown away.",
+     "device": "computer"
+    }
+   ],
    "note": "The question on closing needs no new drawing. Our version still uses other words and will follow your frame.",
    "size": "small",
    "kind": "question"
@@ -442,9 +495,29 @@
      "src": "pictures/messages-and-email/email-empty-and-loading-01-computer.png",
      "caption": "ICE Email with no mail chosen yet: the list of mails, and on the right side \"Select a conversation to read its messages\".",
      "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-empty-and-loading-02-computer.png",
+     "caption": "A folder or search with no mails. Both show the same text today.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-empty-and-loading-03-computer.png",
+     "caption": "The Drafts folder with no drafts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-empty-and-loading-04-computer.png",
+     "caption": "An open conversation that has no messages.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-empty-and-loading-05-computer.png",
+     "caption": "The mail list and the open mail while they load.",
+     "device": "computer"
     }
    ],
-   "note": "More pictures of this part are coming.",
+   "note": "",
    "size": "small",
    "kind": "state"
   },
@@ -481,7 +554,28 @@
    "questions": [
     "Should the text change when several mails are moved or deleted, for example with a number?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-success-messages-01-computer.png",
+     "caption": "The short message after a mail is sent.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-success-messages-02-computer.png",
+     "caption": "The short message after a draft is saved.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-success-messages-03-computer.png",
+     "caption": "The short message after mails are marked as read.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-success-messages-04-computer.png",
+     "caption": "The short message after mails are moved to the Deleted folder.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message \"Flags updated\" shows.",
    "size": "small",
    "kind": "message"
@@ -514,7 +608,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-recipients-01-computer.png",
+     "caption": "The list of people under the To field. The help line stands at the top of the form today.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-recipients-02-computer.png",
+     "caption": "Two people picked, and the button to load more people.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-recipients-03-computer.png",
+     "caption": "The person typed a name that nobody has.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-recipients-04-phone.png",
+     "caption": "The list of people on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "",
    "size": "full"
   },
@@ -557,7 +672,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-attachments-01-computer.png",
+     "caption": "Two files in a new mail, each with its size and a remove button.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-attachments-02-computer.png",
+     "caption": "A received mail with three files: checked, still being checked, and refused.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-attachments-03-computer.png",
+     "caption": "The file is larger than 25 MB.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-attachments-04-phone.png",
+     "caption": "The file rows on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The three states of the check are not in Figma. The text for the 11th file is not built or written yet; please suggest one.",
    "size": "full"
   },
@@ -764,7 +900,28 @@
    "questions": [
     "When a button is grey, should a short text say why?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/email-no-permission-or-plan-limit-01-computer.png",
+     "caption": "The person may not read mail.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-no-permission-or-plan-limit-02-computer.png",
+     "caption": "The person may read but not write: the buttons to write, move and delete are gone.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-no-permission-or-plan-limit-03-computer.png",
+     "caption": "The plan is used up: the button stays, and a message comes after the click.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/email-no-permission-or-plan-limit-04-computer.png",
+     "caption": "The server refuses the send: \"This action is not allowed\".",
+     "device": "computer"
+    }
+   ],
    "note": "One look for this in Email and in Messages would be best.",
    "size": "small",
    "kind": "message"
@@ -794,7 +951,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/text-editor-states-01-computer.png",
+     "caption": "The empty box with its buttons.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/text-editor-states-02-computer.png",
+     "caption": "The box in grey: it cannot be used while the mail is being sent.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/text-editor-states-03-phone.png",
+     "caption": "The box on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "state"
@@ -827,7 +1000,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/file-uploader-states-01-computer.png",
+     "caption": "A file that is too large is refused: a red panel gives its name and the reason.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/file-uploader-states-02-computer.png",
+     "caption": "A file of the wrong type is refused.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/file-uploader-states-03-computer.png",
+     "caption": "A file is dragged over the box.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/file-uploader-states-04-phone.png",
+     "caption": "The box on a phone, with the chosen file and its remove button.",
+     "device": "phone"
+    }
+   ],
    "note": "",
    "size": "small",
    "kind": "state"
@@ -923,7 +1117,28 @@
    "questions": [
     "What should the two buttons in the bar say? We suggest \"Try again\" and \"Sign in\"."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/messages-errors-01-computer.png",
+     "caption": "No connection: the red bar above the chat, with a button to try again.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-errors-02-computer.png",
+     "caption": "A message was not sent. The text stays in the field.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-errors-03-computer.png",
+     "caption": "The same bar inside the New Messages drawer: too many requests.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-errors-04-phone.png",
+     "caption": "The bar on a phone: the person closed the account.",
+     "device": "phone"
+    }
+   ],
    "note": "The texts are the ones people see today. You may suggest better ones. Built today: the two buttons in the red bar show the raw words \"RETRY\" and \"SIGN_IN\".",
    "size": "small",
    "kind": "message"
@@ -955,7 +1170,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/messages-on-phones-01-phone.png",
+     "caption": "The chat list with the zones open.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-on-phones-02-phone.png",
+     "caption": "An open chat on a phone, with its writing field.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-on-phones-03-phone.png",
+     "caption": "The chat details at the smallest width, 360 pixels.",
+     "device": "phone"
+    }
+   ],
    "note": "Built today: the page opens with an empty chat area, \"Select a Chat to start a Conversation\" and the button \"Select Contact\"; the chat list opens after a press. An open chat has a menu icon with lines in place of the back arrow.",
    "size": "full"
   },
@@ -987,7 +1218,23 @@
    "questions": [
     "When a button is grey, should a short text say why?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/messages-no-permission-or-plan-limit-01-computer.png",
+     "caption": "The plan is used up: the button stays, and a message comes after the click.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-no-permission-or-plan-limit-02-computer.png",
+     "caption": "The person may read but not write: the field is grey, and buttons are hidden.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/messages-no-permission-or-plan-limit-03-computer.png",
+     "caption": "No access to the chats.",
+     "device": "computer"
+    }
+   ],
    "note": "One look for this in Messages and in Email would be best.",
    "size": "small",
    "kind": "message"
@@ -1025,7 +1272,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/search-in-one-chat-01-computer.png",
+     "caption": "The results, with \"Load More\" at the end.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/search-in-one-chat-02-computer.png",
+     "caption": "Nothing found, with the searched word.",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "full"
   },
@@ -1065,7 +1323,28 @@
    "questions": [
     "For a person without contacts, should the empty list have a button that leads to finding contacts?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/people-lists-empty-and-loading-01-computer.png",
+     "caption": "The person has no contacts yet.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/people-lists-empty-and-loading-02-computer.png",
+     "caption": "The search finds nobody. Today the text is the same as for no contacts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/people-lists-empty-and-loading-03-computer.png",
+     "caption": "Grey rows while the people load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/people-lists-empty-and-loading-04-computer.png",
+     "caption": "Three people are picked. Their number does not show today.",
+     "device": "computer"
+    }
+   ],
    "note": "Built today: there is no \"3 Selected\" counter, and \"There isn't any data to show\" is also the text when the search finds nobody.",
    "size": "small",
    "kind": "state"
@@ -1113,7 +1392,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/voice-messages-01-computer.png",
+     "caption": "Recording, with the button \"Stop recording\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/voice-messages-02-computer.png",
+     "caption": "Recorded: play, delete or send.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/voice-messages-03-phone.png",
+     "caption": "The same on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The texts for a blocked or missing microphone are not built or written yet. Calls has similar texts: \"Microphone Access Denied\" and \"No microphone found\".",
    "size": "full"
   },
@@ -1161,7 +1456,28 @@
    "questions": [
     "What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/sending-files-01-computer.png",
+     "caption": "The file is being uploaded and checked: the field is grey.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/sending-files-02-computer.png",
+     "caption": "The file did not pass the check. The text stays in the field.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/sending-files-03-computer.png",
+     "caption": "The file is too large.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/sending-files-04-phone.png",
+     "caption": "The type of the file is not supported, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The progress is not built yet. Today the writing field only turns grey during the check.",
    "size": "full"
   },
@@ -1209,7 +1525,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/shared-media-01-computer.png",
+     "caption": "The pictures of the chat. Each has a button to delete and to open it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/shared-media-02-computer.png",
+     "caption": "An empty list.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/shared-media-03-computer.png",
+     "caption": "The question before a picture is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/shared-media-04-computer.png",
+     "caption": "The \"Share File\" drawer with people to pick.",
+     "device": "computer"
+    }
+   ],
    "note": "Print is not built yet. Built today: after a download from the big view of a picture or video, the message \"File Downloaded\" shows.",
    "size": "full"
   },
@@ -1242,7 +1579,18 @@
    "questions": [
     "Should an empty row show a text such as \"Not set\", or should the row be hidden?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/contact-info-empty-row-01-computer.png",
+     "caption": "Most details are missing: each empty row says \"No Set\" today.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/contact-info-empty-row-02-computer.png",
+     "caption": "Only the phone number has no value.",
+     "device": "computer"
+    }
+   ],
    "note": "The drawer itself is drawn. Only the empty row is missing. Open for the product owner: whether the phone number may show here at all.",
    "size": "small",
    "kind": "detail"
@@ -1277,7 +1625,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/deleted-user-and-unknown-person-01-computer.png",
+     "caption": "An open chat with a \"Deleted user\", and its row in the list.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/deleted-user-and-unknown-person-02-computer.png",
+     "caption": "A \"Deleted user\" as the sender of an email, and an \"Unknown person\" as one of its receivers.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/deleted-user-and-unknown-person-03-computer.png",
+     "caption": "Someone tries to write to a person who closed the account.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: a person who closed the account is called \"Deleted user\" everywhere.",
    "size": "small",
    "kind": "detail"
@@ -1444,7 +1808,28 @@
    "questions": [
     "We call the drawer \"New Group Messages\". Your frame says \"Message Groups\". Which name should show?"
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/new-group-existing-groups-01-computer.png",
+     "caption": "The person's groups, with the two tabs and \"Load More\" at the end.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/new-group-existing-groups-02-computer.png",
+     "caption": "The second step after picking a group: its topics and \"Back\".",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/new-group-existing-groups-03-computer.png",
+     "caption": "The person is in no group.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/new-group-existing-groups-04-computer.png",
+     "caption": "The groups are loading.",
+     "device": "computer"
+    }
+   ],
    "note": "",
    "size": "full"
   },
@@ -1483,7 +1868,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/new-group-warnings-01-computer.png",
+     "caption": "Only one person is picked: a group needs at least two.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/new-group-warnings-02-computer.png",
+     "caption": "The drawer is closed before the group is made.",
+     "device": "computer"
+    }
+   ],
    "note": "The state with the refused picture is not built, and its text is not written yet.",
    "size": "small",
    "kind": "message"
@@ -1632,7 +2028,28 @@
     "One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.",
     "Is a \"Category\" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/messages-and-email/group-topics-01-computer.png",
+     "caption": "The \"Topics\" button in the head of the group chat opens the topics, with unread numbers.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/group-topics-02-computer.png",
+     "caption": "A new topic: its name is the only field.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/group-topics-03-computer.png",
+     "caption": "The question before a topic is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/messages-and-email/group-topics-04-computer.png",
+     "caption": "A member who may not make, rename or delete topics sees only the list.",
+     "device": "computer"
+    }
+   ],
    "note": "The rules marked Planned still wait for a final yes from the product owner.",
    "size": "full"
   },

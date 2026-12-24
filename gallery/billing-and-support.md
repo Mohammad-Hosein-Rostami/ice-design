@@ -26,6 +26,26 @@
 
 <img src="../pictures/billing-and-support/billing-page-at-launch-05-phone.png" alt="The same page on a phone" width="300">
 
+## [Contact us window](../sections/billing-and-support/contact-us-window.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**The Contact Us panel at the side of My Hub, before the organisation is set up.** (computer)
+
+<img src="../pictures/billing-and-support/contact-us-window-01-computer.png" alt="The Contact Us panel at the side of My Hub, before the organisation is set up.">
+
+**The Contact Us window in the middle, as another page still shows it.** (computer)
+
+<img src="../pictures/billing-and-support/contact-us-window-02-computer.png" alt="The Contact Us window in the middle, as another page still shows it.">
+
+**The form after Send was pressed with empty fields.** (computer)
+
+<img src="../pictures/billing-and-support/contact-us-window-03-computer.png" alt="The form after Send was pressed with empty fields.">
+
+**The form on a phone.** (phone)
+
+<img src="../pictures/billing-and-support/contact-us-window-04-phone.png" alt="The form on a phone." width="300">
+
 ## [Payment method, billing address and plan windows](../sections/billing-and-support/payment-and-plan-windows.md)
 
 **🟠 Not from Figma: our own design**

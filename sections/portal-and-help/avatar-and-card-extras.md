@@ -36,5 +36,13 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 <img src="../../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
 
+**The contact card while it loads.** (computer)
+
+<img src="../../pictures/portal-and-help/avatar-and-card-extras-02-computer.png" alt="The contact card while it loads.">
+
+**The same tab on a phone.** (phone)
+
+<img src="../../pictures/portal-and-help/avatar-and-card-extras-03-phone.png" alt="The same tab on a phone." width="300">
+
 ---
 <sub>Our list number: ICE-01.22.15</sub>

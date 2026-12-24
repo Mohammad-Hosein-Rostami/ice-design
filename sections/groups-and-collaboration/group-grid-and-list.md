@@ -33,7 +33,19 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - [Invitations with the switch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802)
 - [Nearest frame: a list row for a request. A row for a group has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427989)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**New Requests as a list, one person in each row.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-grid-and-list-01-computer.png" alt="New Requests as a list, one person in each row.">
+
+**New Requests as cards in a grid.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/group-grid-and-list-02-computer.png" alt="New Requests as cards in a grid.">
+
+**On a phone the switch is gone and only cards show.** (phone)
+
+<img src="../../pictures/groups-and-collaboration/group-grid-and-list-03-phone.png" alt="On a phone the switch is gone and only cards show." width="300">
 
 ---
 <sub>Our list number: ICE-01.57.07</sub>

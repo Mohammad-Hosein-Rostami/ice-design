@@ -50,7 +50,23 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 - [Newer Fix Errors pages: partly fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-637301)
 - [Newer Fix Errors pages: all records fixed. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-644636)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The list of rows with a problem; the first two rows are the same person.** (computer)
+
+<img src="../../pictures/organisation-and-admin/fix-errors-states-01-computer.png" alt="The list of rows with a problem; the first two rows are the same person.">
+
+**The side panel for the same person twice, while it saves.** (computer)
+
+<img src="../../pictures/organisation-and-admin/fix-errors-states-02-computer.png" alt="The side panel for the same person twice, while it saves.">
+
+**Every row is ready: the Errors tab is empty.** (computer)
+
+<img src="../../pictures/organisation-and-admin/fix-errors-states-03-computer.png" alt="Every row is ready: the Errors tab is empty.">
+
+**The list of rows with a problem on a phone.** (phone)
+
+<img src="../../pictures/organisation-and-admin/fix-errors-states-04-phone.png" alt="The list of rows with a problem on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.09.13, ICE-01.09.23, ICE-01.09.13.02</sub>

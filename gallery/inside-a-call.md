@@ -78,6 +78,10 @@
 
 <img src="../pictures/inside-a-call/minimized-call-04-computer.png" alt="The line dropped: a loader covers the small call.">
 
+**Leaving a group call from the small call: "How would you like to leave the meeting?"** (computer)
+
+<img src="../pictures/inside-a-call/minimized-call-05-computer.png" alt="Leaving a group call from the small call: 'How would you like to leave the meeting?'">
+
 ## [The call goes on in another tab](../sections/inside-a-call/call-in-another-tab.md)
 
 **🟠 Not from Figma: our own design**

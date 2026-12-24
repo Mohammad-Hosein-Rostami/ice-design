@@ -35,7 +35,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Older row: New message received, one message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.** (computer)
+
+<img src="../../pictures/emails-and-notifications/bell-messages-files-support-01-computer.png" alt="One new message, several messages in one row, messages with no name, a new email, a shared file and replies from support.">
 
 ---
 <sub>Our list number: MSG-NEW-09</sub>

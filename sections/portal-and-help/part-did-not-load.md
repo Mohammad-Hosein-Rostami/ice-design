@@ -37,7 +37,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The page when a part of ICE did not arrive. Today it has no header or side menu.** (computer)
+
+<img src="../../pictures/portal-and-help/part-did-not-load-01-computer.png" alt="The page when a part of ICE did not arrive. Today it has no header or side menu.">
+
+**The same message on a phone.** (phone)
+
+<img src="../../pictures/portal-and-help/part-did-not-load-02-phone.png" alt="The same message on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.62.11</sub>

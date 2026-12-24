@@ -30,7 +30,23 @@ The drawer "New Group Messages" in the ICE chat has a tab with the person's Coll
 
 - [The drawer with its list. The second step is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-441566)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The person's groups, with the two tabs and "Load More" at the end.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-existing-groups-01-computer.png" alt="The person's groups, with the two tabs and 'Load More' at the end.">
+
+**The second step after picking a group: its topics and "Back".** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-existing-groups-02-computer.png" alt="The second step after picking a group: its topics and 'Back'.">
+
+**The person is in no group.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-existing-groups-03-computer.png" alt="The person is in no group.">
+
+**The groups are loading.** (computer)
+
+<img src="../../pictures/messages-and-email/new-group-existing-groups-04-computer.png" alt="The groups are loading.">
 
 ---
 <sub>Our list number: ICE-01.57.04</sub>

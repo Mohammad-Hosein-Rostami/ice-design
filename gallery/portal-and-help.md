@@ -50,6 +50,18 @@
 
 <img src="../pictures/portal-and-help/home-no-access-not-found-02-computer.png" alt="No access, on a bare page">
 
+## [A part of ICE did not load](../sections/portal-and-help/part-did-not-load.md)
+
+**🟠 Not from Figma: our own design**
+
+**The page when a part of ICE did not arrive. Today it has no header or side menu.** (computer)
+
+<img src="../pictures/portal-and-help/part-did-not-load-01-computer.png" alt="The page when a part of ICE did not arrive. Today it has no header or side menu.">
+
+**The same message on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/part-did-not-load-02-phone.png" alt="The same message on a phone." width="300">
+
 ## [Signing out and loading screens](../sections/portal-and-help/sign-out-and-loading.md)
 
 **🟠 Not from Figma: our own design**
@@ -93,6 +105,26 @@
 **The profile menu, with the language row** (computer)
 
 <img src="../pictures/portal-and-help/profile-language-organisation-01-computer.png" alt="The profile menu, with the language row">
+
+## [Profile picker: your membership ended](../sections/portal-and-help/membership-ended-picker.md)
+
+**🟠 Not from Figma: our own design**
+
+**The organisation suspended the person and wrote why. Other profiles can still be chosen.** (computer)
+
+<img src="../pictures/portal-and-help/membership-ended-picker-01-computer.png" alt="The organisation suspended the person and wrote why. Other profiles can still be chosen.">
+
+**The organisation removed the person and wrote no reason.** (computer)
+
+<img src="../pictures/portal-and-help/membership-ended-picker-02-computer.png" alt="The organisation removed the person and wrote no reason.">
+
+**Suspended, and the person has no other profile to choose.** (computer)
+
+<img src="../pictures/portal-and-help/membership-ended-picker-03-computer.png" alt="Suspended, and the person has no other profile to choose.">
+
+**Removed, with the reason, on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/membership-ended-picker-04-phone.png" alt="Removed, with the reason, on a phone." width="300">
 
 ## [Header, zone menu and the menu on small screens](../sections/portal-and-help/header-menus-and-narrow-menu.md)
 
@@ -162,6 +194,22 @@
 
 <img src="../pictures/portal-and-help/keyboard-focus-04-computer.png" alt="Outline in the member menu">
 
+## [Zones & Modules page](../sections/portal-and-help/zones-and-modules.md)
+
+**🟠 Not from Figma: our own design**
+
+**All zones and modules, each with its state.** (computer)
+
+<img src="../pictures/portal-and-help/zones-and-modules-01-computer.png" alt="All zones and modules, each with its state.">
+
+**Zones and modules on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/zones-and-modules-02-phone.png" alt="Zones and modules on a phone." width="300">
+
+**The page while the zones load.** (computer)
+
+<img src="../pictures/portal-and-help/zones-and-modules-03-computer.png" alt="The page while the zones load.">
+
 ## [AYA, the ICE helper](../sections/portal-and-help/aya-panel.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -205,6 +253,14 @@
 **The Settings tab of the contact card: how the person wants to be contacted.** (computer)
 
 <img src="../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
+
+**The contact card while it loads.** (computer)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-02-computer.png" alt="The contact card while it loads.">
+
+**The same tab on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-03-phone.png" alt="The same tab on a phone." width="300">
 
 ## [My Hub welcome page](../sections/portal-and-help/my-hub-welcome.md)
 
@@ -289,6 +345,26 @@
 **Our first try: some text cannot be read** (computer)
 
 <img src="../pictures/portal-and-help/dark-mode-01-computer.png" alt="Our first try: some text cannot be read">
+
+## [Integrations page (coming soon)](../sections/portal-and-help/integrations-coming-soon.md)
+
+**🟠 Not from Figma: our own design**
+
+**The Integrations page today.** (computer)
+
+<img src="../pictures/portal-and-help/integrations-coming-soon-01-computer.png" alt="The Integrations page today.">
+
+## [AI Network page (coming soon)](../sections/portal-and-help/ai-network-coming-soon.md)
+
+**🟠 Not from Figma: our own design**
+
+**The AI Network page today.** (computer)
+
+<img src="../pictures/portal-and-help/ai-network-coming-soon-01-computer.png" alt="The AI Network page today.">
+
+**The page on a phone.** (phone)
+
+<img src="../pictures/portal-and-help/ai-network-coming-soon-02-phone.png" alt="The page on a phone." width="300">
 
 ## [Arabic layout: everything from right to left](../sections/portal-and-help/right-to-left.md)
 

@@ -7,7 +7,7 @@
 | [Incoming call in its own small window](incoming-call-window.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Built with our own simple design | yes | 5 |
 | [Decline a call: are you sure?](decline-question.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
 | [Allow call windows: the pop-up permission step](allow-call-windows.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
-| [Minimized call in its own small window](minimized-call.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Built with our own simple design | yes | 4 |
+| [Minimized call in its own small window](minimized-call.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Built with our own simple design | yes | 5 |
 | [The call goes on in another tab](call-in-another-tab.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 1 |
 | [Change the layout of a call](call-layouts.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [A one-to-one call that others join, and a group call with nobody else](one-to-one-with-more-people.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |

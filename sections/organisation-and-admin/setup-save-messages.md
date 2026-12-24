@@ -42,7 +42,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame: a message when something worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-285132)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Orange: the person pressed again while ICE was still saving.** (computer)
+
+<img src="../../pictures/organisation-and-admin/setup-save-messages-01-computer.png" alt="Orange: the person pressed again while ICE was still saving.">
+
+**Blue: a save of the invitations is still running.** (computer)
+
+<img src="../../pictures/organisation-and-admin/setup-save-messages-02-computer.png" alt="Blue: a save of the invitations is still running.">
 
 ---
 <sub>Our list number: SETUP-NEW-01</sub>

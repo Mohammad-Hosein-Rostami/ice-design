@@ -39,7 +39,23 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - [Data contacts, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-382035)
 - [Data contacts, third frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14120-383798)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The list to choose total, new or deleted data contacts.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-data-contacts-01-computer.png" alt="The list to choose total, new or deleted data contacts.">
+
+**The menu of a row has "Remove".** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-data-contacts-02-computer.png" alt="The menu of a row has 'Remove'.">
+
+**The person is asked before a contact is deleted.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-data-contacts-03-computer.png" alt="The person is asked before a contact is deleted.">
+
+**A short message says that a deleted contact is back.** (computer)
+
+<img src="../../pictures/groups-and-collaboration/management-info-data-contacts-04-computer.png" alt="A short message says that a deleted contact is back.">
 
 ---
 <sub>Our list number: GROUP-NEW-05</sub>

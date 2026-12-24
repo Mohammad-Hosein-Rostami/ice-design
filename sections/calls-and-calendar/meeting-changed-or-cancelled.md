@@ -31,5 +31,21 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A meeting you are invited to was changed.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-changed-or-cancelled-01-computer.png" alt="A meeting you are invited to was changed.">
+
+**A meeting you are invited to was cancelled.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-changed-or-cancelled-02-computer.png" alt="A meeting you are invited to was cancelled.">
+
+**The message when the meeting has no name.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-changed-or-cancelled-03-computer.png" alt="The message when the meeting has no name.">
+
+**The message with a very long meeting name.** (computer)
+
+<img src="../../pictures/calls-and-calendar/meeting-changed-or-cancelled-04-computer.png" alt="The message with a very long meeting name.">
 
