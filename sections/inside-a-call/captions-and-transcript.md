@@ -23,6 +23,7 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 - "Could Not Start Captions", "Captions Not Allowed", "Could Not Change the Caption Language"
 - "Captions Are Not Available in That Language. Using English"
 - Captions and the panel on a phone
+- Notice to everyone in the call: captions are on, and the text of the call is kept for 30 days
 
 ## Rules the design must follow
 

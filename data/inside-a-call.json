@@ -1913,7 +1913,8 @@
     "The short messages \"Captions On\", \"Captions Off\", \"Transcript Copied\", \"Caption Reported\"",
     "\"Could Not Start Captions\", \"Captions Not Allowed\", \"Could Not Change the Caption Language\"",
     "\"Captions Are Not Available in That Language. Using English\"",
-    "Captions and the panel on a phone"
+    "Captions and the panel on a phone",
+    "Notice to everyone in the call: captions are on, and the text of the call is kept for 30 days"
    ],
    "rules": [
     "Captions are one line that rolls, at the bottom.",
