@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-212 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+214 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -54,9 +54,11 @@
 10. With only one ecosystem, should the tabs disappear? We plan to hide them.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
 11. Should a row name the organisation? We plan to show it only for people in several organisations.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
 12. Figma has two versions of the Member menu. Which one is current?<br><sub>[Mini sidebar: a member type you do not have](sections/account-and-notifications/member-type-not-held.md)</sub>
-13. Does Account open a list of pages first, as in the phone app, or go straight to the profile?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
-14. Where does Help sit? The phone app's list has no Help.<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
-15. Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute.<br><sub>[Bell: which version is current](sections/account-and-notifications/bell-which-version.md)</sub>
+13. We drew a list of pages that Account opens first, as in the phone app. Is that right?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
+14. Help is one row of that list. Is that the right place?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
+15. Is this block form right for every account table?<br><sub>[Account tables on a phone](sections/account-and-notifications/account-tables-on-phone.md)</sub>
+16. Is a plain list right here, in place of the tree on a wide screen?<br><sub>[My Memberships on a phone](sections/account-and-notifications/memberships-on-phone.md)</sub>
+17. Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute.<br><sub>[Bell: which version is current](sections/account-and-notifications/bell-which-version.md)</sub>
 
 ## Portal shell, My Hub and Help
 

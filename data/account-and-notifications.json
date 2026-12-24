@@ -1733,9 +1733,6 @@
    "also": [
     "ICE-01.07.21.01",
     "ICE-01.07.21",
-    "ICE-01.07.21.04",
-    "ICE-01.07.21.05",
-    "ICE-01.07.21.06",
     "ICE-01.07.21.07"
    ],
    "slug": "account-and-help-on-phone",
@@ -1748,22 +1745,11 @@
    "draw": [
     "How Account opens and how to move between its pages",
     "Account Settings",
-    "My Memberships",
     "Billings and Plans",
     "Notifications",
     "Connections",
-    "Security, with its tables",
     "Help",
-    "Support requests",
     "Account header on a phone: long name, long title and long role over more lines, organisation names over two lines at most",
-    "Security tables on a phone: each row is a block; its first value stands on top, every other value beside its heading, and the row's button has the full width",
-    "Support requests on a phone in the same form, with the status and \"Last update\" on the screen",
-    "Invoices on a phone in the same form, with \"Download\" on the screen",
-    "The same form while loading, empty and could not load",
-    "My Memberships on a phone: the ECOSystem cards stand under each other; a press opens the organisations with their roles right under the card, a second press closes it",
-    "My Memberships with one, two and three ECOSystems",
-    "My Memberships with three organisations that have long names",
-    "My Memberships: a suspended membership, loading, empty, and could not load",
     "Account on a phone: first the list of account pages, with Help as one row of it",
     "The way back: from an account page to the list, and from one support request to the list of requests"
    ],
@@ -1775,9 +1761,6 @@
     "\"Sign out\" is always on the screen, on a phone and on a tablet (768 px wide).",
     "Organisation names take two lines at most. Titles and roles are never cut.",
     "The small credit for the location picture can be pressed easily: at least 24 px high.",
-    "Planned: one narrow form for every account table, used on screens under 600 px. Wider screens keep today's tables.",
-    "Planned: this list is used on screens under 900 px. Wider screens keep today's tree.",
-    "Planned: the chosen card stays in its place. It does not move to the middle as on a wide screen.",
     "Planned: the list has the same pages as the side menu on a wide screen. A page a person may not open is missing in both.",
     "Planned: on wider screens Account still opens Account Settings directly."
    ],
@@ -1795,31 +1778,28 @@
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21148-104812"
     },
     {
-     "label": "Phone app: memberships",
-     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-106973"
-    },
-    {
-     "label": "Phone app: memberships, another state",
-     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42935-294298"
-    },
-    {
      "label": "Phone app: one more account page",
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=23466-158804"
     }
    ],
    "questions": [
-    "Does Account open a list of pages first, as in the phone app, or go straight to the profile?",
-    "Where does Help sit? The phone app's list has no Help."
+    "We drew a list of pages that Account opens first, as in the phone app. Is that right?",
+    "Help is one row of that list. Is that the right place?"
    ],
    "pictures": [
     {
      "src": "pictures/account-and-notifications/account-and-help-on-phone-01-phone.png",
-     "caption": "Account Settings today",
+     "caption": "Ours: Account opens this list first, on screens under 600 px",
      "device": "phone"
     },
     {
      "src": "pictures/account-and-notifications/account-and-help-on-phone-02-phone.png",
-     "caption": "My Memberships today",
+     "caption": "Ours: Back always goes to the list; a long title takes two lines",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-01-phone.png",
+     "caption": "Account Settings today",
      "device": "phone"
     },
     {
@@ -1838,13 +1818,73 @@
      "device": "phone"
     },
     {
-     "src": "pictures/account-and-notifications/account-and-help-on-phone-06-phone.png",
-     "caption": "Security today; the tables scroll sideways",
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-07-phone.png",
+     "caption": "Help today",
+     "device": "phone"
+    }
+   ],
+   "note": "The pictures that start with \"Ours\" are our own drawing, not from Figma; small icons and circles in them are placeholders. The others show the pages today: they open on a phone, but nobody has designed them for it. All links are the phone app, so nearest frames only. The tables and My Memberships have their own parts.",
+   "size": "full"
+  },
+  {
+   "id": "ICE-01.07.21.04",
+   "also": [
+    "ICE-01.07.21.05"
+   ],
+   "slug": "account-tables-on-phone",
+   "title": "Account tables on a phone",
+   "what": "Signed-in devices, sign-in history, support requests and invoices on a narrow screen. A table row becomes a block, so nothing scrolls sideways.",
+   "state": "not-built",
+   "origin": "none",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Security tables on a phone: each row is a block; its first value stands on top, every other value beside its heading, and the row's button has the full width",
+    "Support requests on a phone in the same form, with the status and \"Last update\" on the screen",
+    "Invoices on a phone in the same form, with \"Download\" on the screen",
+    "The same form while loading, empty and could not load"
+   ],
+   "rules": [
+    "It works on screens as narrow as 360 pixels.",
+    "No text or button is cut off, and nothing scrolls sideways.",
+    "English comes first; Arabic, mirrored, comes later.",
+    "Dark mode is part of the launch.",
+    "\"Sign out\" is always on the screen, on a phone and on a tablet (768 px wide).",
+    "Planned: one narrow form for every account table, used on screens under 600 px. Wider screens keep today's tables."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: account pages",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42924-280001"
+    }
+   ],
+   "questions": [
+    "Is this block form right for every account table?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/account-tables-on-phone-01-phone.png",
+     "caption": "Ours: signed-in devices, each row is a block with its button",
      "device": "phone"
     },
     {
-     "src": "pictures/account-and-notifications/account-and-help-on-phone-07-phone.png",
-     "caption": "Help today",
+     "src": "pictures/account-and-notifications/account-tables-on-phone-02-phone.png",
+     "caption": "Ours: sign-in history, the same block without a button",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-tables-on-phone-03-phone.png",
+     "caption": "Ours: support requests, number and status on top",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-tables-on-phone-04-phone.png",
+     "caption": "Ours: loading, empty, and could not load",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-06-phone.png",
+     "caption": "Security today; the tables scroll sideways",
      "device": "phone"
     },
     {
@@ -1853,7 +1893,79 @@
      "device": "phone"
     }
    ],
-   "note": "The pages open on a phone today, but nobody has designed them for it. All links are the phone app, so nearest frames only.",
+   "note": "Our own drawing, not from Figma. The small icons, the coloured squares and the four orange circles are placeholders. Invoices use the same block on screens under 1200 px, with number and status on top and a full-width \"Download\"; they have no picture here.",
+   "size": "full"
+  },
+  {
+   "id": "ICE-01.07.21.06",
+   "slug": "memberships-on-phone",
+   "title": "My Memberships on a phone",
+   "what": "The ECOSystem cards stand under each other, and the organisations open right under the pressed card.",
+   "state": "not-built",
+   "origin": "none",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "My Memberships on a phone: the ECOSystem cards stand under each other; a press opens the organisations with their roles right under the card, a second press closes it",
+    "My Memberships with one, two and three ECOSystems",
+    "My Memberships with three organisations that have long names",
+    "My Memberships: a suspended membership, loading, empty, and could not load"
+   ],
+   "rules": [
+    "It works on screens as narrow as 360 pixels.",
+    "No text or button is cut off, and nothing scrolls sideways.",
+    "English comes first; Arabic, mirrored, comes later.",
+    "Dark mode is part of the launch.",
+    "Organisation names take two lines at most. Titles and roles are never cut.",
+    "Planned: this list is used on screens under 900 px. Wider screens keep today's tree.",
+    "Planned: the chosen card stays in its place. It does not move to the middle as on a wide screen."
+   ],
+   "figma": [
+    {
+     "label": "Phone app: memberships",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21149-106973"
+    },
+    {
+     "label": "Phone app: memberships, another state",
+     "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42935-294298"
+    }
+   ],
+   "questions": [
+    "Is a plain list right here, in place of the tree on a wide screen?"
+   ],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/memberships-on-phone-01-phone.png",
+     "caption": "Ours: three ECOSystems, nothing chosen",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-on-phone-02-phone.png",
+     "caption": "Ours: one chosen, its organisations open under it",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-on-phone-03-phone.png",
+     "caption": "Ours: two ECOSystems",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-on-phone-04-phone.png",
+     "caption": "Ours: one ECOSystem, with singular words",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/memberships-on-phone-05-phone.png",
+     "caption": "Ours: loading, empty, and could not load",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-and-help-on-phone-02-phone.png",
+     "caption": "My Memberships today",
+     "device": "phone"
+    }
+   ],
+   "note": "Our own drawing, not from Figma. The small icons, the coloured squares and the four orange circles are placeholders.",
    "size": "full"
   },
   {

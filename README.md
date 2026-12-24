@@ -9,10 +9,10 @@ what we designed ourselves, what we will design next, and everything we want to 
 
 | | What it is | How many |
 |---|---|---|
-| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->212<!-- /n --> |
+| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->214<!-- /n --> |
 | 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->217<!-- /n --> |
-| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->297<!-- /n --> |
-| 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->1031<!-- /n --> |
+| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->299<!-- /n --> |
+| 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->1042<!-- /n --> |
 
 Little time? Do 1 and 2: they unblock the most. Leave the phone apps for last: they come after the website.
 
@@ -42,7 +42,7 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 |---|---|---|---|---|
 | [Shared pieces: one look for every small thing](sections/shared-pieces/README.md) | 14 | 14 | 14 | 13 |
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 21 | 17 | 18 |
-| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 35 | 36 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 41 | 41 | 37 | 38 |
 | [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 24 | 21 |
 | [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 50 | 50 | 42 | 15 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 37 |
@@ -55,7 +55,7 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 1 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 36 | 36 | 31 | 4 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 27 | 27 | 19 | 13 |
-| **All** | **514** | **514** | **407** | **288** |
+| **All** | **516** | **516** | **409** | **290** |
 <!-- /table -->
 
 ## Working with your AI

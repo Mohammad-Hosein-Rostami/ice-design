@@ -57,7 +57,9 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Help: support requests](sections/account-and-notifications/support-requests.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
 | [Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
 | [All notifications page](sections/account-and-notifications/all-notifications-page.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
-| [Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 8 |
+| [Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 7 |
+| [Account tables on a phone](sections/account-and-notifications/account-tables-on-phone.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | 6 |
+| [My Memberships on a phone](sections/account-and-notifications/memberships-on-phone.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | 6 |
 | [Bell on a phone](sections/account-and-notifications/bell-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Account cards that are not ready yet](sections/account-and-notifications/account-cards-not-ready.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 3 |
 | [Change the email you sign in with](sections/account-and-notifications/change-sign-in-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |

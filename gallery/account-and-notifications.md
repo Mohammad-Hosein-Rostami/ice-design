@@ -510,13 +510,17 @@
 
 **🟠 Not from Figma: planned by us**
 
+**Ours: Account opens this list first, on screens under 600 px** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-01-phone.png" alt="Ours: Account opens this list first, on screens under 600 px" width="300">
+
+**Ours: Back always goes to the list; a long title takes two lines** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="Ours: Back always goes to the list; a long title takes two lines" width="300">
+
 **Account Settings today** (phone)
 
 <img src="../pictures/account-and-notifications/account-and-help-on-phone-01-phone.png" alt="Account Settings today" width="300">
-
-**My Memberships today** (phone)
-
-<img src="../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="My Memberships today" width="300">
 
 **Billings and Plans today** (phone)
 
@@ -530,17 +534,65 @@
 
 <img src="../pictures/account-and-notifications/account-and-help-on-phone-05-phone.png" alt="Connections today" width="300">
 
-**Security today; the tables scroll sideways** (phone)
-
-<img src="../pictures/account-and-notifications/account-and-help-on-phone-06-phone.png" alt="Security today; the tables scroll sideways" width="300">
-
 **Help today** (phone)
 
 <img src="../pictures/account-and-notifications/account-and-help-on-phone-07-phone.png" alt="Help today" width="300">
 
+## [Account tables on a phone](../sections/account-and-notifications/account-tables-on-phone.md)
+
+**🟠 Not from Figma: planned by us**
+
+**Ours: signed-in devices, each row is a block with its button** (phone)
+
+<img src="../pictures/account-and-notifications/account-tables-on-phone-01-phone.png" alt="Ours: signed-in devices, each row is a block with its button" width="300">
+
+**Ours: sign-in history, the same block without a button** (phone)
+
+<img src="../pictures/account-and-notifications/account-tables-on-phone-02-phone.png" alt="Ours: sign-in history, the same block without a button" width="300">
+
+**Ours: support requests, number and status on top** (phone)
+
+<img src="../pictures/account-and-notifications/account-tables-on-phone-03-phone.png" alt="Ours: support requests, number and status on top" width="300">
+
+**Ours: loading, empty, and could not load** (phone)
+
+<img src="../pictures/account-and-notifications/account-tables-on-phone-04-phone.png" alt="Ours: loading, empty, and could not load" width="300">
+
+**Security today; the tables scroll sideways** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-06-phone.png" alt="Security today; the tables scroll sideways" width="300">
+
 **Support requests today; the status is cut** (phone)
 
 <img src="../pictures/account-and-notifications/account-and-help-on-phone-08-phone.png" alt="Support requests today; the status is cut" width="300">
+
+## [My Memberships on a phone](../sections/account-and-notifications/memberships-on-phone.md)
+
+**🟠 Not from Figma: planned by us**
+
+**Ours: three ECOSystems, nothing chosen** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-on-phone-01-phone.png" alt="Ours: three ECOSystems, nothing chosen" width="300">
+
+**Ours: one chosen, its organisations open under it** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-on-phone-02-phone.png" alt="Ours: one chosen, its organisations open under it" width="300">
+
+**Ours: two ECOSystems** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-on-phone-03-phone.png" alt="Ours: two ECOSystems" width="300">
+
+**Ours: one ECOSystem, with singular words** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-on-phone-04-phone.png" alt="Ours: one ECOSystem, with singular words" width="300">
+
+**Ours: loading, empty, and could not load** (phone)
+
+<img src="../pictures/account-and-notifications/memberships-on-phone-05-phone.png" alt="Ours: loading, empty, and could not load" width="300">
+
+**My Memberships today** (phone)
+
+<img src="../pictures/account-and-notifications/account-and-help-on-phone-02-phone.png" alt="My Memberships today" width="300">
 
 ## [Bell on a phone](../sections/account-and-notifications/bell-on-phone.md)
 

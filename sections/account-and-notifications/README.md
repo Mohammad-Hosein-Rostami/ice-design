@@ -30,7 +30,9 @@
 | [All notifications page](all-notifications-page.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Mini sidebar: a member type you do not have](member-type-not-held.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
 | [My Sidebar could not load](my-sidebar-failed.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
-| [Account pages and Help on a phone](account-and-help-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 8 |
+| [Account pages and Help on a phone](account-and-help-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 7 |
+| [Account tables on a phone](account-tables-on-phone.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes | 6 |
+| [My Memberships on a phone](memberships-on-phone.md) | 🟠 Not from Figma: planned by us | Please check and approve | Not built yet | yes | 6 |
 | [Bell on a phone](bell-on-phone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [My Memberships without School](memberships-without-school.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Built with our own simple design | yes | 1 |
 | [Bell: which version is current](bell-which-version.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 1 |
