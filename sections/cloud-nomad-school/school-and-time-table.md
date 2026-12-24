@@ -50,7 +50,6 @@ The part of ICE for schools: staff, teachers, parents and pupils each get their 
 - [Events](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10267-157136)
 - [Nearest frame for empty pages: shared empty states](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497)
 - [School: first page (My Hub) for staff who run the school](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7157-371292)
-- [Documents, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736)
 - [Documents, third section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=12067-282386)
 - [Events, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=13658-235302)
 

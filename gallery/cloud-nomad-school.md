@@ -80,7 +80,7 @@
 
 ## [School: choose a version of a document](../sections/cloud-nomad-school/school-document-versions.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Choose which version of a document to open.** (computer)
 

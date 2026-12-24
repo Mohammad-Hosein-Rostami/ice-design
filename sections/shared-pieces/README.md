@@ -14,7 +14,7 @@
 | [No access](no-access.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | yes | 3 |
 | [Offline and reconnecting](offline-and-reconnecting.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Error under a field](field-error.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 5 |
-| [Copied to clipboard](copied.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | yes | 1 |
+| [Copied to clipboard](copied.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 1 |
 | [Upload and download: progress and refused file](upload-download-and-refused-file.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
 | [Coming soon](coming-soon.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 1 |
 | [Session ended: sign in again](session-ended.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 2 |

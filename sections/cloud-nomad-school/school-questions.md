@@ -31,10 +31,6 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Red for deleting, orange for a change that can be undone.
 - They use the shared question window in the section Shared pieces.
 
-## Nearest frames in Figma (not this part itself)
-
-- [Small window in Payments, perhaps one of these](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
-
 ## What it looks like today
 
 **A red question before a saved card is deleted.** (computer)

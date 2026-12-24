@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please redesign** · Built with our own simple design · After launch
 
@@ -10,7 +10,7 @@ A toast is a short message at the top after an action. Your toast sheet has most
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Short%20messages%20and%20field%20errors%20on%20a%20phone&part=Short%20messages%20and%20field%20errors%20on%20a%20phone)
 
-> We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
+> We read this in the apps; we have not looked at it on a phone. We checked your toast sheet on 24 December; the other texts are not there in these words. We did not check other pages for the field errors.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
 
@@ -18,7 +18,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - iPhone, groups: "Request Sent to join the [group]", "You have Joined the Group", "You have Re-Applied", "New Group Created & Invitations Sent Successfully", "New category created successfully"
 - iPhone, red today although nothing failed: "You have Declined to Join the Group", "Your request has been Cancelled". Your sheet has "Your request has been Canceled" in green
-- iPhone, other: "Changes have been saved successfully", "Problem Reported Successfully", "Contact has been deleted successfully"
+- iPhone, other: "Problem Reported Successfully". Already on your sheet: "Changes have been Saved Successfully" and "Contact has been Deleted Successfully"
 - iPhone, the phone's own window with "Success", in place of a toast
 - Empty field, Android: "Title is required", "Description is required"
 - Empty field in a data contact, iPhone: the "is required" lines stand in a window "Error", not under the field
@@ -37,9 +37,10 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Your sheet has "Canceled" in green; the website uses orange for something declined or cancelled. Which colour should the phone apps use?
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
-- [Your toast sheet, about 150 toasts. We could not read every one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
+- [Your toast sheet](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
+- ["Your request has been canceled", green](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149842)
 
 *Built. The picture is still to come.*
 

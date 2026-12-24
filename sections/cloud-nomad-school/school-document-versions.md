@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please draw** · Built with our own simple design · After launch
 
@@ -10,11 +10,11 @@ A document card can say "3 versions". A click on it opens a window where the per
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20choose%20a%20version%20of%20a%20document&part=ICE-01.46.03%20School%3A%20choose%20a%20version%20of%20a%20document)
 
-> We looked for a frame by name only. If you already drew it, tell us where.
+> We checked your Documents section on 24 December: the window has no title and no date.
 
 ## Screens and states to draw
 
-- One tile per version, with its name and "PDF" in red
+- Drawn: one tile per version, "Version 1.1" and so on, with "PDF" in red
 - A title for the window; it has none today
 - What tells the versions apart, for example the date
 - On a phone
@@ -23,10 +23,10 @@ A document card can say "3 versions". A click on it opens a window where the per
 
 - School is hidden at launch and built after it.
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
 - [Documents](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297)
-- [Documents, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736)
+- [The window with the versions](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9165-446295)
 
 ## What it looks like today
 

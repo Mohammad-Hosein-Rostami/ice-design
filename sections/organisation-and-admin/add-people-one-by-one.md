@@ -10,7 +10,7 @@ Besides a file, an admin can type people in one by one, then give them roles and
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages&part=ICE-01.09.22%20Adding%20people%20one%20by%20one%2C%20Add%20Roles%20and%20Review%3A%20messages)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> No picture was found. We checked the newer pages Add Roles and Review Staff on 24 December: these messages, the empty role and the phone layout are not there.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 
@@ -31,10 +31,10 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 ## Nearest frames in Figma (not this part itself)
 
-- [Review](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2190-85933)
+- [Edit Member panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2190-85933)
 - [Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10514-307841)
-- [Newer Fix Errors pages: Add Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
-- [Newer Fix Errors pages: Review Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
+- [Newer Fix Errors pages: Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313)
+- [Newer Fix Errors pages: Review Staff](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871)
 
 ## What it looks like today
 

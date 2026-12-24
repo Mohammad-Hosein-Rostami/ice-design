@@ -237,7 +237,7 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975"
     },
     {
-     "label": "Newer Fix Errors pages: Select Staff Roles. Not checked yet",
+     "label": "Newer Fix Errors pages: Select Staff Roles",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626"
     }
    ],
@@ -259,7 +259,7 @@
      "device": "computer"
     }
    ],
-   "note": "Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "Only the part that moves people is ours. No picture was found. We checked the newer page Select Staff Roles on 24 December: this is not there.",
    "size": "small",
    "kind": "question"
   },
@@ -300,11 +300,11 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2272-88506"
     },
     {
-     "label": "Newer Fix Errors pages: Select Staff Roles. Not checked yet",
+     "label": "Newer Fix Errors pages: Select Staff Roles",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626"
     },
     {
-     "label": "Newer Fix Errors pages: Add Roles. Not checked yet",
+     "label": "Newer Fix Errors pages: Add Roles",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313"
     }
    ],
@@ -326,7 +326,7 @@
      "device": "computer"
     }
    ],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the messages about a role name show as a red short message (toast), not under the field.",
+   "note": "No picture was found. We checked the newer pages Select Staff Roles and Add Roles on 24 December: these messages are not there. Built today: the messages about a role name show as a red short message (toast), not under the field.",
    "size": "small",
    "kind": "message"
   },
@@ -485,7 +485,7 @@
    ],
    "figma": [
     {
-     "label": "Review",
+     "label": "Edit Member panel",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2190-85933"
     },
     {
@@ -493,11 +493,11 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10514-307841"
     },
     {
-     "label": "Newer Fix Errors pages: Add Roles. Not checked yet",
+     "label": "Newer Fix Errors pages: Add Roles",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648313"
     },
     {
-     "label": "Newer Fix Errors pages: Review Staff. Not checked yet",
+     "label": "Newer Fix Errors pages: Review Staff",
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-648871"
     }
    ],
@@ -509,7 +509,7 @@
      "device": "computer"
     }
    ],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "No picture was found. We checked the newer pages Add Roles and Review Staff on 24 December: these messages, the empty role and the phone layout are not there.",
    "size": "small",
    "kind": "message"
   },

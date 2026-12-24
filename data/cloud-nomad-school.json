@@ -202,10 +202,6 @@
      "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7157-371292"
     },
     {
-     "label": "Documents, second section",
-     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736"
-    },
-    {
      "label": "Documents, third section",
      "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=12067-282386"
     },
@@ -337,12 +333,7 @@
     "Red for deleting, orange for a change that can be undone.",
     "They use the shared question window in the section Shared pieces."
    ],
-   "figma": [
-    {
-     "label": "Small window in Payments, perhaps one of these",
-     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649"
-    }
-   ],
+   "figma": [],
    "questions": [],
    "pictures": [
     {
@@ -476,7 +467,7 @@
      "device": "computer"
     }
    ],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "note": "We opened the Notes page on 24 December: the panels are not on it. We did not open the two Points panels.",
    "size": "full"
   },
   {
@@ -485,16 +476,16 @@
    "title": "School: payment done, and payment failed",
    "what": "A parent pays for their child: they open a waiting payment, choose a card and press \"Pay Now\". A window then shows the result.",
    "state": "built",
-   "origin": "none",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
-    "Built: \"Payment Confirmed\" with a green tick",
+    "Built and drawn: the green tick. Your window says \"Payment has been confimed\" (a letter is missing), ICE says \"Payment Confirmed\"",
     "Planned: paying, please wait",
     "Planned: the card was refused",
     "Planned: the bank asks for a check",
     "Planned: already paid",
-    "Planned: the receipt"
+    "Planned: the receipt. Your transaction panel is near: status, name, description, date, amount, payment method and \"Request Refund\""
    ],
    "rules": [
     "School is hidden at launch and built after it.",
@@ -503,17 +494,17 @@
    ],
    "figma": [
     {
-     "label": "Payment panels",
+     "label": "Transaction panel",
      "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650"
     },
     {
-     "label": "Small window in Payments",
+     "label": "Window after a payment",
      "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where. There is no picture: School is hidden today.",
+   "note": "We checked these two frames on 24 December; the other states are not in them. There is no picture: School is hidden today.",
    "size": "small",
    "kind": "message"
   },
@@ -523,11 +514,11 @@
    "title": "School: choose a version of a document",
    "what": "A document card can say \"3 versions\". A click on it opens a window where the person chooses one.",
    "state": "built",
-   "origin": "none",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
-    "One tile per version, with its name and \"PDF\" in red",
+    "Drawn: one tile per version, \"Version 1.1\" and so on, with \"PDF\" in red",
     "A title for the window; it has none today",
     "What tells the versions apart, for example the date",
     "On a phone"
@@ -541,8 +532,8 @@
      "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297"
     },
     {
-     "label": "Documents, second section",
-     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736"
+     "label": "The window with the versions",
+     "url": "https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9165-446295"
     }
    ],
    "questions": [],
@@ -558,7 +549,7 @@
      "device": "phone"
     }
    ],
-   "note": "We looked for a frame by name only. If you already drew it, tell us where.",
+   "note": "We checked your Documents section on 24 December: the window has no title and no date.",
    "size": "full"
   },
   {

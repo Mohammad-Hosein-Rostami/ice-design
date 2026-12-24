@@ -192,7 +192,7 @@
 
 ## [Copied to clipboard](../sections/shared-pieces/copied.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **"Answer copied" in AYA** (computer)
 

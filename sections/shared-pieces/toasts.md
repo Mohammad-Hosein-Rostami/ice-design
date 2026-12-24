@@ -10,15 +10,15 @@ A small box that appears for a moment and tells a person what happened: done, wa
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Toast%3A%20the%20short%20message%20at%20the%20top&part=Toast%3A%20the%20short%20message%20at%20the%20top)
 
-> The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, "New In Person Meeting has been Set Successfully" keeps Figma's words, and an edited meeting says "In-person Meeting Updated". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one?
+> The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, "New In Person Meeting has been Set Successfully" keeps Figma's words, and an edited meeting says "In-person Meeting Updated". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one? Checked on your toast sheet on 24 December: several success texts are there in other words, for example "Your Contact Card has now been Sent to 'James Baker'" where ICE says "Your Contact Card Sent to '[name]'". The question about short or long success texts decides which words stay.
 
 ## Screens and states to draw
 
-- Success, warning, error and information, one line and two lines, on a computer and on a phone
-- A long text on a phone
+- Information: one line and two lines, on a computer and on a phone. Success and warning are on your sheet; for an error the sheet has the look, but only the word "None!"
+- Two lines on a computer (two lines on a phone are on your sheet)
 - Two or three toasts at once
 - A toast over an open window or side panel
-- A toast with a link or a button, for example "Undo" or "Privacy policy"
+- A toast with a button, for example "Undo" (a toast with the link "Privacy policy" is on your sheet)
 - Texts, everywhere, saved: "Changes Saved"
 - Texts, everywhere, failed: "Something went wrong. Try again."; "Action failed. Please try again."; "You don't have permission to do this"; "We can't check your access right now, so actions are paused. Try again in a moment."; "Some details are not valid. Check them and try again."; "This value is not valid. Check it and try again."; "This action is not allowed"; "Too many attempts. Try again later."; "You have reached your plan's limit for this. See Billing in your account."; "Your storage is full. Free up space or ask your admin for more."; "Usage is not available right now. Try again later."
 - Texts, Account: "Profile Picture Updated"; "Profile Picture Removed"; "New code sent"; "Notifications Reset"; "Access removed"; "Device signed out"; "Other sign-ins ended: [number]"; "Password changed and other devices signed out"; "Password reset and other devices signed out"; "Two-factor authentication turned on"; "Two-factor authentication turned off"; "API key revoked"; "Email Account Added"; "Default Email Account Changed"; "Email Account Removed"; "[service] Connected"; "[service] Disconnected"; "[network] Account Linked"; "[network] Account Unlinked"; "Logout Failed"
@@ -54,11 +54,11 @@ A small box that appears for a moment and tells a person what happened: done, wa
 ## Questions for you
 
 - How should an information toast look? The sheet has none.
-- The error icon is a red "!" on the sheet and a red cross in ICE today. Which one is right?
 - Success texts: short ("Changes Saved") or long ("Edits have been Saved Successfully")? Your rule from August was short, but the sheet and the setup pages still use long ones. One style would make all of ICE read the same.
 - Is 5 seconds right for every toast, or should errors stay longer or have a close button?
 - Should recording and screen sharing messages become alerts, as your note on the sheet suggests? If yes, please draw the alert.
 - Beside each toast on the sheet stands a green tick, a red cross or a black question mark. What do they mean? A: tick = approved, cross = do not use, question mark = not decided. Then we leave out those with a cross and ask you about those with a question mark. B: something else, please say what.
+- Every red toast on the sheet says only "None!". Are our error texts in the list above right, or do you want other words?
 
 ## In Figma
 

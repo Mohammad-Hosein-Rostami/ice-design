@@ -98,16 +98,16 @@ A short message (a toast) tells the person that something was saved, sent or ans
 
 ### 5. School: payment done, and payment failed
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 A parent pays for their child: they open a waiting payment, choose a card and press "Pay Now". A window then shows the result.
 
-- Built: "Payment Confirmed" with a green tick
+- Built and drawn: the green tick. Your window says "Payment has been confimed" (a letter is missing), ICE says "Payment Confirmed"
 - Planned: paying, please wait
 - Planned: the card was refused
 - Planned: the bank asks for a check
 - Planned: already paid
-- Planned: the receipt
+- Planned: the receipt. Your transaction panel is near: status, name, description, date, amount, payment method and "Request Refund"
 
 *Built. The picture is still to come.*
 

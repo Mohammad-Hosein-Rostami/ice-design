@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please draw** · Built with our own simple design · After launch
 
@@ -10,18 +10,18 @@ A parent pays for their child: they open a waiting payment, choose a card and pr
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20payment%20done%2C%20and%20payment%20failed&part=ICE-01.46.03%20School%3A%20payment%20done%2C%20and%20payment%20failed)
 
-> We looked for a frame by name only. If you already drew it, tell us where. There is no picture: School is hidden today.
+> We checked these two frames on 24 December; the other states are not in them. There is no picture: School is hidden today.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/cloud-nomad-school.md) of this section.
 
 ## Texts and states to check
 
-- Built: "Payment Confirmed" with a green tick
+- Built and drawn: the green tick. Your window says "Payment has been confimed" (a letter is missing), ICE says "Payment Confirmed"
 - Planned: paying, please wait
 - Planned: the card was refused
 - Planned: the bank asks for a check
 - Planned: already paid
-- Planned: the receipt
+- Planned: the receipt. Your transaction panel is near: status, name, description, date, amount, payment method and "Request Refund"
 
 ## Rules the design must follow
 
@@ -29,10 +29,10 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Only parents pay, and only for their own children.
 - No real payment happens yet.
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
-- [Payment panels](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650)
-- [Small window in Payments](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
+- [Transaction panel](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650)
+- [Window after a payment](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
 
 *Built. The picture is still to come.*
 

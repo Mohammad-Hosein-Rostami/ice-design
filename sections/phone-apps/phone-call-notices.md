@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please redesign** · Built with our own simple design · After launch
 
@@ -10,7 +10,7 @@ Small lines and cards over the picture during a call. They say that the connecti
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Inside%20a%20call%20on%20a%20phone%3A%20short%20notices%2C%20a%20lost%20connection%20and%20a%20second%20call&part=Inside%20a%20call%20on%20a%20phone%3A%20short%20notices%2C%20a%20lost%20connection%20and%20a%20second%20call)
 
-> We read this in the apps; we have not looked at it on a phone. We looked for a frame by name only. If you already drew it, tell us where.
+> We read this in the apps; we have not looked at it on a phone. We checked your toast sheet on 24 December: only the end of a call is there. We did not check other pages.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/phone-apps.md) of this section.
 
@@ -24,7 +24,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The host asks, iPhone: "A host asked you to unmute." with "Unmute"
 - What changed: "You are now the host", "[name] left the call", "A device was disconnected", "Call is locked", "Waiting for others to join", "The call was declined"
 - Something failed: "Too many attempts. Please wait a moment and try again.", "Something went wrong. Please try again later."
-- The end: "Call Ended Successfully"
+- The end: "Call Ended Successfully". Already on your sheet
 
 ## Rules the design must follow
 
@@ -34,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A person can always keep the first call.
 - On the website, section "Inside a call": see "The place and look of notices during a call", "Reconnecting to the call", "Someone calls while you are in a call", "Someone declined your call, or is busy", "Messages: you talk while muted, noisy microphone", "Messages: microphone, camera or speaker changed", "Notices: you are now the host" and "Ask someone to unmute".
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
 - [Nearest frame: an incoming call as a full page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237)
 - [Your toast sheet, with "Call ended successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)

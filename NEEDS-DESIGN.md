@@ -20,7 +20,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [No access](sections/shared-pieces/no-access.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | 3 |
 | [Offline and reconnecting](sections/shared-pieces/offline-and-reconnecting.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Error under a field](sections/shared-pieces/field-error.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | 5 |
-| [Copied to clipboard](sections/shared-pieces/copied.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | 1 |
+| [Copied to clipboard](sections/shared-pieces/copied.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | 1 |
 | [Upload and download: progress and refused file](sections/shared-pieces/upload-download-and-refused-file.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 2 |
 | [Coming soon](sections/shared-pieces/coming-soon.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | 1 |
 | [Session ended: sign in again](sections/shared-pieces/session-ended.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 2 |
@@ -364,7 +364,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [School on a phone](sections/cloud-nomad-school/school-on-a-phone.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | 4 |
 | [School: Holidays and Study Progress of a pupil](sections/cloud-nomad-school/school-pupil-tabs.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [School: the notes panel and the filter panels of Behaviour](sections/cloud-nomad-school/school-behaviour-panels.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | 3 |
-| [School: choose a version of a document](sections/cloud-nomad-school/school-document-versions.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | 2 |
+| [School: choose a version of a document](sections/cloud-nomad-school/school-document-versions.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | 2 |
 | [A Nomad applies to join an organisation](sections/cloud-nomad-school/nomad-applies-to-organisation.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
 | [Explore: find an organisation](sections/cloud-nomad-school/explore-organisations.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Communication zone](sections/cloud-nomad-school/communication-zone.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |

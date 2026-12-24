@@ -69,7 +69,7 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 The phone apps mention the terms and the privacy policy when someone creates an account and when a call is recorded. These words should become links that open the page with the full text.
 
 - Create account form with the two links. The line today: "By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy"
-- Notice that a call is recorded, with the links
+- Notice on a phone that a call is recorded, with the links (your sheet has it for a computer, with the link "Privacy policy")
 - The page with the full text, opened on a phone
 
 *Not built yet, so there is no picture.*
@@ -114,13 +114,13 @@ Both apps keep a text that sends people to the website to make an account. We fo
 
 ### 6. Short messages and field errors on a phone
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 A toast is a short message at the top after an action. Your toast sheet has most of Android's words; iPhone says other words, and two plain outcomes are red there, as if they were errors. This part also has the message for a form field that is empty or wrong.
 
 - iPhone, groups: "Request Sent to join the [group]", "You have Joined the Group", "You have Re-Applied", "New Group Created & Invitations Sent Successfully", "New category created successfully"
 - iPhone, red today although nothing failed: "You have Declined to Join the Group", "Your request has been Cancelled". Your sheet has "Your request has been Canceled" in green
-- iPhone, other: "Changes have been saved successfully", "Problem Reported Successfully", "Contact has been deleted successfully"
+- iPhone, other: "Problem Reported Successfully". Already on your sheet: "Changes have been Saved Successfully" and "Contact has been Deleted Successfully"
 - iPhone, the phone's own window with "Success", in place of a toast
 - Empty field, Android: "Title is required", "Description is required"
 - Empty field in a data contact, iPhone: the "is required" lines stand in a window "Error", not under the field
@@ -153,7 +153,7 @@ Today a line about end-to-end encryption stands at the top of a chat on iPhone, 
 
 ### 8. Inside a call on a phone: short notices, a lost connection and a second call
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 Small lines and cards over the picture during a call. They say that the connection is lost, that something changed in the call, or that another person is calling.
 
@@ -165,7 +165,7 @@ Small lines and cards over the picture during a call. They say that the connecti
 - The host asks, iPhone: "A host asked you to unmute." with "Unmute"
 - What changed: "You are now the host", "[name] left the call", "A device was disconnected", "Call is locked", "Waiting for others to join", "The call was declined"
 - Something failed: "Too many attempts. Please wait a moment and try again.", "Something went wrong. Please try again later."
-- The end: "Call Ended Successfully"
+- The end: "Call Ended Successfully". Already on your sheet
 
 *Built. The picture is still to come.*
 

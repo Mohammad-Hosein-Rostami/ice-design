@@ -17,7 +17,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 ## Texts and states to check
 
 - Create account form with the two links. The line today: "By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy"
-- Notice that a call is recorded, with the links
+- Notice on a phone that a call is recorded, with the links (your sheet has it for a computer, with the link "Privacy policy")
 - The page with the full text, opened on a phone
 
 ## Rules the design must follow
@@ -31,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 ## In Figma
 
 - [Create an account after an invitation, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45227-308576)
-- [Early concept: recording notice on a phone. An old draft](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149809)
+- [Recording notice with the link "Privacy policy", for a computer](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149809)
 - [Terms and privacy window on a computer](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
 
 *Not built yet, so there is no picture.*

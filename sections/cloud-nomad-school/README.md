@@ -14,8 +14,8 @@
 | [School: open the school door](school-door-opened.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later | 1 |
 | [School: Holidays and Study Progress of a pupil](school-pupil-tabs.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [School: the notes panel and the filter panels of Behaviour](school-behaviour-panels.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later | 3 |
-| [School: payment done, and payment failed](school-payment-result.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later |  |
-| [School: choose a version of a document](school-document-versions.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later | 2 |
+| [School: payment done, and payment failed](school-payment-result.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | later |  |
+| [School: choose a version of a document](school-document-versions.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | later | 2 |
 | [School: a parent who is not linked to a pupil yet](school-parent-without-a-child.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [A Nomad applies to join an organisation](nomad-applies-to-organisation.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | later |  |
 | [Explore: find an organisation](explore-organisations.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |

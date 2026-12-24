@@ -10,7 +10,7 @@ Short messages that show after a person changes, adds or chooses one of their ow
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Card%3A%20short%20success%20messages&part=ICE-01.52.30%20My%20Card%3A%20short%20success%20messages)
 
-> All are built. They may already be on the message sheet of the phone app; that is being checked.
+> All are built. We checked the message sheet of the phone app on 24 December: these words are not there. The nearest is "The changes are Saved on Your Card".
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

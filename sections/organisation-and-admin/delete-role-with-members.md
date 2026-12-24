@@ -10,7 +10,7 @@ In the Staff step an admin deletes a role that uploaded people already have. ICE
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20delete%20a%20role%20that%20people%20hold&part=SETUP-NEW-02%20Staff%20step%3A%20delete%20a%20role%20that%20people%20hold)
 
-> Only the part that moves people is ours. No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> Only the part that moves people is ours. No picture was found. We checked the newer page Select Staff Roles on 24 December: this is not there.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 
@@ -35,7 +35,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 ## Nearest frames in Figma (not this part itself)
 
 - [The plain question, drawn, with No and Delete](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
-- [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
+- [Newer Fix Errors pages: Select Staff Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)
 
 ## What it looks like today
 

@@ -14,7 +14,7 @@
 | [Loading, "could not load" and no internet on a phone](phone-loading-and-could-not-load.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
 | [Questions before deleting or leaving: iPhone uses the phone's own window](phone-question-windows.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | later |  |
 | [Empty lists, and a search that finds nothing, on a phone](phone-empty-lists-and-no-result.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | later |  |
-| [Short messages and field errors on a phone](phone-toasts-and-field-errors.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
+| [Short messages and field errors on a phone](phone-toasts-and-field-errors.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later |  |
 | [The phone's own contacts: the person said no](phone-contacts-not-allowed.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later |  |
 | [Contacts and cards on a phone: scanning, loading and not saved](phone-cards-and-scanning.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later |  |
 | [Groups and Management Information on a phone: loading, empty and could not load](phone-groups-and-management-info.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later |  |
@@ -31,7 +31,7 @@
 | [Calendar on a phone: meeting sheet, quick task and quick reminder](phone-calendar-quick-add.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | later |  |
 | [Your call did not go through, on a phone](phone-call-did-not-start.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
 | [Before joining on a phone: camera, sound, and when the host says no](phone-ready-to-join.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later |  |
-| [Inside a call on a phone: short notices, a lost connection and a second call](phone-call-notices.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
+| [Inside a call on a phone: short notices, a lost connection and a second call](phone-call-notices.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later |  |
 | [Inside a call on a phone: taking over a screen share, and when sharing stops](phone-call-screen-sharing.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
 | [Inside a call on a phone: recording, captions and transcript](phone-call-recording-and-captions.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later |  |
 | [Inside a call on a phone: people's pictures, layouts, reactions and raised hand](phone-call-people-pictures.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
