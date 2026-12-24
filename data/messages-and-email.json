@@ -69,7 +69,8 @@
     "The box \"Flagged only\", off and on, if it stays",
     "The folder entry for flagged mails",
     "No flagged mails",
-    "The box next to the sort icon and its menu (All, Unread, Read)"
+    "The box next to the sort icon and its menu (All, Unread, Read)",
+    "Planned: the word \"Starred\" and your star in place of \"Flagged\": \"Starred\", \"Starred only\", \"Star\", \"Remove Star\""
    ],
    "rules": [
     "No short message (toast) shows after a mail is flagged."
@@ -106,7 +107,10 @@
    ],
    "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message \"Flags updated\" shows.",
    "size": "small",
-   "kind": "detail"
+   "kind": "detail",
+   "also": [
+    "ICE-01.54.01.02"
+   ]
   },
   {
    "id": "ICE-01.54.17",
@@ -120,7 +124,8 @@
    "draw": [
     "Deleted folder with the notice. Text today: \"Messages in Trash are automatically deleted after 30 days\"",
     "Empty Deleted folder",
-    "The notice on a phone"
+    "The notice on a phone",
+    "Planned text: \"Messages in the Deleted folder are automatically removed after 30 days\""
    ],
    "rules": [
     "Mails in Deleted are removed for good after 30 days.",
@@ -152,7 +157,10 @@
    ],
    "note": "The notice stays as it is until your version comes. The product owner confirmed the folder names Deleted and Spam, as in Figma.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.54.01.01"
+   ]
   },
   {
    "id": "ICE-01.54.18",
@@ -168,7 +176,7 @@
     "Mail not sent: \"Email could not be sent. Check your draft and try again.\" with the button \"Retry\"",
     "Not signed in any more: \"Sign in to continue\"",
     "No access: \"You do not have access to this content\"",
-    "Planned: a field is wrong, such as the receiver or the subject: \"Check the highlighted fields and try again\", with a text under the field",
+    "A field is wrong, such as the receiver or the subject: \"Check the highlighted fields and try again\", with a text under the field",
     "Too many mails: \"Too many requests — try again after the waiting period\", with the countdown \"Try again in 30 seconds\"",
     "No connection: \"Unable to connect — try again\"",
     "The mail is gone: \"This item is no longer available\"",
@@ -220,11 +228,11 @@
     },
     {
      "src": "pictures/messages-and-email/email-errors-04-computer.png",
-     "caption": "A field is wrong: a text under the field and the bar at the bottom of the form.",
+     "caption": "A field is wrong: a text under the field.",
      "device": "computer"
     }
    ],
-   "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again. Built today: an empty receiver or subject says \"This field is required\" under the field.",
+   "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again. Built today: an empty receiver or subject says \"This field is required\" under the field. The red bar for a wrong field stands below the message, so the person must scroll down to see it; the picture does not show it.",
    "size": "small",
    "kind": "message",
    "also": [
@@ -477,7 +485,9 @@
     "No mail chosen yet, on the right side: \"Select a conversation to read its messages\"",
     "Conversation without messages: \"No messages in this conversation\"",
     "Folder list and mail list while they load",
-    "Open mail while it loads"
+    "Open mail while it loads",
+    "Planned, empty folder: \"No emails here yet\"",
+    "Planned: five grey rows while the folders load"
    ],
    "rules": [
     "An empty folder and a search without a result need two texts. Today both say \"No conversations match these filters\"."
@@ -524,7 +534,11 @@
    ],
    "note": "",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.54.01.01",
+    "ICE-01.54.01.03"
+   ]
   },
   {
    "id": "ICE-01.54.14",
@@ -543,7 +557,8 @@
     "\"Moved to trash\", which becomes the Deleted folder",
     "\"Moved to junk\", which becomes the Spam folder",
     "\"Moved to inbox\"",
-    "\"Permanently deleted\""
+    "\"Permanently deleted\"",
+    "Planned, when only some mails could be deleted: \"Some emails were deleted. The others are still selected.\""
    ],
    "rules": [
     "Flagging a mail shows no short message.",
@@ -583,7 +598,10 @@
    ],
    "note": "The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message \"Flags updated\" shows.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.54.01.04"
+   ]
   },
   {
    "id": "ICE-01.54.09",
@@ -1379,7 +1397,8 @@
     "The browser asks to use the microphone",
     "The microphone is blocked: a text that says how to allow it",
     "No microphone found",
-    "The same on a phone"
+    "The same on a phone",
+    "Planned: a voice message whose length is not known: \"--:--\""
    ],
    "rules": [
     "Nothing is sent until the person presses send."
@@ -1425,7 +1444,10 @@
     }
    ],
    "note": "The texts for a blocked or missing microphone are not built or written yet. Calls has similar texts: \"Microphone Access Denied\" and \"No microphone found\".",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.55.36"
+   ]
   },
   {
    "id": "ICE-01.55.15",
@@ -1671,7 +1693,8 @@
    "also": [
     "ICE-01.55.26",
     "ICE-01.55.26.05",
-    "ICE-01.55.26.06"
+    "ICE-01.55.26.06",
+    "ICE-01.55.31"
    ],
    "slug": "link-preview",
    "title": "Messages: preview of a link",
@@ -1714,7 +1737,8 @@
   {
    "id": "ICE-01.55.09.02",
    "also": [
-    "ICE-01.55.09"
+    "ICE-01.55.09",
+    "ICE-01.55.29"
    ],
    "slug": "undo-send",
    "title": "Messages: undo send, the missing states",
@@ -1724,8 +1748,8 @@
    "need": "draw",
    "launch": true,
    "draw": [
-    "Undo pressed too late: the 2 minutes are over and the message stays",
-    "A reply whose original message was taken back: the quote is empty"
+    "Undo pressed too late, the message stays: Planned: \"It is too late to undo this message.\"",
+    "A reply whose original message was taken back: Planned: the quote keeps its frame and says \"Original message not available\", without a name"
    ],
    "rules": [
     "Only the sender can undo.",
@@ -1750,7 +1774,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them.",
+   "note": "The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are ours; please approve or change them.",
    "size": "small",
    "kind": "message"
   },
@@ -1913,7 +1937,8 @@
    "id": "ICE-01.55.19",
    "also": [
     "ICE-01.55.06.05",
-    "ICE-01.55.01"
+    "ICE-01.55.01",
+    "ICE-01.55.06.06"
    ],
    "slug": "leave-delete-and-hand-over-group",
    "title": "Messages: leave, delete or hand over a group",
@@ -1928,7 +1953,7 @@
     "The question before handing over, with the name of the new owner",
     "Short message (toast) after handing over",
     "What the new owner sees",
-    "What members see when the owner deletes the group",
+    "What members see when the owner deletes the group. The chat leaves their list; a member who has it open reads: Planned: \"This group was deleted\"",
     "What a person sees when an admin removes them from the group",
     "The same on a phone"
    ],
@@ -1965,23 +1990,22 @@
    "slug": "system-lines-in-chat",
    "title": "Messages: lines that ICE writes in a group chat",
    "what": "A small grey line in the middle of a group chat that says what happened. Figma has one: \"Ava Olivia Created the Group 'Researchers'\".",
-   "state": "needs-decision",
+   "state": "not-built",
    "origin": "partly",
    "need": "draw",
-   "launch": null,
+   "launch": true,
    "draw": [
-    "Group created. This one is drawn",
-    "A person was added",
-    "A person left",
-    "A person was removed",
-    "The name or the picture of the group changed",
-    "A person became an admin",
-    "A person joined from a call: Planned: \"[name] joined from the call\"",
-    "Several of these lines in a row"
+    "Planned: a person joined: \"[name] joined\"",
+    "Planned: a person left: \"[name] left\"",
+    "Planned, for the person themself: \"You joined\" and \"You left\"",
+    "Several of these lines in a row, one line for each person",
+    "The same on a phone"
    ],
    "rules": [
     "Each kind has one fixed sentence. It must work in English, German and Arabic.",
-    "A person invited to a call that started from a chat also joins that chat."
+    "A person invited to a call that started from a chat also joins that chat.",
+    "The line looks like the date line in the chat.",
+    "It has no menu, cannot be answered or forwarded, and raises no unread number."
    ],
    "figma": [
     {
@@ -1995,9 +2019,14 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Please wait with this one. The product owner has not decided yet whether these lines come, and which kinds. The kinds above are our suggestion. Nothing of this shows today.",
+   "note": "The product owner decided: at launch only two kinds of lines come, joined and left. The line for a created group, which you drew, and lines for a new name, a new picture or a new admin are not planned. The words are ours; please approve or change them. Nothing of this shows today.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.55.28",
+    "ICE-01.55.32",
+    "ICE-01.55.33"
+   ]
   },
   {
    "id": "ICE-01.57.04.01",
@@ -2159,7 +2188,9 @@
     "Row with a voice message and its length. Today only \"Voice Message\"",
     "Row with several files: \"3 Files\", \"3 Photos\", \"3 Videos\"",
     "Row with an unsent text: \"Draft:\" and the text",
-    "The video has no picture yet"
+    "The video has no picture yet",
+    "Planned: a video in an open chat shows its first picture",
+    "Planned: a video over 10 MB, or one the browser cannot read: a plain ground with the play sign"
    ],
    "rules": [],
    "figma": [
@@ -2180,8 +2211,11 @@
     "Is the frame with all states of a chat row final? The caption state in it is marked as a guess."
    ],
    "pictures": [],
-   "note": "A plain placeholder shows today. Open for the product owner: whether the caption shows in the row.",
-   "size": "full"
+   "note": "A plain placeholder shows today. Open for the product owner: whether the caption shows in the row. The plain ground is our design; please approve or change it.",
+   "size": "full",
+   "also": [
+    "ICE-01.55.36"
+   ]
   },
   {
    "id": "ICE-01.55.08",
@@ -2198,7 +2232,9 @@
     "Open chat with notes and files",
     "Choosing it when forwarding a message",
     "How to find it again after it was hidden",
-    "The same on a phone"
+    "The same on a phone",
+    "Planned: in \"New chat\" and when forwarding: a row \"Saved Messages\" above the contacts, with a bookmark picture",
+    "Planned, still empty: \"Keep notes and files here. Only you can see them.\""
    ],
    "rules": [
     "It has its own name and picture, not the person's own card.",
@@ -2206,7 +2242,8 @@
     "Saved items can be deleted.",
     "It never shows an unread number after the person writes in it, and sends no notices.",
     "Nobody can be added to it.",
-    "When a hidden Saved Messages chat is opened again, it returns to the list."
+    "When a hidden Saved Messages chat is opened again, it returns to the list.",
+    "It shows no call button, no email button, no \"online\" sign and no box \"for everyone\" when deleting."
    ],
    "figma": [
     {
@@ -2230,8 +2267,11 @@
     "Your note says more explanation will follow. Is anything missing from the list of states above?"
    ],
    "pictures": [],
-   "note": "The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account.",
-   "size": "full"
+   "note": "The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account. The words and the bookmark picture are ours; please approve or change them.",
+   "size": "full",
+   "also": [
+    "ICE-01.55.30"
+   ]
   },
   {
    "id": "ICE-01.55.07",

@@ -48,14 +48,14 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 37 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 36 |
 | [Inside a call](sections/inside-a-call/README.md) | 57 | 57 | 56 | 35 |
-| [Messages and Email](sections/messages-and-email/README.md) | 44 | 44 | 40 | 28 |
+| [Messages and Email](sections/messages-and-email/README.md) | 44 | 44 | 41 | 28 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 22 |
 | [Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 3 | 6 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 3 |
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 1 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 36 | 36 | 31 | 4 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 27 | 27 | 19 | 13 |
-| **All** | **513** | **513** | **405** | **288** |
+| **All** | **513** | **513** | **406** | **288** |
 <!-- /table -->
 
 ## Working with your AI

@@ -324,6 +324,7 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 - "Group Deleted": "A group you were in was deleted"
 - Group closed because its owner deleted their account: Planned: the same "Group Deleted" row, also for people with a waiting invitation or request
 - Group handed over because its owner deleted their account: Planned: "You Now Run a Group": "You are the new owner of [group]"
+- Planned: a group was handed to you: "You are now the owner of [group]"
 
 **We ask you:**
 

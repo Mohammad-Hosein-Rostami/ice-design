@@ -21,6 +21,8 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Conversation without messages: "No messages in this conversation"
 - Folder list and mail list while they load
 - Open mail while it loads
+- Planned, empty folder: "No emails here yet"
+- Planned: five grey rows while the folders load
 
 ## Rules the design must follow
 
@@ -58,4 +60,4 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 <img src="../../pictures/messages-and-email/email-empty-and-loading-05-computer.png" alt="The mail list and the open mail while they load.">
 
 ---
-<sub>Our list number: ICE-01.54.01</sub>
+<sub>Our list number: ICE-01.54.01, ICE-01.54.01.01, ICE-01.54.01.03</sub>

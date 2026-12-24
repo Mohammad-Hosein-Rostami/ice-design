@@ -58,9 +58,9 @@
 
 <img src="../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
 
-**A field is wrong: a text under the field and the bar at the bottom of the form.** (computer)
+**A field is wrong: a text under the field.** (computer)
 
-<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field and the bar at the bottom of the form.">
+<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field.">
 
 ## [Email: moving through a long list](../sections/messages-and-email/email-long-list.md)
 

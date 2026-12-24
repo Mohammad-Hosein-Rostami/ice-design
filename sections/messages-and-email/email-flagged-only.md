@@ -20,6 +20,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The folder entry for flagged mails
 - No flagged mails
 - The box next to the sort icon and its menu (All, Unread, Read)
+- Planned: the word "Starred" and your star in place of "Flagged": "Starred", "Starred only", "Star", "Remove Star"
 
 ## Rules the design must follow
 
@@ -47,4 +48,4 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 <img src="../../pictures/messages-and-email/email-flagged-only-02-phone.png" alt="The same on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.54.16</sub>
+<sub>Our list number: ICE-01.54.16, ICE-01.54.01.02</sub>

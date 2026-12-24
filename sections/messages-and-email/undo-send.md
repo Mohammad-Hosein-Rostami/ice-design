@@ -10,14 +10,14 @@ For 2 minutes after sending, a person can take an ICE chat message back. The und
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20undo%20send%2C%20the%20missing%20states&part=ICE-01.55.09.02%20Messages%3A%20undo%20send%2C%20the%20missing%20states)
 
-> The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are not written yet; please suggest them.
+> The product owner chose this on purpose: an undone message leaves nothing behind for anyone. The two texts are ours; please approve or change them.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
 ## Texts and states to check
 
-- Undo pressed too late: the 2 minutes are over and the message stays
-- A reply whose original message was taken back: the quote is empty
+- Undo pressed too late, the message stays: Planned: "It is too late to undo this message."
+- A reply whose original message was taken back: Planned: the quote keeps its frame and says "Original message not available", without a name
 
 ## Rules the design must follow
 
@@ -36,4 +36,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.55.09.02, ICE-01.55.09</sub>
+<sub>Our list number: ICE-01.55.09.02, ICE-01.55.09, ICE-01.55.29</sub>

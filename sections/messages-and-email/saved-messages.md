@@ -10,7 +10,7 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20Saved%20Messages&part=ICE-01.55.08%20Messages%3A%20Saved%20Messages)
 
-> The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account.
+> The product owner decided that this ships at launch. Still open for the product owner: how long saved items stay after a person closes the account. The words and the bookmark picture are ours; please approve or change them.
 
 ## Screens and states to draw
 
@@ -20,6 +20,8 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 - Choosing it when forwarding a message
 - How to find it again after it was hidden
 - The same on a phone
+- Planned: in "New chat" and when forwarding: a row "Saved Messages" above the contacts, with a bookmark picture
+- Planned, still empty: "Keep notes and files here. Only you can see them."
 
 ## Rules the design must follow
 
@@ -29,6 +31,7 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 - It never shows an unread number after the person writes in it, and sends no notices.
 - Nobody can be added to it.
 - When a hidden Saved Messages chat is opened again, it returns to the list.
+- It shows no call button, no email button, no "online" sign and no box "for everyone" when deleting.
 
 ## Questions for you
 
@@ -44,4 +47,4 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.55.08</sub>
+<sub>Our list number: ICE-01.55.08, ICE-01.55.30</sub>

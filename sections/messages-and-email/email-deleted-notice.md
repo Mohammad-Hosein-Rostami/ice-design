@@ -19,6 +19,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Deleted folder with the notice. Text today: "Messages in Trash are automatically deleted after 30 days"
 - Empty Deleted folder
 - The notice on a phone
+- Planned text: "Messages in the Deleted folder are automatically removed after 30 days"
 
 ## Rules the design must follow
 
@@ -44,4 +45,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 <img src="../../pictures/messages-and-email/email-deleted-notice-03-phone.png" alt="The notice on a phone." width="300">
 
 ---
-<sub>Our list number: ICE-01.54.17</sub>
+<sub>Our list number: ICE-01.54.17, ICE-01.54.01.01</sub>

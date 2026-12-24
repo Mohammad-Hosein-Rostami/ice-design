@@ -10,7 +10,7 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20groups&part=ICE-01.57.09%20Bell%3A%20groups)
 
-> The seven notices without the word Planned are built. The two about a deleted account are not.
+> The seven notices without the word Planned are built. The two about a deleted account are not. The words for the new owner are ours; please approve or change them.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
 
@@ -25,6 +25,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - "Group Deleted": "A group you were in was deleted"
 - Group closed because its owner deleted their account: Planned: the same "Group Deleted" row, also for people with a waiting invitation or request
 - Group handed over because its owner deleted their account: Planned: "You Now Run a Group": "You are the new owner of [group]"
+- Planned: a group was handed to you: "You are now the owner of [group]"
 
 ## Rules the design must follow
 
@@ -54,4 +55,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 <img src="../../pictures/emails-and-notifications/bell-groups-02-computer.png" alt="A group was deleted: the row gives no name.">
 
 ---
-<sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39</sub>
+<sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39, ICE-01.57.39</sub>

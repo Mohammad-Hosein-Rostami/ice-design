@@ -19,7 +19,7 @@ From the three-dot menu of a group chat in ICE, a member leaves the group. The o
 - The question before handing over, with the name of the new owner
 - Short message (toast) after handing over
 - What the new owner sees
-- What members see when the owner deletes the group
+- What members see when the owner deletes the group. The chat leaves their list; a member who has it open reads: Planned: "This group was deleted"
 - What a person sees when an admin removes them from the group
 - The same on a phone
 
@@ -39,4 +39,4 @@ From the three-dot menu of a group chat in ICE, a member leaves the group. The o
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.55.19, ICE-01.55.06.05, ICE-01.55.01</sub>
+<sub>Our list number: ICE-01.55.19, ICE-01.55.06.05, ICE-01.55.01, ICE-01.55.06.06</sub>

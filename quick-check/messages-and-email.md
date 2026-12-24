@@ -76,6 +76,7 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 - Deleted folder with the notice. Text today: "Messages in Trash are automatically deleted after 30 days"
 - Empty Deleted folder
 - The notice on a phone
+- Planned text: "Messages in the Deleted folder are automatically removed after 30 days"
 
 **The Deleted folder (called Trash today) with the notice above the mails.** (computer)
 
@@ -101,7 +102,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - Mail not sent: "Email could not be sent. Check your draft and try again." with the button "Retry"
 - Not signed in any more: "Sign in to continue"
 - No access: "You do not have access to this content"
-- Planned: a field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
+- A field is wrong, such as the receiver or the subject: "Check the highlighted fields and try again", with a text under the field
 - Too many mails: "Too many requests — try again after the waiting period", with the countdown "Try again in 30 seconds"
 - No connection: "Unable to connect — try again"
 - The mail is gone: "This item is no longer available"
@@ -125,9 +126,9 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 
 <img src="../pictures/messages-and-email/email-errors-03-computer.png" alt="The mail could not be sent. What the person wrote stays.">
 
-**A field is wrong: a text under the field and the bar at the bottom of the form.** (computer)
+**A field is wrong: a text under the field.** (computer)
 
-<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field and the bar at the bottom of the form.">
+<img src="../pictures/messages-and-email/email-errors-04-computer.png" alt="A field is wrong: a text under the field.">
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)</sub>
 
@@ -145,6 +146,7 @@ A short message (toast) in ICE Email that says an action worked.
 - "Moved to junk", which becomes the Spam folder
 - "Moved to inbox"
 - "Permanently deleted"
+- Planned, when only some mails could be deleted: "Some emails were deleted. The others are still selected."
 
 **We ask you:**
 
@@ -281,8 +283,8 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 For 2 minutes after sending, a person can take an ICE chat message back. The undo itself is drawn. Two states are not.
 
-- Undo pressed too late: the 2 minutes are over and the message stays
-- A reply whose original message was taken back: the quote is empty
+- Undo pressed too late, the message stays: Planned: "It is too late to undo this message."
+- A reply whose original message was taken back: Planned: the quote keeps its frame and says "Original message not available", without a name
 
 *Not built yet, so there is no picture.*
 
@@ -314,7 +316,23 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 
 <sub>[Rules and Figma links](../sections/messages-and-email/new-group-warnings.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20warnings%20while%20making%20a%20new%20group&part=ICE-01.55.24%20Messages%3A%20warnings%20while%20making%20a%20new%20group)</sub>
 
-### 11. Old chat that can only be read
+### 11. Messages: lines that ICE writes in a group chat
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+A small grey line in the middle of a group chat that says what happened. Figma has one: "Ava Olivia Created the Group 'Researchers'".
+
+- Planned: a person joined: "[name] joined"
+- Planned: a person left: "[name] left"
+- Planned, for the person themself: "You joined" and "You left"
+- Several of these lines in a row, one line for each person
+- The same on a phone
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/messages-and-email/system-lines-in-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat&part=CHAT-NEW-07%20Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat)</sub>
+
+### 12. Old chat that can only be read
 
 **🟠 Not from Figma: planned by us**
 
@@ -328,25 +346,6 @@ When someone leaves an organisation, some of their old chats stay readable but t
 *Not built yet, so there is no picture.*
 
 <sub>[Rules and Figma links](../sections/messages-and-email/read-only-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Old%20chat%20that%20can%20only%20be%20read&part=ICE-01.60.11.01%20Old%20chat%20that%20can%20only%20be%20read)</sub>
-
-### 12. Messages: lines that ICE writes in a group chat
-
-**🟡 Partly from Figma: the states listed here are ours**
-
-A small grey line in the middle of a group chat that says what happened. Figma has one: "Ava Olivia Created the Group 'Researchers'".
-
-- Group created. This one is drawn
-- A person was added
-- A person left
-- A person was removed
-- The name or the picture of the group changed
-- A person became an admin
-- A person joined from a call: Planned: "[name] joined from the call"
-- Several of these lines in a row
-
-*Not built yet, so there is no picture.*
-
-<sub>[Rules and Figma links](../sections/messages-and-email/system-lines-in-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat&part=CHAT-NEW-07%20Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat)</sub>
 
 ### 13. Turn off marketing messages
 
@@ -378,6 +377,8 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 - Conversation without messages: "No messages in this conversation"
 - Folder list and mail list while they load
 - Open mail while it loads
+- Planned, empty folder: "No emails here yet"
+- Planned: five grey rows while the folders load
 
 **We ask you:**
 
@@ -541,6 +542,7 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 - The folder entry for flagged mails
 - No flagged mails
 - The box next to the sort icon and its menu (All, Unread, Read)
+- Planned: the word "Starred" and your star in place of "Flagged": "Starred", "Starred only", "Star", "Remove Star"
 
 **We ask you:**
 

@@ -39,12 +39,12 @@
 | [Messages: start from an existing group](new-group-existing-groups.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Messages: warnings while making a new group](new-group-warnings.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Messages: leave, delete or hand over a group](leave-delete-and-hand-over-group.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
+| [Messages: lines that ICE writes in a group chat](system-lines-in-chat.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
 | [Groups: topics in a group chat](group-topics.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | yes | 4 |
 | [Old chat that can only be read](read-only-chat.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Messages: video and voice in the chat list](chat-video-preview.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Messages: Saved Messages](saved-messages.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Report this person](report-this-person.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Messages: lines that ICE writes in a group chat](system-lines-in-chat.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Waits for a decision | ? |  |
 | [Messages: pinned chats](pinned-chats.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [Turn off marketing messages](marketing-opt-out.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Waits for a decision | later |  |
 | [Messages: ticks for sent, delivered and read](message-ticks.md) | 🟠 Not from Figma: planned by us | Please choose | Not built yet | later |  |

@@ -20,6 +20,7 @@ A person presses the microphone in an ICE chat, records, listens and sends. Reco
 - The microphone is blocked: a text that says how to allow it
 - No microphone found
 - The same on a phone
+- Planned: a voice message whose length is not known: "--:--"
 
 ## Rules the design must follow
 
@@ -48,4 +49,4 @@ A person presses the microphone in an ICE chat, records, listens and sends. Reco
 <img src="../../pictures/messages-and-email/voice-messages-03-phone.png" alt="The same on a phone." width="300">
 
 ---
-<sub>Our list number: CHAT-NEW-05</sub>
+<sub>Our list number: CHAT-NEW-05, ICE-01.55.36</sub>

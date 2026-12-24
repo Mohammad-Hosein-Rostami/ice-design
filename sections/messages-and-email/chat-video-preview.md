@@ -10,7 +10,7 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20video%20and%20voice%20in%20the%20chat%20list&part=ICE-01.55.05%20Messages%3A%20video%20and%20voice%20in%20the%20chat%20list)
 
-> A plain placeholder shows today. Open for the product owner: whether the caption shows in the row.
+> A plain placeholder shows today. Open for the product owner: whether the caption shows in the row. The plain ground is our design; please approve or change it.
 
 ## Screens and states to draw
 
@@ -20,6 +20,8 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 - Row with several files: "3 Files", "3 Photos", "3 Videos"
 - Row with an unsent text: "Draft:" and the text
 - The video has no picture yet
+- Planned: a video in an open chat shows its first picture
+- Planned: a video over 10 MB, or one the browser cannot read: a plain ground with the play sign
 
 ## Questions for you
 
@@ -34,4 +36,4 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.55.05</sub>
+<sub>Our list number: ICE-01.55.05, ICE-01.55.36</sub>

@@ -960,7 +960,8 @@
    "id": "ICE-01.57.09",
    "also": [
     "ICE-01.105.28",
-    "ICE-01.105.39"
+    "ICE-01.105.39",
+    "ICE-01.57.39"
    ],
    "slug": "bell-groups",
    "title": "Bell: groups",
@@ -978,7 +979,8 @@
     "\"New Group Announcement\": \"New announcement in [group]\"",
     "\"Group Deleted\": \"A group you were in was deleted\"",
     "Group closed because its owner deleted their account: Planned: the same \"Group Deleted\" row, also for people with a waiting invitation or request",
-    "Group handed over because its owner deleted their account: Planned: \"You Now Run a Group\": \"You are the new owner of [group]\""
+    "Group handed over because its owner deleted their account: Planned: \"You Now Run a Group\": \"You are the new owner of [group]\"",
+    "Planned: a group was handed to you: \"You are now the owner of [group]\""
    ],
    "rules": [
     "A click opens New Group Invitations or the group.",
@@ -1012,7 +1014,7 @@
      "device": "computer"
     }
    ],
-   "note": "The seven notices without the word Planned are built. The two about a deleted account are not.",
+   "note": "The seven notices without the word Planned are built. The two about a deleted account are not. The words for the new owner are ours; please approve or change them.",
    "size": "small",
    "kind": "message"
   },

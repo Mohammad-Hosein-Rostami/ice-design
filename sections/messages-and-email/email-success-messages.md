@@ -24,6 +24,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - "Moved to junk", which becomes the Spam folder
 - "Moved to inbox"
 - "Permanently deleted"
+- Planned, when only some mails could be deleted: "Some emails were deleted. The others are still selected."
 
 ## Rules the design must follow
 
@@ -58,4 +59,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 <img src="../../pictures/messages-and-email/email-success-messages-04-computer.png" alt="The short message after mails are moved to the Deleted folder.">
 
 ---
-<sub>Our list number: ICE-01.54.14</sub>
+<sub>Our list number: ICE-01.54.14, ICE-01.54.01.04</sub>
