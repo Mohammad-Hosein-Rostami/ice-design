@@ -1797,7 +1797,8 @@
     "Menu of an own message after 24 hours, without it",
     "Delete question with the box \"Delete for Everyone\": \"Are you sure you want to Delete the Message?\"",
     "Delete question after 24 hours, without the box",
-    "The time ran out while the menu was open: \"This action is not allowed\"",
+    "The time ran out while the menu was open, editing: Planned: \"It is too late to edit this message.\"",
+    "The time ran out while the menu was open, deleting: Planned: \"It is too late to delete this message for everyone.\"",
     "Menu of a group admin on another person's message"
    ],
    "rules": [
@@ -1821,7 +1822,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message.",
+   "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message. The two texts for \"too late\" are ours; please approve or change them.",
    "size": "full"
   },
   {
