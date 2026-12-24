@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The last window before an account is closed now also asks for the current password. Figma draws this window without it.
@@ -21,6 +23,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Goodbye page: "We're sad to see you are leaving ICE 💔", "ICE support can restore your account within 30 days; after that, all your data is permanently removed. If you ever want to return, we'd love to have you back!"
 - Goodbye page with the exact date the account will be erased, in place of "30 days"
 - The window on a phone, with the full button text
+- Too many tries, with the time, under the password: "Too many attempts. Try again in [time]."
 
 ## Rules the design must follow
 
@@ -61,4 +64,4 @@ Small: small windows that ask something. It is also on the [quick check page](..
 <img src="../../pictures/account-and-notifications/delete-account-password-05-phone.png" alt="Refused, on a phone; the button text is cut" width="300">
 
 ---
-<sub>Our list number: ICE-01.18.07, ICE-01.07.15, ICE-01.07.58, ICE-01.07.58.02, ICE-01.99.10</sub>
+<sub>Our list number: ICE-01.18.07, ICE-01.07.15, ICE-01.07.58, ICE-01.07.58.02, ICE-01.99.10, ICE-01.61.08.03</sub>

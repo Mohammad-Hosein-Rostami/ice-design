@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A page where an admin sets the organisation's data protection choices and handles requests from people who want their data deleted.
@@ -27,7 +29,7 @@ A page where an admin sets the organisation's data protection choices and handle
 
 - Which switches belong on this page? No source lists them.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Map of the admin pages, which only names this](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967)
 - [Nearest frame: admin Security page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-206882)

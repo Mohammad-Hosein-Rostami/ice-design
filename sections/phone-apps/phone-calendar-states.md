@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The calendar in ICE Calls shows a day, a week or a month. This part has it while it loads or fails, its row for whole-day events and holidays, the message when another calendar cannot be joined, and the bar shortly before a meeting.
@@ -27,7 +29,7 @@ The calendar in ICE Calls shows a day, a week or a month. This part has it while
 - Only one bar shows at a time.
 - On the website, section "ICE Calls and calendar": see "Calendar: loading, could not load, Today", "Calendar: All-Day row in week and day", "Connect Google, Outlook or Apple calendar" and "Banner: your meeting is starting".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The calendar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31832-239645)
 - [The window to join another calendar, without an error](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42615-308444)

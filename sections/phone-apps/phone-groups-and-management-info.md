@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 A Collab Group is a group of ICE users who work together. Management Information (M.I.) shows counts and charts, such as calls and messages. This part has both while they load, when they have nothing, and when they fail.
@@ -25,7 +27,7 @@ A Collab Group is a group of ICE users who work together. Management Information
 - A chart with no numbers needs its own look.
 - On the website, section "Groups, Management Info and Collaboration shell": see "Groups: loading, more groups and the marks on a card", "Groups: something went wrong" and "Management Information: loading and error".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [M.I. on a phone. We did not check for a chart with no numbers](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26946-176405)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 A tap on a past or recorded call opens a sheet from the bottom. It shows the time, the people, the recording, the text of the call and its chat, and lets the person call again.
@@ -28,7 +30,7 @@ A tap on a past or recorded call opens a sheet from the bottom. It shows the tim
 - The sheet follows the drawer on the website.
 - On the website, section "ICE Calls and calendar": see "Call details drawer" and "Recorded calls: play and delete".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: share a recorded file](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=36383-286818)
 

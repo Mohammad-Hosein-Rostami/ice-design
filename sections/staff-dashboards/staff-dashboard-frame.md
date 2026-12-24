@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The space where ICE's own staff work. There is one staff role, the ICE operator (a member of ICE's own staff), who does everything: organisations, requests for help, billing and the health of ICE.
@@ -14,10 +16,14 @@ The space where ICE's own staff work. There is one staff role, the ICE operator 
 
 - Frame: side menu, top bar and page area. A line under the logo says "Staff"
 - Top bar: the staff member's name with the mark "ICE operator", the bell, the language and "Log out"
-- Menu: Home, Support desk, Organisations, People, Access requests, My access, Plans, Payments, ICE health, Notices, Change log
 - Built today: the mark "ICE operator" under the person's own name in the normal user menu
 - Phone: the menu becomes a drawer
 - Phone: a wide table scrolls inside its card and its first column stays readable
+- Menu, as planned now: "Support desk", "Organisations", "People", "Closed accounts", "Plans and limits", "Staff log"
+- A menu entry that is not ready: marked "Coming soon" and it cannot be opened
+- The entry "ICE staff" in the normal user menu, for operators only
+- While ICE checks the right: neither the page nor the refusal shows
+- The right was taken away while a page is open: the page empties and shows "This page is for ICE staff"
 
 ## Rules the design must follow
 
@@ -30,8 +36,10 @@ The space where ICE's own staff work. There is one staff role, the ICE operator 
 - Planned: reading, the support desk and small changes all work on a phone, 375 px wide.
 - Planned: the menu words and their order, as listed above.
 - English only at launch.
+- The staff space opens for an operator with an organisation, with none, and in the middle of a setup. It is never locked.
+- Support desk and Enter an organisation leave the account menu and live here. Old links lead to the new place.
 
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.106</sub>
+<sub>Our list number: ICE-01.106, ICE-01.106.09</sub>

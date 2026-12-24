@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 On Connections a person links other services, such as a calendar service, and their social profiles. These are the small windows, errors and toasts of the two cards.
@@ -32,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - These cards are hidden at launch.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Connections card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640)
 - [Add Account Link window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11394-366819)

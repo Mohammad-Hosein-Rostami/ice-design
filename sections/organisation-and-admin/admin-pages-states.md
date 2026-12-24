@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.

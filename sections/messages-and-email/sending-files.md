@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What a person sees after sending a photo, video or file in an ICE chat. Each file is checked for viruses first, which can take up to 30 seconds.
@@ -30,7 +32,7 @@ What a person sees after sending a photo, video or file in an ICE chat. Each fil
 
 - What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Attach a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20371-433202)
 - [Message with an attachment](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26375-477091)

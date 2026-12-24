@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE Email. The phone app has frames for this. The website has none.
@@ -30,7 +32,7 @@ A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE
 - A person can connect more than one mailbox.
 - The sign-in itself happens on the page of Google or Microsoft, not in ICE.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app: list of accounts with "+ Add Account"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200397)
 - [Phone app: Google sign-in](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=53332-350049)

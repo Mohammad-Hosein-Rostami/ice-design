@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 "Go To Call" on a scheduled card, "Join" in the starting banner and "Rejoin" in the call details all open the meeting's own call. This part holds what shows on the way, and when it does not work.
@@ -24,7 +26,7 @@
 - A second press does nothing while the first one works.
 - Going back before joining never ends the meeting for the others.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Scheduled cards with "Go To Call"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658)
 

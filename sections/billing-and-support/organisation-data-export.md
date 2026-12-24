@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The Admin Controller (the person who runs the organisation in ICE) picks what to download, waits while ICE prepares it, and gets a notice when it is ready.
@@ -23,7 +25,7 @@ The Admin Controller (the person who runs the organisation in ICE) picks what to
 - Only the Admin Controller can export the data of the organisation.
 - Planned: a blocked organisation can still export during the 90 days before its data is deleted.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame for the layout: activity log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 - [Nearest frame: subscription page with an Export button](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)

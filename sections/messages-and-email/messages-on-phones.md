@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The ICE chat page in a phone browser: the chat list, and one open chat with its writing field.
@@ -23,7 +25,7 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 - Everything must work down to 360 pixels wide.
 - The list shows first. An open chat takes the full width.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=27506-191796)
 

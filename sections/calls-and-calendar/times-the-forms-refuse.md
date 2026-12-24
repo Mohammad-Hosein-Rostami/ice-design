@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The forms for a meeting, a task and a reminder do not take a start in the past, an end before the start, or an item that is too long. The mistake shows at the field.
@@ -27,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A change that leaves an old start as it was is allowed.
 - The status of a past task can still change.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 

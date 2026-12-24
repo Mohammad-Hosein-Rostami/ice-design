@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Launch or later: not decided
 
 A public page that says how well ICE works for people with poor sight or without a mouse, and what is still missing.

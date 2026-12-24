@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 What a person sees when their internet connection drops, and when it comes back. Today there is no sign for all of ICE, only a line when an action fails, and a banner in a call. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -37,7 +39,7 @@ What a person sees when their internet connection drops, and when it comes back.
 
 - Should all of ICE show a banner when the connection is lost, or is a line at the failed action enough? A banner explains many failures at once, but it takes space on a phone.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: short notices drawn for the phone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 

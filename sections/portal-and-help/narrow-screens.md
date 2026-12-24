@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 How the bigger parts of ICE look on a phone or tablet: contacts, calls and calendar, email and chat, organisation setup and the admin pages.
@@ -27,7 +29,7 @@ How the bigger parts of ICE look on a phone or tablet: contacts, calls and calen
 - English only at launch.
 - Account settings on a phone have their own part in the account section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Contacts, computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=767-103096)
 - [Data Contacts, computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-94505)

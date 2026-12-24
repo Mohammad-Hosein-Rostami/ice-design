@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The browser must allow small windows before an incoming call can open in one. This step asks for it, checks that it works, and says what to do when the browser blocks it.
@@ -26,7 +28,7 @@ The browser must allow small windows before an incoming call can open in one. Th
 - Closing the offer hides it.
 - When the browser refuses the window, an incoming call still shows as a card in the page and as an alert of the computer.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the calls page, where the offer stands at the top](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 

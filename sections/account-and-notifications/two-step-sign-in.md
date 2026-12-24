@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A person adds an authenticator app (an app on their phone that makes sign-in codes), saves backup codes, and can turn it off again.

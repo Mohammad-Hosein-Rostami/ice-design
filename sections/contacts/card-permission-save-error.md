@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 In the card holder (the cards other people shared with you), a person can change what each contact sees of their own card. This is the message when that change could not be saved.
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Save with nothing changed simply closes the window.
 - A person with several cards: choices made on one card stay while moving to another, until Save or close.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Edit sharing window, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1832-139583)
 - [Shared look for messages](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=829-142784)

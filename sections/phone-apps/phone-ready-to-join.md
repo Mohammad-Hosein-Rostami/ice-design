@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The page before a meeting lets a person check the camera, microphone and sound. Someone who must wait for the host sees a waiting page. The basic page and the waiting page are drawn; the states here are not.

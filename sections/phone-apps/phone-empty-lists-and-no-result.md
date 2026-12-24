@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · After launch
 
 What a list shows when it has nothing in it, and when a search or a filter finds nothing. You drew the empty pages, and Android follows your words. iPhone has its own words and its own card.
@@ -31,7 +33,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Should iPhone take your drawn words and pictures for every empty list? Then both apps read the same.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [One of the empty pages; the others are beside it](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45653-310230)
 

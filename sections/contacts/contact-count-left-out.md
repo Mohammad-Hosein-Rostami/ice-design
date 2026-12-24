@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Figma shows a line such as "53 Contacts" in a person's card details. ICE does not have this number, so the line shows only a dash today. The same window gets working Message and ICE Calls rows.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts&part=ICE-01.52.08%20Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts)
 
-> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming. Built today: the window that opens from the people list shows only the picture, name, role, company and the "about" text: no contacts line and no Message or ICE Calls row.
+> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. Built today: the window that opens from the people list shows only the picture, name, role, company and the "about" text: no contacts line and no Message or ICE Calls row.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 
@@ -40,6 +42,14 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 **My Card today for a sponsored member: the same plain "Message" and "ICE Calls" rows, and the dash in place of the number of contacts.** (computer)
 
 <img src="../../pictures/contacts/contact-count-left-out-02-computer.png" alt="My Card today for a sponsored member: the same plain 'Message' and 'ICE Calls' rows, and the dash in place of the number of contacts.">
+
+**My Card with a dash in place of the number of contacts.** (computer)
+
+<img src="../../pictures/contacts/contact-count-left-out-03-computer.png" alt="My Card with a dash in place of the number of contacts.">
+
+**Another person's card with a dash in place of the number of contacts.** (computer)
+
+<img src="../../pictures/contacts/contact-count-left-out-04-computer.png" alt="Another person's card with a dash in place of the number of contacts.">
 
 ---
 <sub>Our list number: ICE-01.52.08, ICE-01.52.08.01</sub>

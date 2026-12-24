@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 After you call someone, a dark full screen tells you why the call did not start. You can call again or go back.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Your%20call%20did%20not%20go%20through%3A%20busy%2C%20unavailable%2C%20declined%2C%20no%20answer&part=ICE-01.22.02.06%20Your%20call%20did%20not%20go%20through%3A%20busy%2C%20unavailable%2C%20declined%2C%20no%20answer)
 
-> The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: he also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full "declined" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text "can't be called" is no longer used. A do-not-disturb result and the small notice have their own part.
+> The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: it is also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full "declined" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text "can't be called" is no longer used. A do-not-disturb result and the small notice have their own part.
 
 ## Screens and states to draw
 

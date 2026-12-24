@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 On My Card, a message points a person to their card in School, a separate part of ICE for schools. This is its link, its close button and the small window that asks which organisation to open. The part also holds the text of the Marketing switch, which says whether a contact may send marketing.
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The X hides the message until the browser is closed.
 - The Marketing text does not promise that the other person is told.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Marketing switch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-162835)
 - [Marketing switch, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2400-163474)

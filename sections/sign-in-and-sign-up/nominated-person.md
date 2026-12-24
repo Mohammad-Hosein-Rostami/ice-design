@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 An organisation can nominate its authorised person or an admin controller. They open this page from an email and complete their account.

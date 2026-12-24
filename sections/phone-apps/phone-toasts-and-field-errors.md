@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 A toast is a short message at the top after an action. Your toast sheet has most of Android's words; iPhone says other words, and two plain outcomes are red there, as if they were errors. This part also has the message for a form field that is empty or wrong.
@@ -35,7 +37,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Your sheet has "Canceled" in green; the website uses orange for something declined or cancelled. Which colour should the phone apps use?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Your toast sheet, about 150 toasts. We could not read every one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 

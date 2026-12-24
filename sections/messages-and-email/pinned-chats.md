@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidden until it has a design.
@@ -23,7 +25,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - Planned: Pin stays hidden in the menu until you have drawn it.
 - Pinned chats come before all other chats.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Chat list, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20251-415845)
 - [Note that mentions pinning](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20818-414817)

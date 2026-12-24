@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · After launch
 
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. My Card Holder there has the tabs "Cards" and "Report". Report is a school table about how pupils behave.
@@ -24,7 +26,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - School is hidden at launch, so at launch nobody sees this tab.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The report table](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15723-375342)
 - [Your note: no report in phase 1](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31895-437549)

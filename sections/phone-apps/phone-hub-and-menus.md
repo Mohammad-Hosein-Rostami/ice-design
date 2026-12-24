@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 My Hub is the first page after signing in. My Sidebar and Quick Links are a person's own menus. This part has these places while they load or have nothing, and the pages of the apps that are not ready yet.
@@ -28,7 +30,7 @@ My Hub is the first page after signing in. My Sidebar and Quick Links are a pers
 - On the website, section "Shared pieces: one look for every small thing": see "Coming soon".
 - On the website, section "Portal shell, My Hub and Help": see "My Hub welcome page" and "Quick Links and My Sidebar: loading, failed and empty".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Sidebar at first use. We did not check for an empty one](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42888-282271)
 - [Nearest frame: My Hub on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=46238-305546)

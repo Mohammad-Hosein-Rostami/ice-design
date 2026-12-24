@@ -8,6 +8,7 @@
    "title": "Billing page during the free period",
    "what": "In account settings, a person opens Billings and Plans to see their plan and how much they use. ICE is free at launch, so this version has no cards or payments and says when the free period ends.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -81,6 +82,7 @@
    "title": "Free-period notice and the request to add a card",
    "what": "During the free period, a notice in ICE says that it is free for now and when that ends. When payments start, each organisation that joined for free is asked to add a card.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -112,6 +114,7 @@
    "title": "Payment method, billing address and plan windows",
    "what": "Here a customer adds or changes a card, fills in the billing address, moves to a larger or smaller plan, or cancels. It opens from the billing page once payments start.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": false,
    "draw": [
@@ -265,6 +268,7 @@
    "title": "Failed payment and blocked organisation",
    "what": "When a payment fails, ICE warns the person who pays and tries again. If it stays unpaid, the whole organisation is blocked until someone pays.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -323,6 +327,7 @@
    "title": "Trial banners",
    "what": "A new organisation starts with a 30-day trial. A banner shows how many days are left and what happens at the end.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -361,6 +366,7 @@
    "title": "Billing page for a Nomad",
    "what": "A Nomad is a person who uses ICE without an organisation, so they pay for themselves. This page shows their plan, usage, card and invoices.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -421,6 +427,7 @@
    "title": "Maintenance notice",
    "what": "Before planned work on ICE, a banner tells people when it will be closed. During the work, a full page replaces ICE and says when it will be back.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -455,6 +462,7 @@
    "title": "Contact us window",
    "what": "A person who is setting up an organisation as Admin Controller (the person who runs it in ICE) can write to ICE before they are inside. Contact us opens a small form.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -482,7 +490,7 @@
     "Side panel as in Figma, or a window in the middle as today? The panel keeps the page in view; the window needs less space on a phone."
    ],
    "pictures": [],
-   "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists. Built today: the form sends nothing yet. There are two versions: a panel at the side on My Hub, where \"Send\" only closes it, and a window in the middle on two older pages, where \"Send\" closes it and shows a message with raw code words.",
+   "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. Built today: the form sends nothing yet. There are two versions: a panel at the side on My Hub, where \"Send\" only closes it, and a window in the middle on two older pages, where \"Send\" closes it and shows a message with raw code words.",
    "also": [
     "ICE-01.09.10.02"
    ],
@@ -494,6 +502,7 @@
    "title": "Choosing a plan and paying during setup",
    "what": "When a new organisation sets up ICE, one step lets it choose a plan and add a card. After that come the checkout and a page that confirms it worked.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -561,6 +570,7 @@
    "title": "A usage limit is reached",
    "what": "Plans include a set amount of use, such as call minutes or storage. When it runs out, a window tells the person what happened and what they can do.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -603,6 +613,7 @@
    "title": "Invoices",
    "what": "The billing page lists the invoices of an organisation. The person who handles billing opens one to see the details, downloads it as a PDF, or exports the list.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -661,6 +672,7 @@
    "title": "Download the data of the whole organisation",
    "what": "The Admin Controller (the person who runs the organisation in ICE) picks what to download, waits while ICE prepares it, and gets a notice when it is ready.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -699,6 +711,7 @@
    "title": "Permission for browser notifications",
    "what": "ICE can show a notification on the computer even when its page is not in front. The browser asks for permission first, so ICE explains why before that question appears.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [

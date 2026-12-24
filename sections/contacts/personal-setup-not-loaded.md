@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 On the first sign-in, My Hub (the home page) leads a person through setting up their account and card. This is what they see when that setup cannot be read, or when a finished step cannot be saved.
@@ -32,4 +34,8 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **The last step of the tour could not be saved.** (computer)
 
 <img src="../../pictures/contacts/personal-setup-not-loaded-02-computer.png" alt="The last step of the tour could not be saved.">
+
+**Your personal setup could not load, on a phone.** (phone)
+
+<img src="../../pictures/contacts/personal-setup-not-loaded-03-phone.png" alt="Your personal setup could not load, on a phone." width="300">
 

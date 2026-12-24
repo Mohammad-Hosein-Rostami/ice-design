@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The "Contact Info" drawer of an ICE chat shows a person's details. The phone number row says "No Set" today.

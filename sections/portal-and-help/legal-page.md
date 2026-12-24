@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A public page with ICE's Terms and Privacy Policy. It opens with or without signing in.
@@ -31,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Where do people find the Terms and the Privacy Policy after they sign in? Today only sign-up and the recording notice link to this page. A: in the profile menu. B: on the Help page. C: in a line at the bottom of every page, which ICE does not have today.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the Terms pop-up at sign-up, whose style we used](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232828)
 

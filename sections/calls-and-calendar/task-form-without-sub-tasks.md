@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The form for a new or changed task. Figma has a tick box "Add sub-tasks" on the "Assign" tab. It goes away for now, and the red hint under it gets a new text.

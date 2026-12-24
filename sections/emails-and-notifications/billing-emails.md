@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 Emails that ICE sends about money: receipts, trial reminders, plan changes and payment problems. They reach the people who handle billing.
@@ -36,7 +38,7 @@ Emails that ICE sends about money: receipts, trial reminders, plan changes and p
 - Our team writes the first version of the texts.
 - They use the shared email card, the first part of this section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: general email template](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Subscription page with the list of people who receive billing emails](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)

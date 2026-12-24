@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The page has the lists of scheduled, past and recorded calls. This part has the lists while they load, are empty or fail, the small signs on the cards, and the messages when an action from this page does not work.
@@ -34,7 +36,7 @@ The page has the lists of scheduled, past and recorded calls. This part has the 
 - On the website, section "Inside a call": see "Messages: an action in a call did not work".
 - On the website, section "Groups, Management Info and Collaboration shell": see "Groups: something went wrong".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The page with calls](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=19591-34633)
 - [Nearest frame for the small signs on the cards](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=40742-324112)

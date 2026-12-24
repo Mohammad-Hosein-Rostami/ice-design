@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Launch or later: not decided
 
 A Nomad (a person with no organisation) decides if other Nomads they do not know may see their card.

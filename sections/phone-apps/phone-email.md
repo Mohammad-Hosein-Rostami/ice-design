@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 The inbox, one email, writing an email and adding a mailbox while they load or fail. On iPhone, a person who adds another kind of mailbox also fills in its mail servers by hand.
@@ -23,7 +25,7 @@ The inbox, one email, writing an email and adding a mailbox while they load or f
 - Filling in servers by hand is only for a mailbox that ICE cannot connect by itself.
 - On the website, section "Messages and Email": see "Email: error messages", "Email: empty and loading" and "Email: connect a Gmail or Outlook mailbox".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The inbox and all folders](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559)
 - [Add an email account. We did not check for the server fields](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45643-304434)

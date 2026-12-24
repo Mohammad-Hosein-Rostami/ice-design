@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A person who manages an organisation sees the cards and contacts of all its members, so each one says whose it is.
@@ -22,7 +24,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 
 - Only a person who sees the whole organisation has this line and this column.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the table of data contacts, without this column](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12666-380605)
 - [Nearest frame: a card list, without this line](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14127-387898)

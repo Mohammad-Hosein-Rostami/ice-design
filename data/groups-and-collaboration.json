@@ -8,6 +8,7 @@
    "title": "Collaboration pages for a Nomad, before they are ready",
    "what": "A Nomad is a person who uses ICE without an organisation. The Collaboration zone is the area with contacts, messages, email, calls and groups. A Nomad sees this page wherever the real page is not ready yet.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -44,6 +45,7 @@
    "title": "Management Information: loading and error",
    "what": "Management Information (M.I.) shows counts for the organisation, such as calls and messages. These states show while the counts load, or when they fail.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -91,12 +93,19 @@
   {
    "id": "ICE-01.57.29",
    "also": [
-    "ICE-01.57.08"
+    "ICE-01.57.08",
+    "ICE-01.57.08.03",
+    "ICE-01.57.08.05",
+    "ICE-01.57.08.06",
+    "ICE-01.57.08.09",
+    "ICE-01.57.06.02",
+    "ICE-01.57.06.03"
    ],
    "slug": "group-list-states",
    "title": "Groups: loading, more groups and the marks on a card",
    "what": "A Collab Group is a group of ICE users who work together. These are the states of the group pages while they load, and when more groups cannot load at the end of a list. Each group card also has a small mark that says if the group is open, closed or hidden.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -107,14 +116,28 @@
     "The page of one group while it loads: a grey block",
     "The member list of a group while it loads: grey rows",
     "\"Choose members\" in the new-group panel while it loads: grey rows",
-    "The three marks on a card with their help text when the mouse is over them: \"Open Group\", \"Closed Group\", \"Hidden Group\""
+    "The three marks on a card with their help text when the mouse is over them: \"Open Group\", \"Closed Group\", \"Hidden Group\"",
+    "The first load failed: the message with \"Try again\" in place of the list; the page header, tabs, search and filters stay",
+    "Too many tries while more groups load: the groups stay and \"Try again\" is grey until the wait ends",
+    "New Requests, when only the person's own groups could not load: the requests stay, the group filter and \"Create New Group\" are grey, and one message with \"Try again\" shows",
+    "My Group Holder, another tab is chosen: grey cards, never the groups of the tab before",
+    "Announcements: more could not load; the loaded ones stay, with the message and \"Try again\" under them",
+    "Shared Media: more files could not load; the loaded ones stay, with the message and \"Try again\" under them",
+    "Members tab and \"Choose members\": some of the people could not load; the ones already there stay, with the message and \"Try again\" under them",
+    "All of these on a phone"
    ],
    "rules": [
     "When more groups cannot load, the groups on the page stay and a message with Try again shows under them.",
     "While a search runs, the groups already on the page stay under a spinner.",
     "The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.",
     "Only the members of a hidden group can see it.",
-    "Uses the shared look of the section Shared pieces."
+    "Uses the shared look of the section Shared pieces.",
+    "Announcements, Shared Media, the Members tab and \"Choose members\" follow the same rule as the group lists: what is loaded stays.",
+    "When ICE refreshes a page by itself and that fails, nothing changes on the screen and no message shows.",
+    "When the person may no longer see the group, or the group is gone, the message takes the place of the page.",
+    "One problem shows one message, not two.",
+    "A request the person answered or cancelled leaves the list at once. The rest of the list stays.",
+    "After another kind of file is chosen in Shared Media, the files of the kind before do not show."
    ],
    "figma": [
     {
@@ -149,6 +172,7 @@
    "title": "Groups: the owner hands over and leaves",
    "what": "A Collab Group is a group of ICE users who work together. Its owner can give the group to another member and then leave it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -191,6 +215,7 @@
    "title": "Groups: take back an invitation",
    "what": "A Collab Group is a group of ICE users who work together. People join after an invitation. Whoever sent one can take it back while it has no answer yet.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -231,6 +256,7 @@
    "title": "Groups: delete a group",
    "what": "A Collab Group is a group of ICE users who work together. This is the question before a group is deleted for everyone.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -244,7 +270,8 @@
     "The group is deleted for all members, and this cannot be undone.",
     "Only the owner can delete a group.",
     "Buttons for a negative action have a red outline.",
-    "Uses the shared look of the section Shared pieces."
+    "Uses the shared look of the section Shared pieces.",
+    "One exception: an ICE operator (the account of ICE's own staff) who is an admin of the group also sees the button."
    ],
    "figma": [
     {
@@ -272,7 +299,10 @@
    "pictures": [],
    "note": "The product owner said yes to this rule: only the owner deletes a group, so group admins will not have the button. Figma has the short message in the phone app, with longer words than ours.",
    "size": "small",
-   "kind": "question"
+   "kind": "question",
+   "also": [
+    "ICE-01.57.03.02"
+   ]
   },
   {
    "id": "ICE-01.57.02",
@@ -283,6 +313,7 @@
    "title": "Groups: the button to join a group",
    "what": "A Collab Group is a group of ICE users who work together. On the card of a group, and in the panel that opens from it, a person joins or asks to join. The button shows where they stand.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -337,6 +368,7 @@
    "title": "Groups: short messages after an action",
    "what": "A Collab Group is a group of ICE users who work together. A short message (toast) at the top of the screen says that an action worked. Many are in Figma; some have only our words.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -432,6 +464,7 @@
    "title": "Groups: something went wrong",
    "what": "A Collab Group is a group of ICE users who work together. When a page or an action fails, the person sees why and what they can do. A failed page shows a red box in its place. A failed action shows a red message at the top.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -478,6 +511,7 @@
    "title": "Groups: empty lists and nothing found",
    "what": "A Collab Group is a group of ICE users who work together. When a list has nothing in it, the person should read why and what to do next. Today every group page shows the same general picture with \"Empty\" or \"not found\".",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -487,7 +521,10 @@
     "\"Choose members\": nobody matches",
     "Joined, Waiting and Declined: an empty list each",
     "New Requests: no requests",
-    "The same on a phone"
+    "The same on a phone",
+    "\"Choose members\", nobody matches: one line, \"No results for \\\"[words]\\\"\", without a picture; the words stay in the search field",
+    "Shared Media with a kind chosen, such as Videos, and none of that kind: \"No results found\"",
+    "Announcements: one own sentence for Current and one for Archive. No words yet"
    ],
    "rules": [
     "Each list has its own sentence, as you drew it. The button \"See Examples\" is only on an empty My Groups, as in the frames we could read.",
@@ -544,7 +581,12 @@
    "pictures": [],
    "note": "Open for the product owner: the example groups behind \"See Examples\" show the names of real organisations. We plan 13 example groups with invented names. We will build the empty pages you drew. We did not find frames for the ones listed above; if one exists, please send us its link.",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.57.06.02",
+    "ICE-01.57.06.03",
+    "ICE-01.57.08.09"
+   ]
   },
   {
    "id": "ICE-01.57.07",
@@ -552,6 +594,7 @@
    "title": "Groups: grid and list",
    "what": "A Collab Group is a group of ICE users who work together. A switch at the top right shows the groups as cards or as rows. Figma has it on every group page. Today only New Requests has it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -591,12 +634,14 @@
   {
    "id": "ICE-01.57.35",
    "also": [
-    "ICE-01.57.34"
+    "ICE-01.57.34",
+    "ICE-01.57.03.02"
    ],
    "slug": "group-panel-not-a-member",
    "title": "Groups: the panel for a person who is not a member",
    "what": "A Collab Group is a group of ICE users who work together. A click on a card opens a panel with the details of the group. A person who is not in the group reads what it is about before they join.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -605,7 +650,8 @@
     "The panel for a member, with the tabs Details and Members",
     "The members could not load: the message shows only inside the Members tab",
     "The panel while it loads",
-    "The panel on a phone"
+    "The panel on a phone",
+    "Planned, in the open and the closed group: the field with the owner's name is called \"Owner\", in place of \"Group Admin\""
    ],
    "rules": [
     "A person outside the group sees the details without an error message.",
@@ -632,6 +678,7 @@
    "title": "Groups: the category of a group",
    "what": "A Collab Group is a group of ICE users who work together. In the About tab, a person who manages the group chooses a category for it, or makes, changes or deletes one.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -683,6 +730,7 @@
    "title": "Groups: delete, archive and bring back an announcement",
    "what": "A Collab Group is a group of ICE users who work together. An announcement is a message from the people who manage the group to all its members. Its three-dot menu lets them delete or archive it, or bring it back.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -721,6 +769,7 @@
    "title": "Groups: Shared Media",
    "what": "A Collab Group is a group of ICE users who work together. The Shared Media tab holds the files of the group. People look at them, filter them and download them. Those who manage the group also upload and delete.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -784,6 +833,7 @@
    "title": "Groups: change or remove the picture",
    "what": "A Collab Group is a group of ICE users who work together. In the new-group and edit-group panels, a click on the picture opens a small window to change or remove it.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -820,22 +870,37 @@
    "title": "Groups: members in the edit panel",
    "what": "A Collab Group is a group of ICE users who work together. In the edit panel, \"Add/Remove Members\" lets people who manage the group add and remove members. The owner can also make a member an admin.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
     "\"Add/Remove Members\" with the line \"Select below to Add or remove Members Within the group\"",
     "The menu of a member: \"Set as admin\" and remove",
-    "The menu of an admin: take the admin role away",
     "The question before a member is removed. Not built: today the member goes at once",
-    "The question before the admin role is taken away. Not built",
     "Some members could not be removed: a message names them and says that the rest is saved. Not built",
     "Short messages (toasts) for removed, made admin and no longer admin. No words yet",
-    "The same on a phone"
+    "The same on a phone",
+    "The menu of an admin says \"Remove as admin\"",
+    "In every list of members: the owner's row says \"Owner\", the row of each admin says \"Admin\"",
+    "New-group panel: a chosen person marked \"Admin\" before the invitation goes out",
+    "\"Add Members\" panel: the menu on a ticked person; taking the tick away also takes the mark \"Admin\" away",
+    "Edit panel: a person who is added but not saved yet, marked \"Admin\"",
+    "What an admin of the group sees: no admin lines in the menus, and no \"Remove\" on another admin",
+    "A person who is only invited: no admin line in the menu",
+    "Making or removing an admin failed: the row goes back to what it was, with a message",
+    "The new picture could not be saved: the message says this too, and the picture stays chosen for another try"
    ],
    "rules": [
     "The owner and the admins can rename the group, add members and remove members.",
-    "Only the owner can take the admin role away from someone.",
-    "Uses the shared look of the section Shared pieces."
+    "Uses the shared look of the section Shared pieces.",
+    "Only the owner can make a member an admin or take the role away.",
+    "Planned: two different words, \"Owner\" and \"Admin\". Figma shows \"Admin\" for the owner.",
+    "Planned: for a member the change is saved at once, not with \"Save\". For a person who is not saved yet, it goes with \"Save\".",
+    "When some members could not be removed, the edit panel stays open. Typed text, a new picture and newly added people stay.",
+    "The member list in the panel then shows who is really in the group.",
+    "A person who had already left counts as removed and is not named.",
+    "When everything worked, the usual short message shows and the panel closes.",
+    "In the member list the button \"Share\" (send your card) is missing only on the owner's row, no longer on every admin's row."
    ],
    "figma": [
     {
@@ -857,8 +922,12 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Still open for the product owner: may an admin also make other admins, or only the owner?",
-   "size": "full"
+   "note": "The product owner said yes to these rules about who can do what. \"Set as admin\" is drawn but does not work yet. Decided: only the owner makes admins.",
+   "size": "full",
+   "also": [
+    "ICE-01.57.03.02",
+    "ICE-01.57.08.08"
+   ]
   },
   {
    "id": "ICE-01.57.10",
@@ -866,6 +935,7 @@
    "title": "My Group Holder: waiting and declined cards",
    "what": "A Collab Group is a group of ICE users who work together. My Group Holder is the page with the groups a person joined or asked to join. Its tabs are Joined, Waiting and Declined.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -924,6 +994,7 @@
    "title": "Management Information: Overview and its tabs",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. Overview is its first page. A person who manages an organisation sees the figures of the organisation; others see their own.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -975,6 +1046,7 @@
    "title": "Management Information: whose card or contact it is",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A person who manages an organisation sees the cards and contacts of all its members, so each one says whose it is.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1011,6 +1083,7 @@
    "title": "Management Information: the Report tab",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. My Card Holder there has the tabs \"Cards\" and \"Report\". Report is a school table about how pupils behave.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": false,
    "draw": [
@@ -1046,6 +1119,7 @@
    "title": "Management Information: Data Contacts",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. Its Data Contacts page lists the contacts people keep in ICE: all of them, the new ones and the deleted ones. A contact can be deleted or brought back.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1090,6 +1164,7 @@
    "title": "Management Information: messages for contact cards",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. On its Contact Cards page a person cancels or resends a request, or deletes a card. A short message says what happened.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1101,11 +1176,16 @@
     "A card was added to the card holder",
     "A red box above the cards when an action failed",
     "A list with no cards: today the general empty box shows",
-    "All of these on a phone"
+    "All of these on a phone",
+    "The two windows before a card is deleted, with the new text: your card leaves their card holder and they are told; if you have their card, it leaves your card holder too",
+    "Short message after the delete, with new words: your card is out of [name]'s card holder. No final words yet",
+    "The other person removed it first, or deleted the card: the window closes, the list is right and no error stays"
    ],
    "rules": [
     "A request can be sent again only once, 14 days after the first.",
-    "Uses the shared look of the section Shared pieces."
+    "Uses the shared look of the section Shared pieces.",
+    "This page shows the cards you sent. The windows and the message speak of your card in their card holder, not of a card in yours.",
+    "The paragraph about personal data in today's window goes away. The other person is told, and has nothing to agree to."
    ],
    "figma": [
     {
@@ -1131,7 +1211,10 @@
    "pictures": [],
    "note": "The product owner chose this on purpose: one resend, after 14 days, as in Figma. The 14-day wait is not built yet. The questions before these actions are drawn; only the messages and the failures are ours. Figma says M.I. has no empty state, but a card list can be empty.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.52.02.02"
+   ]
   },
   {
    "id": "ICE-01.107",
@@ -1142,6 +1225,7 @@
    "title": "Management Information as its own zone",
    "what": "M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A zone is one large area of ICE, like Collaboration. Later M.I. gets a zone of its own in the header, with all the figures in one place.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1194,6 +1278,7 @@
    "title": "Groups and Management Information on a phone",
    "what": "A Collab Group is a group of ICE users who work together. M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. All these pages must also work in the browser of a phone.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [

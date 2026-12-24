@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Staff look up one person who needs help, by email, name or request number. The person's page shows basic facts about the account and the actions that help them.

@@ -18,6 +18,8 @@ REPO = "https://github.com/Mohammad-Hosein-Rostami/ice-design"
 STATE = {"built": "Built with our own simple design", "not-built": "Not built yet", "needs-decision": "Waits for a decision"}
 NEED = {"redraw": "Please redesign", "draw": "Please draw", "approve": "Please check and approve", "choose": "Please choose"}
 ANSWER = {"approved": "✅ Approved as it is", "designed": "🎨 New design received", "answered": "💬 Answered"}
+ORIGIN = {"none": "🟠 Not from Figma: our own design", "partly": "🟡 Partly from Figma: the states listed here are ours"}
+PLANNED = "🟠 Not from Figma: planned by us"
 WIDTH = {"computer": 1440, "phone": 750}
 KIND = {
     "question": ("Small windows that ask something", "A confirm window: check the question and the names of the buttons."),
@@ -40,6 +42,10 @@ def slim(source: Path, target: Path, device: str) -> None:
 
 def answer_link(title: str, name: str) -> str:
     return f"{REPO}/issues/new?template=answer.yml&title={quote(title)}&part={quote(name)}"
+
+
+def origin(part: dict) -> str:
+    return PLANNED if part["origin"] == "none" and part["state"] != "built" else ORIGIN[part["origin"]]
 
 
 def label(part: dict) -> str:
@@ -83,7 +89,7 @@ def quick_page(section: dict, folder: str) -> str:
         out += [f"## {name}", "", hint, ""]
         for part in group:
             number += 1
-            out += [f"### {number}. {part['title']}", "", part["what"], "", *[f"- {line}" for line in part.get("draw", [])], ""]
+            out += [f"### {number}. {part['title']}", "", f"**{origin(part)}**", "", part["what"], "", *[f"- {line}" for line in part.get("draw", [])], ""]
             if part.get("questions"):
                 out += ["**We ask you:**", "", *[f"- {q}" for q in part["questions"]], ""]
             out += images(part, ROOT / "quick-check") or [no_picture(part), ""]
@@ -124,8 +130,8 @@ def draw_page(sections: list) -> tuple:
             if not rows:
                 continue
             total += len(rows)
-            out += [f"### {section['section']}", "", "| Part | What we need from you | Today | Pictures |", "|---|---|---|---|"]
-            out += [f"| [{p['title']}](sections/{folder}/{p['slug']}.md) | {need(p)} | {STATE[p['state']]} | {len(p.get('pictures', [])) or ''} |" for p in rows]
+            out += [f"### {section['section']}", "", "| Part | Figma | What we need from you | Today | Pictures |", "|---|---|---|---|---|"]
+            out += [f"| [{p['title']}](sections/{folder}/{p['slug']}.md) | {origin(p)} | {need(p)} | {STATE[p['state']]} | {len(p.get('pictures', [])) or ''} |" for p in rows]
             out.append("")
     return "\n".join(out), total
 
@@ -135,7 +141,7 @@ def gallery_page(section: dict, folder: str) -> str:
     parts = [p for p in launch_first(section["parts"]) if p.get("pictures")]
     out = [f"# Pictures: {section['section']}", "", "[Start](../README.md) › [All pictures](README.md)", ""]
     for part in parts:
-        out += [f"## [{part['title']}](../sections/{folder}/{part['slug']}.md)", "", *images(part, ROOT / "gallery")]
+        out += [f"## [{part['title']}](../sections/{folder}/{part['slug']}.md)", "", f"**{origin(part)}**", "", *images(part, ROOT / "gallery")]
     return "\n".join(out) if parts else ""
 
 
@@ -185,7 +191,7 @@ def page(section: dict, part: dict, folder: str) -> str:
     answer = answer_link(part["title"], label(part))
     launch = {True: "Needed for launch", False: "After launch", None: "Launch or later: not decided"}[part.get("launch")]
     out = [f"# {part['title']}", "", f"[All sections](../../README.md) › [{section['section']}](README.md)", "",
-           f"**{need(part)}** · {STATE[part['state']]} · {launch}", "", part["what"], "",
+           f"**{origin(part)}**", "", f"**{need(part)}** · {STATE[part['state']]} · {launch}", "", part["what"], "",
            f"### [➡️ Answer about this part]({answer})", ""]
     if part.get("answer_note"):
         out += ["## What was decided", "", part["answer_note"], ""]
@@ -196,7 +202,7 @@ def page(section: dict, part: dict, folder: str) -> str:
     out += bullets("Texts and states to check" if part["size"] == "small" else "Screens and states to draw", part.get("draw", []))
     out += bullets("Rules the design must follow", part.get("rules", []))
     out += bullets("Questions for you", part.get("questions", []))
-    out += bullets("In Figma", [f"[{f['label']}]({f['url']})" for f in part.get("figma", [])])
+    out += bullets("In Figma" if part["origin"] == "partly" else "Nearest frames in Figma (not this part itself)", [f"[{f['label']}]({f['url']})" for f in part.get("figma", [])])
     shots = images(part, ROOT / "sections" / folder)
     out += ["## What it looks like today", "", *shots] if shots else [no_picture(part), ""]
     ids = ", ".join(i for i in [part.get("id"), *part.get("also", [])] if i)
@@ -223,6 +229,8 @@ def main() -> None:
         Path(file).write_text(json.dumps(section, indent=1, ensure_ascii=False) + "\n")
         sections.append((section["order"], folder, section))
         for part in section["parts"]:
+            if part.get("origin") not in ORIGIN:
+                sys.exit(f"{file}: {part['slug']} needs origin none (not from Figma) or partly")
             if part.get("size") not in ("full", "small") or (part["size"] == "small") != (part.get("kind") in KIND):
                 sys.exit(f"{file}: {part['slug']} needs size full, or size small with a kind of {', '.join(KIND)}")
     sections.sort(key=lambda s: s[0])
@@ -234,11 +242,11 @@ def main() -> None:
         home = ROOT / "sections" / folder
         home.mkdir(parents=True)
         parts = sorted(section["parts"], key=lambda p: (p.get("answer") is not None, p.get("launch") is not True))
-        rows = ["| Part | What we need from you | Today | Launch | Pictures |", "|---|---|---|---|---|"]
+        rows = ["| Part | Figma | What we need from you | Today | Launch | Pictures |", "|---|---|---|---|---|---|"]
         for part in parts:
             (home / f"{part['slug']}.md").write_text(page(section, part, folder))
             launch = {True: "yes", False: "later", None: "?"}[part.get("launch")]
-            rows.append(f"| [{part['title']}]({part['slug']}.md) | {need(part)} | {STATE[part['state']]} | {launch} | {len(part.get('pictures', [])) or ''} |")
+            rows.append(f"| [{part['title']}]({part['slug']}.md) | {origin(part)} | {need(part)} | {STATE[part['state']]} | {launch} | {len(part.get('pictures', [])) or ''} |")
         (home / "README.md").write_text("\n".join([f"# {section['section']}", "", "[All sections](../../README.md)", "", *rows, ""]))
         waiting = [p for p in parts if not p.get("answer")]
         counts = [len(parts), len(waiting), sum(p.get("launch") is True for p in waiting), sum(bool(p.get("pictures")) for p in parts)]

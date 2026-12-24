@@ -8,6 +8,7 @@
    "title": "Missed-calls count in the side menu",
    "what": "A red count beside \"ICE Calls\" in the side menu shows how many calls you missed. It goes away when you open ICE Calls.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -40,6 +41,7 @@
    "title": "Banner: turn on call alerts",
    "what": "A light-blue box at the top of the calls page. It offers to show incoming calls in their own small window and as computer alerts, also when ICE is in the background.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -81,6 +83,7 @@
    "title": "Call details drawer",
    "what": "Opens from a call in the history, titled \"Call Details\". It shows how long the call took, how it ended, the call's chat and everyone who was in it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -136,15 +139,17 @@
    "title": "A call opened from a notice in the bell",
    "what": "You press \"Go To\" on a notice about a call. The calls page opens with the details of that call already open.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
     "The calls page with the call details open",
     "The call could not load: \"Could not load your calls. Check your connection and try again.\" with \"Retry\"",
-    "The call is gone or is not yours: the plain calls page"
+    "The call is gone or is not yours: the calls page with the line \"This item is no longer available\" (not built)"
    ],
    "rules": [
-    "The notice opens the exact call, not just the page."
+    "The notice opens the exact call, not just the page.",
+    "The words are the same for a call that is gone and a call the person may not see."
    ],
    "figma": [
     {
@@ -152,9 +157,7 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415"
     }
    ],
-   "questions": [
-    "When the call no longer exists, the page now says nothing. Should it show one line, for example \"This call is no longer available\"?"
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/calls-and-calendar/call-opened-from-the-bell-01-computer.png",
@@ -169,7 +172,10 @@
    ],
    "note": "Ships as built; the new design can come after launch.",
    "size": "small",
-   "kind": "detail"
+   "kind": "detail",
+   "also": [
+    "ICE-01.53.56"
+   ]
   },
   {
    "id": "ICE-01.22.02.04",
@@ -177,6 +183,7 @@
    "title": "Calls page could not load",
    "what": "When your calls cannot be loaded, the page shows a short message in the middle with a Retry button. The same block shows in the drawer where you call one person, and in a call you opened from a notice.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -212,6 +219,7 @@
    "title": "Calls lists: load more, and the New Call menu",
    "what": "The calls page has two lists: Scheduled and History. Each shows a few calls, and a button under it brings more. Calls start from the New Call menu above the lists.",
    "state": "not-built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -249,6 +257,7 @@
    "title": "Calls lists: loading, nothing found, no calls yet",
    "what": "What the calls page shows while its lists load, when a search or filter finds nothing, and when a person has no calls at all.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -281,6 +290,7 @@
    "title": "Calls cards: number of people and buttons",
    "what": "Each card in the Scheduled and History lists shows a name, how many people take part, the time and what you can do with it.",
    "state": "not-built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -333,6 +343,7 @@
    "title": "Calls page and its drawers on a narrow screen",
    "what": "The website's calls page, calendar, drawers and forms in a small window or in a phone browser. Cards and form fields stack one below the other.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -399,6 +410,7 @@
    "title": "Call history: every result, with its icon and colour",
    "what": "Each card in the call history has a small call icon and a line such as \"Outgoing | Answered\". This part holds all the results, also the two nobody drew: \"Removed\" for someone a host took out of the call, and \"Cancelled\" for a call whose meeting was deleted.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -442,7 +454,7 @@
     "The website now writes \"Canceled\" for a call that was called off. Should we use \"Canceled\" or \"Cancelled\" everywhere?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for \"Missed\" and \"No Answer\", and he has not confirmed it. The other results are built; \"Removed\" and \"Cancelled\" are not complete yet.",
+   "note": "The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for \"Missed\" and \"No Answer\", which is not confirmed yet. The other results are built; \"Removed\" and \"Cancelled\" are not complete yet.",
    "size": "full"
   },
   {
@@ -455,6 +467,7 @@
    "title": "Your call did not go through: busy, unavailable, declined, no answer",
    "what": "After you call someone, a dark full screen tells you why the call did not start. You can call again or go back.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -483,7 +496,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: he also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full \"declined\" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text \"can't be called\" is no longer used. A do-not-disturb result and the small notice have their own part.",
+   "note": "The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: it is also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full \"declined\" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text \"can't be called\" is no longer used. A do-not-disturb result and the small notice have their own part.",
    "size": "full"
   },
   {
@@ -492,6 +505,7 @@
    "title": "Connecting, with the camera and microphone check",
    "what": "While a call connects, ICE checks the camera and microphone. When one does not work, the page says why and lets you call anyway.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -532,6 +546,7 @@
    "title": "Go to a planned meeting: from its card, the banner or Rejoin",
    "what": "\"Go To Call\" on a scheduled card, \"Join\" in the starting banner and \"Rejoin\" in the call details all open the meeting's own call. This part holds what shows on the way, and when it does not work.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -563,6 +578,7 @@
    "title": "Before joining: get ready, wait to be let in",
    "what": "The steps before you enter a call. You set your camera and microphone and press \"Join Now\". If you were not invited, you wait in the waiting room until a host lets you in.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -579,7 +595,12 @@
     "The final no: \"Join Request Denied\" / \"The host declined your request to join\", with \"Return to ICE Calls\"",
     "\"You Cannot Join\": a host does not let you in",
     "The call is over: \"This call has ended\" / \"Nobody is in this call any more\", with \"Return to ICE Calls\"",
-    "The call is not there: the message \"Call Not Found\", then back to ICE Calls"
+    "The call is not there: the message \"Call Not Found\", then back to ICE Calls",
+    "\"Waiting for the host\", with your own picture, the microphone and camera buttons, and \"Leave\" (not built)",
+    "The host arrives: you get in by yourself",
+    "The host arrives and the call also has a waiting room: the text changes to the one of the waiting room",
+    "Someone in the waiting room while no host is there: the text says so",
+    "While you wait, the call is cancelled, ends, is locked or is full"
    ],
    "rules": [
     "Invited people skip the waiting room.",
@@ -590,7 +611,9 @@
     "The host is asked only for calls that have a waiting room, and only for people who really asked to come in.",
     "There is no \"Audio only\" switch here.",
     "There is no meeting password.",
-    "No text promises encryption."
+    "No text promises encryption.",
+    "The owner of the call never waits.",
+    "When the host leaves again, the people inside stay."
    ],
    "figma": [
     {
@@ -620,7 +643,10 @@
     }
    ],
    "note": "The product owner chose this on purpose: the \"Audio only\" switch is not here, as in Figma. It is in the More menu during the call. He also chose that the host is asked only for calls with a waiting room. The waiting screen follows a frame. The refused, too long and ended screens, the blocked access box and the words on the button have none. The browser text has the technical word \"WebRTC\"; a simpler text is welcome. Ships as built; the new design can come after launch. More pictures of this part are coming.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.53.71"
+   ]
   },
   {
    "id": "",
@@ -628,6 +654,7 @@
    "title": "Calendar: a plain text for every \"no\"",
    "what": "Sometimes ICE cannot save or change a calendar item. Today people mostly read \"Action failed. Please try again.\". Each case gets its own short sentence.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -658,6 +685,7 @@
    "title": "Banner: your meeting is starting",
    "what": "A dark card at the bottom right, anywhere in the zone, shortly before a planned call. You can join from it or close it.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -688,6 +716,7 @@
    "title": "Messages: a meeting you are invited to changed or was cancelled",
    "what": "The organiser changes or cancels a meeting while you use ICE. A short message tells you, on whatever Collaboration page you are.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -719,6 +748,7 @@
    "title": "Badge on a picture: online, in a call, offline",
    "what": "A small dot on a person's picture shows if they can be reached. It is used in contacts, calls, messages and the page header.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -766,6 +796,7 @@
    "title": "Recorded calls: play and delete",
    "what": "Finished recordings are in the call history. You can play, download and share them. Figma has the list and the share step, but no player and no delete step.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -778,12 +809,27 @@
     "The drawer \"Call Transcript\": the words of the call as text, with \"Search transcript\" and \"Download\"",
     "That drawer while it loads: \"Loading transcript…\"",
     "That drawer with nothing to show: \"Transcript unavailable\"",
-    "The download failed: \"Action failed. Please try again.\""
+    "The download failed: \"Action failed. Please try again.\"",
+    "The player while it plays, and after a jump to the middle of a long recording",
+    "Four different texts, each with a next step: the recording is being prepared; it could not be saved; it is no longer available; there is no connection",
+    "\"No longer available\" while someone is watching, because it was deleted or is older than 30 days",
+    "One call with several recordings: a short list, newest first, with start time and length; each one plays and downloads",
+    "The size of the file, and \"Kept until [date]\"",
+    "\"Download\", and a text when the file is gone at that moment",
+    "The question before deleting says: it is deleted for everybody, it cannot be undone, and copies people already downloaded stay",
+    "Could not delete: the player stays open, with a text",
+    "\"Recorded\" chosen in the calls filter, with nothing to show",
+    "The player on a phone and in Arabic"
    ],
    "rules": [
     "Deleting removes the recording for everyone who was in the call, and it cannot be undone.",
     "Only people who were invited to the call may watch it (planned, not confirmed).",
-    "Recordings are in \"Recorded Calls\" in ICE Calls."
+    "Recordings are in \"Recorded Calls\" in ICE Calls.",
+    "Only a person who may delete sees the delete button.",
+    "Deleting a recording looks and works like deleting a transcript.",
+    "Closing the player stops the sound.",
+    "A recording is kept for 30 days.",
+    "The text for a recording that could not be saved gives no technical reason."
    ],
    "figma": [
     {
@@ -810,7 +856,12 @@
    "questions": [],
    "pictures": [],
    "note": "The transcript drawer and the \"Recorded\" mark are built, but hidden by a switch until recording works in the real call service. We found no frame for the transcript drawer.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.06.01.04.04",
+    "ICE-01.06.01.04.05",
+    "ICE-01.06.01.04.06"
+   ]
   },
   {
    "id": "ICE-01.06.02",
@@ -818,6 +869,7 @@
    "title": "Guests who join by a link",
    "what": "Someone who was not invited, also someone without an ICE account, opens a call link and waits until the host lets them in.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -866,6 +918,7 @@
    "title": "Call someone: loading, could not load, and more than 100 contacts",
    "what": "\"Individual Call\" and \"Group Call\" open a drawer where you pick who to call. This part holds how the drawers look while they load or fail, and what happens with a long list. The list now stops at 100 people, so it needs a search or a way to load more.",
    "state": "not-built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -875,11 +928,16 @@
     "The list with your choice: search, \"Load more\", or both",
     "Loading more",
     "No results",
-    "The same in the \"Group Call\" drawer, on both tabs: \"Existing Groups\" and \"Create New Group\""
+    "The same in the \"Group Call\" drawer, on both tabs: \"Existing Groups\" and \"Create New Group\"",
+    "The same list of people in the forms for a meeting, a task and a reminder",
+    "A small loading row at the end of the list, while more names come",
+    "The next names could not load: a row at the end with \"Retry\"; the names above stay",
+    "Someone who is already invited but is no longer a contact: name and picture stay"
    ],
    "rules": [
     "Every contact must be reachable.",
-    "People who may not use Collaboration are not offered here and are not rung (planned)."
+    "People who may not use Collaboration are not offered here and are not rung (planned).",
+    "When more names cannot load, the form can still be saved."
    ],
    "figma": [
     {
@@ -896,7 +954,10 @@
    ],
    "pictures": [],
    "note": "The loading rows are built in both drawers. The \"could not load\" block is built only in the drawer for one person; the group drawer needs one too.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.53.61"
+   ]
   },
   {
    "id": "",
@@ -904,6 +965,7 @@
    "title": "Close a group before it is made",
    "what": "You choose people for a new group call and close the drawer before the group exists. ICE asks if you are sure.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -935,6 +997,7 @@
    "title": "After making a group: \"New Group Meeting\" opens by itself",
    "what": "You press \"Create\" for a new group. The drawer \"New Group Meeting\" opens at once, with the group's name and people already filled in.",
    "state": "built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -969,6 +1032,7 @@
    "title": "Call group: leave it, change its members",
    "what": "A call group is a saved group of people you call together. A member can leave it, and the person who runs it can add and remove members.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1003,6 +1067,7 @@
    "title": "Call someone from a chat or a profile",
    "what": "A call button in a chat, on a profile and in every other place where Figma shows one. Today people can only start a call from the calls page.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1030,6 +1095,7 @@
    "title": "Call buttons that are switched off for a while",
    "what": "Sometimes nobody can start a call for a short time, for example during work on ICE. The buttons then stay on the page, but they are gray.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1045,7 +1111,7 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch. Built today: the New Call button keeps its colour and its menu shrinks to \"Calendar\". The \"Call\" and \"Go To Call\" buttons do turn gray.",
+   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now: that was also chosen. Ships as built; the new design can come after launch. Built today: the New Call button keeps its colour and its menu shrinks to \"Calendar\". The \"Call\" and \"Go To Call\" buttons do turn gray.",
    "size": "small",
    "kind": "detail"
   },
@@ -1055,19 +1121,23 @@
    "title": "Calendar: loading, could not load, Today",
    "what": "The calendar page and the calendar drawer show that they are loading, or that something went wrong. Today a failure looks like an empty calendar.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
     "Loading, in day, week, month and list",
     "Could not load, with \"Try again\"",
     "Both states in the calendar drawer",
-    "The Today button in the page's toolbar"
+    "The Today button in the page's toolbar",
+    "The list beside the month view, while loading and after an error"
    ],
    "rules": [
     "Never show \"No events\" while loading or after an error.",
     "If a later update fails, the calendar stays on screen.",
     "Moving to another week never shows the old week's items under the new dates.",
-    "The Today button is on the page only, not in the drawer (planned, not confirmed)."
+    "The Today button is on the page only, not in the drawer (planned, not confirmed).",
+    "The calendar never shows half of its items. If one part cannot load, the error shows.",
+    "\"Today\" is today in the person's own time zone."
    ],
    "figma": [
     {
@@ -1098,7 +1168,10 @@
    ],
    "note": "",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.53.11"
+   ]
   },
   {
    "id": "",
@@ -1106,6 +1179,7 @@
    "title": "Month view: a full day and an empty day",
    "what": "In the month view a day has room for only a few items. A full day says how many more there are. A press on a day shows its items at the side, and an empty day says so.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1141,6 +1215,7 @@
    "title": "Day view: cards at their real time, or stacked rows",
    "what": "The day view shows the items of one day. We draw each card as tall as the item lasts, and items at the same time side by side. Figma stacks the items in rows that grow with their text.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "choose",
    "launch": null,
    "draw": [
@@ -1182,6 +1257,7 @@
    "title": "Status and priority chips on tasks",
    "what": "Small coloured chips on a task in the calendar and in its details. One says how far it is, the other how important it is.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1210,6 +1286,7 @@
    "title": "Calendar filters: note, groups and icons; holidays later",
    "what": "A list beside the calendar where people choose what they see. We added a short note above it and used stand-in icons.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1253,6 +1330,7 @@
    "title": "Calendar: Add New",
    "what": "People add something to the calendar with \"Add New\" at the top, or by resting the mouse on an empty hour. They then choose what to make.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1304,6 +1382,7 @@
    "title": "Search in the calendar",
    "what": "A search box above the calendar finds calls, meetings, tasks and reminders.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1352,6 +1431,7 @@
    "title": "Connect Google, Outlook or Apple calendar",
    "what": "People connect another calendar and see its items in ICE.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1433,6 +1513,7 @@
    "title": "Repeating event: this one or all",
    "what": "When you open a repeating event to change it, ICE asks if you mean only this date or all of them.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1494,6 +1575,7 @@
    "title": "Repeat settings",
    "what": "The fields for a repeating event: how often, in which time zone and until when. You can also skip or move one date.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1536,6 +1618,7 @@
    "title": "Delete an event: the plain question, and one date or all",
    "what": "The owner deletes an event. For a repeating one, ICE asks if only this date goes or the whole series.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1601,6 +1684,7 @@
    "title": "Messages after you save or delete a calendar item",
    "what": "A short green message at the top after you make, change or delete something in the calendar. A red one shows when it did not work. Figma draws only the one for a new in-person meeting.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1645,6 +1729,7 @@
    "title": "Notice: calls cancelled because someone left",
    "what": "When a person leaves the organisation, the calls they planned are cancelled. The invited people are told.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1676,15 +1761,24 @@
    "title": "Repeating event: other people on one date",
    "what": "The owner adds someone to just one date of a repeating event, for example a guest for one week.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
     "The people field in the form for one date",
-    "A line that says the change is for this date only"
+    "A line that says the change is for this date only",
+    "The people of the whole series, shown locked, and the people added for this date, who can be taken away again",
+    "The line \"Changes apply to [date] only\"; when the date was moved, it names the new day",
+    "In the list of people: someone who is already in the series cannot be picked, and the row says so",
+    "Refused, with the reason at the field: the date is over, or there are too many people. The chosen people stay",
+    "What an invited person sees: the names, and nothing to change",
+    "A long list of people, the phone layout, and Arabic"
    ],
    "rules": [
     "Someone can be added to a single date, and the other dates keep their people.",
-    "Only the owner can change the people."
+    "Only the owner can change the people.",
+    "It works for ICE Calls, in-person meetings and tasks. A reminder never repeats, so it has no such field.",
+    "People of the whole series cannot be taken out of one date (planned, not confirmed)."
    ],
    "figma": [
     {
@@ -1705,7 +1799,10 @@
     }
    ],
    "note": "The product owner chose this on purpose: people can be added to just one date. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.36.04"
+   ]
   },
   {
    "id": "ICE-01.40",
@@ -1713,14 +1810,21 @@
    "title": "Repeating event: a new time from today on",
    "what": "The owner changes the time of a series that began in the past. The new time counts from today on.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
-    "A line in the form: the change applies from today on, and past meetings keep the old time"
+    "A line in the form: the change applies from today on, and past meetings keep the old time",
+    "The line in the window that asks whether the change is for this date or for all dates: \"Applies from today on; past meetings keep the old time.\"",
+    "Refused at the end date: no date is left between today and the end of the series",
+    "Someone else saved first: a text, and the way to load the new state",
+    "An old link to a date that no longer exists: not found"
    ],
    "rules": [
     "Past meetings keep the old time.",
-    "Future meetings get the new time."
+    "Future meetings get the new time.",
+    "The line shows only when the time, the length, the repeat or the time zone changed. A new title alone does not show it.",
+    "It works for ICE Calls, in-person meetings and tasks."
    ],
    "figma": [
     {
@@ -1739,7 +1843,10 @@
     }
    ],
    "note": "The product owner chose this on purpose: a new time counts from today on. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.53.108"
+   ]
   },
   {
    "id": "ICE-01.53.04",
@@ -1747,6 +1854,7 @@
    "title": "Ticking a reminder: it did not work, or it is not yours",
    "what": "You tick a reminder in the calendar and it cannot be saved. Now nothing happens on screen. A message must say so. When the reminder belongs to someone else, you only see if it is done.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1794,6 +1902,7 @@
    "title": "Answer an invitation: yes or no",
    "what": "Someone invited to a meeting answers yes or no. The organiser sees each person's answer.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1801,12 +1910,32 @@
     "Your answer, and how to change it",
     "Each person's answer in the list of guests",
     "A meeting you declined, in day, week, month and list",
-    "The notice to the organiser"
+    "The notice to the organiser",
+    "The two buttons while the answer is being sent: both are off",
+    "The answer could not be saved: the old answer is back, with a text",
+    "A repeating meeting: the question whether the answer is for this date or for all dates",
+    "One declined date in a series you accepted",
+    "A date that is over: your answer, without buttons",
+    "The time or place changed after your answer: the answer is open again",
+    "The meeting was deleted, or you were taken out, while its details are open: they close, with a text",
+    "The organiser's view: every guest with an answer or without one, and no buttons",
+    "A guest whose account was deleted: \"Deleted user\", without an answer",
+    "The details of an in-person meeting: the people, their answers and the two buttons. A long list scrolls and the buttons stay in place",
+    "An in-person meeting without guests: no list and no buttons",
+    "The declined look also in the row for all-day items, in the list beside the month, in the calendar drawer, on the card of a scheduled call and on a very short meeting",
+    "The declined look in dark and on a phone",
+    "The organiser's row in the bell: one person said yes, one said no, two names, and many people with a number",
+    "The organiser presses that row and the meeting is gone: a short text",
+    "The same notice as a desktop notice"
    ],
    "rules": [
     "The answers are yes and no.",
     "The person can change the answer.",
-    "The organiser is told."
+    "The organiser is told.",
+    "For a repeating meeting one answer counts for all dates, and a single date can differ.",
+    "A declined meeting stays in the calendar. It is marked by more than colour alone.",
+    "Tasks and reminders have no yes and no.",
+    "The organiser has no buttons on their own meeting."
    ],
    "figma": [
     {
@@ -1818,13 +1947,16 @@
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256"
     }
    ],
-   "questions": [
-    "For a repeating meeting: does one answer count for all dates, with single dates able to differ? We recommend this. The product owner has not decided yet.",
-    "After a \"No\": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet."
-   ],
+   "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: people answer yes or no, and this comes before launch. Figma has no design for this. We searched all three files.",
-   "size": "full"
+   "note": "The product owner chose this on purpose: people answer yes or no, and this comes before launch. Figma has no design for this. We searched all three files. Waits for the product owner: may the calendar that other ICE pages also use change for the declined look and the in-person details?",
+   "size": "full",
+   "also": [
+    "ICE-01.53.40.03",
+    "ICE-01.53.40.05",
+    "ICE-01.53.40.06",
+    "ICE-01.53.40.07"
+   ]
   },
   {
    "id": "ICE-01.53.44",
@@ -1832,6 +1964,7 @@
    "title": "Open an event: loading, could not load",
    "what": "When you open a call, an in-person meeting, a task or a reminder to edit it, the form first loads. If that fails, it says so.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1880,6 +2013,7 @@
    "title": "The time clashes with another item",
    "what": "You save something at a time when you already have something else. ICE warns you and names the other item. You can go back or save anyway.",
    "state": "not-built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1931,6 +2065,7 @@
    "title": "Times the calendar forms do not take",
    "what": "The forms for a meeting, a task and a reminder do not take a start in the past, an end before the start, or an item that is too long. The mistake shows at the field.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1967,6 +2102,7 @@
    "title": "Someone else's calendar item: read only",
    "what": "You open a meeting, a task or a reminder that somebody else made. You see everything in it and who owns it, but you cannot change it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2003,6 +2139,7 @@
    "title": "Task form without sub-tasks",
    "what": "The form for a new or changed task. Figma has a tick box \"Add sub-tasks\" on the \"Assign\" tab. It goes away for now, and the red hint under it gets a new text.",
    "state": "not-built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -2045,6 +2182,7 @@
    "title": "Date picker: long months and months that are too early",
    "what": "The small calendar that opens from a date field. Some months need six rows, and in some fields the early dates cannot be chosen.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2089,6 +2227,7 @@
    "title": "A meeting that runs past midnight",
    "what": "A meeting can go from 23:00 to 01:00. The form says that it ends the next day, and the calendar shows the second part on that day.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2131,6 +2270,7 @@
    "title": "Calendar: All-Day row in week and day",
    "what": "All-day items and items over several days are in a row above the hours. In Figma this row is always empty, and the computer's day view does not have it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2197,6 +2337,7 @@
    "title": "Calendar: items over several days in month and list",
    "what": "An item from Friday to Tuesday shows on each of its five days in the month view, the list view and the list beside the month.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 The first page of Admin Control, with four number cards, the progress of the setup, the active administrators and quick actions. Figma draws it full; today it is a plain page with a heading and one card.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A short message (toast) in ICE Email that says an action worked.
@@ -33,7 +35,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should the text change when several mails are moved or deleted, for example with a number?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Short message in Email, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-591606)
 

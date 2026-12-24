@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. Figma shows a line "Enquiry Status" with a value in each record. At launch, ICE has no value for it.

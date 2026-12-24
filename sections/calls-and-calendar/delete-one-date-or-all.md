@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The owner deletes an event. For a repeating one, ICE asks if only this date goes or the whole series.
@@ -36,7 +38,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - What the person typed in the form is not saved when they delete one date.
 - The call of a deleted meeting shows "Cancelled" in the history.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the details of an in-person meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1108-108119)
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)

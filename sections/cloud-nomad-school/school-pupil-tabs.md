@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 The page of one pupil has four tabs. Personal Info and Attendance have content; Holidays and Study Progress are empty today.
@@ -21,7 +23,7 @@ The page of one pupil has four tabs. Personal Info and Attendance have content; 
 
 - School is hidden at launch and built after it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Pupil details](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8758-102507)
 

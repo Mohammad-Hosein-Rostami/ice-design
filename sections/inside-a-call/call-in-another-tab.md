@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You open the same call in a second browser tab. The call moves there, and the first tab says so.
@@ -21,5 +23,9 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - One person is in a call in one tab only.
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The first tab after the call went on in another tab: a short message over the ICE Calls page.** (computer)
+
+<img src="../../pictures/inside-a-call/call-in-another-tab-01-computer.png" alt="The first tab after the call went on in another tab: a short message over the ICE Calls page.">
 

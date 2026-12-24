@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The page Support requests has a card that starts a new request.
@@ -29,6 +31,7 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 - Could not load: "Support is not available right now. Try again later." with the button "Try again"
 - Too many requests: wait and try again
 - The list and a conversation on a phone
+- Too many requests or replies, with the time: "Too many attempts. Try again in [time]." The typed text stays
 
 ## Rules the design must follow
 
@@ -46,7 +49,7 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 
 - Do your designs show files attached to a support request? If yes, draw: add a file, uploading, file not accepted, and file blocked because it has a virus. If no, requests have no files at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976)
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
@@ -76,4 +79,4 @@ A person asks ICE for help, sees all their requests in a list, and reads and ans
 <img src="../../pictures/account-and-notifications/support-requests-05-phone.png" alt="Conversation on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.18.21, ICE-01.22.13, ICE-01.61.04</sub>
+<sub>Our list number: ICE-01.18.21, ICE-01.22.13, ICE-01.61.04, ICE-01.61.08.03</sub>

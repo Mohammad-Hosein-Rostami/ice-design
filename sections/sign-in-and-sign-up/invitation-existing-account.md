@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The link in an invitation opens one of these pages when the person already has an ICE account, or already belongs to that organisation.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Invitation%3A%20you%20already%20have%20an%20account%2C%20or%20are%20already%20a%20member&part=Invitation%3A%20you%20already%20have%20an%20account%2C%20or%20are%20already%20a%20member)
 
-> Figma draws only the step after this one. No picture exists.
+> Figma draws only the step after this one.
 
 ## Screens and states to draw
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The calls page has two lists: Scheduled and History. Each shows a few calls, and a button under it brings more. Calls start from the New Call menu above the lists.

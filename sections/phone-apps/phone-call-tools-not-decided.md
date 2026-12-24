@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · After launch
 
 Extra tools that both apps have in a simple form. Polls ask a question in the call, and breakout rooms split a call into smaller ones. Two more pages show the quality of the connection and who spoke for how long.

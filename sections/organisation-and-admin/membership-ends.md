@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A person is removed from an organisation or leaves it. They get an email and a bell notice, and their old chats can only be read.
@@ -35,7 +37,7 @@ A person is removed from an organisation or leaves it. They get an email and a b
 - Planned: a suspended person's files are not hidden. Only leaving hides them.
 - Planned: the person also leaves the organisation's groups that they do not run.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Email card to follow](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame for the old chat: Messages](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)

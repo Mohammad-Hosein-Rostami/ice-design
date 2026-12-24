@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 What a person sees when a page breaks. Today a break can leave a white screen.
@@ -28,7 +30,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

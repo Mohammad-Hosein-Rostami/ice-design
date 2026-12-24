@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. This is the question before a group is deleted for everyone.
@@ -26,6 +28,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Only the owner can delete a group.
 - Buttons for a negative action have a red outline.
 - Uses the shared look of the section Shared pieces.
+- One exception: an ICE operator (the account of ICE's own staff) who is an admin of the group also sees the button.
 
 ## In Figma
 
@@ -38,4 +41,4 @@ Small: small windows that ask something. It is also on the [quick check page](..
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.57.32</sub>
+<sub>Our list number: ICE-01.57.32, ICE-01.57.03.02</sub>

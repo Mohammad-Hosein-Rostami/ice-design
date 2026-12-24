@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 After sign-up a page tells the person to check their inbox. They can ask for the email again.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Verify%20your%20email%3A%20sending%20it%20again&part=Verify%20your%20email%3A%20sending%20it%20again)
 
-> Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists. Built today: "Sending email…", "Email has been Resent Successfully" and "We could not send the email. Try again." show on phones only. On a computer the page loads again and says "If this email belongs to an account that still needs verifying, we sent a new link."
+> Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. Built today: "Sending email…", "Email has been Resent Successfully" and "We could not send the email. Try again." show on phones only. On a computer the page loads again and says "If this email belongs to an account that still needs verifying, we sent a new link."
 
 ## Screens and states to draw
 

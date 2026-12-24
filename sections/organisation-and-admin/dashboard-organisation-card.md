@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A card on the admin dashboard with the title "Organisation", the organisation's name and its logo. The Admin Controller (the person who runs the organisation in ICE) can upload, change or remove the logo; others only see it.
@@ -35,7 +37,7 @@ A card on the admin dashboard with the title "Organisation", the organisation's 
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the dashboard, which has no such card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-196907)
 - [Nearest frame for the logo: the Organisation step in setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=318-18118)

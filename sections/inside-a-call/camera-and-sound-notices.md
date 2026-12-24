@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Notes during a call when the browser blocks the camera, the microphone or the sound, or when a video stops moving.
@@ -27,11 +29,27 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - No warning comes before the share stops. One short message comes after.
 - No lasting notice shows for a microphone or camera that was unplugged. A short message is enough; it has its own part.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The browser does not allow the camera and the microphone.** (computer)
+
+<img src="../../pictures/inside-a-call/camera-and-sound-notices-01-computer.png" alt="The browser does not allow the camera and the microphone.">
+
+**The browser blocks the sound of the call, with "Enable audio".** (computer)
+
+<img src="../../pictures/inside-a-call/camera-and-sound-notices-02-computer.png" alt="The browser blocks the sound of the call, with 'Enable audio'.">
+
+**A video that stands still, with the chip "Frozen".** (computer)
+
+<img src="../../pictures/inside-a-call/camera-and-sound-notices-03-computer.png" alt="A video that stands still, with the chip 'Frozen'.">
+
+**No access to camera and microphone, on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/camera-and-sound-notices-04-phone.png" alt="No access to camera and microphone, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.26, ICE-01.22.02</sub>

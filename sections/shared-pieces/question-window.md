@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A small window that asks "are you sure?" before something important happens. It has a round icon, a question, sometimes one more line, and two buttons. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].

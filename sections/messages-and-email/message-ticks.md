@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Not built yet · After launch
 
 The small marks beside a message you sent, and in a group the list of who has seen it.

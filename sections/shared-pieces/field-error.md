@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A red line under a field that is empty or wrong. The field gets a red outline and its name turns red. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -37,7 +39,7 @@ A red line under a field that is empty or wrong. The field gets a red outline an
 
 - Is there a drawn red field in your component library? We did not find one to link.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: fields of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)

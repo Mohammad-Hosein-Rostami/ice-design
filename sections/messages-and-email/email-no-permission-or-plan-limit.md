@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in ICE Email when their role does not allow something, or when their organisation's plan is used up.
@@ -29,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - When a button is grey, should a short text say why?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 

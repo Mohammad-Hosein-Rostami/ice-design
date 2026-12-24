@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 When a new organisation sets up ICE, one step lets it choose a plan and add a card. After that come the checkout and a page that confirms it worked.
@@ -32,7 +34,7 @@ When a new organisation sets up ICE, one step lets it choose a plan and add a ca
 - Planned: plan cards do not promise "24/7" support or a service level.
 - Planned: no sliders to build a plan; large organisations use "Contact us".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Subscription step in the setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=3063-121072)
 - [Plan cards](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=3156-104959)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one. It opens from the Notifications button on the card requests page.
@@ -28,6 +30,7 @@ A panel in ICE Contacts that lists news about cards, such as a new card request 
 - Opening a request marks it as seen.
 - After a request is accepted, the button says "Go to Card Holder" (the cards other people shared with you).
 - "Reciprocal Card Sharing Declined" means: the other person took your card but did not send theirs. Plainer words are welcome.
+- The line about a card taken back names nobody.
 
 ## What it looks like today
 
@@ -38,6 +41,14 @@ A panel in ICE Contacts that lists news about cards, such as a new card request 
 **The contact notifications panel with nothing in it.** (computer)
 
 <img src="../../pictures/contacts/contacts-notifications-02-computer.png" alt="The contact notifications panel with nothing in it.">
+
+**The contact notifications could not load.** (computer)
+
+<img src="../../pictures/contacts/contacts-notifications-03-computer.png" alt="The contact notifications could not load.">
+
+**The contact notifications panel on a phone.** (phone)
+
+<img src="../../pictures/contacts/contacts-notifications-04-phone.png" alt="The contact notifications panel on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.35</sub>

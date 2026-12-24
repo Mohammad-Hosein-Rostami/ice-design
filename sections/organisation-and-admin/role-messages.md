@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Small messages and notes while an admin chooses, adds, renames or deletes roles in the Staff and Sponsored Members steps.
@@ -32,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Add New Role window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2279-89550)
 - [Edit panel](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2272-88506)

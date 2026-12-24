@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A person who runs the organisation or a zone (Admin or Zone Controller) takes someone out of one zone. The person stays in the organisation, and the zone can be given back later.
@@ -34,7 +36,7 @@ A person who runs the organisation or a zone (Admin or Zone Controller) takes so
 - English only at launch.
 - The window for the reason and the list of people taken out look the same here and on a module's page.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, in a general style: Zone Controller, members](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74415)
 

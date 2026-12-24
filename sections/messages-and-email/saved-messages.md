@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A chat with yourself in ICE. People keep notes and files there, and forward messages to it.
@@ -32,7 +34,7 @@ A chat with yourself in ICE. People keep notes and files there, and forward mess
 
 - Your note says more explanation will follow. Is anything missing from the list of states above?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Before](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451125)
 - [After](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39279-451126)

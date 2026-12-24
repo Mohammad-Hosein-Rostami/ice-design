@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 In setup a person chooses zones, the big areas of ICE, from cards. Figma shows "Lorem Ipsum" as the text on each card. We wrote real words.

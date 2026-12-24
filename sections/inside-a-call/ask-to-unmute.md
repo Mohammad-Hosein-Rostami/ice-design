@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A host asks a muted person to turn on their microphone. That person sees a small panel and decides.
@@ -22,7 +24,7 @@ A host asks a muted person to turn on their microphone. That person sees a small
 
 - A host can mute someone but never turns on another person's microphone. They can only ask.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 - [The microphone control on the call screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-139072)

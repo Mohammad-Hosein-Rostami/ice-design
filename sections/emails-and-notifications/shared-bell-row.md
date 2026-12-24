@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Every notice in the bell and on the All notifications page is one row. Figma draws a few rows; ICE has 27 kinds of notice. This part sets the look; the other bell parts of this section only give the words of each kind.

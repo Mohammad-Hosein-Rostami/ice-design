@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 Three looks for the whole app. Both apps stay upright when the phone turns, also in a call. Both show only light colours. The calls pages have German and Arabic texts, but most other pages are English only.
@@ -31,7 +33,7 @@ Three looks for the whole app. Both apps stay upright when the phone turns, also
 - Should a call turn when the phone is on its side? A shared screen is hard to read upright.
 - Can the phone apps use the dark colours of the website, or do you want to draw them for the phone?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Data Contacts in dark colours](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51426-362460)
 

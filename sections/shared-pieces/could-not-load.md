@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What a person sees when ICE could not get the data. It says what went wrong and has a "Try again" button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -42,7 +44,7 @@ What a person sees when ICE could not get the data. It says what went wrong and 
 
 - Should this have a picture, like the empty pages, or stay a line and a button? A picture makes it easier to see that something is wrong; in small cards there is no room for it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

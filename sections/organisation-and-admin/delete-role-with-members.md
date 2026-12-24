@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the Staff step an admin deletes a role that uploaded people already have. ICE first asks which role these people move to.
@@ -30,7 +32,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The plain question, drawn, with No and Delete](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-284975)
 - [Newer Fix Errors pages: Select Staff Roles. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625626)

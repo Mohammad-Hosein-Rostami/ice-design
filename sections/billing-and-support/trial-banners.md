@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A new organisation starts with a 30-day trial. A banner shows how many days are left and what happens at the end.
@@ -28,7 +30,7 @@ A new organisation starts with a 30-day trial. A banner shows how many days are 
 - ICE staff can make a trial longer.
 - When the charge fails, the organisation keeps full access for 14 days, then it is blocked.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: subscription page with a renewal banner. The trial has no frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 

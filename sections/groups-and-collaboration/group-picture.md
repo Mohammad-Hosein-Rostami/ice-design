@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. In the new-group and edit-group panels, a click on the picture opens a small window to change or remove it.
@@ -25,7 +27,7 @@ A Collab Group is a group of ICE users who work together. In the new-group and e
 - 1000 x 1000 pixels is only advice. A smaller picture is fine.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: edit a group. The window has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23659-437029)
 - [Nearest frame: edit a group, a later step](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39376-457361)

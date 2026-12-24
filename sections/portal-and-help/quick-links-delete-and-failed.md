@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Quick Links are a person's own shortcuts. Before one is deleted, ICE asks. If something fails, the window stays open and says so.
@@ -30,7 +32,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The drawn toasts](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37359)
 - [Add Quick Links window](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936)

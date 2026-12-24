@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 When your calls cannot be loaded, the page shows a short message in the middle with a Retry button. The same block shows in the drawer where you call one person, and in a call you opened from a notice.
@@ -25,7 +27,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - No "Retry" when the person has no access, because it would not help.
 - A failed load never looks like an empty history.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the calls page with its lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 - [Nearest frame, not this part itself: the empty calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)

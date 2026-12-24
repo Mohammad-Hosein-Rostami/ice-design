@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · After launch
 
 The page "Payments", only for ICE operators (ICE's own staff). It shows the main figures of the business, such as customers and income, and a list of failed payments.
@@ -24,7 +26,7 @@ The page "Payments", only for ICE operators (ICE's own staff). It shows the main
 - Until this page exists, staff use the reports of Stripe, the outside payment service.
 - Planned: money figures of the whole business show only on this page.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: business overview](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854)
 - [Early concept: payment problem](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138066)

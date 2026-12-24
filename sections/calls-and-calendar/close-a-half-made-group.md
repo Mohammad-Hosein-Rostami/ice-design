@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 You choose people for a new group call and close the drawer before the group exists. ICE asks if you are sure.
@@ -27,7 +29,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.
 - The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [This question, with "Continue Editing" and "Delete Group"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439046)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 When someone signs in to the ICE phone app, the second step asks for a code. The code comes from an authenticator app, a small app that shows a new code every few seconds. The phone frames show only codes sent by email or text message.
@@ -24,7 +26,7 @@ When someone signs in to the ICE phone app, the second step asks for a code. The
 - The step works the same way as on the website.
 - On the website, section "Sign-in and sign-up": see "Authenticator app code and backup code".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: code step on a phone. It shows a code sent by email](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37710-268670)
 - [Sign-in on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37710-268673)

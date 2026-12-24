@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. These are the states of the group pages while they load, and when more groups cannot load at the end of a list. Each group card also has a small mark that says if the group is open, closed or hidden.
@@ -22,6 +24,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The member list of a group while it loads: grey rows
 - "Choose members" in the new-group panel while it loads: grey rows
 - The three marks on a card with their help text when the mouse is over them: "Open Group", "Closed Group", "Hidden Group"
+- The first load failed: the message with "Try again" in place of the list; the page header, tabs, search and filters stay
+- Too many tries while more groups load: the groups stay and "Try again" is grey until the wait ends
+- New Requests, when only the person's own groups could not load: the requests stay, the group filter and "Create New Group" are grey, and one message with "Try again" shows
+- My Group Holder, another tab is chosen: grey cards, never the groups of the tab before
+- Announcements: more could not load; the loaded ones stay, with the message and "Try again" under them
+- Shared Media: more files could not load; the loaded ones stay, with the message and "Try again" under them
+- Members tab and "Choose members": some of the people could not load; the ones already there stay, with the message and "Try again" under them
+- All of these on a phone
 
 ## Rules the design must follow
 
@@ -30,8 +40,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The same message works in every group list: all groups, my groups, new requests, the group card holder and invitations.
 - Only the members of a hidden group can see it.
 - Uses the shared look of the section Shared pieces.
+- Announcements, Shared Media, the Members tab and "Choose members" follow the same rule as the group lists: what is loaded stays.
+- When ICE refreshes a page by itself and that fails, nothing changes on the screen and no message shows.
+- When the person may no longer see the group, or the group is gone, the message takes the place of the page.
+- One problem shows one message, not two.
+- A request the person answered or cancelled leaves the list at once. The rest of the list stays.
+- After another kind of file is chosen in Shared Media, the files of the kind before do not show.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Collaboration Groups, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 - [My Groups](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427144)
@@ -41,4 +57,4 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.57.29, ICE-01.57.08</sub>
+<sub>Our list number: ICE-01.57.29, ICE-01.57.08, ICE-01.57.08.03, ICE-01.57.08.05, ICE-01.57.08.06, ICE-01.57.08.09, ICE-01.57.06.02, ICE-01.57.06.03</sub>

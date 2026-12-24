@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Waits for a decision · Launch or later: not decided
 
 A small grey line in the middle of a group chat that says what happened. Figma has one: "Ava Olivia Created the Group 'Researchers'".

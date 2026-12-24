@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The host closes the meeting to new people, from the menu at the top of the people list or from the call settings. A small lock shows at the top of the call.
@@ -25,7 +27,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - Only the host's side can lock and unlock.
 - There is no meeting password.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: an older guest page with a password, not used](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-252234)
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
@@ -35,6 +37,18 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 **"Lock the meeting" in the menu at the top of the people list.** (computer)
 
 <img src="../../pictures/inside-a-call/lock-the-meeting-01-computer.png" alt="'Lock the meeting' in the menu at the top of the people list.">
+
+**The meeting is locked: the short message "Meeting Locked".** (computer)
+
+<img src="../../pictures/inside-a-call/lock-the-meeting-02-computer.png" alt="The meeting is locked: the short message 'Meeting Locked'.">
+
+**The lock at the top of the call, with "Meeting Locked" under the pointer.** (computer)
+
+<img src="../../pictures/inside-a-call/lock-the-meeting-03-computer.png" alt="The lock at the top of the call, with 'Meeting Locked' under the pointer.">
+
+**The switch "Lock the meeting" in the call settings, on.** (computer)
+
+<img src="../../pictures/inside-a-call/lock-the-meeting-04-computer.png" alt="The switch 'Lock the meeting' in the call settings, on.">
 
 ---
 <sub>Our list number: ICE-01.22.02.18</sub>

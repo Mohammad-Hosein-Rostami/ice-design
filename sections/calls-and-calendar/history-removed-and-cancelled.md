@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Each card in the call history has a small call icon and a line such as "Outgoing | Answered". This part holds all the results, also the two nobody drew: "Removed" for someone a host took out of the call, and "Cancelled" for a call whose meeting was deleted.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Call%20history%3A%20every%20result%2C%20with%20its%20icon%20and%20colour&part=ICE-01.22.02.05%20Call%20history%3A%20every%20result%2C%20with%20its%20icon%20and%20colour)
 
-> The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for "Missed" and "No Answer", and he has not confirmed it. The other results are built; "Removed" and "Cancelled" are not complete yet.
+> The product owner chose this on purpose: the icons that are orange in Figma are red, and green stays green. The dot on a history picture follows the call, not the person. One open point for the product owner: a later plan of ours uses orange again for "Missed" and "No Answer", which is not confirmed yet. The other results are built; "Removed" and "Cancelled" are not complete yet.
 
 ## Screens and states to draw
 
@@ -39,7 +41,7 @@ Each card in the call history has a small call icon and a line such as "Outgoing
 
 - The website now writes "Canceled" for a call that was called off. Should we use "Canceled" or "Cancelled" everywhere?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the Scheduled and History lists with their status chips](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 - [Nearest frame, not this part itself: the phone's call history card](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=37148-305678)

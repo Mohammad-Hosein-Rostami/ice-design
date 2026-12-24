@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 A message above the profile picker. It comes when an organisation suspended or removed a person while they were signed in, or when they sign in after it.
@@ -34,7 +36,7 @@ A message above the profile picker. It comes when an organisation suspended or r
 
 - When the person has no other profile, what should be the main button: write to support, or sign out?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: My Memberships](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 - [Nearest frame: the profile menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)

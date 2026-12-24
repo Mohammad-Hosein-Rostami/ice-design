@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What Account Settings and Billings and Plans show while they load, and when they could not load. Figma draws only the filled form.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)
 
-> The message at the Country field is planned, not built. No picture exists.
+> The message at the Country field is planned, not built.
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
 

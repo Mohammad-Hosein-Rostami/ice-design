@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You press something in a call and it is refused. A short message says so.
@@ -31,7 +33,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - "Invalid Request", "Call Conflict" and "Request Already Processed" are technical. Which plain words should replace them?
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The server had a problem.** (computer)
+
+<img src="../../pictures/inside-a-call/something-was-refused-01-computer.png" alt="The server had a problem.">
+
+**Someone else changed the same thing first.** (computer)
+
+<img src="../../pictures/inside-a-call/something-was-refused-02-computer.png" alt="Someone else changed the same thing first.">
+
+**Too many attempts in a short time.** (computer)
+
+<img src="../../pictures/inside-a-call/something-was-refused-03-computer.png" alt="Too many attempts in a short time.">
 
 ---
 <sub>Our list number: ICE-01.53.47</sub>

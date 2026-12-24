@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 The info button opens a panel about the person or the group you talk to. It also lists the files you shared in the chat.
@@ -17,10 +19,16 @@ The info button opens a panel about the person or the group you talk to. It also
 - Many files: how to see more
 - A file that is gone or cannot open
 - The panel on a phone
+- More files could not load: the rows stay, with "Retry" below
+- A file that is still being checked, and a file that was refused
+- You are taken out of the group while the panel is open
 
 ## Rules the design must follow
 
 - The list shows the files that were shared in the chat with that person or group.
+- A saved group shows all files, from its chat and from its calls. A group call without a saved group shows the files of this call.
+- Someone who may not use the chat does not see this section.
+- Someone who joined the group later does not see files from calls they were not in (planned, not confirmed).
 
 ## In Figma
 
@@ -29,3 +37,5 @@ The info button opens a panel about the person or the group you talk to. It also
 
 *Not built yet, so there is no picture.*
 
+---
+<sub>Our list number: ICE-01.53.82</sub>

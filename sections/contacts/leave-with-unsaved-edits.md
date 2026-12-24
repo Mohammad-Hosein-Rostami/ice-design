@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Launch or later: not decided
 
 A question that comes up when a person closes a card or a record before saving. There is also a softer reminder for when only the Notes were not saved.
@@ -32,7 +34,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - Which buttons should every form use: "Save Changes" and "Discard Changes", or "Continue editing" and "Delete Selection"? Figma has both. The first pair lets people save on the way out.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - ["Do You want to Save Changes?", drawn for the scan form](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935)
 - [The same kind of question for the default card, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26022-482389)
@@ -45,6 +47,14 @@ Small: small windows that ask something. It is also on the [quick check page](..
 **Closing "Edit My Card" before saving asks first.** (computer)
 
 <img src="../../pictures/contacts/leave-with-unsaved-edits-01-computer.png" alt="Closing 'Edit My Card' before saving asks first.">
+
+**Leaving the form of a scanned card asks whether to save.** (computer)
+
+<img src="../../pictures/contacts/leave-with-unsaved-edits-02-computer.png" alt="Leaving the form of a scanned card asks whether to save.">
+
+**Closing "Edit My Card" before saving, on a phone.** (phone)
+
+<img src="../../pictures/contacts/leave-with-unsaved-edits-03-phone.png" alt="Closing 'Edit My Card' before saving, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.17, ICE-01.52.17.02</sub>

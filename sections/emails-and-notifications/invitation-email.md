@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 People who are invited to a planned call get an email. A file in it adds the meeting to their own calendar.
@@ -24,7 +26,7 @@ People who are invited to a planned call get an email. A file in it adds the mee
 - They use the shared email card, the first part of this section.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 

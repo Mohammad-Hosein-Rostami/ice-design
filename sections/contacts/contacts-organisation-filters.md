@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Filters above the list of ICE users. A person first picks an ecosystem (a kind of ICE space, such as Innovation or School), then one of their organisations in it.
@@ -36,6 +38,18 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 **The two filters above ICE Contacts, showing everybody.** (computer)
 
 <img src="../../pictures/contacts/contacts-organisation-filters-closed.png" alt="The two filters above ICE Contacts, showing everybody.">
+
+**ICE Contacts filtered to one organisation.** (computer)
+
+<img src="../../pictures/contacts/contacts-organisation-filters-02-computer.png" alt="ICE Contacts filtered to one organisation.">
+
+**The organisation filter open, with its list of organisations.** (computer)
+
+<img src="../../pictures/contacts/contacts-organisation-filters-03-computer.png" alt="The organisation filter open, with its list of organisations.">
+
+**The organisation filter open on a phone.** (phone)
+
+<img src="../../pictures/contacts/contacts-organisation-filters-04-phone.png" alt="The organisation filter open on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.36</sub>

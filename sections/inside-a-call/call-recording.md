@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 The host records a call. Figma shows what the host sees. It does not show what the others see, or what happens when recording fails.
@@ -22,6 +24,10 @@ The host records a call. Figma shows what the host sees. It does not show what t
 - After the call: "Recording is Processing. It Will Appear in History Shortly." and "Recording Saved"
 - The settings row "Recording quality" with its 3 steps
 - The same on a phone
+- The notice that the call is recorded, with the name of the person who started it
+- The same notice for someone who joins later, or who comes back after loading the page again
+- A line in the notice: only the main room is recorded, not the breakout rooms
+- Recording failed, as the hosts see it
 
 ## Rules the design must follow
 
@@ -32,6 +38,9 @@ The host records a call. Figma shows what the host sees. It does not show what t
 - The host's side controls the recording.
 - On a phone the start of a recording is an alert, not a short message.
 - Recordings are kept for 30 days.
+- "Recording Saved" comes only when the file is ready, not when the host presses stop.
+- Everyone gets the notice, also people who join later.
+- A screen reader reads the notice out.
 
 ## In Figma
 
@@ -44,4 +53,4 @@ The host records a call. Figma shows what the host sees. It does not show what t
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.06.01.03</sub>
+<sub>Our list number: ICE-01.06.01.03, ICE-01.06.01.03.12</sub>

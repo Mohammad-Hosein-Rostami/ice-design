@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The drawer "New Group Messages" in the ICE chat has a tab with the person's Collab Groups (groups of ICE users who work together). They pick a group, then see its topics.
@@ -24,7 +26,7 @@ The drawer "New Group Messages" in the ICE chat has a tab with the person's Coll
 
 - We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The drawer with its list. The second step is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-441566)
 

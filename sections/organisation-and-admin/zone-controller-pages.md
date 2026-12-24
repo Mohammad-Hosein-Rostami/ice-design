@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The small admin area of a Zone Controller (a person who runs one zone): dashboard, members, roles, zones, modules and activity.
@@ -30,7 +32,7 @@ The small admin area of a Zone Controller (a person who runs one zone): dashboar
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [All six flows](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-73848)
 - [Dashboard](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-73853)

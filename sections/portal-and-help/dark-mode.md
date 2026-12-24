@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 All of ICE in dark colours, and the switch that turns it on.
@@ -30,7 +32,7 @@ All of ICE in dark colours, and the switch that turns it on.
 
 - Where should a person switch between light and dark: the profile menu or account settings?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app: Data Contacts in dark, the nearest dark frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51426-362460)
 - [Phone app: side menu, light and dark](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51715-414169)

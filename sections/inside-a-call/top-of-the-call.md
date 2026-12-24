@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The top of the call shows who you talk to, the buttons for layout, minimize and info, and in the middle a line when someone shares a screen.
@@ -30,13 +32,29 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - When the encryption line is gone, the middle of the top bar is empty while nobody shares. Should it stay empty, or should something take its place?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The call with the line "Secured with End-To-End encryption". Please take this line out of the design](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16582-386888)
 - [The call while you share your screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149080)
 - [The line on a phone while someone shares](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-268622)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The top bar of a group call; nobody shares a screen.** (computer)
+
+<img src="../../pictures/inside-a-call/top-of-the-call-01-computer.png" alt="The top bar of a group call; nobody shares a screen.">
+
+**Someone else shares, in a locked meeting.** (computer)
+
+<img src="../../pictures/inside-a-call/top-of-the-call-02-computer.png" alt="Someone else shares, in a locked meeting.">
+
+**The top bar on a phone, with the line about the shared screen below it.** (phone)
+
+<img src="../../pictures/inside-a-call/top-of-the-call-03-phone.png" alt="The top bar on a phone, with the line about the shared screen below it." width="300">
+
+**You share your screen: "You are Presenting to Everyone".** (computer)
+
+<img src="../../pictures/inside-a-call/top-of-the-call-04-computer.png" alt="You share your screen: 'You are Presenting to Everyone'.">
 
 ---
 <sub>Our list number: ICE-01.53.21</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 A short sign that a text or a link was copied. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -33,7 +35,7 @@ A short sign that a text or a link was copied. One approved look here covers eve
 - Your note on the toast sheet says that the web does not need this toast. What should a person see on the web: the button that changes to a tick, or nothing? Today a toast shows.
 - One text for all ("Text Copied to your clipboard"), or a text that names the thing ("Link copied", "Answer copied")?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - ["Text Copied to your clipboard", drawn for the phone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39250-447319)
 - [Toast sheet, with a Mobile and a Desktop column](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)

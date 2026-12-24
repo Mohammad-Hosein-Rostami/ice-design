@@ -8,6 +8,7 @@
    "title": "Question window: confirm or cancel",
    "what": "A small window that asks \"are you sure?\" before something important happens. It has a round icon, a question, sometimes one more line, and two buttons. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -97,6 +98,7 @@
    "title": "Warning before leaving with unsaved changes",
    "what": "A question that comes when a person closes a form, a panel or a page before saving. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -137,6 +139,7 @@
    "title": "Toast: the short message at the top",
    "what": "A small box that appears for a moment and tells a person what happened: done, warning, failed or for information. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -246,6 +249,7 @@
    "title": "Empty page and empty list",
    "what": "What a person sees when a page, list, tab or panel has nothing in it yet. Today most lists show one general robot picture and one general line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -320,6 +324,7 @@
    "title": "No search result",
    "what": "What a person sees when a search or a filter finds nothing. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -388,6 +393,7 @@
    "title": "Loading: rows, page and button",
    "what": "What a person sees while ICE fetches something. Today there are four kinds: a full page with the ICE logo, a round loader, grey bars in the shape of the rows, and a loader inside a button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -454,6 +460,7 @@
    "title": "\"Could not load\": in a page and as a full page",
    "what": "What a person sees when ICE could not get the data. It says what went wrong and has a \"Try again\" button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -522,6 +529,7 @@
    "title": "No access",
    "what": "What a person sees when they may not open a page, a list or an item. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -580,6 +588,7 @@
    "title": "Offline and reconnecting",
    "what": "What a person sees when their internet connection drops, and when it comes back. Today there is no sign for all of ICE, only a line when an action fails, and a banner in a call. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -622,6 +631,7 @@
    "title": "Error under a field",
    "what": "A red line under a field that is empty or wrong. The field gets a red outline and its name turns red. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -696,6 +706,7 @@
    "title": "Copied to clipboard",
    "what": "A short sign that a text or a link was copied. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -744,6 +755,7 @@
    "title": "Upload and download: progress and refused file",
    "what": "What a person sees while a file goes up or comes down, and when ICE does not accept a file. It also covers the window that crops a picture. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -798,6 +810,7 @@
    "title": "Coming soon",
    "what": "A page or a button for something that is not ready yet. The page has a robot, a title and one line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -842,6 +855,7 @@
    "title": "Session ended: sign in again",
    "what": "What a person sees when their sign-in has ended while they were in ICE, or when a page was open too long. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -863,7 +877,8 @@
     "After signing in, the person returns to the page they were on.",
     "It is a notice, not an error: the person did nothing wrong.",
     "The sign-in page with the reason is also in the part \"You were signed out\" notice in the portal section: draw it once.",
-    "It must work in a phone browser down to 360 px wide."
+    "It must work in a phone browser down to 360 px wide.",
+    "The warning comes two minutes before the end, after 13 quiet minutes. Only Admin Controllers and ICE's own staff get it."
    ],
    "figma": [
     {
@@ -875,9 +890,7 @@
      "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603"
     }
    ],
-   "questions": [
-    "Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window."
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/shared-pieces/session-ended-01-computer.png",
@@ -890,9 +903,10 @@
      "device": "phone"
     }
    ],
-   "note": "The lines for a wrong code and for sign-up are built. The notice after a quiet time is not. The warning before the end is an idea; for the product owner: do we want it at launch?",
+   "note": "The lines for a wrong code and for sign-up are built. The notice after a quiet time and the warning before it are not. Decided: the warning is there at launch.",
    "also": [
-    "ICE-01.09.35"
+    "ICE-01.09.35",
+    "ICE-01.106.06"
    ],
    "size": "full"
   }

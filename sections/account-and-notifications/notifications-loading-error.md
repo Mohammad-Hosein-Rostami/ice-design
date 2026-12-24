@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What the Notifications tab shows while it loads and when it could not load.
@@ -23,7 +25,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The message sits in the page, not in a pop-up.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Notifications tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 My Memberships shows where a person belongs, as a small tree. When they belong to several organisations in one ecosystem (Innovation, School and so on), we show the organisations next to each other. Figma draws one organisation per ecosystem.

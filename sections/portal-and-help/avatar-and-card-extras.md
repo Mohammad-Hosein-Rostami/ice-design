@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Three small parts around the contact card on My Hub: a side panel to choose a profile picture, the view that sets who may edit the card, and the card while it loads.

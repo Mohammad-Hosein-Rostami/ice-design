@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.
@@ -25,7 +27,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - A draft can be deleted from the list, without opening it.
 - A deleted draft is gone for good. It does not go to the Deleted folder.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Drafts folder](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21906-396572)
 - [Dialog, nearest frame for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-407401)

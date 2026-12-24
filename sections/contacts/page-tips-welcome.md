@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 ICE has short tours that explain a page. They start from the T button in the header. This first pop-up shows once, on the first visit to Data Contacts or My Hub.
@@ -40,6 +42,14 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 **The welcome window of the page tips on Data Contacts.** (computer)
 
 <img src="../../pictures/contacts/page-tips-welcome-01-computer.png" alt="The welcome window of the page tips on Data Contacts.">
+
+**The welcome window of the page tips on a phone.** (phone)
+
+<img src="../../pictures/contacts/page-tips-welcome-02-phone.png" alt="The welcome window of the page tips on a phone." width="300">
+
+**The first window of the page tips on My Hub.** (computer)
+
+<img src="../../pictures/contacts/page-tips-welcome-03-computer.png" alt="The first window of the page tips on My Hub.">
 
 ---
 <sub>Our list number: ICE-01.56.06, ICE-01.58.03, ICE-01.58.03.01</sub>

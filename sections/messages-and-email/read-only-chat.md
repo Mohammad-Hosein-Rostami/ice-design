@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 When someone leaves an organisation, some of their old chats stay readable but take no new messages. A line in place of the writing field says why.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - No writing field shows. One line says why.
 - The chat stays fully open when both people still share an organisation, or when they have each other's card.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 

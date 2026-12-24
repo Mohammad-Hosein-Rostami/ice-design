@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A Data Contact is a private record about somebody who may not use ICE. When a person saves one that looks like a record they already have, a window tells them first.
@@ -31,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should the window link to the record that is already there? It helps people compare, but it takes them away from the form.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Duplicate window in the file check, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47055-515149)
 - [Duplicate note in the file check, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=46683-508786)

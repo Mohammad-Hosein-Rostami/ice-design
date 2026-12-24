@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 Security, Billings and Plans, Connections, Support requests and Support desk each have a Refresh button beside the page title. Figma has no such button.
@@ -24,7 +26,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Keep the Refresh button or remove it? Keeping it means one more button in five headers. Removing it means people reload the page themselves.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Security header, no Refresh](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526487)
 - [Billings and Plans, no Refresh](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)

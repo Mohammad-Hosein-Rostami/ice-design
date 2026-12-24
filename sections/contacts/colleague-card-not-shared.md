@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 ICE Contacts will also list people from a person's own organisations who have not shared their card yet. This part is the row in the list and the window that opens from it.

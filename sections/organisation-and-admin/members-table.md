@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Waits for a decision · Needed for launch
 
 The page where an Admin Controller (a person who runs the organisation in ICE) sees everyone in the organisation, and can suspend, bring back or remove a person. You have drawn two of its windows, named "Deactivate" and "Activate".
@@ -48,7 +50,7 @@ The page where an Admin Controller (a person who runs the organisation in ICE) s
 - Keep our members list, or rebuild it like the Figma page (count cards Total, Staff, Sponsored; columns Name, Email, Type, Privilege, Status)? Keeping ours means drawing it in Figma; rebuilding means we follow the frame and only suspend and bring back need drawing.
 - Your two windows say "Deactivate" and "Activate", and their grey text is marked "(Change It)". Which words are final: yours, or our "Suspend" and "Reinstate"? The same words then go in the menu, the messages and the notices.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Members page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8873-188476)
 - [Deactivate User Profile: the suspend window, drawn; its text is marked "(Change It)"](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9472-20283)

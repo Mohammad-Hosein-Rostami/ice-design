@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The host presses three dots beside a name and chooses what to do with this person.
@@ -36,5 +38,21 @@ The host presses three dots beside a name and chooses what to do with this perso
 - [The menu in Figma: "Send Email", "Mute", "Remove from Meeting"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730)
 - [The people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The menu on a person, for the host.** (computer)
+
+<img src="../../pictures/inside-a-call/menu-on-a-person-01-computer.png" alt="The menu on a person, for the host.">
+
+**The menu on a person who is muted, while the host decides who may speak.** (computer)
+
+<img src="../../pictures/inside-a-call/menu-on-a-person-02-computer.png" alt="The menu on a person who is muted, while the host decides who may speak.">
+
+**The menu for a co-host, on another co-host.** (computer)
+
+<img src="../../pictures/inside-a-call/menu-on-a-person-03-computer.png" alt="The menu for a co-host, on another co-host.">
+
+**The menu on a person, on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/menu-on-a-person-04-phone.png" alt="The menu on a person, on a phone." width="300">
 

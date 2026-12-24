@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The bell tells a person when something changes between them and an organisation: an invitation, a request to join, a nomination, or a membership that is stopped, given back or ended.
@@ -30,7 +32,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A person who was removed may have no page left to open.
 - The rows use the shared bell row of this section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The drawn row: invitation as Sponsored Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 

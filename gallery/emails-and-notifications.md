@@ -4,6 +4,8 @@
 
 ## [Email card: one look for every email](../sections/emails-and-notifications/shared-email-card.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **The email card with one button (the email to set a new password).** (computer)
 
 <img src="../pictures/emails-and-notifications/shared-email-card-01-computer.png" alt="The email card with one button (the email to set a new password).">
@@ -38,6 +40,8 @@
 
 ## [Verify and invitation emails: the forms Figma does not show](../sections/emails-and-notifications/verify-and-invitation-emails.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Verify your email, for a Nomad.** (computer)
 
 <img src="../pictures/emails-and-notifications/verify-and-invitation-emails-01-computer.png" alt="Verify your email, for a Nomad.">
@@ -68,6 +72,8 @@
 
 ## [Nomination and set-up invitation emails](../sections/emails-and-notifications/nomination-and-setup-invitation-emails.md)
 
+**🟠 Not from Figma: our own design**
+
 **Nomination as the Authorised Person.** (computer)
 
 <img src="../pictures/emails-and-notifications/nomination-and-setup-invitation-emails-01-computer.png" alt="Nomination as the Authorised Person.">
@@ -94,6 +100,8 @@
 
 ## [Emails with a code](../sections/emails-and-notifications/code-emails.md)
 
+**🟠 Not from Figma: our own design**
+
 **The sign-in code email (plain text today, with no design).** (computer)
 
 <img src="../pictures/emails-and-notifications/code-emails-01-computer.png" alt="The sign-in code email (plain text today, with no design).">
@@ -112,6 +120,8 @@
 
 ## [Emails: password changed and account closed](../sections/emails-and-notifications/account-change-emails.md)
 
+**🟠 Not from Figma: our own design**
+
 **The email after a password change (plain text today, with no design).** (computer)
 
 <img src="../pictures/emails-and-notifications/account-change-emails-01-computer.png" alt="The email after a password change (plain text today, with no design).">
@@ -125,6 +135,8 @@
 <img src="../pictures/emails-and-notifications/account-change-emails-03-phone.png" alt="The email after an account is deleted (plain text today, with no design)." width="300">
 
 ## [Emails while an organisation is set up](../sections/emails-and-notifications/organisation-setup-emails.md)
+
+**🟠 Not from Figma: our own design**
 
 **The email with the link to register an organisation (plain text today, with no design).** (computer)
 

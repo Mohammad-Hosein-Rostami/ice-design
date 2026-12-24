@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Waits for a decision · Needed for launch
 
 The row of steps in the setup of a Nomad (a person with no organisation) names two steps that have no page. Either they leave the row, or they get a page.
@@ -30,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Do you have a page in mind behind "Subscription Details" and "Security" for a Nomad? If yes, we build it. If no, both names leave the row until payments start.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The row of steps](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8773-76321)
 - [Subscription Details: the name only](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296572)

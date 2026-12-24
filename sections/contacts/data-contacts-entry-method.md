@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. Each record says how it was added: typed by hand, from a file, or from a scanned card. This is that line on the forms.

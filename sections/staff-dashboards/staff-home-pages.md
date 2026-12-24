@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The first page after sign-in for the ICE operator (a member of ICE's own staff). It shows cards with the work that waits, from requests for help to organisations.
@@ -26,7 +28,7 @@ The first page after sign-in for the ICE operator (a member of ICE's own staff).
 - Planned: while a staff member has open access to a customer's content, that card is always first.
 - An Admin Controller is the person who runs an organisation in ICE.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: business overview. Use the card layout only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854)
 

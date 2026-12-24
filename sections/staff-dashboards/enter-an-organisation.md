@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Today ICE staff pick an organisation here and open it to help with its setup. This page is temporary: the Organisations list of the staff dashboard takes its place.
@@ -32,7 +34,7 @@ Today ICE staff pick an organisation here and open it to help with its setup. Th
 - In the user menu this row stays usable during a setup, because it is the way out.
 - The page and all four ways to it go away when the staff dashboard is ready.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the profile picker next to it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 

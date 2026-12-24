@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller).
@@ -37,7 +39,7 @@ A new ninth setup step, between Zones and Invitations. Here the organisation nam
 - After a controller is named, also one who has not accepted yet, the step is completed.
 - Before Go Live, naming a controller does not ask for the password again.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Modules step, first frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282212)
 - [Modules step, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10270-282336)

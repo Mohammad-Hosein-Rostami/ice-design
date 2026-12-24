@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. The Company field lets them pick a company or add a new one in a small window.
@@ -30,12 +32,28 @@ Data Contacts are private records a person keeps about people who may not use IC
 - After that message the window stays open with the typed name. The message goes away when the name changes.
 - Capital letters and extra spaces make no difference: "ACME" and "Acme" are the same company.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Rule for long lists](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27864-444045)
 - [Rule for long lists, second note](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27862-443551)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Company field open, with "Add New Company" at the end.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-company-01-computer.png" alt="The Company field open, with 'Add New Company' at the end.">
+
+**The small window to add a new company.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-company-02-computer.png" alt="The small window to add a new company.">
+
+**The new company name is already in use.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-company-03-computer.png" alt="The new company name is already in use.">
+
+**The short message after a company is added.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-company-04-computer.png" alt="The short message after a company is added.">
 
 ---
 <sub>Our list number: ICE-01.56.14, ICE-01.56.15, ICE-01.56.15.01</sub>

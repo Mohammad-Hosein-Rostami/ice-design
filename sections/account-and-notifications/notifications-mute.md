@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 One switch that quiets everything. The text is "Mute Notifications: No pop-ups, sounds or badges. You still see every notice in the bell."

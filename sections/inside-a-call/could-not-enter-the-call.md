@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The call room does not open, or the connection ends for good. A short message says why.
@@ -51,6 +53,14 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The page could not reach the call.** (computer)
 
 <img src="../../pictures/inside-a-call/could-not-enter-the-call-02-computer.png" alt="The page could not reach the call.">
+
+**The call room did not open.** (computer)
+
+<img src="../../pictures/inside-a-call/could-not-enter-the-call-03-computer.png" alt="The call room did not open.">
+
+**The same kind of message on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/could-not-enter-the-call-04-phone.png" alt="The same kind of message on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.53.07</sub>

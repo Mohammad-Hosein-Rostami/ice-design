@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 Before setup starts, a person names the Admin Controller (who runs the organisation in ICE) and waits for them to accept. They can send the email again. The question for this is drawn; what comes after it is not.

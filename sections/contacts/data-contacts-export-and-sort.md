@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. People can download the list as a CSV file (a simple spreadsheet) and choose the order of the list.
@@ -34,7 +36,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - We plan to put sorting in the column headings, because it saves space. Does that also work for you on a phone, or do you want a separate control there?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The list, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392)
 - [Filter steps, newer copy](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-311683)

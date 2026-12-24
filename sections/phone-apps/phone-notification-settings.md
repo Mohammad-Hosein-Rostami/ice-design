@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 In the account, a person chooses which notifications they get and where. The page is drawn, but its box asks for permission from a browser. A phone app has no browser: the permission is in the phone's own settings.

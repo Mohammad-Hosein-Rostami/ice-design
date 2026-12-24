@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. Its Data Contacts page lists the contacts people keep in ICE: all of them, the new ones and the deleted ones. A contact can be deleted or brought back.

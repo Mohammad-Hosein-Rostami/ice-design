@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Nomad is a person who uses ICE without an organisation. This part is the first page they land on after signing in, the menus around it, and the page where they manage their own ICE.
@@ -31,7 +33,7 @@ A Nomad is a person who uses ICE without an organisation. This part is the first
 
 - Does a Nomad need an Admin Controller page (the page where someone runs an organisation)? Keep it: it needs its own simpler design for one person. Hide it: a Nomad manages everything from their account settings and there is one page less to draw.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Hub for a Nomad](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 - [My Hub for a Nomad, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204057)

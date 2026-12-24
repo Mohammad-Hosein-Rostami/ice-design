@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 People in ICE share contact cards. The bell tells a person about new requests and about what others did with their card.
@@ -19,6 +21,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - "Reciprocal Card Sharing Declined": "Someone scanned your QR code and chose not to share their card"
 - "Request declined 🙁": "[name] declined your request"
 - With no name: "Someone sent you their card request again", "Someone saved your card", "Your request was declined"
+- Planned: a contact card was removed from your Card Holder. One row, without a name and without a button. No final words yet
 
 ## Rules the design must follow
 
@@ -26,17 +29,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - When someone chooses not to share back, the notice gives no name.
 - A click opens New Card Requests or My Card Holder (the cards other people shared with you).
 - The rows use the shared bell row of this section.
+- The row about a removed card names nobody, as every row about a removed card.
+- The person who removes the card gets no row.
 
 ## Questions for you
 
 - Figma draws "Request declined 😐" with another face, and "Emma had decline your request". We corrected the grammar and used 🙁. Which face do you want?
 - "Reciprocal Card Sharing Declined" is long and stiff. Is there a friendlier title?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Older rows: new card request, request accepted, request declined](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: MSG-NEW-10</sub>
+<sub>Our list number: MSG-NEW-10, ICE-01.52.02.02</sub>

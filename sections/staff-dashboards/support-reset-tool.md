@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The ICE operator (a member of ICE's own staff) uses this when a person has lost the phone with their sign-in codes or can no longer open their email. After an identity check, the operator resets the second sign-in step or changes the sign-in email.
@@ -18,10 +20,17 @@ The ICE operator (a member of ICE's own staff) uses this when a person has lost 
 - Two actions: "Reset two-step sign-in" and "Change the sign-in email"
 - The window, step 1: check the person
 - The window, step 2: ticket reference and what will happen, with the date
-- The window, step 3: the operator types their own password again, then the result
 - A reset that waits, with its date and "Stop the reset"
 - Nobody found, and no actions allowed
 - The page on a phone
+- Step 1, a member of an organisation: "Which Admin Controller confirmed this person?" with a list
+- Step 1, a Nomad with a lost phone: "Send a code to the sign-in email", a field for the code the person reads out, and the box "I checked this person myself". Without the box the next step stays closed
+- Step 1, a Nomad with a lost mailbox: a code from their own app, or "I checked this person in another way"
+- Step 1, changing the email: the new address and the code sent to it come first
+- Step 2: who gets an email, that the person is signed out everywhere, and "This happens now" or "This happens on [date] unless the person signs in before"
+- Step 3: done, or the date it will run
+- Wrong or old code; "Send again" with a countdown
+- The new address is already taken: the error stands at its field
 
 ## Rules the design must follow
 
@@ -33,8 +42,12 @@ The ICE operator (a member of ICE's own staff) uses this when a person has lost 
 - A new sign-in email is always proven first with a code sent to it.
 - The operator gives a ticket reference (the number of the support request) for every action, and every action is recorded.
 - English only at launch.
+- Only the check that fits this person is shown.
+- The password window opens over this window at the first step that needs it, and again after 5 minutes. Everything typed stays.
+- Dates are in the operator's own time zone, and the zone is named.
+- If the answer got lost on the way, the page shows the waiting reset. It never starts a second one.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: Help page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976)
 - [Nearest frame: Help page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
@@ -55,4 +68,4 @@ The ICE operator (a member of ICE's own staff) uses this when a person has lost 
 <img src="../../pictures/billing-and-support/support-reset-tool-03-phone.png" alt="One support request today, from a made-up test person" width="300">
 
 ---
-<sub>Our list number: ICE-01.106.07.04</sub>
+<sub>Our list number: ICE-01.106.07.04, ICE-01.106.07.08</sub>

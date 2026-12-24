@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the month view a day has room for only a few items. A full day says how many more there are. A press on a day shows its items at the side, and an empty day says so.
@@ -27,7 +29,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - "+2 more" is only text now. Should a press on it open the day's full list?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The month view, where the third item is cut off](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [The side list of a day with events](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=590-115592)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 In the corner of every sign-in and sign-up page a person can choose the language. Figma draws only the closed button.

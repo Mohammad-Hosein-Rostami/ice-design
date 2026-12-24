@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Launch or later: not decided
 
 A tab on the page of one organisation. An ICE operator (a member of ICE's own staff) sees the payments and invoices, makes a trial longer, gives a discount or refunds an invoice.
@@ -42,7 +44,7 @@ A tab on the page of one organisation. An ICE operator (a member of ICE's own st
 - Planned: the tab stays hidden until payments start on 15 February 2027.
 - Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: business overview. Use the card layout only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136854)
 

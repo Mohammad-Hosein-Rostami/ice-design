@@ -11,6 +11,7 @@
    "title": "Email: search field",
    "what": "ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -61,6 +62,7 @@
    "title": "Email: \"Flagged only\" box",
    "what": "In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -112,6 +114,7 @@
    "title": "Email: notice in the Deleted folder",
    "what": "A notice at the top of the Deleted folder in ICE Email. It tells people how long deleted mails are kept.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -141,6 +144,7 @@
    "title": "Email: error messages",
    "what": "What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent. Most errors show as a bar above the list, the open mail or the writing form.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -155,14 +159,21 @@
     "The mail changed somewhere else: \"This item changed — refresh and try again\"",
     "Any other error: \"Something went wrong — try again\"",
     "Email is not available right now",
-    "The error bar on a phone"
+    "The error bar on a phone",
+    "Planned, at the field: a receiver who cannot get this mail: \"<name> cannot receive email from you.\"",
+    "Planned: two receivers refused, both named",
+    "Planned: the error bar above the writing form with only the general text, when the detail stands at the field"
    ],
    "rules": [
     "A field error names the field in the person's own language.",
     "What the person typed stays after an error.",
     "A person can send up to 60 mails in an hour.",
     "A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters.",
-    "The button to try again works only after the countdown ends."
+    "The button to try again works only after the countdown ends.",
+    "Planned: an error of a field shows once, at the field, and not a second time in the bar.",
+    "The names used are the ones on the page: To, Cc, Bcc, Subject, Message and Attachments. A technical name never shows.",
+    "An error without a field on the page shows only the general text in the bar.",
+    "When the person has no name any more, the name of the field is used."
    ],
    "figma": [
     {
@@ -178,7 +189,10 @@
    "pictures": [],
    "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.54.04.04"
+   ]
   },
   {
    "id": "ICE-01.54.19",
@@ -186,6 +200,7 @@
    "title": "Email: moving through a long list",
    "what": "How people reach older mails in ICE Email. Figma scrolls. Our version has Previous and Next with a page number.",
    "state": "built",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -194,11 +209,20 @@
     "End of the list",
     "The same inside a long conversation",
     "Or, if they stay: \"Previous\", \"Next\" and the page number, such as \"2 / 7\"",
-    "\"Select this page\" at the top of the list"
+    "\"Select this page\" at the top of the list",
+    "Planned, with scrolling: the box \"Select all loaded\" at the top of the list, in place of \"Select this page\"",
+    "Planned: more than 100 mails chosen and only some could be changed: a message says that some are done. No words yet",
+    "The list of drafts, which scrolls in the same way"
    ],
    "rules": [
     "Planned: more mails load while the person scrolls, as in Figma, with a loading row at the end.",
-    "\"Select this page\" selects only the mails on the page, not all mails in the folder."
+    "\"Select this page\" selects only the mails on the page, not all mails in the folder.",
+    "Planned: 30 mails load at a time, in the mail list and in the drafts.",
+    "When more mails cannot load, the loaded ones stay. A line with \"Try again\" stands at the end of the list, and nothing loads again by itself.",
+    "At the end of the list there is no loading row.",
+    "The list keeps its place when a new mail comes in or when it refreshes.",
+    "A new search, filter or folder starts at the top.",
+    "The keyboard reaches the end of the list too, and a screen reader says that more mails were loaded."
    ],
    "figma": [
     {
@@ -226,7 +250,10 @@
     }
    ],
    "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. The rules marked Planned still wait for a final yes from the product owner.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.54.04.03"
+   ]
   },
   {
    "id": "ICE-01.54.20",
@@ -234,6 +261,7 @@
    "title": "Email: dialogs while writing",
    "what": "Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away. The question on closing is already in Figma.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -285,6 +313,7 @@
    "title": "Email: delete a draft",
    "what": "In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -336,6 +365,7 @@
    "title": "Email on phones and tablets",
    "what": "ICE Email in a phone or tablet browser. The folders sit above the list. A mail opens in place of the list and takes the full width.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -379,6 +409,7 @@
    "title": "Email: empty and loading",
    "what": "What people see in ICE Email when a folder is empty, when no mail is open, and while mails load.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -423,6 +454,7 @@
    "title": "Email: short messages after an action",
    "what": "A short message (toast) in ICE Email that says an action worked.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -460,6 +492,7 @@
    "title": "Email: choosing the receivers",
    "what": "In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from a list.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -491,6 +524,7 @@
    "title": "Email: attached files",
    "what": "Files in an ICE Email, while writing and in a received mail. Each file is checked for viruses first.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -530,31 +564,36 @@
   {
    "id": "ICE-01.54.25",
    "also": [
-    "ICE-01.54.26"
+    "ICE-01.54.26",
+    "ICE-01.54.28",
+    "ICE-01.54.36"
    ],
    "slug": "email-labels",
    "title": "Email: labels",
    "what": "A person makes labels, such as \"Work\", and puts them on mails to sort them. Each label has a name and a colour.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Labels in the side column, under the folders",
-    "No labels yet",
-    "New label: name and colour",
-    "Edit a label: name and colour",
-    "This name is already used",
-    "The name is empty or too long",
-    "The highest number of labels is reached",
-    "The question before deleting a label. It says that the mails stay",
-    "Labels on a row in the mail list, also with many labels",
-    "Labels in an open mail",
-    "Choose labels for one mail",
-    "Choose labels for several mails, when only some of them have the label",
-    "List that shows only one label",
-    "That list with no mails",
-    "Labels could not load or save",
-    "The same on a phone"
+    "Side column: the heading \"Labels\" with a plus button, then a row for each label with a colour dot and its name; the list scrolls with the column",
+    "None yet: \"No labels yet\"",
+    "On a phone: one button \"Labels\" that opens the labels as a list",
+    "A long name: cut with \"...\", and shown in full on hover",
+    "New label and Edit label use one window: the name and 8 colours. The chosen colour has a tick",
+    "Texts in that window: \"You already have a label with this name\"; \"You can have up to 100 labels\"; for an empty and a too long name, no words yet",
+    "Delete question: \"Delete the label \\\"Work\\\"? Your emails stay.\"",
+    "The label was deleted meanwhile in another tab: the Edit window says so. No words yet",
+    "A row in the mail list with many labels: 2 small labels with name and colour, then \"+3\"",
+    "An open mail: all its labels under the subject, on more lines when needed",
+    "Window to choose labels: a search field, every label with a tick box, and \"New label\"",
+    "The same window for several mails: a half tick on a label that only some of them have",
+    "Too many on one mail: \"An email can have up to 20 labels\"",
+    "A label or a mail is gone while the person chooses: a short text; the other ticks stay. No words yet",
+    "The way to that window in three places: the buttons above ticked mails, the open mail, and the three-dot menu of a row",
+    "List of one label without mails: \"No emails with this label\"",
+    "Labels could not load: a line with \"Try again\" in the side column; the folders and the list keep working",
+    "A label could not be saved"
    ],
    "rules": [
     "Only the person sees their own labels. The sender and the other receivers do not.",
@@ -562,9 +601,18 @@
     "Labels go on mails, not on drafts.",
     "Deleting a label keeps the mails.",
     "A reply, and a move to Deleted and back, keep the labels.",
-    "The label filter works together with folder, search and unread.",
     "Planned: a name has 1 to 50 characters.",
-    "Planned: 8 fixed colours, up to 100 labels, up to 20 on one mail."
+    "Planned: 8 fixed colours, up to 100 labels, up to 20 on one mail.",
+    "A press on a label shows its mails from Inbox and Sent together, not from one folder. Search and the read filter work inside it.",
+    "The labels stand in the order of their names.",
+    "A colour is never the only sign: a label always shows its name, and each colour has a name for screen readers.",
+    "A half tick that is left alone changes nothing. One press gives the label to all chosen mails, the next takes it off all of them.",
+    "A row keeps its height, also with many labels.",
+    "When the label that is open is deleted, the person goes back to the Inbox.",
+    "In the list of one label, a mail that loses the label leaves the list.",
+    "Labels can be changed in Deleted and Spam too.",
+    "Opening the window does not mark a mail as read.",
+    "What the person typed or ticked stays after an error."
    ],
    "figma": [
     {
@@ -573,7 +621,8 @@
     }
    ],
    "questions": [
-    "Which 8 colours fit the ICE style?"
+    "Which 8 colours fit the ICE style?",
+    "A row in the list shows 2 labels and then \"+3\". Is 2 the right number? More labels say more. Fewer leave room for the subject."
    ],
    "pictures": [],
    "note": "The product owner decided that labels ship at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner.",
@@ -585,6 +634,7 @@
    "title": "Email: signature",
    "what": "A person writes their own closing text once. ICE puts it into every new mail.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -596,7 +646,13 @@
     "Saving failed",
     "The signature in a new mail",
     "The signature in a reply, above the older text",
-    "The same on a phone"
+    "The same on a phone",
+    "Planned: the button \"Signature\" at the top of the Email page, which opens a window",
+    "The window: a text field with bold, italic, underline, lists and links, and the two switches \"Add to new emails\" and \"Add to replies too\"",
+    "The second switch is grey while the first is off",
+    "Closing the window with changes that are not saved: a question first",
+    "The signature in a forwarded mail, above the older text",
+    "In a new mail, when the signature could not be read: \"Your signature could not be added\""
    ],
    "rules": [
     "The person sees the signature in the mail and can change or remove it before sending.",
@@ -604,7 +660,14 @@
     "At first it is empty and both switches are off.",
     "The text has a maximum length (10 KB).",
     "Planned: one signature for each person.",
-    "Planned: a person writes it in Email, not in Account Settings."
+    "Planned: a person writes it in Email, not in Account Settings.",
+    "Planned: a forwarded mail counts as a reply for the second switch.",
+    "An empty line stands above the signature in the mail, and the cursor stands above it.",
+    "A pasted picture goes away at once.",
+    "After an error the window stays open and the text stays.",
+    "A draft that is opened again does not get the signature a second time.",
+    "Opening and closing a new mail with only the signature in it asks nothing and leaves no draft.",
+    "The switch can be on while the text is empty. Then nothing is added."
    ],
    "figma": [
     {
@@ -617,7 +680,10 @@
    ],
    "pictures": [],
    "note": "The product owner decided that the signature ships at launch. The texts are not written yet. The rules marked Planned still wait for a final yes from the product owner.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.54.29"
+   ]
   },
   {
    "id": "ICE-01.54.24",
@@ -625,6 +691,7 @@
    "title": "Email: connect a Gmail or Outlook mailbox",
    "what": "A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE Email. The phone app has frames for this. The website has none.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -674,6 +741,7 @@
    "title": "Email: not allowed, or plan limit reached",
    "what": "What people see in ICE Email when their role does not allow something, or when their organisation's plan is used up.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -707,6 +775,7 @@
    "title": "Text editor: error, grey and narrow",
    "what": "The box where a person writes an ICE Email, with buttons for bold, italic, underline, lists and alignment. Other pages use the same box.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -736,6 +805,7 @@
    "title": "File upload box: refused files and loading",
    "what": "A box where people drop or choose files. It is used for the picture of a new chat group, and in School, Data Contacts, groups and calls.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -768,6 +838,7 @@
    "title": "Messages: search bar above the chats",
    "what": "Messages is the chat page of ICE. One search field sits above the chat list. It took the place of three dropdowns.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -815,6 +886,7 @@
    "title": "Messages: error messages",
    "what": "What people see in the ICE chat when something goes wrong. A red bar comes above the chat. The same bar shows in the New Message drawer and in the topics panel.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -862,6 +934,7 @@
    "title": "Messages on phones",
    "what": "The ICE chat page in a phone browser: the chat list, and one open chat with its writing field.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -892,6 +965,7 @@
    "title": "Messages: not allowed, or plan limit reached",
    "what": "What people see in the ICE chat when their role or their organisation's plan does not allow an action, such as sending, attaching a file, or making a group or topic.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -924,6 +998,7 @@
    "title": "Messages: search inside one chat",
    "what": "The magnifier at the top of an open ICE chat finds words in that chat. The search is drawn. Some states of the result list are not.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -960,6 +1035,7 @@
    "title": "Messages: lists of people, empty and loading",
    "what": "The list where a person picks people in the ICE chat: New Message, Add Member, Forward to and Share File.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1000,6 +1076,7 @@
    "title": "Messages: recording a voice message",
    "what": "A person presses the microphone in an ICE chat, records, listens and sends. Recording is drawn. Stopping, deleting and a blocked microphone are not.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1046,6 +1123,7 @@
    "title": "Messages: sending files",
    "what": "What a person sees after sending a photo, video or file in an ICE chat. Each file is checked for viruses first, which can take up to 30 seconds.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1093,6 +1171,7 @@
    "title": "Messages: shared media",
    "what": "The info drawer of an ICE chat has a list of all pictures, videos, files and audio from that chat. A person can open, share, download, print or delete them.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1140,6 +1219,7 @@
    "title": "Messages: empty row in Contact Info",
    "what": "The \"Contact Info\" drawer of an ICE chat shows a person's details. The phone number row says \"No Set\" today.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1173,6 +1253,7 @@
    "title": "\"Deleted user\" and \"Unknown person\"",
    "what": "What people see in ICE chats and emails in place of a person who closed the account or cannot be found any more.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1212,6 +1293,7 @@
    "title": "Messages: preview of a link",
    "what": "When someone sends a link in an ICE chat, a small card shows the site name, title, text and picture of that page.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1254,6 +1336,7 @@
    "title": "Messages: undo send, the missing states",
    "what": "For 2 minutes after sending, a person can take an ICE chat message back. The undo itself is drawn. Two states are not.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1298,6 +1381,7 @@
    "title": "Messages: edit and delete after 24 hours",
    "what": "In an ICE chat, a person can edit a message or delete it for everyone only for 24 hours. After that the message menu gets shorter.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1338,6 +1422,7 @@
    "title": "Messages: start from an existing group",
    "what": "The drawer \"New Group Messages\" in the ICE chat has a tab with the person's Collab Groups (groups of ICE users who work together). They pick a group, then see its topics.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1369,6 +1454,7 @@
    "title": "Messages: warnings while making a new group",
    "what": "Making a new chat group in ICE takes two steps: pick people, then give it a name and a picture. These are the warnings on the way.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1412,6 +1498,7 @@
    "title": "Messages: leave, delete or hand over a group",
    "what": "From the three-dot menu of a group chat in ICE, a member leaves the group. The owner can hand the group over to someone else, or delete it.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1458,6 +1545,7 @@
    "title": "Messages: lines that ICE writes in a group chat",
    "what": "A small grey line in the middle of a group chat that says what happened. Figma has one: \"Ava Olivia Created the Group 'Researchers'\".",
    "state": "needs-decision",
+   "origin": "partly",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1496,6 +1584,7 @@
    "title": "Groups: topics in a group chat",
    "what": "A Collab Group is a group of ICE users who work together. Inside its chat, people can open topics to keep subjects apart. Our version shows topics in their own tab.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1553,6 +1642,7 @@
    "title": "Old chat that can only be read",
    "what": "When someone leaves an organisation, some of their old chats stay readable but take no new messages. A line in place of the writing field says why.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1584,6 +1674,7 @@
    "title": "Messages: pinned chats",
    "what": "A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidden until it has a design.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1617,6 +1708,7 @@
    "title": "Messages: video and voice in the chat list",
    "what": "In the ICE chat list, the second line of a row shows the last message. For a video it shows a small picture, and for a voice message its length.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1655,6 +1747,7 @@
    "title": "Messages: Saved Messages",
    "what": "A chat with yourself in ICE. People keep notes and files there, and forward messages to it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1704,6 +1797,7 @@
    "title": "Turn off marketing messages",
    "what": "A setting where a person says they do not want marketing messages. People who chat with them then see a short alert. Figma has the alert, but no screen for the setting.",
    "state": "needs-decision",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1737,20 +1831,33 @@
    "title": "Report this person",
    "what": "A person who gets unpleasant or unwanted messages, calls or card requests can report the sender. The report goes to people who can look at it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
-    "The action \"Report this person\" in the menu of a chat, of a contact card and of a person in a call",
     "The window: choose a reason, add a few words, and send",
     "Sending, and could not send with \"Try again\"",
-    "After sending: a short thank-you, and the choice to block the person too",
-    "The person was already reported",
-    "The same on a phone"
+    "The same on a phone",
+    "Where it is: the last row in the \"more\" menu of a private chat; in the menu of another person's message, in private and group chats; a quiet text button at the end of the contact details window and of the window of a card request",
+    "Window \"Report [name]\" with the line \"Your report goes to ICE only. [name] and your organisation are not told.\"",
+    "\"What happened?\": \"Harassment or bullying\", \"Threats or violence\", \"Spam or fraud\", \"Pretending to be somebody else\", \"Something else\"",
+    "\"Tell us more\" with the hint \"Add what was said, if it helps us\", and the buttons \"Send report\" and \"Cancel\"",
+    "Sent with an empty field: the error stands at the field",
+    "After sending: \"Report [number] sent\", with a link to the request",
+    "Closing the window with typed text asks first",
+    "The other person's account is gone: the window says so, and the text stays",
+    "Too many reports: wait, with the time",
+    "My requests: the new category \"Report\""
    ],
    "rules": [
     "Planned: the button is there at launch.",
     "Planned: the reported person is not told who reported them.",
-    "Uses the shared look of the section Shared pieces."
+    "Uses the shared look of the section Shared pieces.",
+    "Everybody can use it in every chat, also in one where they can only read.",
+    "It is not there for oneself, for a line written by ICE, or for a person whose account was erased.",
+    "ICE never copies the message into the report by itself. The window says so through its hint.",
+    "\"Tell us more\" takes 5000 characters at most.",
+    "The form \"New request\" does not offer the category \"Report\"."
    ],
    "figma": [
     {
@@ -1759,11 +1866,14 @@
     }
    ],
    "questions": [
-    "Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer."
+    "Do the five reasons fit? A shorter list is quicker to answer."
    ],
    "pictures": [],
-   "note": "The texts are not written yet; please suggest them. Open for the product owner: does a report go to the organisation's Admin Controller, to ICE, or to both?",
-   "size": "full"
+   "note": "Decided: the report goes to ICE only, never to the organisation. The texts are our plan. Ideas that are not planned yet: reporting a person inside a call, and blocking the person right after the report.",
+   "size": "full",
+   "also": [
+    "ICE-01.63.36"
+   ]
   },
   {
    "id": "ICE-01.55.20",
@@ -1774,6 +1884,7 @@
    "size": "small",
    "kind": "detail",
    "state": "not-built",
+   "origin": "none",
    "need": "choose",
    "launch": false,
    "draw": [

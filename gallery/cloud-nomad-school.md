@@ -4,6 +4,8 @@
 
 ## [First page and menus for a Nomad](../sections/cloud-nomad-school/nomad-first-page-and-menus.md)
 
+**🟠 Not from Figma: our own design**
+
 **My Hub of a Nomad today, with the Nomad Member pop-up open** (computer)
 
 <img src="../pictures/cloud-nomad-school/nomad-first-page-and-menus-01-computer.png" alt="My Hub of a Nomad today, with the Nomad Member pop-up open">

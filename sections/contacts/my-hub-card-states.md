@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 My Hub is the home page after sign-in. It shows a card for each zone (an area of ICE, such as Collaboration), and inside Collaboration a card for each kind of activity. These are the moments that Figma does not show.
@@ -46,7 +48,7 @@ My Hub is the home page after sign-in. It shows a card for each zone (an area of
 - The activity rows have two buttons for the same thing in Figma: Clear and an x. Which one stays? Clear is easier to understand. The x takes less space.
 - Your six desktop frames of My Hub differ. Which one is final? Or choose for each point: a Back button, or a path at the top (My Hub > Collaboration); cards in an even grid, or in columns with different heights; an icon that makes a card bigger, on every card or not at all; and is the empty card with the word "Example" a real state or only a sample?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Activity cards, nearest frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1742-93119)
 - [Zone cards, nearest frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)

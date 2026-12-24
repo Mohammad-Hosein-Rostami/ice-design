@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people read under the fields when something is missing or wrong at sign-up, in an invitation or in a nomination. Figma has only a written list of names of errors.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-up%3A%20messages%20on%20the%20forms&part=Sign-up%3A%20messages%20on%20the%20forms)
 
-> The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists.
+> The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
 

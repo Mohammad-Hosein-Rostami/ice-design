@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The Help & Support page. A person reads common questions, or types a question and gets an answer from ICE's help articles.
@@ -34,7 +36,7 @@ The Help & Support page. A person reads common questions, or types a question an
 - English only at launch.
 - Loading, empty and "could not load" follow the parts with those names in the section "Shared pieces: one look for every small thing".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Help Center](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976)
 - [Help Center, question and answer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
@@ -78,4 +80,4 @@ The Help & Support page. A person reads common questions, or types a question an
 <img src="../../pictures/portal-and-help/help-page-08-phone.png" alt="An answer on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.22.07, ICE-01.20.03</sub>
+<sub>Our list number: ICE-01.22.07, ICE-01.20.03, ICE-01.99.24</sub>

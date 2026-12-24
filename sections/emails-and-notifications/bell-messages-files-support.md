@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The bell tells a person that something new arrived: a chat message, an email inside ICE, or a reply from ICE support. A click opens it.
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should the row for an email say who sent it? Today it does not.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Older row: New message received, one message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6121-209776)
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)

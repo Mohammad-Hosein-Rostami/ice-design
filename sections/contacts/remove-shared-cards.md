@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 After somebody accepted your card, you can take it back out of their card holder (the cards other people shared with them). The button is on the accepted request, in the list of sent requests.
@@ -18,12 +20,16 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - The question before it
 - Working, and could not be removed
 - Short message after: "Shared Cards Removed"
+- The question with the new text: your card leaves their card holder and they are told; if you have their card, it leaves your card holder too
 
 ## Rules the design must follow
 
 - The button shows only when the cards can still be taken back.
 - Our question: "Remove these shared cards from the recipient’s holder?" with "Delete" and "Cancel".
 - Figma's question: "Are you sure you want to Remove your Contact Card from 'James Baker' Contact Card Holder?" with "No" and "Yes".
+- Taking back a card removes both copies: your card leaves their card holder and, if you have their card, it leaves yours.
+- The same sentences are used on the Contact Cards page of Management Information.
+- The other person took the cards out first: the window closes, the list is right and no error stays.
 
 ## Questions for you
 
@@ -43,5 +49,13 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 <img src="../../pictures/contacts/remove-shared-cards-02-computer.png" alt="The question before your shared cards are taken back.">
 
+**The short message after your shared cards are taken back.** (computer)
+
+<img src="../../pictures/contacts/remove-shared-cards-03-computer.png" alt="The short message after your shared cards are taken back.">
+
+**Your shared cards could not be taken back.** (computer)
+
+<img src="../../pictures/contacts/remove-shared-cards-04-computer.png" alt="Your shared cards could not be taken back.">
+
 ---
-<sub>Our list number: ICE-01.52.24</sub>
+<sub>Our list number: ICE-01.52.24, ICE-01.52.02.02</sub>

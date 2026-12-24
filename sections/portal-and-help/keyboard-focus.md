@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 When a person moves through ICE with the Tab key, a clear outline shows which button or tile they are on.
@@ -26,7 +28,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The outline shows for the keyboard only, not after a mouse click.
 - Today it is a solid blue line, 2 px wide.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Button rules](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657)
 - [Header parts](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A Collab Group is a group of ICE users who work together. People join after an invitation. Whoever sent one can take it back while it has no answer yet.
@@ -29,7 +31,7 @@ A Collab Group is a group of ICE users who work together. People join after an i
 - Only people from the card holder (the cards other people shared with you) can be invited.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Collaboration Groups, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)
 - [Invitations list, for the invited person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=18043-452802)

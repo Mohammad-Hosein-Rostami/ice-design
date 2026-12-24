@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · After launch
 
 The phone apps mention the terms and the privacy policy when someone creates an account and when a call is recorded. These words should become links that open the page with the full text.

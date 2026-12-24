@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A short message (a toast) tells the person that something was saved, sent or answered. Almost all School forms say nothing today.

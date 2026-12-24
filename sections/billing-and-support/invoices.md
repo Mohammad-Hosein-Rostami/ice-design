@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 The billing page lists the invoices of an organisation. The person who handles billing opens one to see the details, downloads it as a PDF, or exports the list.
@@ -31,7 +33,7 @@ The billing page lists the invoices of an organisation. The person who handles b
 - Invoices stay hidden until payments start on 15 February 2027.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: list of invoices](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138098)
 - [Early concept: one invoice](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138134)

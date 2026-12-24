@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in the ICE chat when something goes wrong. A red bar comes above the chat. The same bar shows in the New Message drawer and in the topics panel.
@@ -39,7 +41,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - What should the two buttons in the bar say? We suggest "Try again" and "Sign in".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 - [All states of a chat row, with one for failed to send](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)

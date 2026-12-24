@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Changing or removing the profile picture first shows a warning, because the picture on the person's Primary Card (their main contact card) changes too. A file that does not fit is refused.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A small box that appears for a moment and tells a person what happened: done, warning, failed or for information. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 When an ICE operator helps someone who lost their phone or their mailbox, the person gets an email at each step. There is no page of its own: an Admin Controller (the person who runs an organisation in ICE) confirms directly to the operator.

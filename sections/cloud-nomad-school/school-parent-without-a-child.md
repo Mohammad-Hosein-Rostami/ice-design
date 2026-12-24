@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A parent opens School before the school has linked them to their child.
@@ -21,7 +23,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - A parent sees only their own children.
 - What this page says is decided when the School work starts.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Hub of a parent](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7190-371153)
 

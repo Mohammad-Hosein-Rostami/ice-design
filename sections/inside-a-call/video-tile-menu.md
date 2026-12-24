@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Each person's video has a small menu behind three dots. You can pin the person for yourself, open the video full screen, or choose how it fills the frame. A host also finds mute and remove here.
@@ -30,8 +32,13 @@ Each person's video has a small menu behind three dots. You can pin the person f
 - The host's spotlight, which changes the view for everyone, is a different action and must look different.
 - A click on a video pins it. A double click opens it full screen.
 - Videos narrower than 220 pixels have no buttons on them.
+- A pin stays when the person loses the connection and comes back.
+- A pin makes room for a shared screen and comes back after it.
+- A video that was unpinned during a shared screen stays unpinned.
+- When the pinned person leaves for good, no empty big video stays.
+- A pin ends with the call.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the menu on a person, with "Send Email", "Mute" and "Remove from Meeting"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22045-411730)
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
@@ -40,4 +47,4 @@ Each person's video has a small menu behind three dots. You can pin the person f
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.22.02.15, ICE-01.53.28</sub>
+<sub>Our list number: ICE-01.22.02.15, ICE-01.53.28, ICE-01.53.53</sub>

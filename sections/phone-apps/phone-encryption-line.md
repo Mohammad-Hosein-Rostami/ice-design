@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 Today a line about end-to-end encryption stands at the top of a chat on iPhone, and on the calls pages of both apps. The line goes away on phones, as on the website.
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should the place stay empty, or should something else stand there?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the section with the phone's calls. We did not check which frame has the line](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=19591-34629)
 

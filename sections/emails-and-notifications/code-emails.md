@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A person asks for something that needs a check, and ICE sends a 6-digit code. They read the code in the email and type it in ICE. Today these three emails are plain text with no design.
@@ -26,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - They use the shared email card, the first part of this section.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 - [Nearest frame: new password email](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-224023)

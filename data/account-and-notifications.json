@@ -8,6 +8,7 @@
    "title": "Extra rows in the account menu",
    "what": "Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only an ICE operator (the account of ICE's own staff) sees the other two.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -55,6 +56,7 @@
    "title": "Refresh buttons in the page headers",
    "what": "Security, Billings and Plans, Connections, Support requests and Support desk each have a Refresh button beside the page title. Figma has no such button.",
    "state": "built",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -112,6 +114,7 @@
    "title": "Account Settings and Billing: loading and could not load",
    "what": "What Account Settings and Billings and Plans show while they load, and when they could not load. Figma draws only the filled form.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -154,19 +157,21 @@
      "device": "computer"
     }
    ],
-   "note": "The message at the Country field is planned, not built. No picture exists.",
+   "note": "The message at the Country field is planned, not built.",
    "size": "small",
    "kind": "state"
   },
   {
    "id": "ICE-01.18.03",
    "also": [
-    "ICE-01.07.16"
+    "ICE-01.07.16",
+    "ICE-01.61.08.03"
    ],
    "slug": "phone-change-code",
    "title": "Change your phone number: the code window",
    "what": "When a person changes their phone number and saves, this window asks for a 6-digit code before the new number counts. The same window opens in the drawer where an Admin Controller (the person who runs an organisation) edits their own details.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -179,7 +184,8 @@
     "Too many tries: \"Too many attempts. Try again later.\"",
     "Waiting before a new code can be sent",
     "Toast: \"New code sent\"",
-    "The same window over the edit drawer"
+    "The same window over the edit drawer",
+    "Too many tries, with the time, under the code: \"Too many attempts. Try again in [time].\""
    ],
    "rules": [
     "The code goes to the person's own email address for now; text messages come later.",
@@ -230,12 +236,14 @@
    "title": "Remove your phone number",
    "what": "When a person clears their phone number, this window asks for their current password before the number is removed.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
     "Asks for the password: \"Remove your phone number?\", \"You will no longer be able to sign in with this number. Enter your password to remove it.\", field \"Password\", buttons \"Cancel\" and \"Remove\"",
     "Wrong password: \"This password is wrong, so your number was not removed. Check it and try again.\"",
-    "The window on a phone"
+    "The window on a phone",
+    "Too many tries, under the password: \"Too many attempts. Try again in [time].\""
    ],
    "rules": [
     "Removing a number always needs the current password.",
@@ -263,7 +271,10 @@
    ],
    "note": "The product owner chose this on purpose: removing a number asks for the password. The window is ours; Figma has none.",
    "size": "small",
-   "kind": "question"
+   "kind": "question",
+   "also": [
+    "ICE-01.61.08.03"
+   ]
   },
   {
    "id": "ICE-01.18.05",
@@ -274,6 +285,7 @@
    "title": "Time zone in Account Settings",
    "what": "A person picks their time zone here. It is a list like Language, on its own row under Post code and Language.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -330,6 +342,7 @@
    "title": "Download my data",
    "what": "A person asks for a copy of everything ICE holds about them. ICE prepares one file, sends an email when it is ready, and the person downloads it from a page.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -371,12 +384,14 @@
     "ICE-01.07.15",
     "ICE-01.07.58",
     "ICE-01.07.58.02",
-    "ICE-01.99.10"
+    "ICE-01.99.10",
+    "ICE-01.61.08.03"
    ],
    "slug": "delete-account-password",
    "title": "Delete your account: the password field",
    "what": "The last window before an account is closed now also asks for the current password. Figma draws this window without it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -386,7 +401,8 @@
     "Refused, above the password field: \"Your account can't be deleted yet\", \"You are the last Admin Controller or Authorised Person of an organisation. Give this role to someone else first, then delete your account.\"",
     "Goodbye page: \"We're sad to see you are leaving ICE 💔\", \"ICE support can restore your account within 30 days; after that, all your data is permanently removed. If you ever want to return, we'd love to have you back!\"",
     "Goodbye page with the exact date the account will be erased, in place of \"30 days\"",
-    "The window on a phone, with the full button text"
+    "The window on a phone, with the full button text",
+    "Too many tries, with the time, under the password: \"Too many attempts. Try again in [time].\""
    ],
    "rules": [
     "Closing an account always needs the current password.",
@@ -449,6 +465,7 @@
    "title": "My Memberships: several organisations side by side",
    "what": "My Memberships shows where a person belongs, as a small tree. When they belong to several organisations in one ecosystem (Innovation, School and so on), we show the organisations next to each other. Figma draws one organisation per ecosystem.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -512,6 +529,7 @@
    "title": "My Memberships: suspended card and Zone Control card",
    "what": "Two cards Figma does not have. One shows that a membership is suspended. The other is for a Zone Controller, the person who runs one zone of an organisation.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -559,6 +577,7 @@
    "title": "My Memberships: loading, empty and could not load",
    "what": "What My Memberships shows while it loads, when there is nothing to show, and when it could not load.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -606,6 +625,7 @@
    "title": "Upgrade Plan window",
    "what": "The window where an organisation picks a bigger plan. Figma has only the buttons that open it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": false,
    "draw": [
@@ -644,7 +664,7 @@
      "device": "computer"
     }
    ],
-   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists. Built today: the plans stand under each other as radio buttons (round buttons), each with its price; there is no list that opens.",
+   "note": "Built with sample content only and hidden at launch, so it can wait. Built today: the plans stand under each other as radio buttons (round buttons), each with its price; there is no list that opens.",
    "size": "full"
   },
   {
@@ -656,6 +676,7 @@
    "title": "Notifications tab: the Mute row",
    "what": "One switch that quiets everything. The text is \"Mute Notifications: No pop-ups, sounds or badges. You still see every notice in the bell.\"",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -718,6 +739,7 @@
    "title": "Notifications tab: loading and could not load",
    "what": "What the Notifications tab shows while it loads and when it could not load.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -758,6 +780,7 @@
    "title": "Notifications tab: saved, reset and blocked browser",
    "what": "The small messages of the Notifications tab: after saving, after going back to the first settings, and when the browser cannot show notifications.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -792,7 +815,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the switches are locked while they are being saved. More pictures of this part are coming.",
    "size": "small",
    "kind": "message"
   },
@@ -802,6 +825,7 @@
    "title": "Connections: apps with access",
    "what": "A list of the apps a person has allowed to use their ICE account. They can remove any of them.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -858,6 +882,7 @@
    "title": "Reset your password while signed in",
    "what": "From the Security page a person who forgot their password can set a new one: ask for a code, type the code, choose a new password. Figma has no frame for the last step.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -935,6 +960,7 @@
    "title": "Security: the Sign-in card",
    "what": "A card that tells a person how they sign in: their email and whether it is verified, when the password last changed, and how sign-in codes reach them.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -985,6 +1011,7 @@
    "title": "Security: password fields and their messages",
    "what": "A person changes their password on the Security page. The rules tick while they type, and a line says what is wrong.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1058,6 +1085,7 @@
    "title": "Two-step sign-in: set up and turn off",
    "what": "A person adds an authenticator app (an app on their phone that makes sign-in codes), saves backup codes, and can turn it off again.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1138,6 +1166,7 @@
    "title": "Recent Devices: sign out",
    "what": "The Recent Devices table has a new last column where a person signs out one device. One button signs out all the others.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1191,6 +1220,7 @@
    "title": "Sign-in history",
    "what": "A table on the Security page with the latest sign-ins to the account, so a person can spot one that was not theirs.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1237,12 +1267,14 @@
    "id": "ICE-01.18.21",
    "also": [
     "ICE-01.22.13",
-    "ICE-01.61.04"
+    "ICE-01.61.04",
+    "ICE-01.61.08.03"
    ],
    "slug": "support-requests",
    "title": "Help: support requests",
    "what": "A person asks ICE for help, sees all their requests in a list, and reads and answers each one as a conversation. The page Support requests has a card that starts a new request.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1262,7 +1294,8 @@
     "Request not found: \"This request was not found. Refresh the list.\"",
     "Could not load: \"Support is not available right now. Try again later.\" with the button \"Try again\"",
     "Too many requests: wait and try again",
-    "The list and a conversation on a phone"
+    "The list and a conversation on a phone",
+    "Too many requests or replies, with the time: \"Too many attempts. Try again in [time].\" The typed text stays"
    ],
    "rules": [
     "Every person can send a request.",
@@ -1332,6 +1365,7 @@
    "title": "Bell: loading, empty, could not load and more",
    "what": "The states of the notification list that opens from the bell. Figma draws only the full list.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1399,18 +1433,21 @@
      "device": "computer"
     }
    ],
-   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: \"All\", \"Innovation\", \"School\" and \"Health\".",
+   "note": "Try again and the always-there See all are planned, not built yet. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: \"All\", \"Innovation\", \"School\" and \"Health\".",
    "size": "full"
   },
   {
    "id": "ICE-01.18.24",
    "also": [
-    "ICE-01.08.01"
+    "ICE-01.08.01",
+    "ICE-01.08.01.02",
+    "ICE-01.08.01.03"
    ],
    "slug": "all-notifications-page",
    "title": "All notifications page",
    "what": "See all in the bell opens a full page with every notification.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1421,7 +1458,9 @@
     "No unread notifications",
     "Could not load, with Try again",
     "Load more",
-    "The page on a phone"
+    "The page on a phone",
+    "The whole page with its heading, inside the normal header and side menu",
+    "A new notification arrives while the page is open"
    ],
    "rules": [
     "It has the same rows as the bell.",
@@ -1429,7 +1468,14 @@
     "It has tabs for the person's own ecosystems (Innovation, School and so on).",
     "It loads 20 notifications at a time.",
     "There is no search and there are no drop-down filters.",
-    "It uses the same loading, empty and error looks as the bell."
+    "It uses the same loading, empty and error looks as the bell.",
+    "The choice between All and Unread belongs to this page only. The bell always shows all.",
+    "With Unread chosen, a notification that was read leaves the list the next time the list opens.",
+    "Leaving the page sets the choice back to All.",
+    "A notification deleted in the bell is gone here too, and the bell's number follows what happens here.",
+    "\"See all\" closes the bell and opens this page with the ECOSystem tab that was open in the bell.",
+    "Innovation, School and Nomad each have this page. In School it also opens before the school is live.",
+    "From a page that belongs to no ECOSystem, such as Account Settings, \"See all\" opens the page of the profile the person is using."
    ],
    "figma": [
     {
@@ -1452,6 +1498,7 @@
    "title": "Mini sidebar: a member type you do not have",
    "what": "The Member button in the mini sidebar opens a small menu with the member types: Nomad (a person with no organisation), Staff and Sponsored. Types the person does not have are grey.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1501,10 +1548,11 @@
    "title": "My Sidebar could not load",
    "what": "My Sidebar is the menu a person arranges themselves. When it cannot load, they get the normal menu and no message.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
-    "Could not load, with Try again"
+    "Text, one line above the normal menu: \"Your sidebar could not be loaded\", with \"Try again\""
    ],
    "rules": [
     "The person can always move around: the normal menu shows instead.",
@@ -1535,18 +1583,26 @@
    ],
    "note": "Only the fall back to the normal menu is built. The message with Try again is planned.",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.62.04.02"
+   ]
   },
   {
    "id": "ICE-01.18.27",
    "also": [
     "ICE-01.07.21.01",
-    "ICE-01.07.21"
+    "ICE-01.07.21",
+    "ICE-01.07.21.04",
+    "ICE-01.07.21.05",
+    "ICE-01.07.21.06",
+    "ICE-01.07.21.07"
    ],
    "slug": "account-and-help-on-phone",
    "title": "Account pages and Help on a phone",
    "what": "All account pages and the Help page on a phone screen, in the browser. Figma has only the phone app, which is a different product.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1558,13 +1614,32 @@
     "Connections",
     "Security, with its tables",
     "Help",
-    "Support requests"
+    "Support requests",
+    "Account header on a phone: long name, long title and long role over more lines, organisation names over two lines at most",
+    "Security tables on a phone: each row is a block; its first value stands on top, every other value beside its heading, and the row's button has the full width",
+    "Support requests on a phone in the same form, with the status and \"Last update\" on the screen",
+    "Invoices on a phone in the same form, with \"Download\" on the screen",
+    "The same form while loading, empty and could not load",
+    "My Memberships on a phone: the ECOSystem cards stand under each other; a press opens the organisations with their roles right under the card, a second press closes it",
+    "My Memberships with one, two and three ECOSystems",
+    "My Memberships with three organisations that have long names",
+    "My Memberships: a suspended membership, loading, empty, and could not load",
+    "Account on a phone: first the list of account pages, with Help as one row of it",
+    "The way back: from an account page to the list, and from one support request to the list of requests"
    ],
    "rules": [
     "It works on screens as narrow as 360 pixels.",
     "No text or button is cut off, and nothing scrolls sideways.",
     "English comes first; Arabic, mirrored, comes later.",
-    "Dark mode is part of the launch."
+    "Dark mode is part of the launch.",
+    "\"Sign out\" is always on the screen, on a phone and on a tablet (768 px wide).",
+    "Organisation names take two lines at most. Titles and roles are never cut.",
+    "The small credit for the location picture can be pressed easily: at least 24 px high.",
+    "Planned: one narrow form for every account table, used on screens under 600 px. Wider screens keep today's tables.",
+    "Planned: this list is used on screens under 900 px. Wider screens keep today's tree.",
+    "Planned: the chosen card stays in its place. It does not move to the middle as on a wide screen.",
+    "Planned: the list has the same pages as the side menu on a wide screen. A page a person may not open is missing in both.",
+    "Planned: on wider screens Account still opens Account Settings directly."
    ],
    "figma": [
     {
@@ -1647,6 +1722,7 @@
    "title": "Bell on a phone",
    "what": "The notification list on a phone screen, in the browser.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1671,7 +1747,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The phone app frame has parts we no longer use, such as Go To and Clear. No picture exists.",
+   "note": "The phone app frame has parts we no longer use, such as Go To and Clear.",
    "size": "full"
   },
   {
@@ -1680,6 +1756,7 @@
    "title": "My Memberships without School",
    "what": "Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.",
    "state": "built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1716,6 +1793,7 @@
    "title": "Bell: which version is current",
    "what": "Figma has more than one version of the notification list that opens from the bell. We need to know which one to follow.",
    "state": "built",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1748,7 +1826,7 @@
      "device": "computer"
     }
    ],
-   "note": "Our bell matches version 1. No picture exists.",
+   "note": "Our bell matches version 1.",
    "size": "small",
    "kind": "detail"
   },
@@ -1758,6 +1836,7 @@
    "title": "Phone number: the country code list",
    "what": "The list of country codes in the phone field. Near the bottom of the screen it opens upward. Figma has only the closed field.",
    "state": "built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1821,6 +1900,7 @@
    "title": "Account Settings: saved, half saved and city messages",
    "what": "The messages after a person saves Account Settings. When one field could not be saved, only that field is marked. A city needs a country first.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1875,6 +1955,7 @@
    "title": "Profile picture: warning, done and refused file",
    "what": "Changing or removing the profile picture first shows a warning, because the picture on the person's Primary Card (their main contact card) changes too. A file that does not fit is refused.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1943,6 +2024,7 @@
    "title": "Account cards that are not ready yet",
    "what": "Some cards in Figma have nothing real behind them yet: payment cards, connected email and social accounts, and API keys (keys that let other software use ICE). They are hidden at launch.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1996,6 +2078,7 @@
    "title": "Connections: messages of email accounts",
    "what": "On Connections a person adds their own email accounts to ICE and picks a default one. These are the small windows, empty lines and toasts around that card.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": false,
    "draw": [
@@ -2055,6 +2138,7 @@
    "title": "Connections: messages of connected and social accounts",
    "what": "On Connections a person links other services, such as a calendar service, and their social profiles. These are the small windows, errors and toasts of the two cards.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": false,
    "draw": [
@@ -2121,28 +2205,34 @@
    "title": "Change the email you sign in with",
    "what": "A person changes the email address they sign in with. They ask in Account Settings, then confirm from an email sent to the new address.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
-   "launch": null,
+   "launch": true,
    "draw": [
     "Account Settings: email field with Change",
     "Window: new address and current password",
     "Window: wrong password",
     "Window: not a valid address, or the same address",
     "Window: too many tries, with the time to wait",
-    "Message: check your new address",
     "Page from the email: \"Change your sign-in email to ...?\" with one button",
     "Page: done, sign in again",
     "Page: link already used or ended",
     "Email to the new address",
-    "Email to the old address",
-    "All of these on a phone"
+    "All of these on a phone",
+    "Message after sending: open the link we sent to [new address]; the old address keeps working until then; afterwards you sign in again",
+    "Page from the email: the address was taken by somebody else in the meantime, so nothing was changed",
+    "Email to the old address, after the change: \"Your sign-in email was changed\", with what to do if it was not you"
    ],
    "rules": [
     "The old address keeps working, and stays on the screen, until the new one is confirmed.",
     "Opening the link changes nothing; only the button does.",
     "After the change the person is signed out everywhere and signs in with the new address.",
     "The person always gets the same \"check your new address\" message.",
-    "The email to one address never shows the other address in full."
+    "The email to one address never shows the other address in full.",
+    "Other changes on Account Settings that are not saved yet stay as they are while this window is used.",
+    "Closing the window empties the password field.",
+    "The wrong password message stands under the password field; a bad address or the same address stands under the address field.",
+    "The page from the email also works when the person is signed out, or signed in as somebody else."
    ],
    "figma": [
     {
@@ -2166,8 +2256,13 @@
      "device": "computer"
     }
    ],
-   "note": "That people may change their address is our plan, not yet confirmed. Whether it is ready for launch is not decided. The words are not written yet; the lines above are our suggestion.",
-   "size": "full"
+   "note": "The words are not written yet; the lines above are our suggestion.",
+   "size": "full",
+   "also": [
+    "ICE-01.07.06.03",
+    "ICE-01.07.06.04",
+    "ICE-01.07.06.05"
+   ]
   },
   {
    "id": "ICE-01.07.08",
@@ -2175,6 +2270,7 @@
    "title": "API keys",
    "what": "An API key lets other software use ICE for a person. On the Security page they make a key, copy it once and can end it.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [

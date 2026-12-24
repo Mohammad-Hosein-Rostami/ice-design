@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A person picks their time zone here. It is a list like Language, on its own row under Post code and Language.
@@ -25,7 +27,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - It takes half the width on a computer and the full width on a phone.
 - The list is long, so it scrolls.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Account Settings, which has no such row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 

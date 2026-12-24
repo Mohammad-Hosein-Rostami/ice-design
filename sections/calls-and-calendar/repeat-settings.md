@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The fields for a repeating event: how often, in which time zone and until when. You can also skip or move one date.
@@ -29,7 +31,7 @@ The fields for a repeating event: how often, in which time zone and until when. 
 - A title has at most 200 characters, and an event lasts at most 31 days.
 - The time zone and the rhythm cannot change once single dates have their own changes.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 

@@ -8,6 +8,7 @@
    "title": "My Card: what other people can see",
    "what": "My Card is a person's own contact card in ICE. The Settings tab of the card form lets them choose which details other people get when the card is shared. The tab itself is drawn; only the states below are not.",
    "state": "built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -41,6 +42,21 @@
      "src": "pictures/contacts/my-card-sharing-settings-01-computer.png",
      "caption": "The Settings tab of a contact card, with a switch for each detail other people may see.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-sharing-settings-02-computer.png",
+     "caption": "The Settings tab with \"Ask Permissions\" switched the other way.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-sharing-settings-03-computer.png",
+     "caption": "The sharing settings could not be saved: a red message stays above the button.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-sharing-settings-04-computer.png",
+     "caption": "The sharing switches a new card starts with, as the last step of adding it.",
+     "device": "computer"
     }
    ],
    "note": "Built from the two frames linked here, so the tab needs no new drawing. The rules marked Planned still wait for a final yes from the product owner.",
@@ -52,6 +68,7 @@
    "title": "Remove a card from your holder, and the notice to its owner",
    "what": "A card holder is the place where a person keeps the cards other people shared with them. Removing one takes two windows in a row: first an information window, then a second question. After that, the card's owner gets a notice.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -59,14 +76,22 @@
     "Second window: the last question, with the new text",
     "Removing, and could not remove",
     "Short message after: \"'<Name>' Deleted from Your Contact Card Holder\"",
-    "The notice the card's owner gets"
+    "The notice the card's owner gets",
+    "First window, new text: the card leaves your card holder; if they have your card, it leaves theirs too, and they are told. Nothing about personal data and nothing to agree to",
+    "Second window, with the same two facts",
+    "The other person removed the cards first, or deleted the card: the window closes and no error stays on the page"
    ],
    "rules": [
-    "Planned: removing a card deletes only the remover's own copy. The text must say exactly that.",
     "Planned: the other person gets a notice only. There is no \"I Agree\" button.",
     "First window today: title \"Delete '<Name>'\", lines \"'<Name>' will be Deleted from Your Contact Card Holder\", \"'<Name>' will be notified\" and \"Your Contact Card will also be Removed from '<Name>' Contact Card Holder\", then a long paragraph about personal data, and the button \"Delete Contact Card\".",
     "Second window today: \"Are you sure you want to Delete '<Name>' Contact Card from your Contact Card Holder?\"",
-    "Planned: in the new text, the line about the other person's holder and the paragraph about personal data go away."
+    "In the new text, the long paragraph about personal data goes away.",
+    "Removing a card removes both copies: their card leaves your card holder and, if they have your card, your card leaves theirs.",
+    "Often the other person does not have your card, because sharing can go one way. The sentence must be true in both cases.",
+    "The windows speak of this one card only. Other cards the two people shared stay.",
+    "The layout and the buttons stay as you drew them. Only the sentences change.",
+    "After the delete, the card is gone from every list of the person at once.",
+    "Every notice about a removed card names nobody."
    ],
    "figma": [
     {
@@ -99,9 +124,10 @@
     "Are two windows in a row still needed? One window is quicker. Two make a mistake less likely."
    ],
    "pictures": [],
-   "note": "Removing with the two windows is built, with the old text. The new text and the notice are not built. The rules marked Planned still wait for a final yes from the product owner.",
+   "note": "Removing with the two windows is built, with the old text. The new text and the notice are not built. Decided: both copies go. Our choice so far: the other person gets a notice only.",
    "also": [
-    "ICE-01.52.02"
+    "ICE-01.52.02",
+    "ICE-01.52.02.02"
    ],
    "size": "small",
    "kind": "question"
@@ -116,6 +142,7 @@
    "title": "QR code messages, and \"saved your card\" in the bell",
    "what": "People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card. When it works, the owner of the code gets a line in the bell.",
    "state": "built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -171,7 +198,18 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/qr-scan-messages-01-phone.png",
+     "caption": "After a good scan, the question whether to share your own card back.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/qr-scan-messages-02-phone.png",
+     "caption": "Scanning a QR code that has expired.",
+     "device": "phone"
+    }
+   ],
    "note": "The product owner chose this on purpose: a code ends after 24 hours, only the person who scans gets the card, and each problem has a clear message. Already connected, too old and not found are drawn, so they need only a phone version. The bell line is built. The \"your own code\" and \"make a card first\" messages are not built yet; their texts are our own. The rules marked Planned still wait for a final yes from the product owner.",
    "size": "small",
    "kind": "message"
@@ -182,6 +220,7 @@
    "title": "Business card scan is not available",
    "what": "People can take a photo of a paper business card, and ICE reads the details from it. This part is what they see when that service is not ready.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -238,6 +277,7 @@
    "title": "ICE Contacts lists: loading, error and nothing found",
    "what": "ICE Contacts is where people find other ICE users and keep the cards they shared. These states take the place of the people list, the card holder and the card requests while they load, when they fail, and when a search finds nobody.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -308,6 +348,11 @@
      "src": "pictures/contacts/contacts-list-loading-and-no-results-03-computer.png",
      "caption": "A search in ICE Contacts that finds nobody.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-list-loading-and-no-results-04-phone.png",
+     "caption": "ICE Contacts on a phone for somebody without access.",
+     "device": "phone"
     }
    ],
    "note": "Please do not draw the first-use empty pages again: they are in Figma, and we will build them from the linked frames. Today those pages, and a search that finds nobody, all show one general box: \"There isn't any data to show\". Loading and error are built.",
@@ -324,6 +369,7 @@
    "title": "A colleague's card before they share it",
    "what": "ICE Contacts will also list people from a person's own organisations who have not shared their card yet. This part is the row in the list and the window that opens from it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -358,6 +404,7 @@
    "title": "Data Contacts: the Role field",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. The Role field is where they pick that person's job. Figma lets people make their own roles. Our version has a fixed list.",
    "state": "built",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -400,7 +447,13 @@
    "questions": [
     "We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-role-field-01-computer.png",
+     "caption": "The form of a person in Data Contacts, with the Role field closed.",
+     "device": "computer"
+    }
+   ],
    "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner). Built today: the role list still ends with \"Customise Role\", which opens windows to add, edit and delete own roles.",
    "size": "full"
   },
@@ -410,6 +463,7 @@
    "title": "Data Contacts: filter panel",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. The filter panel slides in from the side and narrows the list.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -463,7 +517,28 @@
    "questions": [
     "Figma has two versions of the Data Contacts list and its filters. Which one is current? A: the older one. B: the newer copy; the columns and the menu with the totals may then change. We follow the newer copy until you say otherwise."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-filters-01-computer.png",
+     "caption": "The filter panel of Data Contacts with nothing chosen.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-filters-02-computer.png",
+     "caption": "The filter panel with choices made.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-filters-03-computer.png",
+     "caption": "Data Contacts with filters on.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-filters-04-phone.png",
+     "caption": "The filter panel on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "The panel is built. The location filter and the list of real roles are not built yet. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.56.05.02",
@@ -478,6 +553,7 @@
    "title": "Data Contacts: export button and sorting",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. People can download the list as a CSV file (a simple spreadsheet) and choose the order of the list.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -534,6 +610,7 @@
    "title": "Data Contacts: error, no access, wait and offline",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. These states take the place of the list when it cannot be shown.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -603,6 +680,7 @@
    "title": "Card holder: a sharing change was not saved",
    "what": "In the card holder (the cards other people shared with you), a person can change what each contact sees of their own card. This is the message when that change could not be saved.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -649,6 +727,7 @@
    "title": "Contacts pages and windows on a phone",
    "what": "The ICE Contacts and Data Contacts pages and their windows, such as the card details and the card form, opened in a phone browser or a narrow window.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -721,6 +800,7 @@
    "title": "Contacts notifications panel",
    "what": "A panel in ICE Contacts that lists news about cards, such as a new card request or an accepted one. It opens from the Notifications button on the card requests page.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -738,7 +818,8 @@
    "rules": [
     "Opening a request marks it as seen.",
     "After a request is accepted, the button says \"Go to Card Holder\" (the cards other people shared with you).",
-    "\"Reciprocal Card Sharing Declined\" means: the other person took your card but did not send theirs. Plainer words are welcome."
+    "\"Reciprocal Card Sharing Declined\" means: the other person took your card but did not send theirs. Plainer words are welcome.",
+    "The line about a card taken back names nobody."
    ],
    "figma": [],
    "questions": [],
@@ -752,6 +833,16 @@
      "src": "pictures/contacts/contacts-notifications-02-computer.png",
      "caption": "The contact notifications panel with nothing in it.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-notifications-03-computer.png",
+     "caption": "The contact notifications could not load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-notifications-04-phone.png",
+     "caption": "The contact notifications panel on a phone.",
+     "device": "phone"
     }
    ],
    "note": "Figma has no frame for this panel. The bell in the page header is another part. Built today: the panel has four kinds of line: \"New Card Request\", \"Card Request Accepted\", \"Card Request Declined\" and \"Reciprocal Card Sharing Declined\". A request sent again and a card taken back have no line of their own.",
@@ -763,6 +854,7 @@
    "title": "ICE Contacts: organisation filters",
    "what": "Filters above the list of ICE users. A person first picks an ecosystem (a kind of ICE space, such as Innovation or School), then one of their organisations in it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -795,6 +887,21 @@
      "src": "pictures/contacts/contacts-organisation-filters-closed.png",
      "caption": "The two filters above ICE Contacts, showing everybody.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-organisation-filters-02-computer.png",
+     "caption": "ICE Contacts filtered to one organisation.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-organisation-filters-03-computer.png",
+     "caption": "The organisation filter open, with its list of organisations.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-organisation-filters-04-phone.png",
+     "caption": "The organisation filter open on a phone.",
+     "device": "phone"
     }
    ],
    "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem. Built today: the chosen ecosystem does not shorten the list of organisations; both lists always show everything the person belongs to.",
@@ -806,6 +913,7 @@
    "title": "Add a card: errors in the form",
    "what": "What people see when the form for a new card has a mistake, or when the card could not be saved.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -832,7 +940,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/add-card-errors-01-computer.png",
+     "caption": "A new card with a mobile number that is not valid.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/add-card-errors-02-computer.png",
+     "caption": "The new card could not be saved: a red box says so.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/add-card-errors-03-phone.png",
+     "caption": "The new card could not be saved, on a phone.",
+     "device": "phone"
+    }
+   ],
    "note": "Figma has no frame for these errors. The product owner chose this on purpose: only the sign-up mobile is filled in on a new card.",
    "size": "small",
    "kind": "message"
@@ -843,6 +967,7 @@
    "title": "Card picture: upload, crop and remove",
    "what": "People add a picture to their card. Figma has a gallery of ready-made avatars for this. Our version has a small menu to upload or remove a picture, and a window to crop it.",
    "state": "built",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -910,6 +1035,7 @@
    "title": "My Card: loading",
    "what": "My Card shows the person's own cards on the left and the chosen card on the right. This is what they see while the cards load.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -956,6 +1082,7 @@
    "title": "Delete one of my cards",
    "what": "The question that comes up before a person deletes one of their own cards.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -978,7 +1105,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/delete-my-card-01-computer.png",
+     "caption": "The question before one of your cards is deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/delete-my-card-02-computer.png",
+     "caption": "The card could not be deleted.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/delete-my-card-03-computer.png",
+     "caption": "The short message after a card is deleted.",
+     "device": "computer"
+    }
+   ],
    "note": "We built our own dialog. The Figma link is only the nearest frame.",
    "size": "small",
    "kind": "question"
@@ -989,6 +1132,7 @@
    "title": "Add a card by hand",
    "what": "People can type the details of a contact instead of scanning them. Today there are two forms for this: one on the scan page and one in the card form.",
    "state": "needs-decision",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1032,6 +1176,7 @@
    "title": "Card requests I sent",
    "what": "A card request asks another ICE user for their card. This window lists the requests a person has sent. They can cancel one or send it again.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1105,6 +1250,7 @@
    "title": "Data Contacts: check a file before upload",
    "what": "Data Contacts are private records about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). This page shows the rows first, so mistakes can be fixed.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1174,7 +1320,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/csv-check-before-upload-01-computer.png",
+     "caption": "The rows of a CSV file checked before they are added, with a repeated person and a missing role.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-check-before-upload-02-computer.png",
+     "caption": "The question before one row is taken out of the file.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-check-before-upload-03-phone.png",
+     "caption": "The rows of a CSV file checked on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/csv-check-before-upload-04-computer.png",
+     "caption": "The filter panel of the CSV check.",
+     "device": "computer"
+    }
+   ],
    "note": "All rows, ICE users only, errors only, editing a row, duplicates and the question to keep a row are drawn: please only check that they are still right. The filter panel and the question to delete one row are our own. The rules marked Planned still wait for a final yes from the product owner.",
    "also": [
     "ICE-01.56.01.02"
@@ -1187,6 +1354,7 @@
    "title": "Data Contacts: search finds nothing",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. This shows when a search or a filter matches no record.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1219,6 +1387,16 @@
      "src": "pictures/contacts/data-contacts-no-results-01-computer.png",
      "caption": "A search in Data Contacts that finds nobody.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-no-results-02-computer.png",
+     "caption": "Filters in Data Contacts that match nobody.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-no-results-03-phone.png",
+     "caption": "A search in Data Contacts that finds nobody, on a phone.",
+     "device": "phone"
     }
    ],
    "note": "The first-use page is drawn already, so it needs no work here.",
@@ -1234,6 +1412,7 @@
    "title": "Data Contacts: delete a record, and undo",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. This is the question before a record is deleted, and the messages after it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1285,6 +1464,7 @@
    "title": "Data Contacts: Company field and new company",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. The Company field lets them pick a company or add a new one in a small window.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1316,7 +1496,28 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/data-contacts-company-01-computer.png",
+     "caption": "The Company field open, with \"Add New Company\" at the end.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-company-02-computer.png",
+     "caption": "The small window to add a new company.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-company-03-computer.png",
+     "caption": "The new company name is already in use.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contacts-company-04-computer.png",
+     "caption": "The short message after a company is added.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. So is \"Add New Company\", the last line of the list. The search box inside the list is not.",
    "also": [
     "ICE-01.56.15",
@@ -1330,6 +1531,7 @@
    "title": "My Hub cards: loading, empty, failed and the small moments",
    "what": "My Hub is the home page after sign-in. It shows a card for each zone (an area of ICE, such as Collaboration), and inside Collaboration a card for each kind of activity. These are the moments that Figma does not show.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1396,6 +1598,7 @@
    "title": "Personal setup could not load",
    "what": "On the first sign-in, My Hub (the home page) leads a person through setting up their account and card. This is what they see when that setup cannot be read, or when a finished step cannot be saved.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1419,6 +1622,11 @@
      "src": "pictures/contacts/personal-setup-not-loaded-02-computer.png",
      "caption": "The last step of the tour could not be saved.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/personal-setup-not-loaded-03-phone.png",
+     "caption": "Your personal setup could not load, on a phone.",
+     "device": "phone"
     }
    ],
    "note": "Figma has no frame for these. The message for a failed step has no fixed words yet.",
@@ -1435,6 +1643,7 @@
    "title": "Page tips: the first pop-up",
    "what": "ICE has short tours that explain a page. They start from the T button in the header. This first pop-up shows once, on the first visit to Data Contacts or My Hub.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1467,6 +1676,16 @@
      "src": "pictures/contacts/page-tips-welcome-01-computer.png",
      "caption": "The welcome window of the page tips on Data Contacts.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/page-tips-welcome-02-phone.png",
+     "caption": "The welcome window of the page tips on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/page-tips-welcome-03-computer.png",
+     "caption": "The first window of the page tips on My Hub.",
+     "device": "computer"
     }
    ],
    "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones. Built today: on Data Contacts the first pop-up does not open by itself; it opens when the person presses T in the header. On My Hub it does open by itself.",
@@ -1479,6 +1698,7 @@
    "title": "Share a card: short messages",
    "what": "When a person shares their card or accepts one, a short message says what happened. Sent, Not sent and Added are drawn. The ones below are not.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1518,6 +1738,11 @@
      "src": "pictures/contacts/share-card-messages-02-computer.png",
      "caption": "The card could not be shared.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/share-card-messages-03-computer.png",
+     "caption": "The short message after you decline a card request.",
+     "device": "computer"
     }
    ],
    "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
@@ -1533,6 +1758,7 @@
    "title": "ICE Contacts: when an action fails",
    "what": "A short message shows when something a person did in ICE Contacts could not be done. Each action needs its own words, so people know what did not happen.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1562,6 +1788,16 @@
      "src": "pictures/contacts/contacts-failure-messages-01-computer.png",
      "caption": "A contact action while there is no internet connection.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-failure-messages-02-computer.png",
+     "caption": "A contact action after too many tries in a short time.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contacts-failure-messages-03-computer.png",
+     "caption": "A contact action for a person who is no longer on ICE.",
+     "device": "computer"
     }
    ],
    "note": "The general messages are built. Own words for each action are not. There are no plan limits in contacts at launch, so that message can come later. The bigger window for a used-up limit is in the billing section.",
@@ -1574,6 +1810,7 @@
    "title": "Card details: Message, ICE Calls, and no number of contacts",
    "what": "Figma shows a line such as \"53 Contacts\" in a person's card details. ICE does not have this number, so the line shows only a dash today. The same window gets working Message and ICE Calls rows.",
    "state": "built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1606,9 +1843,19 @@
      "src": "pictures/contacts/contact-count-left-out-02-computer.png",
      "caption": "My Card today for a sponsored member: the same plain \"Message\" and \"ICE Calls\" rows, and the dash in place of the number of contacts.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contact-count-left-out-03-computer.png",
+     "caption": "My Card with a dash in place of the number of contacts.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/contact-count-left-out-04-computer.png",
+     "caption": "Another person's card with a dash in place of the number of contacts.",
+     "device": "computer"
     }
    ],
-   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming. Built today: the window that opens from the people list shows only the picture, name, role, company and the \"about\" text: no contacts line and no Message or ICE Calls row.",
+   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. Built today: the window that opens from the people list shows only the picture, name, role, company and the \"about\" text: no contacts line and no Message or ICE Calls row.",
    "also": [
     "ICE-01.52.08.01"
    ],
@@ -1624,6 +1871,7 @@
    "title": "Card requests I got: switch, loading and answered",
    "what": "A card request asks another ICE user for their card. This page lists the requests a person got. Two buttons at the top switch between the requests they got and the ones they sent.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1681,18 +1929,23 @@
    "title": "Take back a card you shared",
    "what": "After somebody accepted your card, you can take it back out of their card holder (the cards other people shared with them). The button is on the accepted request, in the list of sent requests.",
    "state": "built",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
     "Button \"Remove Shared Cards\" on an accepted request",
     "The question before it",
     "Working, and could not be removed",
-    "Short message after: \"Shared Cards Removed\""
+    "Short message after: \"Shared Cards Removed\"",
+    "The question with the new text: your card leaves their card holder and they are told; if you have their card, it leaves your card holder too"
    ],
    "rules": [
     "The button shows only when the cards can still be taken back.",
     "Our question: \"Remove these shared cards from the recipient’s holder?\" with \"Delete\" and \"Cancel\".",
-    "Figma's question: \"Are you sure you want to Remove your Contact Card from 'James Baker' Contact Card Holder?\" with \"No\" and \"Yes\"."
+    "Figma's question: \"Are you sure you want to Remove your Contact Card from 'James Baker' Contact Card Holder?\" with \"No\" and \"Yes\".",
+    "Taking back a card removes both copies: your card leaves their card holder and, if you have their card, it leaves yours.",
+    "The same sentences are used on the Contact Cards page of Management Information.",
+    "The other person took the cards out first: the window closes, the list is right and no error stays."
    ],
    "figma": [
     {
@@ -1713,11 +1966,24 @@
      "src": "pictures/contacts/remove-shared-cards-02-computer.png",
      "caption": "The question before your shared cards are taken back.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/remove-shared-cards-03-computer.png",
+     "caption": "The short message after your shared cards are taken back.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/remove-shared-cards-04-computer.png",
+     "caption": "Your shared cards could not be taken back.",
+     "device": "computer"
     }
    ],
    "note": "Built with our own words.",
    "size": "small",
-   "kind": "question"
+   "kind": "question",
+   "also": [
+    "ICE-01.52.02.02"
+   ]
   },
   {
    "id": "ICE-01.52.30",
@@ -1728,6 +1994,7 @@
    "title": "My Card: short success messages",
    "what": "Short messages that show after a person changes, adds or chooses one of their own cards.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1750,6 +2017,16 @@
      "src": "pictures/contacts/my-card-success-messages-01-computer.png",
      "caption": "The short message after a card is changed.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-success-messages-02-computer.png",
+     "caption": "The short message after a new card is added.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/my-card-success-messages-03-computer.png",
+     "caption": "The short message after a new card becomes your first default card.",
+     "device": "computer"
     }
    ],
    "note": "All are built. They may already be on the message sheet of the phone app; that is being checked.",
@@ -1762,6 +2039,7 @@
    "title": "Leave a form with unsaved edits",
    "what": "A question that comes up when a person closes a card or a record before saving. There is also a softer reminder for when only the Notes were not saved.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1808,6 +2086,16 @@
      "src": "pictures/contacts/leave-with-unsaved-edits-01-computer.png",
      "caption": "Closing \"Edit My Card\" before saving asks first.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/leave-with-unsaved-edits-02-computer.png",
+     "caption": "Leaving the form of a scanned card asks whether to save.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/leave-with-unsaved-edits-03-phone.png",
+     "caption": "Closing \"Edit My Card\" before saving, on a phone.",
+     "device": "phone"
     }
    ],
    "note": "The question on the card form and on the scan form is built. The other forms and the Notes reminder are not. The rules marked Planned still wait for a final yes from the product owner.",
@@ -1823,6 +2111,7 @@
    "title": "Data Contacts: \"this may be a duplicate\" before saving",
    "what": "A Data Contact is a private record about somebody who may not use ICE. When a person saves one that looks like a record they already have, a window tells them first.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1866,6 +2155,7 @@
    "title": "Card holder: one person's cards are loading",
    "what": "In the card holder (the cards other people shared with you), a click on a person opens a narrow window with their cards. This is that window before the cards are there.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1889,6 +2179,16 @@
      "src": "pictures/contacts/holder-card-loading-01-computer.png",
      "caption": "A card from your card holder while it is still loading.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/holder-card-loading-02-phone.png",
+     "caption": "A card from your card holder still loading, on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/holder-card-loading-03-computer.png",
+     "caption": "A card from your card holder could not load.",
+     "device": "computer"
     }
    ],
    "note": "Loading and could not load are built. The state for a person who has left needs a check: the words exist, but it is not certain they show here.",
@@ -1904,6 +2204,7 @@
    "title": "Scanning: camera blocked, no picture, and hints",
    "what": "Messages over the camera while a person scans a QR code or a paper business card.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1941,9 +2242,29 @@
      "src": "pictures/contacts/scan-camera-messages-01-computer.png",
      "caption": "Scanning a business card with the camera blocked. Both frames, front and reverse side, say \"Camera access is required to scan your business card. Allow camera permission in your browser settings.\"",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/scan-camera-messages-02-computer.png",
+     "caption": "Scanning a business card while the camera is blocked.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/scan-camera-messages-03-computer.png",
+     "caption": "The hint when the business card is blurred.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/scan-camera-messages-04-phone.png",
+     "caption": "The hint when the business card is held at a wrong angle, on a phone.",
+     "device": "phone"
+    },
+    {
+     "src": "pictures/contacts/scan-camera-messages-05-computer.png",
+     "caption": "Scanning a QR code while the camera is blocked.",
+     "device": "computer"
     }
    ],
-   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found. More pictures of this part are coming.",
+   "note": "All are built. The note in Figma may name the three hints, but no drawn screen for them was found.",
    "size": "small",
    "kind": "message"
   },
@@ -1953,6 +2274,7 @@
    "title": "Scanning: short messages",
    "what": "Short messages that come and go while a person scans or uploads a card.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1984,6 +2306,11 @@
      "src": "pictures/contacts/scan-short-messages-02-computer.png",
      "caption": "The short message when the chosen picture holds a QR code.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/scan-short-messages-03-computer.png",
+     "caption": "Your card could not be shared back after a scan.",
+     "device": "computer"
     }
    ],
    "note": "All are built. Some may already be on the message sheet of the phone app; that is being checked.",
@@ -1996,6 +2323,7 @@
    "title": "My QR code: loading, failed and too old",
    "what": "The panel \"Share My QR Code\" on the scan page shows a person's own code, so others can scan it and get their card.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2037,6 +2365,7 @@
    "title": "Scan page for Sponsored members",
    "what": "Sponsored members (outside people an organisation brings in) see a shorter scan page: only the two QR code panels. The business card panel is not there.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -2071,6 +2400,7 @@
    "title": "Data Contacts: the file cannot be used",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). These messages show under the file field when the file cannot be used.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2098,6 +2428,21 @@
      "src": "pictures/contacts/csv-file-refused-01-computer.png",
      "caption": "The CSV file is too large.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-file-refused-02-computer.png",
+     "caption": "The file is not a CSV made with the template.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-file-refused-03-computer.png",
+     "caption": "The CSV file could not be sent without a connection.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-file-refused-04-phone.png",
+     "caption": "The file is not a valid CSV, on a phone.",
+     "device": "phone"
     }
    ],
    "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number. Built today: when ICE refuses the file, the message is in a red box at the top of the panel, above the tabs. A file over 5 MB or of the wrong kind is stopped earlier, with other words in a red box under the file field.",
@@ -2110,6 +2455,7 @@
    "title": "Data Contacts: template download message",
    "what": "People can download an empty example file before they add many Data Contacts (private records about people who may not use ICE) at once. A small card at the bottom right shows the download.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2131,7 +2477,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/csv-template-download-message-01-computer.png",
+     "caption": "The CSV template is being downloaded.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-template-download-message-02-computer.png",
+     "caption": "The CSV template is downloaded.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/csv-template-download-message-03-computer.png",
+     "caption": "The CSV template could not be downloaded.",
+     "device": "computer"
+    }
+   ],
    "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked. Built today: after a failed download the error message shows, but the card stays open with its moving line until the person closes it.",
    "size": "small",
    "kind": "message"
@@ -2142,6 +2504,7 @@
    "title": "Data Contacts: fix or delete a person before upload",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. With \"Individual Upload\", people type several persons one after another and upload them together. Before that, they can change or delete each one.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2186,6 +2549,7 @@
    "title": "Data Contacts: loading and errors in one record",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. A record opens in a side panel to view or edit it. These are the states of that panel when it is not ready or a save does not work.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2227,6 +2591,16 @@
      "src": "pictures/contacts/data-contact-record-states-02-computer.png",
      "caption": "The person was deleted by somebody else.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contact-record-states-03-computer.png",
+     "caption": "Somebody else changed the person at the same time.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/contacts/data-contact-record-states-04-phone.png",
+     "caption": "The server refused two fields, on a phone.",
+     "device": "phone"
     }
    ],
    "note": "All are built.",
@@ -2239,6 +2613,7 @@
    "title": "Data Contacts: Enquiry Status without a value",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. Figma shows a line \"Enquiry Status\" with a value in each record. At launch, ICE has no value for it.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2276,6 +2651,7 @@
    "title": "My Card: the message about the School card, and the Marketing text",
    "what": "On My Card, a message points a person to their card in School, a separate part of ICE for schools. This is its link, its close button and the small window that asks which organisation to open. The part also holds the text of the Marketing switch, which says whether a contact may send marketing.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2314,6 +2690,7 @@
    "title": "Data Contacts: how the contact was added",
    "what": "Data Contacts are private records a person keeps about people who may not use ICE. Each record says how it was added: typed by hand, from a file, or from a scanned card. This is that line on the forms.",
    "state": "not-built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -2340,6 +2717,7 @@
    "title": "Contacts: readable small text and links that are easy to press",
    "what": "Small changes on Data Contacts and My Card so that everybody can read the text and press the links, also with a keyboard, a screen reader or a finger.",
    "state": "not-built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -2373,6 +2751,7 @@
    "size": "small",
    "kind": "detail",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [

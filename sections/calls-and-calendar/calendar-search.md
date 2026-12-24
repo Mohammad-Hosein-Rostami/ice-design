@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A search box above the calendar finds calls, meetings, tasks and reminders.
@@ -23,7 +25,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - A search takes at most 200 characters (planned).
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the week view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)
 - [Nearest frame, not this part itself: the list view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775)

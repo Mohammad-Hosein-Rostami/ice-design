@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away. The question on closing is already in Figma.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Nomad is a person who uses ICE without an organisation. The Collaboration zone is the area with contacts, messages, email, calls and groups. A Nomad sees this page wherever the real page is not ready yet.
@@ -22,7 +24,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The real pages for Nomads come before launch. This page is only for one that is not ready.
 - A Nomad has no M.I. (Management Information, the page with counts of calls and messages).
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nomad My Hub, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4224-204056)
 - [Nomad My Hub, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4415-276145)

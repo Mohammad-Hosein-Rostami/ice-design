@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Quick Links are a person's shortcuts and My Sidebar is their own menu. These are the moments when the list is loading, could not be read or saved, or a tab has nothing in it.
@@ -16,11 +18,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Quick Links loading
 - Quick Links could not load, with Try again
-- My Sidebar could not load, with Try again
 - A change could not be saved, with the reason
 - Empty Content tab and Workflow tab in Add Quick Links
 - Texts, Quick Links empty: "No Quick Links Yet"; "Add Links you Use Most from Different Zones for Faster Access"; button "Add from the List"
 - Texts, My Sidebar empty: "Your sidebar is Empty"
+- My Sidebar could not load: the normal menu, with one line above it, "Your sidebar could not be loaded", and "Try again"
+- Quick Links while loading and when they could not load: the button to add links is grey
+- A new order of the links could not be saved: the old order comes back, with the reason
+- A person with no active profile: the "No Quick Links Yet" picture with a grey button, and no "Try again"
 
 ## Rules the design must follow
 
@@ -31,12 +36,15 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 - Loading, empty and "could not load" follow the parts with those names in the section "Shared pieces: one look for every small thing".
+- "No Quick Links Yet" shows only when there really are none, never after a failure.
+- One "Try again" mends both Quick Links and My Sidebar.
+- A saved link the person may no longer open is hidden, and stays saved when they change the others.
 
 ## Questions for you
 
 - Do the empty Content and Workflow tabs stay, or are they hidden until they have something in them?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Sidebar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=6-72387)
 - [My Sidebar, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746)
@@ -57,4 +65,4 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 <img src="../../pictures/portal-and-help/quick-links-sidebar-states-02-computer.png" alt="Today: My Sidebar could not be saved">
 
 ---
-<sub>Our list number: ICE-01.62.04, ICE-01.62.05</sub>
+<sub>Our list number: ICE-01.62.04, ICE-01.62.05, ICE-01.62.04.02</sub>

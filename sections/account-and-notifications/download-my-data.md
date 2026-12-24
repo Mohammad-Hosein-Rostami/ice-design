@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A person asks for a copy of everything ICE holds about them. ICE prepares one file, sends an email when it is ready, and the person downloads it from a page.
@@ -30,7 +32,7 @@ A person asks for a copy of everything ICE holds about them. ICE prepares one fi
 - Closing the account cancels the copy.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Delete Account card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40261-454782)
 - [Nearest frame only: Account Settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)

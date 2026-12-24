@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Management Information (M.I.) shows counts for the organisation, such as calls and messages. These states show while the counts load, or when they fail.
@@ -29,7 +31,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Planned: the page is for Admin Controllers (they run the organisation), Zone Controllers (they each run one zone) and people whose role includes M.I.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Statistics page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13076-344527)
 - [Statistics page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=13067-340488)

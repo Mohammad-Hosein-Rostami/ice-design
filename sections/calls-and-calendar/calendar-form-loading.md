@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 When you open a call, an in-person meeting, a task or a reminder to edit it, the form first loads. If that fails, it says so.
@@ -25,7 +27,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - If a later update fails, what the person typed stays.
 - The states should look like those on the calls page.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the form drawer](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 - [Nearest frame, not this part itself: the form of an event you change](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)

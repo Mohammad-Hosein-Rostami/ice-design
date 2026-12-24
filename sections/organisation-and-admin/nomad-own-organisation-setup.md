@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Launch or later: not decided
 
 A Nomad (a person with no organisation) can start a small organisation of their own, called NOMAD MICROSystem. The first page is there: logo and symbol. The next steps are not.
@@ -23,7 +25,7 @@ A Nomad (a person with no organisation) can start a small organisation of their 
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The first page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10017-261408)
 - [The next steps](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296805)

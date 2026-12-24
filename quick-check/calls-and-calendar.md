@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Close a group before it is made
 
+**🟠 Not from Figma: our own design**
+
 You choose people for a new group call and close the drawer before the group exists. ICE asks if you are sure.
 
 - The question as built: "If you Close all the process will be Removed ; Are you sure You want to close ?" with "No" and "Yes"
@@ -29,6 +31,8 @@ You choose people for a new group call and close the drawer before the group exi
 <sub>[Rules and Figma links](../sections/calls-and-calendar/close-a-half-made-group.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Close%20a%20group%20before%20it%20is%20made&part=Close%20a%20group%20before%20it%20is%20made)</sub>
 
 ### 2. Repeating event: this one or all
+
+**🟠 Not from Figma: our own design**
 
 When you open a repeating event to change it, ICE asks if you mean only this date or all of them.
 
@@ -56,6 +60,8 @@ When you open a repeating event to change it, ICE asks if you mean only this dat
 
 ### 3. Delete an event: the plain question, and one date or all
 
+**🟠 Not from Figma: planned by us**
+
 The owner deletes an event. For a repeating one, ICE asks if only this date goes or the whole series.
 
 - The plain question for a single event: "Are you sure you want to Delete this Meeting?" with "Delete" and "Cancel"; also for a Task and a Reminder
@@ -81,6 +87,8 @@ The owner deletes an event. For a repeating one, ICE asks if only this date goes
 
 ### 4. The time clashes with another item
 
+**🟠 Not from Figma: planned by us**
+
 You save something at a time when you already have something else. ICE warns you and names the other item. You can go back or save anyway.
 
 - The window from Figma, with a tick box; the button to go on works only after the tick
@@ -98,6 +106,8 @@ You save something at a time when you already have something else. ICE warns you
 Only words: a message, a line under a field, a bell row or an email. Check the wording.
 
 ### 5. Calendar: a plain text for every "no"
+
+**🟠 Not from Figma: planned by us**
 
 Sometimes ICE cannot save or change a calendar item. Today people mostly read "Action failed. Please try again.". Each case gets its own short sentence.
 
@@ -118,6 +128,8 @@ Sometimes ICE cannot save or change a calendar item. Today people mostly read "A
 
 ### 6. Messages: a meeting you are invited to changed or was cancelled
 
+**🟠 Not from Figma: our own design**
+
 The organiser changes or cancels a meeting while you use ICE. A short message tells you, on whatever Collaboration page you are.
 
 - "[meeting name] Was Updated"
@@ -131,6 +143,8 @@ The organiser changes or cancels a meeting while you use ICE. A short message te
 <sub>[Rules and Figma links](../sections/calls-and-calendar/meeting-changed-or-cancelled.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled&part=Messages%3A%20a%20meeting%20you%20are%20invited%20to%20changed%20or%20was%20cancelled)</sub>
 
 ### 7. Messages after you save or delete a calendar item
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 A short green message at the top after you make, change or delete something in the calendar. A red one shows when it did not work. Figma draws only the one for a new in-person meeting.
 
@@ -154,6 +168,8 @@ A short green message at the top after you make, change or delete something in t
 
 ### 8. Notice: calls cancelled because someone left
 
+**🟠 Not from Figma: planned by us**
+
 When a person leaves the organisation, the calls they planned are cancelled. The invited people are told.
 
 - The notice for invited people
@@ -169,6 +185,8 @@ When a person leaves the organisation, the calls they planned are cancelled. The
 
 ### 9. Ticking a reminder: it did not work, or it is not yours
 
+**🟠 Not from Figma: planned by us**
+
 You tick a reminder in the calendar and it cannot be saved. Now nothing happens on screen. A message must say so. When the reminder belongs to someone else, you only see if it is done.
 
 - The message after a tick that failed; the general one is "Action failed. Please try again."
@@ -183,6 +201,8 @@ You tick a reminder in the calendar and it cannot be saved. Now nothing happens 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/reminder-tick-failed.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Ticking%20a%20reminder%3A%20it%20did%20not%20work%2C%20or%20it%20is%20not%20yours&part=ICE-01.53.04%20Ticking%20a%20reminder%3A%20it%20did%20not%20work%2C%20or%20it%20is%20not%20yours)</sub>
 
 ### 10. Times the calendar forms do not take
+
+**🟠 Not from Figma: planned by us**
 
 The forms for a meeting, a task and a reminder do not take a start in the past, an end before the start, or an item that is too long. The mistake shows at the field.
 
@@ -201,6 +221,8 @@ A short text and maybe a small picture, inside a page that is already designed.
 
 ### 11. Calls page could not load
 
+**🟠 Not from Figma: our own design**
+
 When your calls cannot be loaded, the page shows a short message in the middle with a Retry button. The same block shows in the drawer where you call one person, and in a call you opened from a notice.
 
 - On the calls page: "Could not load your calls. Check your connection and try again." with "Retry"
@@ -214,6 +236,8 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 <sub>[Rules and Figma links](../sections/calls-and-calendar/calls-page-load-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20page%20could%20not%20load&part=ICE-01.22.02.04%20Calls%20page%20could%20not%20load)</sub>
 
 ### 12. Calls lists: loading, nothing found, no calls yet
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 What the calls page shows while its lists load, when a search or filter finds nothing, and when a person has no calls at all.
 
@@ -232,12 +256,15 @@ What the calls page shows while its lists load, when a search or filter finds no
 
 ### 13. Calendar: loading, could not load, Today
 
+**🟠 Not from Figma: planned by us**
+
 The calendar page and the calendar drawer show that they are loading, or that something went wrong. Today a failure looks like an empty calendar.
 
 - Loading, in day, week, month and list
 - Could not load, with "Try again"
 - Both states in the calendar drawer
 - The Today button in the page's toolbar
+- The list beside the month view, while loading and after an error
 
 **The calendar page as it is now. The new states replace the board.** (computer)
 
@@ -250,6 +277,8 @@ The calendar page and the calendar drawer show that they are loading, or that so
 <sub>[Rules and Figma links](../sections/calls-and-calendar/calendar-loading-and-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calendar%3A%20loading%2C%20could%20not%20load%2C%20Today&part=ICE-01.22.02.28%20Calendar%3A%20loading%2C%20could%20not%20load%2C%20Today)</sub>
 
 ### 14. Open an event: loading, could not load
+
+**🟠 Not from Figma: planned by us**
 
 When you open a call, an in-person meeting, a task or a reminder to edit it, the form first loads. If that fails, it says so.
 
@@ -268,6 +297,8 @@ One button, chip, row or label on a page that is already designed.
 
 ### 15. Missed-calls count in the side menu
 
+**🟠 Not from Figma: our own design**
+
 A red count beside "ICE Calls" in the side menu shows how many calls you missed. It goes away when you open ICE Calls.
 
 - The count on the menu entry
@@ -282,15 +313,13 @@ A red count beside "ICE Calls" in the side menu shows how many calls you missed.
 
 ### 16. A call opened from a notice in the bell
 
+**🟠 Not from Figma: our own design**
+
 You press "Go To" on a notice about a call. The calls page opens with the details of that call already open.
 
 - The calls page with the call details open
 - The call could not load: "Could not load your calls. Check your connection and try again." with "Retry"
-- The call is gone or is not yours: the plain calls page
-
-**We ask you:**
-
-- When the call no longer exists, the page now says nothing. Should it show one line, for example "This call is no longer available"?
+- The call is gone or is not yours: the calls page with the line "This item is no longer available" (not built)
 
 **The call's details, opened from the bell. The "Room" line will go** (computer)
 
@@ -303,6 +332,8 @@ You press "Go To" on a notice about a call. The calls page opens with the detail
 <sub>[Rules and Figma links](../sections/calls-and-calendar/call-opened-from-the-bell.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20call%20opened%20from%20a%20notice%20in%20the%20bell&part=ICE-01.99.11%20A%20call%20opened%20from%20a%20notice%20in%20the%20bell)</sub>
 
 ### 17. Calls lists: load more, and the New Call menu
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 The calls page has two lists: Scheduled and History. Each shows a few calls, and a button under it brings more. Calls start from the New Call menu above the lists.
 
@@ -319,6 +350,8 @@ The calls page has two lists: Scheduled and History. Each shows a few calls, and
 <sub>[Rules and Figma links](../sections/calls-and-calendar/load-more-calls.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20lists%3A%20load%20more%2C%20and%20the%20New%20Call%20menu&part=ICE-01.53.23%20Calls%20lists%3A%20load%20more%2C%20and%20the%20New%20Call%20menu)</sub>
 
 ### 18. Badge on a picture: online, in a call, offline
+
+**🟠 Not from Figma: our own design**
 
 A small dot on a person's picture shows if they can be reached. It is used in contacts, calls, messages and the page header.
 
@@ -341,6 +374,8 @@ A small dot on a person's picture shows if they can be reached. It is used in co
 
 ### 19. After making a group: "New Group Meeting" opens by itself
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 You press "Create" for a new group. The drawer "New Group Meeting" opens at once, with the group's name and people already filled in.
 
 - The message "New Group Created"
@@ -353,6 +388,8 @@ You press "Create" for a new group. The drawer "New Group Meeting" opens at once
 
 ### 20. Call buttons that are switched off for a while
 
+**🟠 Not from Figma: our own design**
+
 Sometimes nobody can start a call for a short time, for example during work on ICE. The buttons then stay on the page, but they are gray.
 
 - Work on ICE is going on: the New Call button, "Call" and "Go To Call" are gray
@@ -364,6 +401,8 @@ Sometimes nobody can start a call for a short time, for example during work on I
 <sub>[Rules and Figma links](../sections/calls-and-calendar/call-buttons-switched-off.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while&part=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while)</sub>
 
 ### 21. Month view: a full day and an empty day
+
+**🟠 Not from Figma: our own design**
 
 In the month view a day has room for only a few items. A full day says how many more there are. A press on a day shows its items at the side, and an empty day says so.
 
@@ -381,6 +420,8 @@ In the month view a day has room for only a few items. A full day says how many 
 
 ### 22. Status and priority chips on tasks
 
+**🟠 Not from Figma: our own design**
+
 Small coloured chips on a task in the calendar and in its details. One says how far it is, the other how important it is.
 
 - Status: "New", "In Progress", "On Hold", "Done", "Overdue"
@@ -392,6 +433,8 @@ Small coloured chips on a task in the calendar and in its details. One says how 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/task-status-and-priority-chips.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Status%20and%20priority%20chips%20on%20tasks&part=Status%20and%20priority%20chips%20on%20tasks)</sub>
 
 ### 23. Search in the calendar
+
+**🟠 Not from Figma: our own design**
 
 A search box above the calendar finds calls, meetings, tasks and reminders.
 
@@ -408,6 +451,8 @@ A search box above the calendar finds calls, meetings, tasks and reminders.
 
 ### 24. Task form without sub-tasks
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 The form for a new or changed task. Figma has a tick box "Add sub-tasks" on the "Assign" tab. It goes away for now, and the red hint under it gets a new text.
 
 - The "Assign" tab with "Assign to Me" and the people, without "Add sub-tasks" and without an empty line in its place
@@ -423,6 +468,8 @@ The form for a new or changed task. Figma has a tick box "Add sub-tasks" on the 
 <sub>[Rules and Figma links](../sections/calls-and-calendar/task-form-without-sub-tasks.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Task%20form%20without%20sub-tasks&part=ICE-01.53.27%20Task%20form%20without%20sub-tasks)</sub>
 
 ### 25. Date picker: long months and months that are too early
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 The small calendar that opens from a date field. Some months need six rows, and in some fields the early dates cannot be chosen.
 

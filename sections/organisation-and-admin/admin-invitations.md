@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A page of its own in the menu, as you drew it. An Admin Controller (a person who runs the organisation in ICE) sees every invitation and how it stands, sends one again or cancels it, and makes groups of people who are invited together.
@@ -55,7 +57,7 @@ A page of its own in the menu, as you drew it. An Admin Controller (a person who
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Invitations page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305701)
 - [Invitations page, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9386-257030)

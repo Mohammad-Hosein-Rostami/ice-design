@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in ICE Email when a folder is empty, when no mail is open, and while mails load.
@@ -30,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Is the empty email page in Figma final, and is it for every folder?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Empty email page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476117)
 - [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 What a person sees when the phone is locked or another app is open. iPhone uses Apple's own call page with the ICE name. Android shows a notification with answer and decline, and ICE's own incoming page over the lock screen.
@@ -28,7 +30,7 @@ What a person sees when the phone is locked or another app is open. iPhone uses 
 - On the website, section "Inside a call": see "Incoming call in its own small window".
 - On the website, section "Emails and notifications": see "Alerts on a locked phone" and "Bell: missed and refused calls".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [ICE's own page for an incoming call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237)
 

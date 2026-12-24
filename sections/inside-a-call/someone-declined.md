@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You called someone and wait in the call. A small notice says that they declined or are busy. Your call screen stays as it is.
@@ -29,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - In a group call only the host and co-hosts see who declined, added together in one notice.
 - Someone who blocked you shows as "unavailable", never as "blocked".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 
@@ -38,4 +40,16 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The other person declined your call, with "Call again".** (computer)
 
 <img src="../../pictures/inside-a-call/someone-declined-01-computer.png" alt="The other person declined your call, with 'Call again'.">
+
+**The other person is on another call.** (computer)
+
+<img src="../../pictures/inside-a-call/someone-declined-02-computer.png" alt="The other person is on another call.">
+
+**The same notice on a phone, full width.** (phone)
+
+<img src="../../pictures/inside-a-call/someone-declined-03-phone.png" alt="The same notice on a phone, full width." width="300">
+
+**Three people declined a group call.** (computer)
+
+<img src="../../pictures/inside-a-call/someone-declined-04-computer.png" alt="Three people declined a group call.">
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The short screens between ICE and the sign-in page: "Do you want to sign out?", signing out, signed out, and the loading screen while ICE opens.
@@ -29,7 +31,7 @@ The short screens between ICE and the sign-in page: "Do you want to sign out?", 
 - English only at launch. German and Arabic texts come later.
 - The loading screen follows "Loading: rows, page and button" in the section "Shared pieces: one look for every small thing".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981)
 - [Nearest: written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)

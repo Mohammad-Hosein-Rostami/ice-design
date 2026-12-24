@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Small lines and cards over the picture during a call. They say that the connection is lost, that something changed in the call, or that another person is calling.
@@ -32,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A person can always keep the first call.
 - On the website, section "Inside a call": see "The place and look of notices during a call", "Reconnecting to the call", "Someone calls while you are in a call", "Someone declined your call, or is busy", "Messages: you talk while muted, noisy microphone", "Messages: microphone, camera or speaker changed", "Notices: you are now the host" and "Ask someone to unmute".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: an incoming call as a full page](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32278-221237)
 - [Your toast sheet, with "Call ended successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)

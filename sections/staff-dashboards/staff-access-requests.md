@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 A list of all requests to see a customer's content, and the page of one request with its steps. Staff see here whether the customer has answered.
@@ -27,7 +29,7 @@ A list of all requests to see a customer's content, and the page of one request 
 - The order is: staff ask, the customer agrees, staff look, the time ends.
 - Access always has an end time and is recorded.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, for the table: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 

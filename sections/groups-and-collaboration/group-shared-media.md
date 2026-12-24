@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. The Shared Media tab holds the files of the group. People look at them, filter them and download them. Those who manage the group also upload and delete.

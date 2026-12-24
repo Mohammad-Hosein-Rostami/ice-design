@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Each person has a picture in the call. A menu on it can pin the person or make the picture big. People also choose a layout, turn pages in a big call, send a reaction and raise a hand.
@@ -34,7 +36,7 @@ Each person has a picture in the call. A menu on it can pin the person or make t
 - Which layouts does a phone really need? Fewer choices are easier on a small screen.
 - Should the menu open the same way in both apps: a tap or a long press?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The pictures in a group call](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32265-267981)
 

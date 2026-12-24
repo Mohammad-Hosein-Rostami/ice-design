@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 An ICE operator (a member of ICE's own staff) plans a message for everybody or for one main area of ICE, and ends it. For big repairs the operator can close all of ICE for a while.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The Recent Devices table has a new last column where a person signs out one device. One button signs out all the others.
@@ -33,7 +35,7 @@ The Recent Devices table has a new last column where a person signs out one devi
 
 - How should the table look on a phone? Today it scrolls sideways.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Recent Devices, without this column](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526414)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)

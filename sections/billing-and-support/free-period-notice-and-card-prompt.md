@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 During the free period, a notice in ICE says that it is free for now and when that ends. When payments start, each organisation that joined for free is asked to add a card.

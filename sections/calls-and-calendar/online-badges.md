@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A small dot on a person's picture shows if they can be reached. It is used in contacts, calls, messages and the page header.
@@ -30,7 +32,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The dots are 21, 12 and 10 pixels wide, by the size of the picture.
 - In the call history the dot shows how the call went, not if the person is online.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the drawer where you call one person](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15917-408131)
 

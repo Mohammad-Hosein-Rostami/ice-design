@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The people button opens a panel at the side. Everyone sees who is in the call. The host and co-hosts also see who waits, who was invited, who declined and who is blocked, with a button for each.
@@ -26,6 +28,10 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 - "Admit All" could not let in everybody: a message with the names of the people who still wait (not built)
 - One person could not be let in: a message, and the list updates (not built)
 - The panel on a phone
+- The button "Mute All" above the list, for the host and co-hosts (not built)
+- The button while it works, and off when nobody is left to mute
+- "Everyone Muted"
+- Some people could not be muted: the number of people, with "Try again"
 
 ## Rules the design must follow
 
@@ -33,6 +39,10 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 - "Admit All" lets in everyone it can and names the others.
 - People who declined can be invited again.
 - The host and co-hosts run the call. Other people see no buttons.
+- "Mute All" skips the host, the co-hosts and people who are already muted.
+- People can unmute themselves afterwards.
+- "Everyone Muted" shows only when it worked for all.
+- A call between two people has no "Mute All".
 
 ## In Figma
 
@@ -60,4 +70,4 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 <img src="../../pictures/inside-a-call/people-list-on-a-phone.png" alt="The people list on a phone." width="300">
 
 ---
-<sub>Our list number: ICE-01.53.12</sub>
+<sub>Our list number: ICE-01.53.12, ICE-01.53.97</sub>

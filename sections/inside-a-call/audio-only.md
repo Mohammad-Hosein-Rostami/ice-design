@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A choice in the call's More menu that stops all video, for a weak connection.
@@ -25,7 +27,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The choice is in the More menu only, not on the page before joining.
 - No note on the call screen says that audio only is on.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the More menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1097-146653)
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
@@ -40,6 +42,10 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 **The camera button is off, and says why under the pointer.** (computer)
 
 <img src="../../pictures/inside-a-call/audio-only-02-computer.png" alt="The camera button is off, and says why under the pointer.">
+
+**Audio only on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/audio-only-03-phone.png" alt="Audio only on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.13, ICE-01.22.02</sub>

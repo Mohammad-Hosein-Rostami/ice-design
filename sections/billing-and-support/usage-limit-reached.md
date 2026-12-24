@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 Plans include a set amount of use, such as call minutes or storage. When it runs out, a window tells the person what happened and what they can do.
@@ -27,7 +29,7 @@ Plans include a set amount of use, such as call minutes or storage. When it runs
 - A call that is already running is never cut off.
 - There are no credits to buy or spend.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: wait or upgrade. Do not copy the credits](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138983)
 - [Early concept: usage message for staff](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137207)

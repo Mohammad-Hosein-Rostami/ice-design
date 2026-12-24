@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You plug in a headset, pull it out, or another program takes the camera. A short message says what happened.
@@ -30,4 +32,12 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **A headset was plugged in: the microphone and the speaker change together.** (computer)
 
 <img src="../../pictures/inside-a-call/device-messages-01-computer.png" alt="A headset was plugged in: the microphone and the speaker change together.">
+
+**The only microphone was pulled out: "Microphone Disconnected".** (computer)
+
+<img src="../../pictures/inside-a-call/device-messages-02-computer.png" alt="The only microphone was pulled out: 'Microphone Disconnected'.">
+
+**The camera in use was pulled out and another one took over.** (computer)
+
+<img src="../../pictures/inside-a-call/device-messages-03-computer.png" alt="The camera in use was pulled out and another one took over.">
 

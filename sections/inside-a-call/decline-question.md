@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You press "Decline Call" on an incoming call. A small question asks if you are sure.
@@ -25,7 +27,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - Is this question needed, or should one press on "Decline Call" be enough? A question protects from a wrong press. One press is quicker.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the incoming call card, with no question](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120)
 - [Nearest frame, not this part itself: the question when you leave a call, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690)
@@ -35,4 +37,8 @@ Small: small windows that ask something. It is also on the [quick check page](..
 **The question before a call is declined, inside the small call window.** (computer)
 
 <img src="../../pictures/inside-a-call/decline-question-in-the-small-window.png" alt="The question before a call is declined, inside the small call window.">
+
+**The same question when the incoming call shows inside the page.** (computer)
+
+<img src="../../pictures/inside-a-call/decline-question-02-computer.png" alt="The same question when the incoming call shows inside the page.">
 

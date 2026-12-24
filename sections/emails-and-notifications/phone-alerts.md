@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 After launch, the ICE phone apps can show an alert on a locked phone: a new message, a missed call or an incoming call.

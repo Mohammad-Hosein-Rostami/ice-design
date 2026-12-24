@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 While the Admin Controller (the person who runs the organisation) does the setup, the founder and the Authorised Person cannot do it themselves. They land on this page: it says that the organisation is being set up, who does it and how far it is.

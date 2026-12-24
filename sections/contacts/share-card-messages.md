@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 When a person shares their card or accepts one, a short message says what happened. Sent, Not sent and Added are drawn. The ones below are not.
@@ -41,6 +43,10 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The card could not be shared.** (computer)
 
 <img src="../../pictures/contacts/share-card-messages-02-computer.png" alt="The card could not be shared.">
+
+**The short message after you decline a card request.** (computer)
+
+<img src="../../pictures/contacts/share-card-messages-03-computer.png" alt="The short message after you decline a card request.">
 
 ---
 <sub>Our list number: ICE-01.52.22</sub>

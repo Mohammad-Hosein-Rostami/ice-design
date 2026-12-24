@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A dark card at the bottom right, anywhere in the zone, shortly before a planned call. You can join from it or close it.
@@ -23,7 +25,7 @@ A dark card at the bottom right, anywhere in the zone, shortly before a planned 
 - A planned call opens 15 minutes before its start.
 - A call holds 1 to 100 people.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 

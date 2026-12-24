@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see when the form for a new card has a mistake, or when the card could not be saved.
@@ -31,11 +33,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Phone numbers have one format everywhere in ICE.
 - A new card starts with only the mobile number from sign-up filled in.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Card form, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26018-481937)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A new card with a mobile number that is not valid.** (computer)
+
+<img src="../../pictures/contacts/add-card-errors-01-computer.png" alt="A new card with a mobile number that is not valid.">
+
+**The new card could not be saved: a red box says so.** (computer)
+
+<img src="../../pictures/contacts/add-card-errors-02-computer.png" alt="The new card could not be saved: a red box says so.">
+
+**The new card could not be saved, on a phone.** (phone)
+
+<img src="../../pictures/contacts/add-card-errors-03-phone.png" alt="The new card could not be saved, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.37</sub>

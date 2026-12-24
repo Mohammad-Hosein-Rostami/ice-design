@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 See all in the bell opens a full page with every notification.
@@ -20,6 +22,8 @@ See all in the bell opens a full page with every notification.
 - Could not load, with Try again
 - Load more
 - The page on a phone
+- The whole page with its heading, inside the normal header and side menu
+- A new notification arrives while the page is open
 
 ## Rules the design must follow
 
@@ -29,8 +33,15 @@ See all in the bell opens a full page with every notification.
 - It loads 20 notifications at a time.
 - There is no search and there are no drop-down filters.
 - It uses the same loading, empty and error looks as the bell.
+- The choice between All and Unread belongs to this page only. The bell always shows all.
+- With Unread chosen, a notification that was read leaves the list the next time the list opens.
+- Leaving the page sets the choice back to All.
+- A notification deleted in the bell is gone here too, and the bell's number follows what happens here.
+- "See all" closes the bell and opens this page with the ECOSystem tab that was open in the bell.
+- Innovation, School and Nomad each have this page. In School it also opens before the school is live.
+- From a page that belongs to no ECOSystem, such as Account Settings, "See all" opens the page of the profile the person is using.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: bell](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Nearest frame only: notifications in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21345-126053)
@@ -38,4 +49,4 @@ See all in the bell opens a full page with every notification.
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.18.24, ICE-01.08.01</sub>
+<sub>Our list number: ICE-01.18.24, ICE-01.08.01, ICE-01.08.01.02, ICE-01.08.01.03</sub>

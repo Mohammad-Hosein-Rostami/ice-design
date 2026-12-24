@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Wherever a person chooses a password before they are in ICE: sign-up, invitation, nomination and new password. The rules tick while they type, and a line says what is missing.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused&part=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused)
 
-> The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists. Built today: when several things are missing, the error has one short sentence for each, such as "Add an upper-case letter. Add a number. Add a symbol."
+> The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. Built today: when several things are missing, the error has one short sentence for each, such as "Add an upper-case letter. Add a number. Add a symbol."
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
 
@@ -30,7 +32,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The Caps Lock line shows on every password field.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The list of rules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-233179)
 

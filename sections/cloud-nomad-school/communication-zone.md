@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A zone is one large area of ICE, like Collaboration. In the Communication zone an organisation will write and plan social posts, newsletters, blog posts and events.
@@ -27,7 +29,7 @@ A zone is one large area of ICE, like Collaboration. In the Communication zone a
 - The pages are built after launch.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: cards of the zones](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)
 - [Roles in Communication](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8500-180239)

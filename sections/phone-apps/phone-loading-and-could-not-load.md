@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 What every list and page of the phone apps shows while it loads, when it cannot load or save, and when the phone has no internet. Lists of emails and messages can also be pulled down to load again.
@@ -35,7 +37,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - The website shows grey shapes in the form of the page while it loads. Should the phone apps do the same, or keep a round loader?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The loader while signing in](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45891-322043)
 - [The loader when the email list is pulled down](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-199528)

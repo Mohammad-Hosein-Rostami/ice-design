@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · After launch
 
 Both apps keep a text that sends people to the website to make an account. We found no screen that shows it, and both apps have a sign-up form.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 After an upload, the Fix Errors page lists rows with a problem, in the tabs Errors and Fixed. These are its quiet moments, and rows that hold the same person twice.
@@ -37,7 +39,7 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 
 - Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Fix Errors, the pages we follow today](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4170-155337)
 - [The types of error](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=479-26626)

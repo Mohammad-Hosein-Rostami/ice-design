@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · After launch
 
 After signing in, a person who belongs to more than one organisation picks one (ICE calls an organisation an ECOSystem). The list itself is drawn. Waiting, an empty list and a list that could not load are not.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 Someone who was not invited, also someone without an ICE account, opens a call link and waits until the host lets them in.
@@ -25,7 +27,7 @@ Someone who was not invited, also someone without an ICE account, opens a call l
 - A guest can do nothing in ICE except wait and join this call.
 - This comes right after launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Waiting to Join](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 - ["Welcome to ICE Call!", the guest's page on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=32281-221375)

@@ -14,6 +14,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 1. Error messages: sign-in, sign-up, new password, invitations
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 What people see when something goes wrong. Figma has these only as a written list, with no screens.
 
 - Wrong email or password: "The details you entered are not correct."
@@ -111,6 +113,8 @@ What people see when something goes wrong. Figma has these only as a written lis
 
 ### 2. New password: after asking, and when it is refused
 
+**🟠 Not from Figma: our own design**
+
 Someone who forgot their password asks for a link by email and then chooses a new password. These are the page after asking and the messages around it.
 
 - After asking: "Check your email", "If an account uses this address, we sent a link to set a new password. It works for one hour.", button "Go to Login"
@@ -146,6 +150,8 @@ Someone who forgot their password asks for a link by email and then chooses a ne
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/new-password-asked-and-refused.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused&part=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused)</sub>
 
 ### 3. Sign-in: problems with choosing or asking for a code
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 After the password, a person chooses where the sign-in code goes and types it. These are the messages when that does not work.
 
@@ -195,6 +201,8 @@ After the password, a person chooses where the sign-in code goes and types it. T
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/sign-in-code-problems.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code&part=ICE-01.63.33%20Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code)</sub>
 
 ### 4. Sign-up: messages on the forms
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 What people read under the fields when something is missing or wrong at sign-up, in an invitation or in a nomination. Figma has only a written list of names of errors.
 
@@ -253,6 +261,8 @@ What people read under the fields when something is missing or wrong at sign-up,
 
 ### 5. Choosing a password: messages when it is refused
 
+**🟠 Not from Figma: our own design**
+
 Wherever a person chooses a password before they are in ICE: sign-up, invitation, nomination and new password. The rules tick while they type, and a line says what is missing.
 
 - The rules: "Password Requirements:", "12 to 128 characters", "One upper-case letter (A-Z)", "One number (0-9)", "One symbol (! @ # $ ...)"
@@ -301,6 +311,8 @@ Wherever a person chooses a password before they are in ICE: sign-up, invitation
 
 ### 6. Closed account message
 
+**🟠 Not from Figma: our own design**
+
 Someone tries to sign in to an account that was closed. ICE can bring it back until the date shown, when the person asks support.
 
 - With the last date: "This account is closed; contact support before [date]."
@@ -326,6 +338,8 @@ Someone tries to sign in to an account that was closed. ICE can bring it back un
 
 ### 7. Removed staff: the offer to become a Nomad
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 Someone who was removed from their organisation signs in and is offered a Nomad account (an account for a person with no organisation). Figma has two copies of this flow.
 
 - Mark one copy of the flow as current
@@ -343,6 +357,8 @@ Someone who was removed from their organisation signs in and is offered a Nomad 
 One button, chip, row or label on a page that is already designed.
 
 ### 8. Sign-in code step: "Trust this device for 30 days"
+
+**🟠 Not from Figma: planned by us**
 
 On the step where a person types the sign-in code they can tick a box. For 30 days ICE then asks only for the password in that browser, and no code.
 
@@ -362,10 +378,22 @@ On the step where a person types the sign-in code they can tick a box. For 30 da
 
 ### 9. Bot check and "16 or over" on sign-up
 
-Two things must be added to the sign-up forms: a check that the visitor is not a robot, and a confirmation that they are 16 or over.
+**🟡 Partly from Figma: the states listed here are ours**
+
+Two things must be added to the sign-up forms: a check that the visitor is not a robot, and the date of birth, to check that they are 16 or over.
 
 - Nomad sign-up with both additions
 - Organisation sign-up with both additions
+- Bot check: a quiet row above the button that creates the account, on the last step: "Checking", then "Done"
+- Bot check, started by hand
+- Bot check could not run or did not load: a clear text with "Try again"
+- The browser has JavaScript switched off: sign-up needs it, and ICE support can help
+- The form again after a refusal: everything is kept but the passwords
+- Field "Date of birth" after the names, with the line "We ask to check that you are 16 or over. We do not keep your date of birth."
+- Empty: "This field is required."
+- Not a real date: "Enter your real date of birth."
+- Too young: "You need to be 16 or over to create an ICE account."
+- The same field in the drawer where a person corrects their details before finishing
 
 **Nomad sign-up today** (computer)
 
@@ -386,6 +414,8 @@ Two things must be added to the sign-up forms: a check that the visitor is not a
 <sub>[Rules and Figma links](../sections/sign-in-and-sign-up/bot-check-and-age.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bot%20check%20and%20%2216%20or%20over%22%20on%20sign-up&part=ICE-01.63.30%20Bot%20check%20and%20%2216%20or%20over%22%20on%20sign-up)</sub>
 
 ### 10. Language list on the sign-in pages
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 In the corner of every sign-in and sign-up page a person can choose the language. Figma draws only the closed button.
 

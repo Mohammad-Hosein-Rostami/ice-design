@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The people button opens a sheet with everyone in the call. Hosts and co-hosts also manage people and lock the call from there. The list, the menu with "remove" and the choices for the attendance list are drawn.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. This shows when a search or a filter matches no record.
@@ -35,6 +37,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **A search in Data Contacts that finds nobody.** (computer)
 
 <img src="../../pictures/contacts/data-contacts-no-results-01-computer.png" alt="A search in Data Contacts that finds nobody.">
+
+**Filters in Data Contacts that match nobody.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-no-results-02-computer.png" alt="Filters in Data Contacts that match nobody.">
+
+**A search in Data Contacts that finds nobody, on a phone.** (phone)
+
+<img src="../../pictures/contacts/data-contacts-no-results-03-phone.png" alt="A search in Data Contacts that finds nobody, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.56.12, ICE-01.52.09.05</sub>

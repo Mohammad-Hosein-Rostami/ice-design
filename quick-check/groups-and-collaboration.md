@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Groups: delete a group
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 A Collab Group is a group of ICE users who work together. This is the question before a group is deleted for everyone.
 
 - The question: "Are you sure you want to Delete this Group?" with the buttons "Cancel" and "Delete"
@@ -31,6 +33,8 @@ A Collab Group is a group of ICE users who work together. This is the question b
 Only words: a message, a line under a field, a bell row or an email. Check the wording.
 
 ### 2. Groups: short messages after an action
+
+**🟠 Not from Figma: our own design**
 
 A Collab Group is a group of ICE users who work together. A short message (toast) at the top of the screen says that an action worked. Many are in Figma; some have only our words.
 
@@ -59,6 +63,8 @@ A Collab Group is a group of ICE users who work together. A short message (toast
 
 ### 3. Groups: something went wrong
 
+**🟠 Not from Figma: our own design**
+
 A Collab Group is a group of ICE users who work together. When a page or an action fails, the person sees why and what they can do. A failed page shows a red box in its place. A failed action shows a red message at the top.
 
 - Red box: no access. "You do not have access to this Group", without a button
@@ -80,6 +86,8 @@ A Collab Group is a group of ICE users who work together. When a page or an acti
 
 ### 4. Management Information: messages for contact cards
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. On its Contact Cards page a person cancels or resends a request, or deletes a card. A short message says what happened.
 
 - "Your Request Cancelled"
@@ -91,6 +99,9 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - A red box above the cards when an action failed
 - A list with no cards: today the general empty box shows
 - All of these on a phone
+- The two windows before a card is deleted, with the new text: your card leaves their card holder and they are told; if you have their card, it leaves your card holder too
+- Short message after the delete, with new words: your card is out of [name]'s card holder. No final words yet
+- The other person removed it first, or deleted the card: the window closes, the list is right and no error stays
 
 **We ask you:**
 
@@ -106,6 +117,8 @@ A short text and maybe a small picture, inside a page that is already designed.
 
 ### 5. Collaboration pages for a Nomad, before they are ready
 
+**🟠 Not from Figma: our own design**
+
 A Nomad is a person who uses ICE without an organisation. The Collaboration zone is the area with contacts, messages, email, calls and groups. A Nomad sees this page wherever the real page is not ready yet.
 
 - The page with the words "This page is coming soon" and the side menu
@@ -116,6 +129,8 @@ A Nomad is a person who uses ICE without an organisation. The Collaboration zone
 <sub>[Rules and Figma links](../sections/groups-and-collaboration/nomad-empty-collaboration.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready&part=ICE-01.12.15%20Collaboration%20pages%20for%20a%20Nomad%2C%20before%20they%20are%20ready)</sub>
 
 ### 6. Management Information: loading and error
+
+**🟠 Not from Figma: our own design**
 
 Management Information (M.I.) shows counts for the organisation, such as calls and messages. These states show while the counts load, or when they fail.
 
@@ -133,6 +148,8 @@ Management Information (M.I.) shows counts for the organisation, such as calls a
 
 ### 7. Groups: loading, more groups and the marks on a card
 
+**🟠 Not from Figma: our own design**
+
 A Collab Group is a group of ICE users who work together. These are the states of the group pages while they load, and when more groups cannot load at the end of a list. Each group card also has a small mark that says if the group is open, closed or hidden.
 
 - List loading: grey card shapes
@@ -143,12 +160,22 @@ A Collab Group is a group of ICE users who work together. These are the states o
 - The member list of a group while it loads: grey rows
 - "Choose members" in the new-group panel while it loads: grey rows
 - The three marks on a card with their help text when the mouse is over them: "Open Group", "Closed Group", "Hidden Group"
+- The first load failed: the message with "Try again" in place of the list; the page header, tabs, search and filters stay
+- Too many tries while more groups load: the groups stay and "Try again" is grey until the wait ends
+- New Requests, when only the person's own groups could not load: the requests stay, the group filter and "Create New Group" are grey, and one message with "Try again" shows
+- My Group Holder, another tab is chosen: grey cards, never the groups of the tab before
+- Announcements: more could not load; the loaded ones stay, with the message and "Try again" under them
+- Shared Media: more files could not load; the loaded ones stay, with the message and "Try again" under them
+- Members tab and "Choose members": some of the people could not load; the ones already there stay, with the message and "Try again" under them
+- All of these on a phone
 
 *Built. The picture is still to come.*
 
 <sub>[Rules and Figma links](../sections/groups-and-collaboration/group-list-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20loading%2C%20more%20groups%20and%20the%20marks%20on%20a%20card&part=ICE-01.57.29%20Groups%3A%20loading%2C%20more%20groups%20and%20the%20marks%20on%20a%20card)</sub>
 
 ### 8. Groups: empty lists and nothing found
+
+**🟠 Not from Figma: our own design**
 
 A Collab Group is a group of ICE users who work together. When a list has nothing in it, the person should read why and what to do next. Today every group page shows the same general picture with "Empty" or "not found".
 
@@ -159,6 +186,9 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 - Joined, Waiting and Declined: an empty list each
 - New Requests: no requests
 - The same on a phone
+- "Choose members", nobody matches: one line, "No results for \"[words]\"", without a picture; the words stay in the search field
+- Shared Media with a kind chosen, such as Videos, and none of that kind: "No results found"
+- Announcements: one own sentence for Current and one for Archive. No words yet
 
 *Built. The picture is still to come.*
 
@@ -169,6 +199,8 @@ A Collab Group is a group of ICE users who work together. When a list has nothin
 One button, chip, row or label on a page that is already designed.
 
 ### 9. Groups: the button to join a group
+
+**🟠 Not from Figma: our own design**
 
 A Collab Group is a group of ICE users who work together. On the card of a group, and in the panel that opens from it, a person joins or asks to join. The button shows where they stand.
 
@@ -190,6 +222,8 @@ A Collab Group is a group of ICE users who work together. On the card of a group
 <sub>[Rules and Figma links](../sections/groups-and-collaboration/group-join-button.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Groups%3A%20the%20button%20to%20join%20a%20group&part=ICE-01.57.02%20Groups%3A%20the%20button%20to%20join%20a%20group)</sub>
 
 ### 10. Groups: grid and list
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 A Collab Group is a group of ICE users who work together. A switch at the top right shows the groups as cards or as rows. Figma has it on every group page. Today only New Requests has it.
 

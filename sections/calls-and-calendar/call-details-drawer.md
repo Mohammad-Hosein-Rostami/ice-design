@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Opens from a call in the history, titled "Call Details". It shows how long the call took, how it ended, the call's chat and everyone who was in it.

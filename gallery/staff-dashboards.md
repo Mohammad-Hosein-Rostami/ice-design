@@ -4,6 +4,8 @@
 
 ## [Support desk](../sections/staff-dashboards/support-desk.md)
 
+**🟠 Not from Figma: our own design**
+
 **List could not load** (computer)
 
 <img src="../pictures/account-and-notifications/support-desk-01-computer.png" alt="List could not load">
@@ -26,6 +28,8 @@
 
 ## [Staff: help someone who cannot sign in](../sections/staff-dashboards/support-reset-tool.md)
 
+**🟠 Not from Figma: planned by us**
+
 **The support desk today, when it cannot load. The reset tool is not in it yet** (computer)
 
 <img src="../pictures/billing-and-support/support-reset-tool-01-computer.png" alt="The support desk today, when it cannot load. The reset tool is not in it yet">
@@ -39,6 +43,8 @@
 <img src="../pictures/billing-and-support/support-reset-tool-03-phone.png" alt="One support request today, from a made-up test person" width="300">
 
 ## [Customer billing page: every text and state of today](../sections/staff-dashboards/customer-billing-today.md)
+
+**🟠 Not from Figma: our own design**
 
 **Billing page today, for someone in several organisations. The payment parts could not load** (computer)
 

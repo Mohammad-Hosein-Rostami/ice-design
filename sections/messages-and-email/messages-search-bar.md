@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Messages is the chat page of ICE. One search field sits above the chat list. It took the place of three dropdowns.
@@ -30,7 +32,7 @@ Messages is the chat page of ICE. One search field sits above the chat list. It 
 - How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".
 - What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Messages with the filter bar as drawn: three dropdowns and a search](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21751-392980)
 - [Rule for the search results](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)

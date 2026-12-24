@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 Side panels on the Behaviour pages: one to add a note about a pupil, and a filter on six pages. We copied their look from your panels for Points and Merits.
@@ -21,7 +23,7 @@ Side panels on the Behaviour pages: one to add a note about a pupil, and a filte
 
 - School is hidden at launch and built after it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Notes page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9288-78259)
 - [Add panel of Points](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=9581-120665)

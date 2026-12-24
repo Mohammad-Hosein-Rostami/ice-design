@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Small coloured chips on a task in the calendar and in its details. One says how far it is, the other how important it is.
@@ -22,7 +24,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - All chips have the same form. Only the word and the colour change.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The month view with chips](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 

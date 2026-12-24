@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What a person sees while ICE fetches something. Today there are four kinds: a full page with the ICE logo, a round loader, grey bars in the shape of the rows, and a loader inside a button. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -40,7 +42,7 @@ What a person sees while ICE fetches something. Today there are four kinds: a fu
 - When should a screen use grey bars and when the round loader? Our choice so far: bars for lists and cards, a loader for a whole page, a button or a panel.
 - Should the full page show a line of text, or only the logo and the loader?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame for the full page: the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218981)
 

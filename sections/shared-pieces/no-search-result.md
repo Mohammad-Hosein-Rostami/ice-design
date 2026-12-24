@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 What a person sees when a search or a filter finds nothing. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -37,7 +39,7 @@ What a person sees when a search or a filter finds nothing. One approved look he
 - Should one sentence be used everywhere, for example "No results for '[words]'" with "Try other words or clear the filters"? Today there are about ten. One sentence is easier to learn and to translate.
 - How high is a row in a drop-down list with tick boxes? Your frame seems to say 52 pixels, ICE has 38. A: 52, easier to press on a phone. B: 38, more rows fit without scrolling.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 - [Nearest frame: the Add Quick Links window](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4-37936)

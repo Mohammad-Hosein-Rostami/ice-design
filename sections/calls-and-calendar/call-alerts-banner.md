@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A light-blue box at the top of the calls page. It offers to show incoming calls in their own small window and as computer alerts, also when ICE is in the background.
@@ -25,7 +27,7 @@ A light-blue box at the top of the calls page. It offers to show incoming calls 
 - Closing it hides it.
 - The blocked text is long. A shorter one is welcome, as long as it says where to allow the windows.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the calls page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-391969)
 

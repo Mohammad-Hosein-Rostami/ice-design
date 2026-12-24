@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 In ICE Contacts, the list "Mobile Contacts" shows the people saved in the phone. The phone asks first whether ICE may read them. When the person says no, both apps show an empty list, with no reason and no way to change it.
@@ -24,7 +26,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The page says why the list is empty and offers the way to the phone's settings.
 - The phone draws the question; ICE can write only the reason, and only on iPhone.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the contacts list](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906)
 

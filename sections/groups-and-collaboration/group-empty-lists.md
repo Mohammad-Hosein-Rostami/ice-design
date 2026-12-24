@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. When a list has nothing in it, the person should read why and what to do next. Today every group page shows the same general picture with "Empty" or "not found".
@@ -21,6 +23,9 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Joined, Waiting and Declined: an empty list each
 - New Requests: no requests
 - The same on a phone
+- "Choose members", nobody matches: one line, "No results for \"[words]\"", without a picture; the words stay in the search field
+- Shared Media with a kind chosen, such as Videos, and none of that kind: "No results found"
+- Announcements: one own sentence for Current and one for Archive. No words yet
 
 ## Rules the design must follow
 
@@ -28,7 +33,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - A search with no result has different words from a list that is really empty. They are the same words as in Data Contacts.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Empty My Groups with See Examples](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-519533)
 - [Empty group page, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47989-520018)
@@ -45,4 +50,4 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.57.06</sub>
+<sub>Our list number: ICE-01.57.06, ICE-01.57.06.02, ICE-01.57.06.03, ICE-01.57.08.09</sub>

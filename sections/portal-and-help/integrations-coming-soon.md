@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · After launch
 
 A page that will list the outside services an account can connect to. For now it only says it is coming soon.
@@ -24,7 +26,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Later, only the Admin Controller (the person who runs an organisation in ICE) manages these connections.
 - The look comes from "Coming soon" in the section "Shared pieces: one look for every small thing".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The Integrations tile in the apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591354)
 - [The whole apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)

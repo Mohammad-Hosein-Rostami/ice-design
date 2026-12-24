@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 After Go Live, an Admin Controller (a person who runs the organisation in ICE) invites more people. They choose people from the setup's list or type in somebody new, give roles, write a message and send. Sponsored members are outside people the organisation brings in; they get the same page with their own roles.
@@ -49,7 +51,7 @@ After Go Live, an Admin Controller (a person who runs the organisation in ICE) i
 
 - Your frames for a sponsored member have one step fewer than those for staff. Is that on purpose, or is a frame missing?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Add staff, step 1](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204555)
 - [Add staff, step 2](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8929-204657)

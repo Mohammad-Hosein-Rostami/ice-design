@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Short messages that show after a person changes, adds or chooses one of their own cards.
@@ -22,7 +24,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Use one look for all of them.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Message sheet of the phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149696)
 
@@ -31,6 +33,14 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The short message after a card is changed.** (computer)
 
 <img src="../../pictures/contacts/my-card-success-messages-01-computer.png" alt="The short message after a card is changed.">
+
+**The short message after a new card is added.** (computer)
+
+<img src="../../pictures/contacts/my-card-success-messages-02-computer.png" alt="The short message after a new card is added.">
+
+**The short message after a new card becomes your first default card.** (computer)
+
+<img src="../../pictures/contacts/my-card-success-messages-03-computer.png" alt="The short message after a new card becomes your first default card.">
 
 ---
 <sub>Our list number: ICE-01.52.30, ICE-01.52.43</sub>

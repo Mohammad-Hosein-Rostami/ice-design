@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. On its Contact Cards page a person cancels or resends a request, or deletes a card. A short message says what happened.
@@ -23,11 +25,16 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A red box above the cards when an action failed
 - A list with no cards: today the general empty box shows
 - All of these on a phone
+- The two windows before a card is deleted, with the new text: your card leaves their card holder and they are told; if you have their card, it leaves your card holder too
+- Short message after the delete, with new words: your card is out of [name]'s card holder. No final words yet
+- The other person removed it first, or deleted the card: the window closes, the list is right and no error stays
 
 ## Rules the design must follow
 
 - A request can be sent again only once, 14 days after the first.
 - Uses the shared look of the section Shared pieces.
+- This page shows the cards you sent. The windows and the message speak of your card in their card holder, not of a card in yours.
+- The paragraph about personal data in today's window goes away. The other person is told, and has nothing to agree to.
 
 ## Questions for you
 
@@ -43,4 +50,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.49.10</sub>
+<sub>Our list number: ICE-01.49.10, ICE-01.52.02.02</sub>

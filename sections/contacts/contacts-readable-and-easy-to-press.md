@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Small changes on Data Contacts and My Card so that everybody can read the text and press the links, also with a keyboard, a screen reader or a finger.

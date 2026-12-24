@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 On the step where a person types the sign-in code they can tick a box. For 30 days ICE then asks only for the password in that browser, and no code.

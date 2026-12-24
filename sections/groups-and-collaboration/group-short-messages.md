@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. A short message (toast) at the top of the screen says that an action worked. Many are in Figma; some have only our words.
@@ -39,7 +41,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Please check our short words against yours. Are they fine as they are?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app: "Group Changes has been Saved"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21943-138607)
 - [Phone app: "You left the 'MMI Group' Successfully"](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=21819-149788)

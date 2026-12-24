@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Someone tries to sign in to an account that was closed. ICE can bring it back until the date shown, when the person asks support.
@@ -21,7 +23,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - No sign-in code is sent for a closed account.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [A written list of errors, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
 

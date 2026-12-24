@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. A record opens in a side panel to view or edit it. These are the states of that panel when it is not ready or a save does not work.
@@ -30,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - One text says "Refresh and try again", but the panel has no button for that. Add a button, or change the text? A button is quicker for people. New text needs no new control.
 - A note in Figma says "Sliders may change to this design". We think a slider is the panel that comes in from the side when you open or edit a contact. Do all these panels follow the newer design? A: yes. B: no, they stay as drawn, and the note can go.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [View panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2376-158378)
 - [Edit panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1807-132590)
@@ -45,6 +47,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **The person was deleted by somebody else.** (computer)
 
 <img src="../../pictures/contacts/data-contact-record-states-02-computer.png" alt="The person was deleted by somebody else.">
+
+**Somebody else changed the person at the same time.** (computer)
+
+<img src="../../pictures/contacts/data-contact-record-states-03-computer.png" alt="Somebody else changed the person at the same time.">
+
+**The server refused two fields, on a phone.** (phone)
+
+<img src="../../pictures/contacts/data-contact-record-states-04-phone.png" alt="The server refused two fields, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.56.11</sub>

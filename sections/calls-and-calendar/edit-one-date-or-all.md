@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 When you open a repeating event to change it, ICE asks if you mean only this date or all of them.
@@ -26,7 +28,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - The Delete button is hidden while you change one date.
 - A person who was only invited does not get this question.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the drawer of a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
 - [Nearest frame, not this part itself: the form that plans a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)

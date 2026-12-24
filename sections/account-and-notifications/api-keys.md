@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · After launch
 
 An API key lets other software use ICE for a person. On the Security page they make a key, copy it once and can end it.

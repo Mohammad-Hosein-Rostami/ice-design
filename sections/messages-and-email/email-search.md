@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.
@@ -31,7 +33,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Keep the search field, or drop it? Keeping it needs a place in your design. Dropping it follows Figma, but people can then only scroll to find an old mail.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Email page, nearest frame. It has no search](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Search with many results in Messages, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691)

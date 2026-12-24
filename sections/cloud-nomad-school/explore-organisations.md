@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A Nomad is a person who uses ICE without an organisation. On Explore they look through organisations that are open to Nomads, and from there they can apply to join one.
@@ -25,7 +27,7 @@ A Nomad is a person who uses ICE without an organisation. On Explore they look t
 - An organisation chooses to be listed itself.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: Explore on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=48432-320944)
 - [Nearest frame: "Become a Nomad too" flow, where the first step explores organisations](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4146-158170)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Sponsored members (outside people an organisation brings in) see a shorter scan page: only the two QR code panels. The business card panel is not there.
@@ -22,7 +24,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The two panels are "Share My QR Code" and "Scan QR Code".
 - A scanned business card is saved in Data Contacts (private records about people who may not use ICE). Sponsored members do not have Data Contacts, so the panel is left out.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Scan page with three panels, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642)
 

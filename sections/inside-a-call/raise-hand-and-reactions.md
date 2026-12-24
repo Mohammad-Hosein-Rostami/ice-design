@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 During a call you can raise your hand or send a quick reaction. Everyone sees it.
@@ -27,7 +29,7 @@ During a call you can raise your hand or send a quick reaction. Everyone sees it
 - The hand and the emoji are on the sender's own video, at the top left. They never cover a name.
 - At most 5 names show for people who are not on this page.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: the written rules for calls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22106-414242)
@@ -45,6 +47,10 @@ During a call you can raise your hand or send a quick reaction. Everyone sees it
 **Reactions of people who are not on this page: their names at the side.** (computer)
 
 <img src="../../pictures/inside-a-call/raise-hand-and-reactions-03-computer.png" alt="Reactions of people who are not on this page: their names at the side.">
+
+**You raised your hand: the short message "Hand Raised".** (computer)
+
+<img src="../../pictures/inside-a-call/raise-hand-and-reactions-04-computer.png" alt="You raised your hand: the short message 'Hand Raised'.">
 
 ---
 <sub>Our list number: ICE-01.22.02.12, ICE-01.22.02</sub>

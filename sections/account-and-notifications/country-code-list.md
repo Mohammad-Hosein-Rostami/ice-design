@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The list of country codes in the phone field. Near the bottom of the screen it opens upward. Figma has only the closed field.

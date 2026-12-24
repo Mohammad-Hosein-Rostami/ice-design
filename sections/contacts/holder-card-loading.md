@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the card holder (the cards other people shared with you), a click on a person opens a narrow window with their cards. This is that window before the cards are there.
@@ -23,7 +25,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - The window is 410 pixels wide on a computer.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The window with cards, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12079-452591)
 
@@ -32,6 +34,14 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **A card from your card holder while it is still loading.** (computer)
 
 <img src="../../pictures/contacts/holder-card-loading-01-computer.png" alt="A card from your card holder while it is still loading.">
+
+**A card from your card holder still loading, on a phone.** (phone)
+
+<img src="../../pictures/contacts/holder-card-loading-02-phone.png" alt="A card from your card holder still loading, on a phone." width="300">
+
+**A card from your card holder could not load.** (computer)
+
+<img src="../../pictures/contacts/holder-card-loading-03-computer.png" alt="A card from your card holder could not load.">
 
 ---
 <sub>Our list number: ICE-01.52.33</sub>

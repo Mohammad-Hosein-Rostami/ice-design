@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The question that comes up before a person deletes one of their own cards.
@@ -23,12 +25,24 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - The question opens from the Delete button in the card form.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Delete card question, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4791-132716)
 - [Card form with the Delete button](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6498-244409)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The question before one of your cards is deleted.** (computer)
+
+<img src="../../pictures/contacts/delete-my-card-01-computer.png" alt="The question before one of your cards is deleted.">
+
+**The card could not be deleted.** (computer)
+
+<img src="../../pictures/contacts/delete-my-card-02-computer.png" alt="The card could not be deleted.">
+
+**The short message after a card is deleted.** (computer)
+
+<img src="../../pictures/contacts/delete-my-card-03-computer.png" alt="The short message after a card is deleted.">
 
 ---
 <sub>Our list number: ICE-01.52.40</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The plain pages a person meets when a link is wrong, when they may not open a page, or at the bare start address.
@@ -30,7 +32,7 @@ The plain pages a person meets when a link is wrong, when they may not open a pa
 - English only at launch.
 - The look comes from "No access" in the section "Shared pieces: one look for every small thing".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 - [Button rules](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=35639-466657)

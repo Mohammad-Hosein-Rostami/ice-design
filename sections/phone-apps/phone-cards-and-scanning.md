@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 A person scans someone's QR code to add them to Data Contacts, and opens their own card, the cards others shared, card requests and card permissions. This part has the moments when the camera is not allowed, the code is wrong, or a page cannot load or save.
@@ -24,7 +26,7 @@ A person scans someone's QR code to add them to Data Contacts, and opens their o
 - When a change could not be saved, the message says that nothing was changed.
 - On the website, section "ICE Contacts and Data Contacts": see "QR code messages, and "saved your card" in the bell", "Scanning: camera blocked, no picture, and hints", "ICE Contacts: when an action fails", "Card holder: a sharing change was not saved", "Card holder: one person's cards are loading" and "My Card: loading".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The scanner](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22847-174326)
 - [The card holder](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18758-96179)

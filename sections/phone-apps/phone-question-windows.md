@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · After launch
 
 Before something is deleted, cleared or left without saving, the app asks first. You drew an ICE window for this. Android uses it; iPhone shows the phone's plain window with other words.
@@ -31,7 +33,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - May iPhone keep the phone's own window, or should both apps use the ICE window you drew? One window makes the apps look alike; the phone's own is what iPhone users know.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Question before leaving without saving](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42047-295837)
 - [Question before deleting](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=51171-329395)

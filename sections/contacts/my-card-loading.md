@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 My Card shows the person's own cards on the left and the chosen card on the right. This is what they see while the cards load.
@@ -26,7 +28,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - The error text says "contacts", but this page shows the person's own cards. Which words fit better?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Card, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=795-112289)
 

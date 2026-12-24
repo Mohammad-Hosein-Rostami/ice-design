@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 You press "Create" for a new group. The drawer "New Group Meeting" opens at once, with the group's name and people already filled in.

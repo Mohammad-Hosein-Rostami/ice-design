@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. When a page or an action fails, the person sees why and what they can do. A failed page shows a red box in its place. A failed action shows a red message at the top.
@@ -33,7 +35,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - When the limit of the plan is reached, the button stays. The message comes after the click.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the card was sent. The failed state has no frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23785-454528)
 - [Nearest frame: the page where the red box shows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23162-427140)

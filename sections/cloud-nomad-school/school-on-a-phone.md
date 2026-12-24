@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · After launch
 
 ICE also runs in a phone browser. The School pages are drawn for a computer; on a phone they only shrink today.

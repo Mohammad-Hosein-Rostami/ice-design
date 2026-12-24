@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A notice at the top of the Deleted folder in ICE Email. It tells people how long deleted mails are kept.
@@ -23,7 +25,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Mails in Deleted are removed for good after 30 days.
 - The folder is called "Deleted", not "Trash". The notice text must use that name too.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Deleted folder, nearest frame. It has no notice](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-408161)
 

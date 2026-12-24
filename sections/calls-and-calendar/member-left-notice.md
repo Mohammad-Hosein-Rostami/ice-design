@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 When a person leaves the organisation, the calls they planned are cancelled. The invited people are told.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should the notice say why the call is cancelled, or only that it is?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the Scheduled and History lists with their status chips](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9472-268534)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The bell tells a person that something changed in their membership. A click on it opens nothing today; it needs a page.
@@ -32,7 +34,7 @@ The bell tells a person that something changed in their membership. A click on i
 
 - For each kind of notice, which page should open: My Memberships, or a page of its own?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Memberships, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-327655)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 From the Security page a person who forgot their password can set a new one: ask for a code, type the code, choose a new password. Figma has no frame for the last step.

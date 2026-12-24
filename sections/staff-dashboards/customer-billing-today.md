@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The page Billings and Plans in Account Settings, as it is built now. This part lists each text and state, so nothing is lost. The new designs are the parts about billing in the section "Billing, support and system emails".
@@ -45,7 +47,7 @@ The page Billings and Plans in Account Settings, as it is built now. This part l
 - Planned: the invoice list loses "Client", "Draft" and "Partial payment" and gets "Failed" and "Refunded".
 - British words: Postcode, not Zip Code.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Billings and Plans, copied from a template and marked as pending](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630)
 - [Billings and Plans with payments](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)

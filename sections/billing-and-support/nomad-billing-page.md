@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A Nomad is a person who uses ICE without an organisation, so they pay for themselves. This page shows their plan, usage, card and invoices.
@@ -26,7 +28,7 @@ A Nomad is a person who uses ICE without an organisation, so they pay for themse
 - Prices for Nomads include VAT.
 - There are no credits to buy or spend.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: billing for one person](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137964)
 - [Early concept: billing for one person, second frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137918)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A card that tells a person how they sign in: their email and whether it is verified, when the password last changed, and how sign-in codes reach them.
@@ -27,7 +29,7 @@ A card that tells a person how they sign in: their email and whether it is verif
 - The text-message line is hidden at launch.
 - Addresses where codes go are shown partly hidden.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Security page, without this card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 

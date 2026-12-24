@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The info button of a group call opens a panel about the group. It has an "Invite Members" button. On a computer, Figma has no frame for what opens next.
@@ -26,7 +28,7 @@ The info button of a group call opens a panel about the group. It has an "Invite
 - A member can leave a call group, and its members can be changed. Both come before launch.
 - A one-to-one call never gets this panel, also when others join it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The group panel, "Group info"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=16160-392061)
 - [Nearest frame, not this part itself: inviting from the people list on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037)

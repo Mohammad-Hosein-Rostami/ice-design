@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Only one Admin Controller (a person who runs the organisation in ICE) can do the setup at a time. A second one who opens it sees this pop-up. You have drawn it; only the points below are missing.
@@ -33,7 +35,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 - The only button is "Log Out". Is that all, or may the second person also look at the setup or take it over?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The pop-up, drawn](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34667)
 - [The note beside it](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=533-34999)

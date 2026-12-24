@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Settings open during a call and from the ICE Calls page. Microphone, speaker, camera, quality and caption language are drawn. The rows here are not.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A box where people drop or choose files. It is used for the picture of a new chat group, and in School, Data Contacts, groups and calls.
@@ -24,7 +26,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - A file that is too large or of the wrong type is refused before it is uploaded.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Picture of a group, nearest frame. The red panel is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27931-444115)
 

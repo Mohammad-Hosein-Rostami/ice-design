@@ -4,6 +4,8 @@
 
 ## [Organisation setup: loading, failed and other states](../sections/organisation-and-admin/setup-step-states.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **A step while loading (Security step)** (computer)
 
 <img src="../pictures/organisation-and-admin/setup-step-states-01-computer.png" alt="A step while loading (Security step)">
@@ -21,6 +23,8 @@
 <img src="../pictures/organisation-and-admin/setup-step-states-04-computer.png" alt="A step at tablet width (Security step)">
 
 ## [Organisation setup: Security step](../sections/organisation-and-admin/setup-security-step.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **The step, ready** (computer)
 
@@ -47,6 +51,8 @@
 <img src="../pictures/organisation-and-admin/setup-security-step-06-phone.png" alt="Phone" width="300">
 
 ## [My Hub: empty zone card, and contact card saved](../sections/organisation-and-admin/my-hub-small-states.md)
+
+**🟠 Not from Figma: our own design**
 
 **My Hub with the window "Setting Up My Contact Card" open. Fields that are switched off say "Only Admin Control can edit disabled fields".** (computer)
 

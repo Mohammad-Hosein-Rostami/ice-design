@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Until setup and the first steps on My Hub are done, the last three are faded and do nothing.
@@ -20,6 +22,9 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The organisation menu with nothing in it
 - The same in the drawer on a phone
 - Texts today: "No organisations to show"
+- The organisation menu with four or more organisations: three in a row, the rest in rows below
+- The same when ICE asks which organisation to open after an ECOSystem was chosen
+- A long organisation name, cut with dots
 
 ## Rules the design must follow
 
@@ -32,10 +37,11 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Should a locked link say why, for example "Opens when setup is done"? Today it says nothing.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Hub with the bar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)
 - [The bar with all links on](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746)
+- [The organisation menu: nearest frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-71082)
 
 ## What it looks like today
 
@@ -48,4 +54,4 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 <img src="../../pictures/portal-and-help/left-bar-locked-02-phone.png" alt="The bar in the drawer on a phone, all links on" width="300">
 
 ---
-<sub>Our list number: ICE-01.99.45</sub>
+<sub>Our list number: ICE-01.99.45, ICE-01.99.05</sub>

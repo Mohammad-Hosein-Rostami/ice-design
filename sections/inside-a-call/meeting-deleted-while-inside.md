@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The organiser deletes a meeting while people are in its call, or takes one guest off the meeting. The call closes for them, and a page must say why.
@@ -29,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should these use the same dark screen as "Removed from Meeting", with their own words?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: Waiting to Join, for the dark full screen](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 

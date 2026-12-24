@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Email: dialogs while writing
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 Small windows in the ICE Email writing page. They come up when a draft changed somewhere else, when it is not certain a mail was sent, and before a draft is thrown away. The question on closing is already in Figma.
 
 - Draft was changed somewhere else: "This draft changed in another session. Reload the latest version before saving or sending. Your edits are kept until you choose to reload." with the button "Reload Draft"
@@ -33,6 +35,8 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 
 ### 2. Email: delete a draft
 
+**🟠 Not from Figma: planned by us**
+
 In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.
 
 - Drafts list with a Delete action on one row
@@ -51,6 +55,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 3. Email: notice in the Deleted folder
 
+**🟠 Not from Figma: our own design**
+
 A notice at the top of the Deleted folder in ICE Email. It tells people how long deleted mails are kept.
 
 - Deleted folder with the notice. Text today: "Messages in Trash are automatically deleted after 30 days"
@@ -62,6 +68,8 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 <sub>[Rules and Figma links](../sections/messages-and-email/email-deleted-notice.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20notice%20in%20the%20Deleted%20folder&part=ICE-01.54.17%20Email%3A%20notice%20in%20the%20Deleted%20folder)</sub>
 
 ### 4. Email: error messages
+
+**🟠 Not from Figma: our own design**
 
 What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent. Most errors show as a bar above the list, the open mail or the writing form.
 
@@ -77,12 +85,17 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 - Any other error: "Something went wrong — try again"
 - Email is not available right now
 - The error bar on a phone
+- Planned, at the field: a receiver who cannot get this mail: "<name> cannot receive email from you."
+- Planned: two receivers refused, both named
+- Planned: the error bar above the writing form with only the general text, when the detail stands at the field
 
 *Built. The picture is still to come.*
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)</sub>
 
 ### 5. Email: short messages after an action
+
+**🟠 Not from Figma: our own design**
 
 A short message (toast) in ICE Email that says an action worked.
 
@@ -105,6 +118,8 @@ A short message (toast) in ICE Email that says an action worked.
 
 ### 6. Email: not allowed, or plan limit reached
 
+**🟠 Not from Figma: our own design**
+
 What people see in ICE Email when their role does not allow something, or when their organisation's plan is used up.
 
 - Email page for a person who may not read mail: "You do not have access to this content"
@@ -122,6 +137,8 @@ What people see in ICE Email when their role does not allow something, or when t
 <sub>[Rules and Figma links](../sections/messages-and-email/email-no-permission-or-plan-limit.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=ICE-01.54.07%20Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)</sub>
 
 ### 7. Messages: error messages
+
+**🟠 Not from Figma: our own design**
 
 What people see in the ICE chat when something goes wrong. A red bar comes above the chat. The same bar shows in the New Message drawer and in the topics panel.
 
@@ -151,6 +168,8 @@ What people see in the ICE chat when something goes wrong. A red bar comes above
 
 ### 8. Messages: not allowed, or plan limit reached
 
+**🟠 Not from Figma: our own design**
+
 What people see in the ICE chat when their role or their organisation's plan does not allow an action, such as sending, attaching a file, or making a group or topic.
 
 - The plan is used up: "You have reached your plan's limit for this. See Billing in your account."
@@ -168,6 +187,8 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 ### 9. Messages: undo send, the missing states
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 For 2 minutes after sending, a person can take an ICE chat message back. The undo itself is drawn. Two states are not.
 
 - Undo pressed too late: the 2 minutes are over and the message stays
@@ -178,6 +199,8 @@ For 2 minutes after sending, a person can take an ICE chat message back. The und
 <sub>[Rules and Figma links](../sections/messages-and-email/undo-send.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20undo%20send%2C%20the%20missing%20states&part=ICE-01.55.09.02%20Messages%3A%20undo%20send%2C%20the%20missing%20states)</sub>
 
 ### 10. Messages: warnings while making a new group
+
+**🟠 Not from Figma: our own design**
 
 Making a new chat group in ICE takes two steps: pick people, then give it a name and a picture. These are the warnings on the way.
 
@@ -193,6 +216,8 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 
 ### 11. Old chat that can only be read
 
+**🟠 Not from Figma: planned by us**
+
 When someone leaves an organisation, some of their old chats stay readable but take no new messages. A line in place of the writing field says why.
 
 - Open chat with the line in place of the writing field
@@ -205,6 +230,8 @@ When someone leaves an organisation, some of their old chats stay readable but t
 <sub>[Rules and Figma links](../sections/messages-and-email/read-only-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Old%20chat%20that%20can%20only%20be%20read&part=ICE-01.60.11.01%20Old%20chat%20that%20can%20only%20be%20read)</sub>
 
 ### 12. Messages: lines that ICE writes in a group chat
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 A small grey line in the middle of a group chat that says what happened. Figma has one: "Ava Olivia Created the Group 'Researchers'".
 
@@ -223,6 +250,8 @@ A small grey line in the middle of a group chat that says what happened. Figma h
 
 ### 13. Turn off marketing messages
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 A setting where a person says they do not want marketing messages. People who chat with them then see a short alert. Figma has the alert, but no screen for the setting.
 
 - The setting in Account Settings, off and on
@@ -237,6 +266,8 @@ A setting where a person says they do not want marketing messages. People who ch
 A short text and maybe a small picture, inside a page that is already designed.
 
 ### 14. Email: empty and loading
+
+**🟠 Not from Figma: our own design**
 
 What people see in ICE Email when a folder is empty, when no mail is open, and while mails load.
 
@@ -260,6 +291,8 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 ### 15. Text editor: error, grey and narrow
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 The box where a person writes an ICE Email, with buttons for bold, italic, underline, lists and alignment. Other pages use the same box.
 
 - Empty box with "Write your message…"
@@ -272,6 +305,8 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 <sub>[Rules and Figma links](../sections/messages-and-email/text-editor-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Text%20editor%3A%20error%2C%20grey%20and%20narrow&part=EMAIL-NEW-01%20Text%20editor%3A%20error%2C%20grey%20and%20narrow)</sub>
 
 ### 16. File upload box: refused files and loading
+
+**🟠 Not from Figma: our own design**
 
 A box where people drop or choose files. It is used for the picture of a new chat group, and in School, Data Contacts, groups and calls.
 
@@ -288,6 +323,8 @@ A box where people drop or choose files. It is used for the picture of a new cha
 <sub>[Rules and Figma links](../sections/messages-and-email/file-uploader-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=File%20upload%20box%3A%20refused%20files%20and%20loading&part=CHAT-NEW-01%20File%20upload%20box%3A%20refused%20files%20and%20loading)</sub>
 
 ### 17. Messages: lists of people, empty and loading
+
+**🟠 Not from Figma: our own design**
 
 The list where a person picks people in the ICE chat: New Message, Add Member, Forward to and Share File.
 
@@ -310,6 +347,8 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 One button, chip, row or label on a page that is already designed.
 
 ### 18. Email: search field
+
+**🟠 Not from Figma: our own design**
 
 ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.
 
@@ -336,6 +375,8 @@ ICE Email is the mail page inside ICE. A search field above the mail list finds 
 
 ### 19. Email: "Flagged only" box
 
+**🟠 Not from Figma: our own design**
+
 In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.
 
 - The box "Flagged only", off and on, if it stays
@@ -360,6 +401,8 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 ### 20. Messages: empty row in Contact Info
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 The "Contact Info" drawer of an ICE chat shows a person's details. The phone number row says "No Set" today.
 
 - A row without a value, such as the phone number. We suggest "Not set"
@@ -374,6 +417,8 @@ The "Contact Info" drawer of an ICE chat shows a person's details. The phone num
 <sub>[Rules and Figma links](../sections/messages-and-email/contact-info-empty-row.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20empty%20row%20in%20Contact%20Info&part=ICE-01.55.03%20Messages%3A%20empty%20row%20in%20Contact%20Info)</sub>
 
 ### 21. "Deleted user" and "Unknown person"
+
+**🟠 Not from Figma: our own design**
 
 What people see in ICE chats and emails in place of a person who closed the account or cannot be found any more.
 
@@ -391,6 +436,8 @@ What people see in ICE chats and emails in place of a person who closed the acco
 
 ### 22. Messages: pinned chats
 
+**🟠 Not from Figma: planned by us**
+
 A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidden until it has a design.
 
 - Chat row with a pin mark
@@ -402,6 +449,8 @@ A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidd
 <sub>[Rules and Figma links](../sections/messages-and-email/pinned-chats.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20pinned%20chats&part=ICE-01.55.02%20Messages%3A%20pinned%20chats)</sub>
 
 ### 23. Messages: ticks for sent, delivered and read
+
+**🟠 Not from Figma: planned by us**
 
 The small marks beside a message you sent, and in a group the list of who has seen it.
 

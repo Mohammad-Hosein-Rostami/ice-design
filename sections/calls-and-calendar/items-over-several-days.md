@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 An item from Friday to Tuesday shows on each of its five days in the month view, the list view and the list beside the month.
@@ -29,7 +31,7 @@ An item from Friday to Tuesday shows on each of its five days in the month view,
 
 - Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the month view, one-day items only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [Nearest frame, not this part itself: the list view, one-day items only](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-96775)

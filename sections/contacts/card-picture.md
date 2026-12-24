@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 People add a picture to their card. Figma has a gallery of ready-made avatars for this. Our version has a small menu to upload or remove a picture, and a window to crop it.

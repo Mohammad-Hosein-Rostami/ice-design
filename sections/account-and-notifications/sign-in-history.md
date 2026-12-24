@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A table on the Security page with the latest sign-ins to the account, so a person can spot one that was not theirs.
@@ -28,7 +30,7 @@ A table on the Security page with the latest sign-ins to the account, so a perso
 
 - How should the table look on a phone? Today it scrolls sideways.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Security page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 - [Nearest frame only: old Security placeholder](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-217976)

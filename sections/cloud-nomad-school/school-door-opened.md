@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 On the Arrivals page a staff member presses "Door Access" to open the school door from ICE.
@@ -24,7 +26,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - School is hidden at launch and built after it.
 - No door is connected yet; the window shows at once.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Arrivals page](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7200-8551)
 

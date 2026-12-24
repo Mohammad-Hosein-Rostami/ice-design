@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. The filter panel slides in from the side and narrows the list.
@@ -38,7 +40,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 - Figma has two versions of the Data Contacts list and its filters. Which one is current? A: the older one. B: the newer copy; the columns and the menu with the totals may then change. We follow the newer copy until you say otherwise.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Older filter frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3374-184973)
 - [Older filter frame, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3374-186287)
@@ -47,7 +49,23 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [The list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=711-105392)
 - [Newer copy of the list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47121-517007)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The filter panel of Data Contacts with nothing chosen.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-filters-01-computer.png" alt="The filter panel of Data Contacts with nothing chosen.">
+
+**The filter panel with choices made.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-filters-02-computer.png" alt="The filter panel with choices made.">
+
+**Data Contacts with filters on.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-filters-03-computer.png" alt="Data Contacts with filters on.">
+
+**The filter panel on a phone.** (phone)
+
+<img src="../../pictures/contacts/data-contacts-filters-04-phone.png" alt="The filter panel on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.56.05.01, ICE-01.56.05.02, ICE-01.56.05.05, ICE-01.56.01.05</sub>

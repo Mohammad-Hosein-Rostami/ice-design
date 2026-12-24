@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A small page for someone already signed in, and the public page with the legal texts.

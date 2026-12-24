@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.
@@ -28,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.
 - Is the name Flagged or Starred? Figma uses both. One name should show everywhere.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Flagged mails in Figma, called Starred](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198)
 - [Flag label in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24722-450717)

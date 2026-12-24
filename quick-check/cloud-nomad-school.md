@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. School: questions before something is deleted or changed
 
+**🟠 Not from Figma: our own design**
+
 A small window asks the person to confirm before something is deleted or changed.
 
 - Delete a saved card, red: "Are You sure You want to delete Card?"
@@ -30,6 +32,8 @@ A small window asks the person to confirm before something is deleted or changed
 <sub>[Rules and Figma links](../sections/cloud-nomad-school/school-questions.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=School%3A%20questions%20before%20something%20is%20deleted%20or%20changed&part=ICE-01.46.03%20School%3A%20questions%20before%20something%20is%20deleted%20or%20changed)</sub>
 
 ### 2. School: open the school door
+
+**🟠 Not from Figma: our own design**
 
 On the Arrivals page a staff member presses "Door Access" to open the school door from ICE.
 
@@ -48,6 +52,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 3. Notifications for a Nomad
 
+**🟠 Not from Figma: planned by us**
+
 A Nomad is a person who uses ICE without an organisation. The bell at the top tells them about new messages, calls, card requests and other Collaboration news. A click on an entry opens the page it is about.
 
 - Open bell panel with entries for a Nomad
@@ -61,6 +67,8 @@ A Nomad is a person who uses ICE without an organisation. The bell at the top te
 <sub>[Rules and Figma links](../sections/cloud-nomad-school/nomad-notifications.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20for%20a%20Nomad&part=ICE-01.12.14%20Notifications%20for%20a%20Nomad)</sub>
 
 ### 4. School: short messages after an action
+
+**🟠 Not from Figma: planned by us**
 
 A short message (a toast) tells the person that something was saved, sent or answered. Almost all School forms say nothing today.
 
@@ -82,6 +90,8 @@ A short message (a toast) tells the person that something was saved, sent or ans
 
 ### 5. School: payment done, and payment failed
 
+**🟠 Not from Figma: our own design**
+
 A parent pays for their child: they open a waiting payment, choose a card and press "Pay Now". A window then shows the result.
 
 - Built: "Payment Confirmed" with a green tick
@@ -100,6 +110,8 @@ A parent pays for their child: they open a waiting payment, choose a card and pr
 A short text and maybe a small picture, inside a page that is already designed.
 
 ### 6. School: a parent who is not linked to a pupil yet
+
+**🟠 Not from Figma: planned by us**
 
 A parent opens School before the school has linked them to their child.
 

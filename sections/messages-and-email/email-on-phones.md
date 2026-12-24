@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 ICE Email in a phone or tablet browser. The folders sit above the list. A mail opens in place of the list and takes the full width.
@@ -25,7 +27,7 @@ ICE Email in a phone or tablet browser. The folders sit above the list. A mail o
 - Everything must work down to 360 pixels wide.
 - One column shows at a time: the list, or one mail.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=26648-182559)
 

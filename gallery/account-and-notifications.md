@@ -4,6 +4,8 @@
 
 ## [Extra rows in the account menu](../sections/account-and-notifications/sidebar-extra-rows.md)
 
+**🟠 Not from Figma: our own design**
+
 **Account menu of an ICE operator, with both support rows** (computer)
 
 <img src="../pictures/account-and-notifications/sidebar-extra-rows-01-computer.png" alt="Account menu of an ICE operator, with both support rows">
@@ -13,6 +15,8 @@
 <img src="../pictures/account-and-notifications/sidebar-extra-rows-02-computer.png" alt="Account menu of a normal person, with Support requests">
 
 ## [Refresh buttons in the page headers](../sections/account-and-notifications/header-refresh-buttons.md)
+
+**🟠 Not from Figma: our own design**
 
 **Connections with Refresh at the top right** (computer)
 
@@ -28,6 +32,8 @@
 
 ## [Account Settings and Billing: loading and could not load](../sections/account-and-notifications/account-pages-loading-error.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Account Settings on a computer when two parts could not load: "Support is not available right now. Try again later." with "Try again", and two red messages at the top.** (computer)
 
 <img src="../pictures/account-and-notifications/account-pages-loading-error-01-computer.png" alt="Account Settings on a computer when two parts could not load: 'Support is not available right now. Try again later.' with 'Try again', and two red messages at the top.">
@@ -41,6 +47,8 @@
 <img src="../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
 ## [Change your phone number: the code window](../sections/account-and-notifications/phone-change-code.md)
+
+**🟠 Not from Figma: our own design**
 
 **Code window over the edit drawer** (computer)
 
@@ -56,6 +64,8 @@
 
 ## [Remove your phone number](../sections/account-and-notifications/phone-remove.md)
 
+**🟠 Not from Figma: our own design**
+
 **The window that removes the phone number** (computer)
 
 <img src="../pictures/account-and-notifications/phone-remove-01-computer.png" alt="The window that removes the phone number">
@@ -65,6 +75,8 @@
 <img src="../pictures/account-and-notifications/phone-remove-02-computer.png" alt="Wrong password in the window">
 
 ## [Time zone in Account Settings](../sections/account-and-notifications/time-zone.md)
+
+**🟠 Not from Figma: our own design**
 
 **The row in Account Settings** (computer)
 
@@ -83,6 +95,8 @@
 <img src="../pictures/account-and-notifications/time-zone-04-phone.png" alt="The list open on a phone" width="300">
 
 ## [Delete your account: the password field](../sections/account-and-notifications/delete-account-password.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Wrong password in the delete window** (computer)
 
@@ -106,6 +120,8 @@
 
 ## [My Memberships: several organisations side by side](../sections/account-and-notifications/memberships-many-organisations.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Several organisations with different roles** (computer)
 
 <img src="../pictures/account-and-notifications/memberships-many-organisations-01-computer.png" alt="Several organisations with different roles">
@@ -128,6 +144,8 @@
 
 ## [My Memberships: suspended card and Zone Control card](../sections/account-and-notifications/memberships-suspended-and-zone.md)
 
+**🟠 Not from Figma: our own design**
+
 **My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its "Admin Control" card.** (computer)
 
 <img src="../pictures/account-and-notifications/memberships-suspended-and-zone-01-computer.png" alt="My Memberships on a computer: cards for an Innovation and a School ECOSystem, each with its 'Admin Control' card.">
@@ -141,6 +159,8 @@
 <img src="../pictures/account-and-notifications/memberships-suspended-and-zone-03-phone.png" alt="My Memberships on a phone for a person with one Innovation ECOSystem and its 'Admin Control' card." width="300">
 
 ## [My Memberships: loading, empty and could not load](../sections/account-and-notifications/memberships-loading-empty-error.md)
+
+**🟠 Not from Figma: our own design**
 
 **Could not load** (computer)
 
@@ -156,6 +176,8 @@
 
 ## [Notifications tab: the Mute row](../sections/account-and-notifications/notifications-mute.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Notifications tab with the Mute row** (computer)
 
 <img src="../pictures/account-and-notifications/notifications-mute-01-computer.png" alt="Notifications tab with the Mute row">
@@ -165,6 +187,8 @@
 <img src="../pictures/account-and-notifications/notifications-mute-02-phone.png" alt="On a phone; button texts are cut" width="300">
 
 ## [Notifications tab: loading and could not load](../sections/account-and-notifications/notifications-loading-error.md)
+
+**🟠 Not from Figma: our own design**
 
 **Could not load** (computer)
 
@@ -176,11 +200,15 @@
 
 ## [Notifications tab: saved, reset and blocked browser](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md)
 
+**🟠 Not from Figma: our own design**
+
 **Notifications tab on a phone: "We need Permission from your Browser to Show Notifications" with "Request Permission", and "All Enabled" beside each zone.** (phone)
 
 <img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-01-phone.png" alt="Notifications tab on a phone: 'We need Permission from your Browser to Show Notifications' with 'Request Permission', and 'All Enabled' beside each zone." width="300">
 
 ## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
+
+**🟠 Not from Figma: our own design**
 
 **Connections page** (computer)
 
@@ -191,6 +219,8 @@
 <img src="../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
 
 ## [Reset your password while signed in](../sections/account-and-notifications/reset-password-signed-in.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Enter the code** (computer)
 
@@ -214,6 +244,8 @@
 
 ## [Security: the Sign-in card](../sections/account-and-notifications/security-sign-in-card.md)
 
+**🟠 Not from Figma: our own design**
+
 **Sign-in card with codes by email** (computer)
 
 <img src="../pictures/account-and-notifications/security-sign-in-card-01-computer.png" alt="Sign-in card with codes by email">
@@ -227,6 +259,8 @@
 <img src="../pictures/account-and-notifications/security-sign-in-card-03-phone.png" alt="Security page on a phone" width="300">
 
 ## [Security: password fields and their messages](../sections/account-and-notifications/password-fields-on-security.md)
+
+**🟠 Not from Figma: our own design**
 
 **Before typing** (computer)
 
@@ -250,6 +284,8 @@
 
 ## [Two-step sign-in: set up and turn off](../sections/account-and-notifications/two-step-sign-in.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Two-step sign-in is off** (computer)
 
 <img src="../pictures/account-and-notifications/two-step-sign-in-01-computer.png" alt="Two-step sign-in is off">
@@ -268,6 +304,8 @@
 
 ## [Recent Devices: sign out](../sections/account-and-notifications/recent-devices-actions.md)
 
+**🟠 Not from Figma: our own design**
+
 **Security page with Recent Devices** (computer)
 
 <img src="../pictures/account-and-notifications/recent-devices-actions-01-computer.png" alt="Security page with Recent Devices">
@@ -278,6 +316,8 @@
 
 ## [Sign-in history](../sections/account-and-notifications/sign-in-history.md)
 
+**🟠 Not from Figma: our own design**
+
 **Security page with the history** (computer)
 
 <img src="../pictures/account-and-notifications/sign-in-history-01-computer.png" alt="Security page with the history">
@@ -287,6 +327,8 @@
 <img src="../pictures/account-and-notifications/sign-in-history-02-phone.png" alt="Security page on a phone" width="300">
 
 ## [Help: support requests](../sections/account-and-notifications/support-requests.md)
+
+**🟠 Not from Figma: our own design**
 
 **List could not load** (computer)
 
@@ -310,6 +352,8 @@
 
 ## [Bell: loading, empty, could not load and more](../sections/account-and-notifications/bell-states.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **The notification panel while it loads.** (computer)
 
 <img src="../pictures/account-and-notifications/bell-states-01-computer.png" alt="The notification panel while it loads.">
@@ -328,6 +372,8 @@
 
 ## [Mini sidebar: a member type you do not have](../sections/account-and-notifications/member-type-not-held.md)
 
+**🟠 Not from Figma: our own design**
+
 **Menu of a staff member** (computer)
 
 <img src="../pictures/account-and-notifications/member-type-not-held-01-computer.png" alt="Menu of a staff member">
@@ -338,6 +384,8 @@
 
 ## [My Sidebar could not load](../sections/account-and-notifications/my-sidebar-failed.md)
 
+**🟠 Not from Figma: our own design**
+
 **Today: it could not load and nothing says so** (computer)
 
 <img src="../pictures/account-and-notifications/my-sidebar-failed-01-computer.png" alt="Today: it could not load and nothing says so">
@@ -347,6 +395,8 @@
 <img src="../pictures/account-and-notifications/my-sidebar-failed-02-computer.png" alt="When it works">
 
 ## [Account pages and Help on a phone](../sections/account-and-notifications/account-and-help-on-phone.md)
+
+**🟠 Not from Figma: planned by us**
 
 **Account Settings today** (phone)
 
@@ -382,17 +432,23 @@
 
 ## [My Memberships without School](../sections/account-and-notifications/memberships-without-school.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Today, with School still there** (phone)
 
 <img src="../pictures/account-and-notifications/memberships-without-school-01-phone.png" alt="Today, with School still there" width="300">
 
 ## [Bell: which version is current](../sections/account-and-notifications/bell-which-version.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **The bell and its panel as they are built today, on a normal day.** (computer)
 
 <img src="../pictures/account-and-notifications/bell-which-version-01-computer.png" alt="The bell and its panel as they are built today, on a normal day.">
 
 ## [Phone number: the country code list](../sections/account-and-notifications/country-code-list.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Opens downward** (computer)
 
@@ -416,6 +472,8 @@
 
 ## [Account Settings: saved, half saved and city messages](../sections/account-and-notifications/account-settings-saved-and-city.md)
 
+**🟠 Not from Figma: our own design**
+
 **One field was not saved** (computer)
 
 <img src="../pictures/account-and-notifications/account-settings-saved-and-city-01-computer.png" alt="One field was not saved">
@@ -429,6 +487,8 @@
 <img src="../pictures/account-and-notifications/account-settings-saved-and-city-03-computer.png" alt="A city without a country">
 
 ## [Profile picture: warning, done and refused file](../sections/account-and-notifications/profile-picture-messages.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **The question before the picture is changed.** (computer)
 
@@ -448,6 +508,8 @@
 
 ## [Account cards that are not ready yet](../sections/account-and-notifications/account-cards-not-ready.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Billings and Plans today** (computer)
 
 <img src="../pictures/account-and-notifications/account-cards-not-ready-01-computer.png" alt="Billings and Plans today">
@@ -460,7 +522,17 @@
 
 <img src="../pictures/account-and-notifications/account-cards-not-ready-03-computer.png" alt="Security today">
 
+## [Change the email you sign in with](../sections/account-and-notifications/change-sign-in-email.md)
+
+**🟠 Not from Figma: planned by us**
+
+**Today the email field cannot be changed** (computer)
+
+<img src="../pictures/account-and-notifications/change-sign-in-email-01-computer.png" alt="Today the email field cannot be changed">
+
 ## [Upgrade Plan window](../sections/account-and-notifications/upgrade-plan.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **The current plan of an organisation, with the button to upgrade it.** (computer)
 
@@ -476,6 +548,8 @@
 
 ## [Connections: messages of email accounts](../sections/account-and-notifications/connections-email-accounts.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Connections page while these cards are not ready** (computer)
 
 <img src="../pictures/account-and-notifications/connections-email-accounts-01-computer.png" alt="Connections page while these cards are not ready">
@@ -485,6 +559,8 @@
 <img src="../pictures/account-and-notifications/connections-email-accounts-02-phone.png" alt="The same page on a phone" width="300">
 
 ## [Connections: messages of connected and social accounts](../sections/account-and-notifications/connections-linked-accounts.md)
+
+**🟠 Not from Figma: our own design**
 
 **Connected accounts: the services on the page and the social accounts, some linked.** (computer)
 
@@ -497,9 +573,3 @@
 **The question before a social account is unlinked.** (computer)
 
 <img src="../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
-
-## [Change the email you sign in with](../sections/account-and-notifications/change-sign-in-email.md)
-
-**Today the email field cannot be changed** (computer)
-
-<img src="../pictures/account-and-notifications/change-sign-in-email-01-computer.png" alt="Today the email field cannot be changed">

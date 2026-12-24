@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Nomad (a person with no organisation) has a short setup of their own: choose zones, then go live.
@@ -30,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nomad setup: choosing zones](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9108-296190)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The page where ICE's own staff see everyone's requests for help, open one, answer it and close it. Today it sits in the account menu; it moves into the staff dashboard.
@@ -33,6 +35,9 @@ The page where ICE's own staff see everyone's requests for help, open one, answe
 - Files in a request, only if they are allowed: "Attach a file", "Uploading", "Remove", "Download"
 - Files, refused: "This file type is not allowed", "This file is too large", "This file was blocked because it may be harmful"
 - List and conversation on a phone
+- List: the new category "Report"
+- One request of the category "Report": a second card "Reported person" with the name and the id with a copy button
+- The same card when the person is gone: "This person's account is gone"
 
 ## Rules the design must follow
 
@@ -46,8 +51,10 @@ The page where ICE's own staff see everyone's requests for help, open one, answe
 - Planned: the three links carry the request's number along as the ticket reference.
 - If files are allowed, every file is checked for viruses before staff can open it.
 - Planned: a file that a person adds to a request needs no extra permission to open.
+- Requests of other categories have no such card.
+- The name of the reported person is never in the list or in the page title.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10992-342976)
 - [Nearest frame only: Help](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40325-460446)
@@ -76,4 +83,4 @@ The page where ICE's own staff see everyone's requests for help, open one, answe
 <img src="../../pictures/account-and-notifications/support-desk-05-phone.png" alt="A conversation on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.18.22</sub>
+<sub>Our list number: ICE-01.18.22, ICE-01.63.39</sub>

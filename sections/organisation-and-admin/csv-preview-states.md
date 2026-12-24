@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the Upload step an admin opens a window with all uploaded people and corrects cells in the table.
@@ -30,7 +32,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Preview CSV](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4720-325778)
 - [Preview CSV, a cell being edited](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4776-178083)

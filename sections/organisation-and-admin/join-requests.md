@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A person asks to join an organisation. The people who run it see the waiting requests and accept or decline them.
@@ -27,7 +29,7 @@ A person asks to join an organisation. The people who run it see the waiting req
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: members page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8873-188476)
 - [Nearest frame: invitations page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9019-305701)

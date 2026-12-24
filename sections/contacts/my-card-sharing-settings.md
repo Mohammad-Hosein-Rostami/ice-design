@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 My Card is a person's own contact card in ICE. The Settings tab of the card form lets them choose which details other people get when the card is shared. The tab itself is drawn; only the states below are not.
@@ -37,6 +39,18 @@ My Card is a person's own contact card in ICE. The Settings tab of the card form
 **The Settings tab of a contact card, with a switch for each detail other people may see.** (computer)
 
 <img src="../../pictures/contacts/my-card-sharing-settings-01-computer.png" alt="The Settings tab of a contact card, with a switch for each detail other people may see.">
+
+**The Settings tab with "Ask Permissions" switched the other way.** (computer)
+
+<img src="../../pictures/contacts/my-card-sharing-settings-02-computer.png" alt="The Settings tab with 'Ask Permissions' switched the other way.">
+
+**The sharing settings could not be saved: a red message stays above the button.** (computer)
+
+<img src="../../pictures/contacts/my-card-sharing-settings-03-computer.png" alt="The sharing settings could not be saved: a red message stays above the button.">
+
+**The sharing switches a new card starts with, as the last step of adding it.** (computer)
+
+<img src="../../pictures/contacts/my-card-sharing-settings-04-computer.png" alt="The sharing switches a new card starts with, as the last step of adding it.">
 
 ---
 <sub>Our list number: ICE-01.52.01.01</sub>

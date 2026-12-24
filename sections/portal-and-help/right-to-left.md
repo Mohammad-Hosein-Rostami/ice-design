@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored and read from right to left.
@@ -26,7 +28,7 @@ When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored an
 - After launch: ICE starts in English only.
 - The mirrored screens follow the English frames.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Header parts](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013)
 - [Account settings side menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468)

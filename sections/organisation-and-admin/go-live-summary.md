@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 The last setup step. The Admin Controller (the person who runs the organisation in ICE) checks everything on one page and presses "Go Live Now".

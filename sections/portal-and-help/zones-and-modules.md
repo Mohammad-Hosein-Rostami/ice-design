@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 One page of cards with all zones (the big areas of ICE) and modules (the tools inside a zone). A label on each card says if the person can use it.
@@ -32,7 +34,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 
 - Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: filled My Hub](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1677-86967)
 - [Nearest: activity card of a zone](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1704-111542)

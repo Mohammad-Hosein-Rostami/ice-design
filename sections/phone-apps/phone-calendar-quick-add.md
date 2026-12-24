@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · After launch
 
 In the calendar of ICE Calls, a tap on a meeting opens a sheet to join or edit it. The plus button opens a small window for a task or a reminder. You drew full pages for a task and a reminder; Android has those too, in another, older calendar.
@@ -29,7 +31,7 @@ In the calendar of ICE Calls, a tap on a meeting opens a sheet to join or edit i
 
 - Which should stay for a task and a reminder: the small window or your full page? The window is quicker; the page has room for more.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The menu to create something](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42509-314419)
 - [The drawn page for a task](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=42549-302948)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Waits for a decision · After launch
 
 People can install the iPhone app on an iPad and the Android app on any tablet. Both show the phone page, stretched. No tablet layout is designed or built.

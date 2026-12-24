@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Each card in the Scheduled and History lists shows a name, how many people take part, the time and what you can do with it.
@@ -33,7 +35,7 @@ Each card in the Scheduled and History lists shows a name, how many people take 
 - Is the small list of people on a card still wanted?
 - Our calls page has a switch "List | Grid". In your frame the switch is there but seems to be hidden. A: keep it, people choose between small rows and big cards. B: remove it, the page has one look and is simpler.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Scheduled cards, where group rows read "Members"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=9156-359658)
 - [A card with "70 Contacts"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22132-439078)

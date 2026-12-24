@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 When a person clears their phone number, this window asks for their current password before the number is removed.
@@ -17,6 +19,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Asks for the password: "Remove your phone number?", "You will no longer be able to sign in with this number. Enter your password to remove it.", field "Password", buttons "Cancel" and "Remove"
 - Wrong password: "This password is wrong, so your number was not removed. Check it and try again."
 - The window on a phone
+- Too many tries, under the password: "Too many attempts. Try again in [time]."
 
 ## Rules the design must follow
 
@@ -24,7 +27,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - A wrong password is shown in the window, which stays open.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: delete account window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)
 
@@ -39,4 +42,4 @@ Small: small windows that ask something. It is also on the [quick check page](..
 <img src="../../pictures/account-and-notifications/phone-remove-02-computer.png" alt="Wrong password in the window">
 
 ---
-<sub>Our list number: ICE-01.18.04</sub>
+<sub>Our list number: ICE-01.18.04, ICE-01.61.08.03</sub>

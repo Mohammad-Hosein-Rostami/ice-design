@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 All-day items and items over several days are in a row above the hours. In Figma this row is always empty, and the computer's day view does not have it.
@@ -34,7 +36,7 @@ All-day items and items over several days are in a row above the hours. In Figma
 - Do you agree with one bar per item and at most three lines before it scrolls?
 - The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The week view with an empty All-Day row](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2017-91740)
 - [The day view, without the row](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95079)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 In a chat a person holds the microphone to record, and attaches files and pictures. Saved Messages is a chat with yourself. This part has the messages when something does not work, and Saved Messages with nothing in it.
@@ -31,7 +33,7 @@ In a chat a person holds the microphone to record, and attaches files and pictur
 - On the website, section "Shared pieces: one look for every small thing": see "Upload and download: progress and refused file".
 - On the website, section "Messages and Email": see "Messages: recording a voice message", "Messages: sending files", "Messages: error messages" and "Messages: Saved Messages".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the field where people write, with the microphone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28089-211841)
 

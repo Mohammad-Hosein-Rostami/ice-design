@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Everyone in a call is told when it is recorded. Captions show what people say as text, and the transcript is a page with all of it. The start of a recording, its bar, the "saved" toast and the caption lines are drawn.

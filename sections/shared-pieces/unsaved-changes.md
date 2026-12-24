@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 A question that comes when a person closes a form, a panel or a page before saving. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -35,7 +37,7 @@ A question that comes when a person closes a form, a panel or a page before savi
 
 - Which form should every screen use: "Save Changes" and "Discard Changes", or "Cancel" and "Discard"? The first lets a person save on the way out; the second is shorter.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - ["Do You want to Save Changes?", drawn for a scanned card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34673-446935)
 

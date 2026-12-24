@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 In an ICE chat, a person can edit a message or delete it for everyone only for 24 hours. After that the message menu gets shorter.
@@ -25,7 +27,7 @@ In an ICE chat, a person can edit a message or delete it for everyone only for 2
 - A person can always delete a message for themselves.
 - A group admin can delete messages of others in their group.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Delete question](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22769-416057)
 - [Delete question, second frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26346-474485)

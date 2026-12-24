@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Two emails are drawn in Figma: "verify your email address" and "you are invited". Both also go out in other forms, with another title, text or button. They reach a person who signs up, or who is invited to an organisation.

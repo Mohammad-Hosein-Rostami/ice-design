@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Two more tabs beside the change log, only for ICE staff. "Visits" lists what staff opened at a customer and which request allowed it. "Sign-ins" lists sign-ins and can be exported.
@@ -33,7 +35,7 @@ Two more tabs beside the change log, only for ICE staff. "Visits" lists what sta
 - Planned: sign-ins are kept for 365 days.
 - Planned: an export is itself a line in the log.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 - [Early idea for audit and activity logs](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190053)

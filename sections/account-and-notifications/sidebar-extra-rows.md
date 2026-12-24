@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only an ICE operator (the account of ICE's own staff) sees the other two.
@@ -26,7 +28,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - Enter an organisation uses the door icon, not the general sign-in icon.
 - Anyone else who opens Enter an organisation sees a calm message and no form.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Account menu, without these rows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468)
 - [Nearest frame only: pop-up menus of the top bar](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-67629)

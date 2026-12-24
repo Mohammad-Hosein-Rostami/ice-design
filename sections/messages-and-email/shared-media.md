@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The info drawer of an ICE chat has a list of all pictures, videos, files and audio from that chat. A person can open, share, download, print or delete them.
@@ -24,7 +26,7 @@ The info drawer of an ICE chat has a list of all pictures, videos, files and aud
 
 - No message shows after a download, as in Figma.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Info drawer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 - [Rule: no message after a download](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39408-464906)

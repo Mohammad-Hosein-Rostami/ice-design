@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 After sign-up a person presses the link in the email. These are the page that confirms the address, the problems with the link, and the page after it worked.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Verify%20your%20email%3A%20the%20pages%20behind%20the%20link&part=Verify%20your%20email%3A%20the%20pages%20behind%20the%20link)
 
-> Two points for the product owner. "Link already used" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says "check your Spam/Junk" today, although no email was sent; we suggest leaving that out too. No picture exists.
+> Two points for the product owner. "Link already used" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says "check your Spam/Junk" today, although no email was sent; we suggest leaving that out too.
 
 ## Screens and states to draw
 
@@ -26,7 +28,7 @@ After sign-up a person presses the link in the email. These are the page that co
 - The Authorised Person is the one who is legally responsible for the organisation.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Check your inbox, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232562)
 - [The page after it worked](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-222302)

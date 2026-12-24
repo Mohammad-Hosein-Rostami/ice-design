@@ -4,6 +4,8 @@
 
 ## [Error messages: sign-in, sign-up, new password, invitations](../sections/sign-in-and-sign-up/error-messages.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Wrong email or password** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/error-messages-01-computer.png" alt="Wrong email or password">
@@ -86,6 +88,8 @@
 
 ## [New password: after asking, and when it is refused](../sections/sign-in-and-sign-up/new-password-asked-and-refused.md)
 
+**🟠 Not from Figma: our own design**
+
 **After asking for a new password: "Check your email".** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-01-computer.png" alt="After asking for a new password: 'Check your email'.">
@@ -111,6 +115,8 @@
 <img src="../pictures/sign-in-and-sign-up/new-password-asked-and-refused-06-phone.png" alt="The new password is the same as the current one." width="300">
 
 ## [Sign-in: problems with choosing or asking for a code](../sections/sign-in-and-sign-up/sign-in-code-problems.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **After the password, the person chooses where the sign-in code goes: Email can be chosen, Phone is marked "Unavailable".** (computer)
 
@@ -146,6 +152,8 @@
 
 ## [Sign-up: messages on the forms](../sections/sign-in-and-sign-up/sign-up-form-messages.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Next was pressed on an empty form: a message under every field.** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-01-computer.png" alt="Next was pressed on an empty form: a message under every field.">
@@ -179,6 +187,8 @@
 <img src="../pictures/sign-in-and-sign-up/sign-up-form-messages-08-computer.png" alt="The email and mobile number could not be checked: 'Try again'.">
 
 ## [Choosing a password: messages when it is refused](../sections/sign-in-and-sign-up/password-rule-messages.md)
+
+**🟠 Not from Figma: our own design**
 
 **The password rules before the user types.** (phone)
 
@@ -214,6 +224,8 @@
 
 ## [Verify your email: the pages behind the link](../sections/sign-in-and-sign-up/verify-email-pages.md)
 
+**🟠 Not from Figma: our own design**
+
 **Confirm that the email address is yours.** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/verify-email-pages-01-computer.png" alt="Confirm that the email address is yours.">
@@ -247,6 +259,8 @@
 <img src="../pictures/sign-in-and-sign-up/verify-email-pages-08-computer.png" alt="It worked, but the email to the Authorised Person was not sent.">
 
 ## [Verify your email: sending it again](../sections/sign-in-and-sign-up/verify-email-send-again.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **We know the mail service: "Go to Gmail", with the wait before sending again.** (computer)
 
@@ -282,6 +296,8 @@
 
 ## [Invitation: you already have an account, or are already a member](../sections/sign-in-and-sign-up/invitation-existing-account.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **The invited person already has an account.** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/invitation-existing-account-01-computer.png" alt="The invited person already has an account.">
@@ -304,6 +320,8 @@
 
 ## [The main sign-in and sign-up pages on a phone](../sections/sign-in-and-sign-up/sign-in-pages-on-phone.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Sign up as a Nomad** (phone)
 
 <img src="../pictures/sign-in-and-sign-up/sign-in-pages-on-phone-01-phone.png" alt="Sign up as a Nomad" width="300">
@@ -313,6 +331,8 @@
 <img src="../pictures/sign-in-and-sign-up/sign-in-pages-on-phone-02-phone.png" alt="Sign up an organisation, the step with your details" width="300">
 
 ## [Authenticator app code and backup code](../sections/sign-in-and-sign-up/authenticator-and-backup-code.md)
+
+**🟠 Not from Figma: our own design**
 
 **Enter the app code** (computer)
 
@@ -347,6 +367,8 @@
 <img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-08-phone.png" alt="Wrong backup code" width="300">
 
 ## [Signing out, the hand-off screen and account deleted](../sections/sign-in-and-sign-up/sign-out-and-account-deleted.md)
+
+**🟠 Not from Figma: our own design**
 
 **Asks before signing out** (computer)
 
@@ -414,6 +436,8 @@
 
 ## [Closed account message](../sections/sign-in-and-sign-up/closed-account.md)
 
+**🟠 Not from Figma: our own design**
+
 **With the last date** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/closed-account-01-computer.png" alt="With the last date">
@@ -431,6 +455,8 @@
 <img src="../pictures/sign-in-and-sign-up/closed-account-04-phone.png" alt="When there is no date" width="300">
 
 ## [Registration link and continuing the setup](../sections/sign-in-and-sign-up/registration-link.md)
+
+**🟠 Not from Figma: our own design**
 
 **Ask for the link** (computer)
 
@@ -474,6 +500,8 @@
 
 ## [Bot check and "16 or over" on sign-up](../sections/sign-in-and-sign-up/bot-check-and-age.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Nomad sign-up today** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/bot-check-and-age-01-computer.png" alt="Nomad sign-up today">
@@ -492,6 +520,8 @@
 
 ## ["You’re signed in" page and the Terms and Privacy page](../sections/sign-in-and-sign-up/signed-in-and-terms.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Already signed in** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/signed-in-and-terms-01-computer.png" alt="Already signed in">
@@ -509,6 +539,8 @@
 <img src="../pictures/sign-in-and-sign-up/signed-in-and-terms-04-phone.png" alt="Terms and Privacy" width="300">
 
 ## [Pages for a nominated person](../sections/sign-in-and-sign-up/nominated-person.md)
+
+**🟠 Not from Figma: our own design**
 
 **Authorised person** (computer)
 
@@ -552,6 +584,8 @@
 
 ## [Permission page for the phone apps](../sections/sign-in-and-sign-up/phone-app-permission.md)
 
+**🟠 Not from Figma: our own design**
+
 **Asks for permission** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/phone-app-permission-01-computer.png" alt="Asks for permission">
@@ -569,6 +603,8 @@
 <img src="../pictures/sign-in-and-sign-up/phone-app-permission-04-phone.png" alt="The request is too old" width="300">
 
 ## [Language list on the sign-in pages](../sections/sign-in-and-sign-up/language-list.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **The sign-in page with the closed language button, top right** (computer)
 

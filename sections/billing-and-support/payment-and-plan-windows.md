@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Here a customer adds or changes a card, fills in the billing address, moves to a larger or smaller plan, or cancels. It opens from the billing page once payments start.
@@ -66,7 +68,7 @@ Here a customer adds or changes a card, fills in the billing address, moves to a
 
 - Figma says "Billings and Plans" and "TAX ID". The usual English is "Billing and Plans" and "Tax ID". A: keep yours. B: change them everywhere, in Figma too.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Upgrade plan and cancel subscription, copied from a template](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-216630)
 - [Early concept: payment methods](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138495)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Launch or later: not decided
 
 ICE has its own email inside. This would be a short email to the person's normal mailbox outside ICE, which says that something new waits in their ICE mailbox.
@@ -23,7 +25,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - It uses the shared email card, the first part of this section.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 

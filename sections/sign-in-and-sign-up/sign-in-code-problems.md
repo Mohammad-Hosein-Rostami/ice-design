@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 After the password, a person chooses where the sign-in code goes and types it. These are the messages when that does not work.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code&part=ICE-01.63.33%20Sign-in%3A%20problems%20with%20choosing%20or%20asking%20for%20a%20code)
 
-> The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. Built today: the code step says "We've sent a Code on your Email [email]" and "Resend Code in 53 Second".
+> The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. Built today: the code step says "We've sent a Code on your Email [email]" and "Resend Code in 53 Second".
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
 

@@ -14,6 +14,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 1. Permission for browser notifications
 
+**🟠 Not from Figma: planned by us**
+
 ICE can show a notification on the computer even when its page is not in front. The browser asks for permission first, so ICE explains why before that question appears.
 
 - ICE's own question before the question of the browser

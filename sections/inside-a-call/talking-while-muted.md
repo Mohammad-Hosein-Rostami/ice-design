@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You speak but your microphone is off, or your microphone sends a lot of noise. A short message tells you.
@@ -26,4 +28,8 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **You talk while your microphone is off.** (computer)
 
 <img src="../../pictures/inside-a-call/talking-while-muted-01-computer.png" alt="You talk while your microphone is off.">
+
+**Your microphone is noisy.** (computer)
+
+<img src="../../pictures/inside-a-call/talking-while-muted-02-computer.png" alt="Your microphone is noisy.">
 

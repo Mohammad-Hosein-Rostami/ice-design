@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 When someone calls you, a small separate window opens at the bottom right of your screen. It rings and shows only the caller. You accept with video, accept with audio, or decline.
@@ -52,6 +54,14 @@ When someone calls you, a small separate window opens at the bottom right of you
 **A caller with no picture and a very long name.** (computer)
 
 <img src="../../pictures/inside-a-call/incoming-call-window-long-name-no-picture.png" alt="A caller with no picture and a very long name.">
+
+**The browser does not allow the window, so the same card shows inside the page.** (computer)
+
+<img src="../../pictures/inside-a-call/incoming-call-window-04-computer.png" alt="The browser does not allow the window, so the same card shows inside the page.">
+
+**An incoming call on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/incoming-call-window-05-phone.png" alt="An incoming call on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.09, ICE-01.53.06</sub>

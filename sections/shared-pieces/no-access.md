@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 What a person sees when they may not open a page, a list or an item. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -37,7 +39,7 @@ What a person sees when they may not open a page, a list or an item. One approve
 
 - When a person may not use a button, should it be hidden or grey? Today both happen. Hidden is calmer; grey with a reason explains why.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

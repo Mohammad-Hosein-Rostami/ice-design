@@ -1,5 +1,7 @@
 # What is new
 
+- **2026-12-24**: every part now says where it comes from: 🟠 not from Figma, or 🟡 partly from Figma. You can approve ours, draw your own, change some words, or say it is not needed.
+- **2026-12-24**: all our work was checked against this repo. Six parts that were missing are new, for example polls, speaker statistics and small rooms inside a call, and the staff page for closed accounts. Many parts have more states and rules, and old lines are corrected.
 - **2026-12-24**: pictures of today's emails, the sign-in and sign-up messages, and most of Contacts. More sections follow today.
 - **2026-12-24**: pictures of the last screens in "Account settings, bell and mini sidebar": the bell, Upgrade Plan, profile picture and linked accounts. The other sections follow today.
 - **2026-12-24**: 42 parts say more exactly what is built: look for "Built today" in the grey box of a part.

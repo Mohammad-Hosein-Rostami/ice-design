@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The second step of sign-in, for people who use an authenticator app. If they lose their phone they use a backup code.
@@ -22,7 +24,7 @@ The second step of sign-in, for people who use an authenticator app. If they los
 
 - Each backup code works once.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the email code step](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-219180)
 

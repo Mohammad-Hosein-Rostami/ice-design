@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 A small window asks the person to confirm before something is deleted or changed.
@@ -29,7 +31,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - Red for deleting, orange for a change that can be undone.
 - They use the shared question window in the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Small window in Payments, perhaps one of these](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)
 

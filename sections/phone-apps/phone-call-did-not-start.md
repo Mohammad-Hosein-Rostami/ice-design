@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 After ringing someone, a full page says what happened and lets the person call again or go back. This part also has the message when someone is not on ICE Calls yet, and the page when the person is already in another call.
@@ -33,7 +35,7 @@ After ringing someone, a full page says what happened and lets the person call a
 - On the website, section "ICE Calls and calendar": see "Your call did not go through: busy, unavailable, declined, no answer" and "Call someone from a chat or a profile".
 - On the website, section "Inside a call": see "Someone declined your call, or is busy" and "Messages: you could not enter the call".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: calling someone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22665-142521)
 - [Nearest frame: invite someone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=20188-44616)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 An ICE operator is our own staff. They can enter a customer's organisation to help. The entry is in the account menu today; this adds it to the organisation pop-up in the side rail.

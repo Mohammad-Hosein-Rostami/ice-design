@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Quick Links: delete question, saved and failed
 
+**🟠 Not from Figma: our own design**
+
 Quick Links are a person's own shortcuts. Before one is deleted, ICE asks. If something fails, the window stays open and says so.
 
 - Delete question
@@ -45,6 +47,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 2. "You were signed out" notice
 
+**🟠 Not from Figma: planned by us**
+
 When a person has done nothing for a while, ICE signs them out. Back on the sign-in page, a short notice says why.
 
 - Sign-in page with the notice: signed out after a quiet time
@@ -57,6 +61,8 @@ When a person has done nothing for a while, ICE signs them out. Back on the sign
 
 ### 3. "Too many tries" message
 
+**🟠 Not from Figma: planned by us**
+
 When a person does the same thing too often in a short time, ICE asks them to wait and try again.
 
 - The message as a short notice
@@ -64,6 +70,8 @@ When a person does the same thing too often in a short time, ICE asks them to wa
 - Both on a phone
 - Texts today: "Too many attempts. Try again later."
 - Texts, planned, with the time to wait: "Too many attempts. Try again in 42 minutes."
+- Under one minute, in seconds: "Too many attempts. Try again in 30 seconds."
+- One minute: "Too many attempts. Try again in 1 minute."
 
 *Not built yet, so there is no picture.*
 
@@ -74,6 +82,8 @@ When a person does the same thing too often in a short time, ICE asks them to wa
 A short text and maybe a small picture, inside a page that is already designed.
 
 ### 4. Coming soon: Communication, Content and Workflow
+
+**🟠 Not from Figma: planned by us**
 
 A zone is one of the big areas of ICE, opened from the top bar. Communication, Content and Workflow are not made yet, so each of their tiles must open a clear "coming soon" page.
 
@@ -86,6 +96,8 @@ A zone is one of the big areas of ICE, opened from the top bar. Communication, C
 
 ### 5. Crash page
 
+**🟠 Not from Figma: planned by us**
+
 What a person sees when a page breaks. Today a break can leave a white screen.
 
 - A page broke: message, Reload and Go to home, with header and menu still there
@@ -97,6 +109,8 @@ What a person sees when a page breaks. Today a break can leave a white screen.
 <sub>[Rules and Figma links](../sections/portal-and-help/crash-page.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Crash%20page&part=ICE-01.22.18%20Crash%20page)</sub>
 
 ### 6. A part of ICE did not load
+
+**🟠 Not from Figma: our own design**
 
 What a person sees when they open a page and it does not arrive, for example on a bad connection. One button loads the page again.
 
@@ -114,6 +128,8 @@ What a person sees when they open a page and it does not arrive, for example on 
 <sub>[Rules and Figma links](../sections/portal-and-help/part-did-not-load.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=A%20part%20of%20ICE%20did%20not%20load&part=ICE-01.62.11%20A%20part%20of%20ICE%20did%20not%20load)</sub>
 
 ### 7. Add Quick Links: nothing found
+
+**🟠 Not from Figma: our own design**
 
 Quick Links are a person's own shortcuts. In the window that adds them, a search with no match now says "No results found".
 
@@ -139,15 +155,20 @@ Quick Links are a person's own shortcuts. In the window that adds them, a search
 
 ### 8. Quick Links and My Sidebar: loading, failed and empty
 
+**🟠 Not from Figma: planned by us**
+
 Quick Links are a person's shortcuts and My Sidebar is their own menu. These are the moments when the list is loading, could not be read or saved, or a tab has nothing in it.
 
 - Quick Links loading
 - Quick Links could not load, with Try again
-- My Sidebar could not load, with Try again
 - A change could not be saved, with the reason
 - Empty Content tab and Workflow tab in Add Quick Links
 - Texts, Quick Links empty: "No Quick Links Yet"; "Add Links you Use Most from Different Zones for Faster Access"; button "Add from the List"
 - Texts, My Sidebar empty: "Your sidebar is Empty"
+- My Sidebar could not load: the normal menu, with one line above it, "Your sidebar could not be loaded", and "Try again"
+- Quick Links while loading and when they could not load: the button to add links is grey
+- A new order of the links could not be saved: the old order comes back, with the reason
+- A person with no active profile: the "No Quick Links Yet" picture with a grey button, and no "Try again"
 
 **We ask you:**
 
@@ -165,6 +186,8 @@ Quick Links are a person's shortcuts and My Sidebar is their own menu. These are
 
 ### 9. Integrations page (coming soon)
 
+**🟠 Not from Figma: our own design**
+
 A page that will list the outside services an account can connect to. For now it only says it is coming soon.
 
 - The coming-soon page
@@ -176,6 +199,8 @@ A page that will list the outside services an account can connect to. For now it
 <sub>[Rules and Figma links](../sections/portal-and-help/integrations-coming-soon.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Integrations%20page%20%28coming%20soon%29&part=ICE-01.22.05%20Integrations%20page%20%28coming%20soon%29)</sub>
 
 ### 10. AI Network page (coming soon)
+
+**🟠 Not from Figma: our own design**
 
 A page behind the AI Network tile in the apps menu. For now it only says it is coming soon.
 
@@ -196,6 +221,8 @@ One button, chip, row or label on a page that is already designed.
 
 ### 11. Narrow left bar: locked during setup, and no organisations
 
+**🟠 Not from Figma: our own design**
+
 The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Until setup and the first steps on My Hub are done, the last three are faded and do nothing.
 
 - The bar with three locked links
@@ -204,6 +231,9 @@ The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Unt
 - The organisation menu with nothing in it
 - The same in the drawer on a phone
 - Texts today: "No organisations to show"
+- The organisation menu with four or more organisations: three in a row, the rest in rows below
+- The same when ICE asks which organisation to open after an ECOSystem was chosen
+- A long organisation name, cut with dots
 
 **We ask you:**
 
@@ -220,6 +250,8 @@ The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Unt
 <sub>[Rules and Figma links](../sections/portal-and-help/left-bar-locked.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Narrow%20left%20bar%3A%20locked%20during%20setup%2C%20and%20no%20organisations&part=ICE-01.99.45%20Narrow%20left%20bar%3A%20locked%20during%20setup%2C%20and%20no%20organisations)</sub>
 
 ### 12. Outline for people who use the keyboard
+
+**🟠 Not from Figma: our own design**
 
 When a person moves through ICE with the Tab key, a clear outline shows which button or tile they are on.
 
@@ -249,6 +281,8 @@ When a person moves through ICE with the Tab key, a clear outline shows which bu
 
 ### 13. Choose a picture, card permissions and card loading
 
+**🟠 Not from Figma: our own design**
+
 Three small parts around the contact card on My Hub: a side panel to choose a profile picture, the view that sets who may edit the card, and the card while it loads.
 
 - Choose-a-picture side panel
@@ -266,6 +300,8 @@ Three small parts around the contact card on My Hub: a side panel to choose a pr
 <sub>[Rules and Figma links](../sections/portal-and-help/avatar-and-card-extras.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading&part=ICE-01.22.15%20Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading)</sub>
 
 ### 14. Terms and Privacy page
+
+**🟠 Not from Figma: our own design**
 
 A public page with ICE's Terms and Privacy Policy. It opens with or without signing in.
 

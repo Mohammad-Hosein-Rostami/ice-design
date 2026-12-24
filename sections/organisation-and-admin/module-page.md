@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 The menu entry "Modules" opens a list of the modules a person runs or may see. From there, Admin, Zone and Module Controllers open one module and see if it is on, who runs it, who can use it and what happened in it.
@@ -49,7 +51,7 @@ The menu entry "Modules" opens a list of the modules a person runs or may see. F
 - Everyone can open a module until it is taken away from them, so there is no "Add". A line under the list says this (our plan, not confirmed yet).
 - A line above the activity says that private files are never shown, and that the list is not complete, because events of files deleted for good are gone.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Modules](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-198764)
 - [Modules, first window](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9491-279056)

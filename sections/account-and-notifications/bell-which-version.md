@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 Figma has more than one version of the notification list that opens from the bell. We need to know which one to follow.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20which%20version%20is%20current&part=ICE-01.08%20Bell%3A%20which%20version%20is%20current)
 
-> Our bell matches version 1. No picture exists.
+> Our bell matches version 1.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
 

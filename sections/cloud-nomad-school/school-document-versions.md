@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 A document card can say "3 versions". A click on it opens a window where the person chooses one.
@@ -21,7 +23,7 @@ A document card can say "3 versions". A click on it opens a window where the per
 
 - School is hidden at launch and built after it.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Documents](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=10456-218297)
 - [Documents, second section](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=11313-274736)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 After setup, an admin can turn zones and modules on or off. Turning off a zone that people use needs a clear warning first. Roles have their own part, "Admin: Roles & Permissions".
@@ -44,7 +46,7 @@ After setup, an admin can turn zones and modules on or off. Turning off a zone t
 
 - The rule strips for Roles and Modules in Figma hold no text. Is there a rule you had in mind for these pages?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Zones](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8951-211602)
 - [One zone](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8953-214642)

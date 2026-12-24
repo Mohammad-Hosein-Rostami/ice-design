@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A button at the top right of the call opens a list of layouts. Each person chooses how they see the others; nobody else's screen changes.
@@ -49,4 +51,12 @@ A button at the top right of the call opens a list of layouts. Each person choos
 **Speaker: one big person, the others small.** (computer)
 
 <img src="../../pictures/inside-a-call/call-layouts-02-computer.png" alt="Speaker: one big person, the others small.">
+
+**Sidebar: one big person, the others in a column, with one card for those who do not fit.** (computer)
+
+<img src="../../pictures/inside-a-call/call-layouts-03-computer.png" alt="Sidebar: one big person, the others in a column, with one card for those who do not fit.">
+
+**Spotlight: one person fills the screen, with your own small card in the corner.** (computer)
+
+<img src="../../pictures/inside-a-call/call-layouts-04-computer.png" alt="Spotlight: one person fills the screen, with your own small card in the corner.">
 

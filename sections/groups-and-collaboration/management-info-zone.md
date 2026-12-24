@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Launch or later: not decided
 
 M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. A zone is one large area of ICE, like Collaboration. Later M.I. gets a zone of its own in the header, with all the figures in one place.
@@ -25,7 +27,7 @@ M.I. (Management Information) is the area with counts of cards, contacts, calls 
 - For now the M.I. pages stay inside Collaboration.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the M.I. section inside Collaboration](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12404-450335)
 - [Your note: a Sponsored member sees only their own figures](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26793-441031)

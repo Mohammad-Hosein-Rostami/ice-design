@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 In the ICE chat list, the second line of a row shows the last message. For a video it shows a small picture, and for a voice message its length.
@@ -23,7 +25,7 @@ In the ICE chat list, the second line of a row shows the last message. For a vid
 
 - Is the frame with all states of a chat row final? The caption state in it is marked as a guess.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Chat list, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20251-415845)
 - [All states of a chat row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)

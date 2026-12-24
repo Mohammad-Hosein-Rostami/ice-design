@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 Captions show what people say as text, in one line at the bottom of the call. A panel keeps the whole text of the call. Figma has the line and the menu entry, but not the settings or the panel.
@@ -24,6 +26,11 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 - "Captions Are Not Available in That Language. Using English"
 - Captions and the panel on a phone
 - Notice to everyone in the call: captions are on, and the text of the call is kept for 30 days
+- The notice with the name of the person who started captions, also for someone who joins later
+- A line in the notice: only the main room has captions, not the breakout rooms
+- The panel "Live transcript" while it loads, and when it could not load
+- The panel when a host has deleted the text of the call
+- The panel for someone who joined late or loaded the page again: the earlier lines are there
 
 ## Rules the design must follow
 
@@ -33,6 +40,9 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 - Masking changes only your own screen.
 - Captions start in English. German and Arabic are planned for later.
 - A language that is not available falls back to English, and the person is told.
+- The panel shows all lines from the start of the captions, also a very long list.
+- At launch there is no "Report" on a line (planned, not confirmed).
+- A screen reader reads the notice out.
 
 ## In Figma
 
@@ -45,4 +55,4 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.06.01.05</sub>
+<sub>Our list number: ICE-01.06.01.05, ICE-01.06.01.05.10</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · After launch
 
 On iPhone, a person can change a picture before sending it in a chat: crop it, draw on it, change its brightness and colour, and add a caption. They can also pick a place on a map and send it. Android has only the page with a caption and send.

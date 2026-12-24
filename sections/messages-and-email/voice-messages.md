@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A person presses the microphone in an ICE chat, records, listens and sends. Recording is drawn. Stopping, deleting and a blocked microphone are not.

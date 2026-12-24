@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. A click on a card opens a panel with the details of the group. A person who is not in the group reads what it is about before they join.
@@ -18,6 +20,7 @@ A Collab Group is a group of ICE users who work together. A click on a card open
 - The members could not load: the message shows only inside the Members tab
 - The panel while it loads
 - The panel on a phone
+- Planned, in the open and the closed group: the field with the owner's name is called "Owner", in place of "Group Admin"
 
 ## Rules the design must follow
 
@@ -32,4 +35,4 @@ A Collab Group is a group of ICE users who work together. A click on a card open
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.57.35, ICE-01.57.34</sub>
+<sub>Our list number: ICE-01.57.35, ICE-01.57.34, ICE-01.57.03.02</sub>

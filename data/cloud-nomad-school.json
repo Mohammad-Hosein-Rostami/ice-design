@@ -8,6 +8,7 @@
    "title": "First page and menus for a Nomad",
    "what": "A Nomad is a person who uses ICE without an organisation. This part is the first page they land on after signing in, the menus around it, and the page where they manage their own ICE.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -81,6 +82,7 @@
    "title": "Notifications for a Nomad",
    "what": "A Nomad is a person who uses ICE without an organisation. The bell at the top tells them about new messages, calls, card requests and other Collaboration news. A click on an entry opens the page it is about.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -122,6 +124,7 @@
    "title": "School and Time Table",
    "what": "The part of ICE for schools: staff, teachers, parents and pupils each get their own pages for attendance, behaviour, clubs, documents and events. The Time Table page shows the lessons of the week.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -228,6 +231,7 @@
    "title": "School on a phone",
    "what": "ICE also runs in a phone browser. The School pages are drawn for a computer; on a phone they only shrink today.",
    "state": "built",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -260,6 +264,7 @@
    "title": "School: short messages after an action",
    "what": "A short message (a toast) tells the person that something was saved, sent or answered. Almost all School forms say nothing today.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -293,6 +298,7 @@
    "title": "School: questions before something is deleted or changed",
    "what": "A small window asks the person to confirm before something is deleted or changed.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -328,6 +334,7 @@
    "title": "School: open the school door",
    "what": "On the Arrivals page a staff member presses \"Door Access\" to open the school door from ICE.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -358,6 +365,7 @@
    "title": "School: Holidays and Study Progress of a pupil",
    "what": "The page of one pupil has four tabs. Personal Info and Attendance have content; Holidays and Study Progress are empty today.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -386,6 +394,7 @@
    "title": "School: the notes panel and the filter panels of Behaviour",
    "what": "Side panels on the Behaviour pages: one to add a note about a pupil, and a filter on six pages. We copied their look from your panels for Points and Merits.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -422,6 +431,7 @@
    "title": "School: payment done, and payment failed",
    "what": "A parent pays for their child: they open a waiting payment, choose a card and press \"Pay Now\". A window then shows the result.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -459,6 +469,7 @@
    "title": "School: choose a version of a document",
    "what": "A document card can say \"3 versions\". A click on it opens a window where the person chooses one.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -491,6 +502,7 @@
    "title": "School: a parent who is not linked to a pupil yet",
    "what": "A parent opens School before the school has linked them to their child.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -520,6 +532,7 @@
    "title": "Collaboration pages for a Nomad",
    "what": "A Nomad is a person who uses ICE without an organisation. In Collaboration they keep contacts and cards, and use messages, email, calls and groups, much like the staff of an organisation.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -613,6 +626,7 @@
    "title": "A Nomad applies to join an organisation",
    "what": "A Nomad is a person who uses ICE without an organisation. They send a request with a short cover letter to an organisation, and follow the answer in a list called My Applications.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -659,6 +673,7 @@
    "title": "Explore: find an organisation",
    "what": "A Nomad is a person who uses ICE without an organisation. On Explore they look through organisations that are open to Nomads, and from there they can apply to join one.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -695,6 +710,7 @@
    "title": "Communication zone",
    "what": "A zone is one large area of ICE, like Collaboration. In the Communication zone an organisation will write and plan social posts, newsletters, blog posts and events.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -761,6 +777,7 @@
    "title": "Become a Nomad too",
    "what": "A Nomad is a person who uses ICE without an organisation. A person who already has ICE through an organisation can add a Nomad membership of their own to the same account.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": false,
    "draw": [

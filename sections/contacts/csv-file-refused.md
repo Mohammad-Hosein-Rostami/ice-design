@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). These messages show under the file field when the file cannot be used.
@@ -23,7 +25,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Only CSV files, up to 5,000 rows.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [A file going up, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504878)
 - [Upload panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504734)
@@ -33,6 +35,18 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **The CSV file is too large.** (computer)
 
 <img src="../../pictures/contacts/csv-file-refused-01-computer.png" alt="The CSV file is too large.">
+
+**The file is not a CSV made with the template.** (computer)
+
+<img src="../../pictures/contacts/csv-file-refused-02-computer.png" alt="The file is not a CSV made with the template.">
+
+**The CSV file could not be sent without a connection.** (computer)
+
+<img src="../../pictures/contacts/csv-file-refused-03-computer.png" alt="The CSV file could not be sent without a connection.">
+
+**The file is not a valid CSV, on a phone.** (phone)
+
+<img src="../../pictures/contacts/csv-file-refused-04-phone.png" alt="The file is not a valid CSV, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.56.03</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth or notifications, the phone asks the person. Android also asks before the screen is recorded. ICE shows nothing before the question to explain it.

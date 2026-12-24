@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. The bell tells people about invitations, requests, news and the end of a group.
@@ -36,7 +38,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Should "Group Deleted" say the name of the group? Today it does not.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Written rules for group activity](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23239-434552)

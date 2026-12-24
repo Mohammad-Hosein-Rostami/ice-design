@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Waits for a decision · Launch or later: not decided
 
 The day view shows the items of one day. We draw each card as tall as the item lasts, and items at the same time side by side. Figma stacks the items in rows that grow with their text.
@@ -26,7 +28,7 @@ The day view shows the items of one day. We draw each card as tall as the item l
 
 - Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The day view, with stacked rows](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-95081)
 - [The week view, where cards sit at their real time](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924)

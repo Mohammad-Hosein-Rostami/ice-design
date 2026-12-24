@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The setup step where an organisation sees who manages it and chooses what each kind of controller may do, with one card for Admin, Zone and Module Controllers (people who run the organisation, one zone or one module).

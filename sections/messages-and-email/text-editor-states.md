@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The box where a person writes an ICE Email, with buttons for bold, italic, underline, lists and alignment. Other pages use the same box.

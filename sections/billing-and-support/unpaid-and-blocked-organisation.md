@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 When a payment fails, ICE warns the person who pays and tries again. If it stays unpaid, the whole organisation is blocked until someone pays.
@@ -31,7 +33,7 @@ When a payment fails, ICE warns the person who pays and tries again. If it stays
 - Two warning emails go out before the data is deleted.
 - An organisation stopped by ICE staff must look different from one blocked for an unpaid bill.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: payment problem](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-138066)
 - [Early concept: payment problem, second frame](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-137576)

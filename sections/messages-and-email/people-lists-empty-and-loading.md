@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The list where a person picks people in the ICE chat: New Message, Add Member, Forward to and Share File.
@@ -28,7 +30,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - For a person without contacts, should the empty list have a button that leads to finding contacts?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [New Message](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20704-435691)
 - [Add Member](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20883-414819)

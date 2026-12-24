@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Needed for launch
 
 On the Organisation page, an Admin Controller (a person who runs the organisation in ICE) can be taken away. The Authorised Person, who is legally responsible for the organisation, also has a "Contact us" button there.
@@ -27,7 +29,7 @@ On the Organisation page, an Admin Controller (a person who runs the organisatio
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Organisation page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969)
 - [Edit Admin Controller details](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-187461)

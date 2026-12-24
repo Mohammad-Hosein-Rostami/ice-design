@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Four new emails tell people what happened in ICE while they were away: a message, a call, a card request or a group invitation. They go to the person's normal mailbox.
@@ -30,7 +32,7 @@ Four new emails tell people what happened in ICE while they were away: a message
 
 - Should the new-message email show the text of the message, or only who wrote? The text is quicker to read. Leaving it out is more private.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The designed email card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 

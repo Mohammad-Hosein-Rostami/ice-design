@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You talk with one person and invite a third. The call keeps its one-to-one look, and the extra people show as small cards at the side. In a group call where you are alone, the screen says that you wait.
@@ -24,7 +26,7 @@ You talk with one person and invite a third. The call keeps its one-to-one look,
 - The first person you called stays the big one.
 - Your own card stays small, in the corner.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: a one-to-one call with both cameras on](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5005-142716)
 
@@ -37,4 +39,12 @@ You talk with one person and invite a third. The call keeps its one-to-one look,
 **A one-to-one call that several people joined.** (computer)
 
 <img src="../../pictures/inside-a-call/one-to-one-with-more-people-02-computer.png" alt="A one-to-one call that several people joined.">
+
+**A group call with nobody else in it yet.** (computer)
+
+<img src="../../pictures/inside-a-call/one-to-one-with-more-people-03-computer.png" alt="A group call with nobody else in it yet.">
+
+**Several extra people on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/one-to-one-with-more-people-04-phone.png" alt="Several extra people on a phone." width="300">
 

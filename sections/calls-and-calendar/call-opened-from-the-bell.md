@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 You press "Go To" on a notice about a call. The calls page opens with the details of that call already open.
@@ -16,17 +18,14 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - The calls page with the call details open
 - The call could not load: "Could not load your calls. Check your connection and try again." with "Retry"
-- The call is gone or is not yours: the plain calls page
+- The call is gone or is not yours: the calls page with the line "This item is no longer available" (not built)
 
 ## Rules the design must follow
 
 - The notice opens the exact call, not just the page.
+- The words are the same for a call that is gone and a call the person may not see.
 
-## Questions for you
-
-- When the call no longer exists, the page now says nothing. Should it show one line, for example "This call is no longer available"?
-
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: call details with the attendance list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=48006-520415)
 
@@ -41,4 +40,4 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 <img src="../../pictures/calls-and-calendar/call-opened-from-the-bell-02-computer.png" alt="The call no longer exists: the plain calls page, with no message">
 
 ---
-<sub>Our list number: ICE-01.99.11</sub>
+<sub>Our list number: ICE-01.99.11, ICE-01.53.56</sub>

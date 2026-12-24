@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The steps before you enter a call. You set your camera and microphone and press "Join Now". If you were not invited, you wait in the waiting room until a host lets you in.
@@ -26,6 +28,11 @@ The steps before you enter a call. You set your camera and microphone and press 
 - "You Cannot Join": a host does not let you in
 - The call is over: "This call has ended" / "Nobody is in this call any more", with "Return to ICE Calls"
 - The call is not there: the message "Call Not Found", then back to ICE Calls
+- "Waiting for the host", with your own picture, the microphone and camera buttons, and "Leave" (not built)
+- The host arrives: you get in by yourself
+- The host arrives and the call also has a waiting room: the text changes to the one of the waiting room
+- Someone in the waiting room while no host is there: the text says so
+- While you wait, the call is cancelled, ends, is locked or is full
 
 ## Rules the design must follow
 
@@ -38,8 +45,10 @@ The steps before you enter a call. You set your camera and microphone and press 
 - There is no "Audio only" switch here.
 - There is no meeting password.
 - No text promises encryption.
+- The owner of the call never waits.
+- When the host leaves again, the people inside stay.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Waiting to Join](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412689)
 - [Ready to Join?](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22069-412571)
@@ -56,4 +65,4 @@ The steps before you enter a call. You set your camera and microphone and press 
 <img src="../../pictures/calls-and-calendar/before-joining-02-phone.png" alt="'You Cannot Join' on a phone: a host blocked the person from joining this call, with 'Return to ICE Calls' (October build)." width="300">
 
 ---
-<sub>Our list number: ICE-01.22.02.08</sub>
+<sub>Our list number: ICE-01.22.02.08, ICE-01.53.71</sub>

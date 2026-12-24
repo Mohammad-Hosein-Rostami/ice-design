@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in ICE Email when folders or mails cannot load, or when a mail cannot be sent. Most errors show as a bar above the list, the open mail or the writing form.
@@ -26,6 +28,9 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Any other error: "Something went wrong — try again"
 - Email is not available right now
 - The error bar on a phone
+- Planned, at the field: a receiver who cannot get this mail: "<name> cannot receive email from you."
+- Planned: two receivers refused, both named
+- Planned: the error bar above the writing form with only the general text, when the detail stands at the field
 
 ## Rules the design must follow
 
@@ -34,8 +39,12 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A person can send up to 60 mails in an hour.
 - A mail can have up to 10 files, 25 MB in total. The subject can be up to 255 characters.
 - The button to try again works only after the countdown ends.
+- Planned: an error of a field shows once, at the field, and not a second time in the bar.
+- The names used are the ones on the page: To, Cc, Bcc, Subject, Message and Attachments. A technical name never shows.
+- An error without a field on the page shows only the general text in the bar.
+- When the person has no name any more, the name of the field is used.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Email page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Loading, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
@@ -43,4 +52,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 *Built. The picture is still to come.*
 
 ---
-<sub>Our list number: ICE-01.54.18</sub>
+<sub>Our list number: ICE-01.54.18, ICE-01.54.04.04</sub>

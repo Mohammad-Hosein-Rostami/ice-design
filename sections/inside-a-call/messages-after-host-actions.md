@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The host presses a button in the people list or the waiting room. A short message confirms it.
@@ -26,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - All of them have one look.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
@@ -35,4 +37,16 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **You let a waiting person in.** (computer)
 
 <img src="../../pictures/inside-a-call/messages-after-host-actions-01-computer.png" alt="You let a waiting person in.">
+
+**You asked a person to mute.** (computer)
+
+<img src="../../pictures/inside-a-call/messages-after-host-actions-02-computer.png" alt="You asked a person to mute.">
+
+**You made a person a co-host.** (computer)
+
+<img src="../../pictures/inside-a-call/messages-after-host-actions-03-computer.png" alt="You made a person a co-host.">
+
+**You invited a person again who had declined.** (computer)
+
+<img src="../../pictures/inside-a-call/messages-after-host-actions-04-computer.png" alt="You invited a person again who had declined.">
 

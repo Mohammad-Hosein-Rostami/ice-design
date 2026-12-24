@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Launch or later: not decided
 
 When someone signs in to the ICE phone app, this page asks whether the app may use their ICE account.
@@ -23,7 +25,7 @@ When someone signs in to the ICE phone app, this page asks whether the app may u
 
 - The list shows only what this app asks for.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The sign-in page, nearest frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 

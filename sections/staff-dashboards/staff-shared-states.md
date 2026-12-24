@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 The states that every table and every form of the staff dashboard share.
@@ -33,7 +35,7 @@ The states that every table and every form of the staff dashboard share.
 - Planned: an error about one field stays under that field. An error about a rule stays in the form. Only results use a toast.
 - Planned: a change that alters nothing leaves no line in the change log.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, for the table: the organisation's Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)
 

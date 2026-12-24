@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Two cards Figma does not have. One shows that a membership is suspended. The other is for a Zone Controller, the person who runs one zone of an organisation.
@@ -26,7 +28,7 @@ Two cards Figma does not have. One shows that a membership is suspended. The oth
 
 - Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: My Memberships, tree opened](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=11300-296123)
 

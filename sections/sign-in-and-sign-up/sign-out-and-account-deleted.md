@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The pages around leaving ICE.
@@ -28,7 +30,7 @@ The pages around leaving ICE.
 
 - The goodbye page is described in the section Account settings, in the part Delete your account.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Account deleted: this frame is already in Figma](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=39649-459183)
 

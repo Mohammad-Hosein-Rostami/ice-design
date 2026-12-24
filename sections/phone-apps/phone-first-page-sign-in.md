@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The first page of the Android app when nobody is signed in. The person goes on with a saved account, signs in or makes an account in the phone's browser, or uses the forms inside the app. The iPhone app has no such page: it opens the drawn sign-in form.
@@ -34,7 +36,7 @@ The first page of the Android app when nobody is signed in. The person goes on w
 
 - How should the page look with as few choices as possible, for example one "Sign in" button and one "Create account" button?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the drawn sign-in form. It has no page to choose how to sign in](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45200-295320)
 

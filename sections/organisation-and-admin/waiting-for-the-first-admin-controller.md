@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 An Admin Controller is the person who runs an organisation in ICE. The Authorised Person, who is legally responsible for the organisation, invites one. Until someone accepts, this page shows the invitation and lets them correct it, send it again, or invite someone. They reach it from a link in the emails.
@@ -33,7 +35,7 @@ An Admin Controller is the person who runs an organisation in ICE. The Authorise
 - An invitation cannot be taken back.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Resend email window, on the page where the first Admin Controller is named](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=993-49663)
 

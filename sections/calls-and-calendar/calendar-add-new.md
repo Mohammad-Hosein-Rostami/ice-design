@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 People add something to the calendar with "Add New" at the top, or by resting the mouse on an empty hour. They then choose what to make.
@@ -28,7 +30,7 @@ People add something to the calendar with "Add New" at the top, or by resting th
 - Figma has a split button with an arrow; ours is one button. Is that fine?
 - The German "Persönliches Meeting" is too long for the menu and ends in "…". A wider menu, a shorter German word, or keep it with the full text on hover?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The split button with an arrow](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)
 - [The chip on an empty hour](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4027-102250)

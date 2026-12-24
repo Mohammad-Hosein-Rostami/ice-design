@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A zone is one of the big areas of ICE, opened from the top bar. Communication, Content and Workflow are not made yet, so each of their tiles must open a clear "coming soon" page.
@@ -23,7 +25,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - The tile must never open a "not found" page, and a click must never do nothing.
 - The look comes from "Coming soon" in the section "Shared pieces: one look for every small thing".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

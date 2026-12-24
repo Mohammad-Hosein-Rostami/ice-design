@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 You save something at a time when you already have something else. ICE warns you and names the other item. You can go back or save anyway.
@@ -29,7 +31,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - A change that leaves the time as it was does not ask again.
 - "Cancel" goes back to the form with everything still filled in.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The clash window, with a tick box](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1948-90052)
 - [The red line in the form](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1948-93481)

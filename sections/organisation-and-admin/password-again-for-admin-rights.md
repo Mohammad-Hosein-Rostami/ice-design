@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 In an organisation that is live, an admin names someone to run a zone or a module, changes the email of a named admin, or changes roles or security settings. ICE asks for the password, then saves by itself.
@@ -36,7 +38,7 @@ In an organisation that is live, an admin names someone to run a zone or a modul
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the Zones step, where a controller is named](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 An admin gives ICE the organisation's own brand: logo and colours, own web address, email header and theme.
@@ -28,7 +30,7 @@ An admin gives ICE the organisation's own brand: logo and colours, own web addre
 
 - What may an organisation change: only the logo and colours, or also the theme of every page?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Connections & Branding, an early idea](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190596)
 - [The section that holds it](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8796-190840)

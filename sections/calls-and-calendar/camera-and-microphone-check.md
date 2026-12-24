@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 While a call connects, ICE checks the camera and microphone. When one does not work, the page says why and lets you call anyway.
@@ -26,7 +28,7 @@ While a call connects, ICE checks the camera and microphone. When one does not w
 - A missing camera or microphone never stops the call.
 - The page closes by itself once the call is ready. The caller then waits in the call and hears it ring.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 - [Nearest frame, not this part itself: "Calling James Baker", an older light page with round coloured buttons](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1049-148099)

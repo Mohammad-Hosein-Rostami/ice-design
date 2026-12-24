@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · After launch
 
 On Android, a call can become a small window that stays on top of other apps. On iPhone there is only the small bar inside ICE, which is drawn.

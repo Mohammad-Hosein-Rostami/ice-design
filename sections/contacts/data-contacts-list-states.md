@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. These states take the place of the list when it cannot be shown.
@@ -32,7 +34,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - On the no access page, should the filters, Export and Upload buttons stay or go? Today they stay. Removing them makes it clear that nothing works here.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [First-use empty list, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=12422-293231)
 - [First-use empty list, second frame, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39790-455785)

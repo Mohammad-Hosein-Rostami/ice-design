@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 In account settings, a person opens Billings and Plans to see their plan and how much they use. ICE is free at launch, so this version has no cards or payments and says when the free period ends.

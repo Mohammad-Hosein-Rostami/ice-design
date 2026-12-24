@@ -8,6 +8,7 @@
    "title": "Email card: one look for every email",
    "what": "Every email that ICE sends should look like one family. Figma has a card with a picture, a greeting, a title, a text and a button. Some of our emails use it today; many more need it, some with parts the card does not have yet.",
    "state": "built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -97,6 +98,7 @@
    "title": "Verify and invitation emails: the forms Figma does not show",
    "what": "Two emails are drawn in Figma: \"verify your email address\" and \"you are invited\". Both also go out in other forms, with another title, text or button. They reach a person who signs up, or who is invited to an organisation.",
    "state": "built",
+   "origin": "partly",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -177,6 +179,7 @@
    "title": "Nomination and set-up invitation emails",
    "what": "When an organisation joins ICE, some people are named for a job. The Authorised Person is legally responsible for the organisation; an Admin Controller runs it in ICE. Each gets an email with one button. While setting up, an admin also invites the first staff by email.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -244,6 +247,7 @@
    "title": "Emails with a code",
    "what": "A person asks for something that needs a check, and ICE sends a 6-digit code. They read the code in the email and type it in ICE. Today these three emails are plain text with no design.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -303,6 +307,7 @@
    "title": "Emails: password changed and account closed",
    "what": "Two emails tell a person that something important happened to their own account. Today they are plain text with no design.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -352,6 +357,7 @@
    "title": "Emails while an organisation is set up",
    "what": "Setting up an organisation needs a computer or a tablet, so a person can send themselves a link and go on there. Three more emails tell the organisation how the nomination of its Admin Controller (the person who runs it in ICE) went. All five are plain text today.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -417,6 +423,7 @@
    "title": "Emails about what you missed",
    "what": "Four new emails tell people what happened in ICE while they were away: a message, a call, a card request or a group invitation. They go to the person's normal mailbox.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -452,20 +459,27 @@
    "title": "Security alert emails",
    "what": "Three emails that warn a person about their own account: two-step sign-in was turned off, a backup code was used, and someone signed in from a new device.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
     "Email: two-step sign-in was turned off",
     "Email: a backup code was used",
     "Email: new sign-in",
-    "Each on a phone"
+    "Each on a phone",
+    "Email: new sign-in, when ICE cannot tell what device it was: \"unknown device\" in place of the device"
    ],
    "rules": [
     "The text for turned off: \"Two-step sign-in was turned off. The authenticator app on your ICE account was turned off on [date]. If this was not you, reset your password now and contact ICE support.\"",
     "The text for a new device: \"New sign-in to your ICE account. Your ICE account was signed in to on [date] from a device we have not seen before ([device]). If this was not you, reset your password now and contact ICE support.\"",
     "The text for a backup code: \"A backup code was used. A backup code was used to sign in to your ICE account on [date]. [number] backup codes are left. If this was not you, reset your password now and contact ICE support.\"",
     "Each email says what to do if it was not the person.",
-    "They use the shared email card, the first part of this section."
+    "They use the shared email card, the first part of this section.",
+    "The device is shown as browser and system, for example \"Chrome, macOS\".",
+    "The very first sign-in of an account sends no email.",
+    "A browser update or a new place alone sends no email.",
+    "A backup code used on a new device sends both emails: the one about the code and the one about the new sign-in.",
+    "Turning two-step sign-in off with a backup code sends only the \"turned off\" email."
    ],
    "figma": [
     {
@@ -477,7 +491,12 @@
    "pictures": [],
    "note": "They first go out as plain text; the designed look comes later.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.07.48.01",
+    "ICE-01.07.48.02",
+    "ICE-01.07.48.03"
+   ]
   },
   {
    "id": "ICE-01.23.06",
@@ -485,6 +504,7 @@
    "title": "Billing emails",
    "what": "Emails that ICE sends about money: receipts, trial reminders, plan changes and payment problems. They reach the people who handle billing.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -535,6 +555,7 @@
    "title": "Email: invitation with a calendar file",
    "what": "People who are invited to a planned call get an email. A file in it adds the meeting to their own calendar.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -566,6 +587,7 @@
    "title": "Emails from ICE support",
    "what": "ICE support helps a person in two ways that may need an email. It answers their support request, and it can help someone who can no longer sign in. For a Nomad (a person with no organisation) that second kind of help always ends with an email.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -596,6 +618,7 @@
    "title": "Email: you have a new ICE email",
    "what": "ICE has its own email inside. This would be a short email to the person's normal mailbox outside ICE, which says that something new waits in their ICE mailbox.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -625,6 +648,7 @@
    "title": "Text messages (SMS)",
    "what": "Two short text messages with a code can go to a phone: one to sign in, and one to confirm a new phone number. The phone draws them, so only the words can be checked.",
    "state": "not-built",
+   "origin": "none",
    "need": "approve",
    "launch": false,
    "draw": [
@@ -649,6 +673,7 @@
    "title": "Bell row: one look for every notice",
    "what": "Every notice in the bell and on the All notifications page is one row. Figma draws a few rows; ICE has 27 kinds of notice. This part sets the look; the other bell parts of this section only give the words of each kind.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -695,6 +720,7 @@
    "title": "Bell: your membership",
    "what": "The bell tells a person when something changes between them and an organisation: an invitation, a request to join, a nomination, or a membership that is stopped, given back or ended.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -731,6 +757,7 @@
    "title": "Bell: you were removed from one zone",
    "what": "A zone is one area of ICE inside an organisation. An admin can take a person out of one zone while they stay in the organisation. The bell tells that person.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -762,6 +789,7 @@
    "title": "Answers to a request to join an organisation",
    "what": "A person asked to join an organisation, or a Nomad (a person with no organisation) applied to one. When the organisation answers, ICE tells them.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -798,6 +826,7 @@
    "title": "Bell: messages, emails and support",
    "what": "The bell tells a person that something new arrived: a chat message, an email inside ICE, or a reply from ICE support. A click opens it.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -836,6 +865,7 @@
    "title": "Bell: contact cards",
    "what": "People in ICE share contact cards. The bell tells a person about new requests and about what others did with their card.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -843,13 +873,16 @@
     "\"Card saved 🎉\": \"[name] saved your card\"",
     "\"Reciprocal Card Sharing Declined\": \"Someone scanned your QR code and chose not to share their card\"",
     "\"Request declined 🙁\": \"[name] declined your request\"",
-    "With no name: \"Someone sent you their card request again\", \"Someone saved your card\", \"Your request was declined\""
+    "With no name: \"Someone sent you their card request again\", \"Someone saved your card\", \"Your request was declined\"",
+    "Planned: a contact card was removed from your Card Holder. One row, without a name and without a button. No final words yet"
    ],
    "rules": [
     "The bell names the person who scanned and saved your card, even when they share no card back.",
     "When someone chooses not to share back, the notice gives no name.",
     "A click opens New Card Requests or My Card Holder (the cards other people shared with you).",
-    "The rows use the shared bell row of this section."
+    "The rows use the shared bell row of this section.",
+    "The row about a removed card names nobody, as every row about a removed card.",
+    "The person who removes the card gets no row."
    ],
    "figma": [
     {
@@ -864,7 +897,10 @@
    "pictures": [],
    "note": "The panel inside ICE Contacts that lists card news is its own part, in the section ICE Contacts and Data Contacts.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.52.02.02"
+   ]
   },
   {
    "id": "ICE-01.57.09",
@@ -876,6 +912,7 @@
    "title": "Bell: groups",
    "what": "A Collab Group is a group of ICE users who work together. The bell tells people about invitations, requests, news and the end of a group.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -920,6 +957,7 @@
    "title": "Bell: missed and refused calls",
    "what": "An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and tells a caller that nobody took their call and why. A click opens the call in ICE Calls.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -952,6 +990,7 @@
    "title": "Bell: scheduled calls and calendar reminders",
    "what": "The bell tells a person about a planned ICE Call: an invitation, a change, a reminder and the start. Later it does the same for the other things in the calendar: a Reminder, a Task and an In-person meeting.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -963,13 +1002,24 @@
     "Reminder: Planned: \"Reminder\": \"[title of the reminder]\"",
     "Task: Planned: \"Task Due\": \"[title of the task]\"",
     "In-person meeting, at its time: Planned: \"In-person Meeting Now\": \"[title], [place]\"",
-    "Invited to an In-person meeting: Planned: \"In-person Meeting Invitation\": \"[name] has invited you to [title]\""
+    "Invited to an In-person meeting: Planned: \"In-person Meeting Invitation\": \"[name] has invited you to [title]\"",
+    "Planned: invited to a task, and invited to a reminder",
+    "Planned: an in-person meeting, a task or a reminder was changed, with its title",
+    "Planned: an in-person meeting, a task or a reminder was cancelled, with its title",
+    "Planned: \"Task\": \"[title of the task]\", in place of \"Task Due\"",
+    "A row whose item has no title, and a row with a very long title",
+    "An Arabic title inside an English row",
+    "You press a row and the item is gone: a short text, never an empty page",
+    "The same notices as desktop notices"
    ],
    "rules": [
     "The reminder of a call comes 10 minutes before it.",
     "A changed or cancelled call opens the calendar; a reminder and the start open ICE Calls.",
     "Planned: every kind of calendar item tells its people at its time, and tells everyone who is invited.",
-    "The rows use the shared bell row of this section."
+    "The rows use the shared bell row of this section.",
+    "Each row names the kind of item and its title.",
+    "Pressing a row opens that item in the calendar.",
+    "A new time or place tells the people. A tick, a new status or new notes do not."
    ],
    "figma": [
     {
@@ -988,7 +1038,10 @@
    "pictures": [],
    "note": "The five notices about calls are built. The four marked Planned are not, and the product owner has not confirmed that rule yet.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.53.107"
+   ]
   },
   {
    "id": "MSG-NEW-13",
@@ -996,6 +1049,7 @@
    "title": "Alerts on the computer while ICE is in the background",
    "what": "The person works in another program or browser tab. Windows or macOS then shows a small box in the corner: something new arrived, or someone is calling. A click brings ICE to the front and opens it.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1035,6 +1089,7 @@
    "title": "Alerts on a locked phone",
    "what": "After launch, the ICE phone apps can show an alert on a locked phone: a new message, a missed call or an incoming call.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1065,6 +1120,7 @@
    "size": "small",
    "kind": "message",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1087,6 +1143,7 @@
    "size": "small",
    "kind": "message",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1109,6 +1166,7 @@
    "size": "small",
    "kind": "message",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [

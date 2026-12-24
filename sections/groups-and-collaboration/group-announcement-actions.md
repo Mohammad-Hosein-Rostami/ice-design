@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. An announcement is a message from the people who manage the group to all its members. Its three-dot menu lets them delete or archive it, or bring it back.
@@ -27,7 +29,7 @@ A Collab Group is a group of ICE users who work together. An announcement is a m
 - Archiving does not ask first, because it can be brought back.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Announcements tab](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24305-453650)
 - [Nearest frame: the same kind of question, for a file](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23391-439646)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Before planned work on ICE, a banner tells people when it will be closed. During the work, a full page replaces ICE and says when it will be back.

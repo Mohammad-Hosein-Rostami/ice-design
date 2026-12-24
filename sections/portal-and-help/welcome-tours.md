@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 A tour is a row of small boxes. Each one points at a part of the page and says what it is for. Today only My Hub and Data Contacts have a tour; more sections get one.
@@ -21,6 +23,14 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 - Sections without a tour today: Messages, Calls, Calendar, Email, admin pages, organisation setup, setup of a Nomad (a person with no organisation) and Account
 - Buttons today: "Skip"; "Previous"; "Next"; "Done"; "Video"; "Image"
 - Texts, first box today: "Selecting T will provide Tips and Information on how to navigate each section on each page"
+- Planned, Messages, 3 boxes: the chat list (your chats); "New chat" (start one with a person or a group); the empty chat area (once a chat is open, you write, attach and send here)
+- Planned, Messages on a phone: the first box points at the button that opens the chat list
+- Planned, Calls, 2 boxes: "New Call" (start one now or plan one); the calls list (past and coming calls), also when there are no calls yet
+- Planned, Calendar, 2 boxes: the views (day, week, month and list); "Add New" (a new event)
+- Planned, Email, 3 boxes: the folders (where received, sent and deleted mail is); the button for a new mail; the search
+- Planned, admin page Members, 3 boxes: the members list (everyone in the organisation); the link to Invitations (who was invited and has not joined yet); "Zone members" in the side menu (who works in which zone)
+- A box when no side of the explained part has room for it, and after the window is made narrower or the phone is turned
+- A box with a long text on a small phone: the text scrolls inside the box, and its buttons stay in view
 
 ## Rules the design must follow
 
@@ -31,6 +41,16 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 - The first pop-up of Data Contacts has its own part, "Page tips: the first pop-up", in the contacts section.
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
+- A tour opens by itself once, on the person's first visit to the page. After that it opens only from the Tips button.
+- Everyone gets the My Hub tour once, also a person with several memberships. For a Nomad, finishing the setup tour counts as having seen it.
+- The waiting page during setup, after a person named someone else as Admin Controller, has no tour and no Tips button.
+- A part that is not on the screen, or that the person may not use, gets no box. So a tour can have fewer boxes than drawn.
+- The page Members has no invite button, and before the organisation goes live no actions and no link to Invitations. The text promises none.
+- When Email opens straight into a new mail, the tour waits for the next visit.
+- Every box stays inside the screen, down to 320 px wide, and its buttons can always be reached.
+- Keyboard: the right and left arrows go to the next and the previous box, Escape closes the tour, and the person is back where they were before.
+- When a person has set their device to less motion, the box and the page move without animation.
+- Where Figma has words for the same box, Figma's words are used.
 
 ## Questions for you
 
@@ -47,4 +67,4 @@ A tour is a row of small boxes. Each one points at a part of the page and says w
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.62.19</sub>
+<sub>Our list number: ICE-01.62.19, ICE-01.62.19.03, ICE-01.62.19.08, ICE-01.62.19.09, ICE-01.62.19.10, ICE-01.62.19.11, ICE-01.62.19.13</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Not built yet · After launch
 
 An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.
@@ -20,7 +22,7 @@ An idea: a person who closed their account signs in within 30 days and brings it
 - A closed account is erased after 30 days.
 - Within those 30 days ICE can bring it back when the person asks support.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: the goodbye page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39649-459183)
 - [Nearest frame only: delete account window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)

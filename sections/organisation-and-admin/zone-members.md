@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Zone Controller is a person who runs one zone (one big area of ICE). Here they see the people in their zone, invite new ones and remove people from the zone.
@@ -48,7 +50,7 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 - English only at launch.
 - Planned: the list shows everyone who can enter the zone, also people invited to the whole organisation, so no text may say "invited to this zone".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Zone Controller: members](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74415)
 - [Zone Controller: members, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10201-74588)

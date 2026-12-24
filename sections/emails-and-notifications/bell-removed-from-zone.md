@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A zone is one area of ICE inside an organisation. An admin can take a person out of one zone while they stay in the organisation. The bell tells that person.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Giving the zone back sends no notice.
 - The rows use the shared bell row of this section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 

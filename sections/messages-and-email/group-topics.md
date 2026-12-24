@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. Inside its chat, people can open topics to keep subjects apart. Our version shows topics in their own tab.
@@ -40,7 +42,7 @@ A Collab Group is a group of ICE users who work together. Inside its chat, peopl
 - One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.
 - Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Group chat with topics](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23749-470795)
 - [Group chat with topics, second state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24895-458020)

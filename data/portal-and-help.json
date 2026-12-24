@@ -8,6 +8,7 @@
    "title": "Integrations page (coming soon)",
    "what": "A page that will list the outside services an account can connect to. For now it only says it is coming soon.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": false,
    "draw": [
@@ -53,6 +54,7 @@
    "title": "AI Network page (coming soon)",
    "what": "A page behind the AI Network tile in the apps menu. For now it only says it is coming soon.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": false,
    "draw": [
@@ -91,6 +93,7 @@
    "title": "Coming soon: Communication, Content and Workflow",
    "what": "A zone is one of the big areas of ICE, opened from the top bar. Communication, Content and Workflow are not made yet, so each of their tiles must open a clear \"coming soon\" page.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -120,12 +123,14 @@
   {
    "id": "ICE-01.22.07",
    "also": [
-    "ICE-01.20.03"
+    "ICE-01.20.03",
+    "ICE-01.99.24"
    ],
    "slug": "help-page",
    "title": "Help page",
    "what": "The Help & Support page. A person reads common questions, or types a question and gets an answer from ICE's help articles.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -231,6 +236,7 @@
    "title": "Home, no access and page not found",
    "what": "The plain pages a person meets when a link is wrong, when they may not open a page, or at the bare start address.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -287,6 +293,7 @@
    "title": "Crash page",
    "what": "What a person sees when a page breaks. Today a break can leave a white screen.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -321,6 +328,7 @@
    "title": "A part of ICE did not load",
    "what": "What a person sees when they open a page and it does not arrive, for example on a bad connection. One button loads the page again.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -359,6 +367,7 @@
    "title": "Signing out and loading screens",
    "what": "The short screens between ICE and the sign-in page: \"Do you want to sign out?\", signing out, signed out, and the loading screen while ICE opens.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -447,6 +456,7 @@
    "title": "\"You were signed out\" notice",
    "what": "When a person has done nothing for a while, ICE signs them out. Back on the sign-in page, a short notice says why.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -488,6 +498,7 @@
    "title": "Profile picker, language and Enter organisation",
    "what": "Three small screens: choose which of your profiles to use, choose the language, and, for ICE staff only, enter a customer's organisation to help.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -556,6 +567,7 @@
    "title": "Profile picker: your membership ended",
    "what": "A message above the profile picker. It comes when an organisation suspended or removed a person while they were signed in, or when they sign in after it.",
    "state": "built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -597,12 +609,14 @@
    "id": "ICE-01.22.11",
    "also": [
     "ICE-01.21.01",
-    "ICE-01.62.06"
+    "ICE-01.62.06",
+    "ICE-01.62.04.01"
    ],
    "slug": "header-menus-and-narrow-menu",
    "title": "Header, zone menu and the menu on small screens",
    "what": "The bar at the top and the menus on the left, on every page. On a small screen the left menus become a drawer.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -625,7 +639,9 @@
     "The organisation's own zone carries the organisation's name.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch.",
-    "The Tips button hides on pages without tips."
+    "The Tips button hides on pages without tips.",
+    "A click on the logo, in the header or above the side menu, opens the first page of ICE. The person stays signed in and the page does not load again.",
+    "On a page without tips the Tips button is gone, not grey."
    ],
    "figma": [
     {
@@ -740,6 +756,7 @@
    "title": "Narrow left bar: locked during setup, and no organisations",
    "what": "The narrow bar on the left has My Hub, My Sidebar, Quick Links and Calendar. Until setup and the first steps on My Hub are done, the last three are faded and do nothing.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -748,7 +765,10 @@
     "The bar when setup is done: all links on",
     "The organisation menu with nothing in it",
     "The same in the drawer on a phone",
-    "Texts today: \"No organisations to show\""
+    "Texts today: \"No organisations to show\"",
+    "The organisation menu with four or more organisations: three in a row, the rest in rows below",
+    "The same when ICE asks which organisation to open after an ECOSystem was chosen",
+    "A long organisation name, cut with dots"
    ],
    "rules": [
     "The links open by themselves when setup is done.",
@@ -764,6 +784,10 @@
     {
      "label": "The bar with all links on",
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2370-96746"
+    },
+    {
+     "label": "The organisation menu: nearest frame",
+     "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=11-71082"
     }
    ],
    "questions": [
@@ -783,7 +807,10 @@
    ],
    "note": "The product owner chose this on purpose: My Sidebar, Quick Links and Calendar stay locked until setup and the My Hub steps end.",
    "size": "small",
-   "kind": "detail"
+   "kind": "detail",
+   "also": [
+    "ICE-01.99.05"
+   ]
   },
   {
    "id": "ICE-01.62.03",
@@ -791,6 +818,7 @@
    "title": "Outline for people who use the keyboard",
    "what": "When a person moves through ICE with the Tab key, a clear outline shows which button or tile they are on.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -860,6 +888,7 @@
    "title": "Zones & Modules page",
    "what": "One page of cards with all zones (the big areas of ICE) and modules (the tools inside a zone). A label on each card says if the person can use it.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -912,6 +941,7 @@
    "title": "AYA, the ICE helper",
    "what": "AYA is the helper robot in the header. A person types or speaks a question and AYA answers from ICE's help articles.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1027,6 +1057,7 @@
    "title": "Choose a picture, card permissions and card loading",
    "what": "Three small parts around the contact card on My Hub: a side panel to choose a profile picture, the view that sets who may edit the card, and the card while it loads.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1060,6 +1091,7 @@
    "title": "My Hub welcome page",
    "what": "My Hub is the first page after sign-in. Today everyone in an organisation sees only a robot and a welcome line there; the plan is a full page with cards from every zone.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1133,6 +1165,7 @@
    "title": "Welcome tours: small boxes that explain a page",
    "what": "A tour is a row of small boxes. Each one points at a part of the page and says what it is for. Today only My Hub and Data Contacts have a tour; more sections get one.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1144,7 +1177,15 @@
     "A box on a phone",
     "Sections without a tour today: Messages, Calls, Calendar, Email, admin pages, organisation setup, setup of a Nomad (a person with no organisation) and Account",
     "Buttons today: \"Skip\"; \"Previous\"; \"Next\"; \"Done\"; \"Video\"; \"Image\"",
-    "Texts, first box today: \"Selecting T will provide Tips and Information on how to navigate each section on each page\""
+    "Texts, first box today: \"Selecting T will provide Tips and Information on how to navigate each section on each page\"",
+    "Planned, Messages, 3 boxes: the chat list (your chats); \"New chat\" (start one with a person or a group); the empty chat area (once a chat is open, you write, attach and send here)",
+    "Planned, Messages on a phone: the first box points at the button that opens the chat list",
+    "Planned, Calls, 2 boxes: \"New Call\" (start one now or plan one); the calls list (past and coming calls), also when there are no calls yet",
+    "Planned, Calendar, 2 boxes: the views (day, week, month and list); \"Add New\" (a new event)",
+    "Planned, Email, 3 boxes: the folders (where received, sent and deleted mail is); the button for a new mail; the search",
+    "Planned, admin page Members, 3 boxes: the members list (everyone in the organisation); the link to Invitations (who was invited and has not joined yet); \"Zone members\" in the side menu (who works in which zone)",
+    "A box when no side of the explained part has room for it, and after the window is made narrower or the phone is turned",
+    "A box with a long text on a small phone: the text scrolls inside the box, and its buttons stay in view"
    ],
    "rules": [
     "The Tips button in the header, with the letter T, starts the tour of the page again.",
@@ -1153,7 +1194,17 @@
     "A short tour is better: the My Hub one has 4 boxes.",
     "The first pop-up of Data Contacts has its own part, \"Page tips: the first pop-up\", in the contacts section.",
     "It must work in a phone browser down to 360 px wide.",
-    "English only at launch."
+    "English only at launch.",
+    "A tour opens by itself once, on the person's first visit to the page. After that it opens only from the Tips button.",
+    "Everyone gets the My Hub tour once, also a person with several memberships. For a Nomad, finishing the setup tour counts as having seen it.",
+    "The waiting page during setup, after a person named someone else as Admin Controller, has no tour and no Tips button.",
+    "A part that is not on the screen, or that the person may not use, gets no box. So a tour can have fewer boxes than drawn.",
+    "The page Members has no invite button, and before the organisation goes live no actions and no link to Invitations. The text promises none.",
+    "When Email opens straight into a new mail, the tour waits for the next visit.",
+    "Every box stays inside the screen, down to 320 px wide, and its buttons can always be reached.",
+    "Keyboard: the right and left arrows go to the next and the previous box, Escape closes the tour, and the person is back where they were before.",
+    "When a person has set their device to less motion, the box and the page move without animation.",
+    "Where Figma has words for the same box, Figma's words are used."
    ],
    "figma": [
     {
@@ -1179,7 +1230,15 @@
    ],
    "pictures": [],
    "note": "The product owner chose this on purpose: the tours are updated and added to more sections for launch. Our plan, not confirmed yet: a tour opens by itself once, on the first visit; the buttons \"Video\" and \"Image\", which do nothing today, go away; tours for My Hub, Data Contacts, Messages, Calls, Calendar, Email and the admin page Members. The words of the new tours come here when they are built. No picture of today's look was found.",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.62.19.03",
+    "ICE-01.62.19.08",
+    "ICE-01.62.19.09",
+    "ICE-01.62.19.10",
+    "ICE-01.62.19.11",
+    "ICE-01.62.19.13"
+   ]
   },
   {
    "id": "ICE-01.22.17",
@@ -1191,6 +1250,7 @@
    "title": "Terms and Privacy page",
    "what": "A public page with ICE's Terms and Privacy Policy. It opens with or without signing in.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1237,6 +1297,7 @@
    "title": "Add Quick Links: nothing found",
    "what": "Quick Links are a person's own shortcuts. In the window that adds them, a search with no match now says \"No results found\".",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1245,7 +1306,8 @@
    "rules": [
     "The words are \"No results found\".",
     "A tab with nothing in it is hidden.",
-    "The look comes from \"No search result\" in the section \"Shared pieces: one look for every small thing\"."
+    "The look comes from \"No search result\" in the section \"Shared pieces: one look for every small thing\".",
+    "Messages and Emails stand under the tab Collaboration. The tab Communication is hidden while nothing is in it."
    ],
    "figma": [
     {
@@ -1286,7 +1348,10 @@
    ],
    "note": "The product owner chose this on purpose: the words are \"No results found\".",
    "size": "small",
-   "kind": "state"
+   "kind": "state",
+   "also": [
+    "ICE-01.99.08"
+   ]
   },
   {
    "id": "ICE-01.99.29",
@@ -1297,6 +1362,7 @@
    "title": "Quick Links: delete question, saved and failed",
    "what": "Quick Links are a person's own shortcuts. Before one is deleted, ICE asks. If something fails, the window stays open and says so.",
    "state": "built",
+   "origin": "none",
    "need": "approve",
    "launch": true,
    "draw": [
@@ -1350,22 +1416,27 @@
   {
    "id": "ICE-01.62.04",
    "also": [
-    "ICE-01.62.05"
+    "ICE-01.62.05",
+    "ICE-01.62.04.02"
    ],
    "slug": "quick-links-sidebar-states",
    "title": "Quick Links and My Sidebar: loading, failed and empty",
    "what": "Quick Links are a person's shortcuts and My Sidebar is their own menu. These are the moments when the list is loading, could not be read or saved, or a tab has nothing in it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
     "Quick Links loading",
     "Quick Links could not load, with Try again",
-    "My Sidebar could not load, with Try again",
     "A change could not be saved, with the reason",
     "Empty Content tab and Workflow tab in Add Quick Links",
     "Texts, Quick Links empty: \"No Quick Links Yet\"; \"Add Links you Use Most from Different Zones for Faster Access\"; button \"Add from the List\"",
-    "Texts, My Sidebar empty: \"Your sidebar is Empty\""
+    "Texts, My Sidebar empty: \"Your sidebar is Empty\"",
+    "My Sidebar could not load: the normal menu, with one line above it, \"Your sidebar could not be loaded\", and \"Try again\"",
+    "Quick Links while loading and when they could not load: the button to add links is grey",
+    "A new order of the links could not be saved: the old order comes back, with the reason",
+    "A person with no active profile: the \"No Quick Links Yet\" picture with a grey button, and no \"Try again\""
    ],
    "rules": [
     "Loading must not look like \"No Quick Links yet\".",
@@ -1374,7 +1445,10 @@
     "The Tips button shows only on pages that have tips.",
     "It must work in a phone browser down to 360 px wide.",
     "English only at launch.",
-    "Loading, empty and \"could not load\" follow the parts with those names in the section \"Shared pieces: one look for every small thing\"."
+    "Loading, empty and \"could not load\" follow the parts with those names in the section \"Shared pieces: one look for every small thing\".",
+    "\"No Quick Links Yet\" shows only when there really are none, never after a failure.",
+    "One \"Try again\" mends both Quick Links and My Sidebar.",
+    "A saved link the person may no longer open is hidden, and stays saved when they change the others."
    ],
    "figma": [
     {
@@ -1431,6 +1505,7 @@
    "title": "Dark mode",
    "what": "All of ICE in dark colours, and the switch that turns it on.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1489,6 +1564,7 @@
    "title": "Small screens across ICE",
    "what": "How the bigger parts of ICE look on a phone or tablet: contacts, calls and calendar, email and chat, organisation setup and the admin pages.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1548,6 +1624,7 @@
    "title": "Arabic layout: everything from right to left",
    "what": "When ICE speaks Arabic, Hebrew or Persian, every screen and email is mirrored and read from right to left.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1612,19 +1689,26 @@
    "title": "\"Too many tries\" message",
    "what": "When a person does the same thing too often in a short time, ICE asks them to wait and try again.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
-   "launch": null,
+   "launch": true,
    "draw": [
     "The message as a short notice",
     "The message inside a pop-up or form",
     "Both on a phone",
     "Texts today: \"Too many attempts. Try again later.\"",
-    "Texts, planned, with the time to wait: \"Too many attempts. Try again in 42 minutes.\""
+    "Texts, planned, with the time to wait: \"Too many attempts. Try again in 42 minutes.\"",
+    "Under one minute, in seconds: \"Too many attempts. Try again in 30 seconds.\"",
+    "One minute: \"Too many attempts. Try again in 1 minute.\""
    ],
    "rules": [
     "One look everywhere: card scans, sending mail, card and contact requests, group invitations, and help answers.",
     "The message says to wait and try again.",
-    "As a short notice it follows \"Toast: the short message at the top\" in the section \"Shared pieces: one look for every small thing\"."
+    "As a short notice it follows \"Toast: the short message at the top\" in the section \"Shared pieces: one look for every small thing\".",
+    "The same message also comes for support requests, replies, the support desk and the forms in the account.",
+    "Times are rounded up: seconds under one minute, minutes above it.",
+    "When ICE does not know the time, today's text shows: \"Too many attempts. Try again later.\"",
+    "What was typed stays. In a window the message stands under the field, everywhere else it is a short notice."
    ],
    "figma": [
     {
@@ -1634,9 +1718,12 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Not certain if this is needed at launch: the limits are not settled yet. Today the message does not say how long to wait. That is planned.",
+   "note": "Today the message does not say how long to wait. That is planned.",
    "size": "small",
-   "kind": "message"
+   "kind": "message",
+   "also": [
+    "ICE-01.61.08.03"
+   ]
   },
   {
    "id": "",
@@ -1646,6 +1733,7 @@
    "what": "A public page that says how well ICE works for people with poor sight or without a mouse, and what is still missing.",
    "size": "full",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Waits for a decision · After launch
 
 Three possible pages for ICE staff. Nobody has decided that they are needed, so they are only listed here.
@@ -23,7 +25,7 @@ Three possible pages for ICE staff. Nobody has decided that they are needed, so 
 - Closing something for everybody is done with a notice, so the page with function switches is probably not needed.
 - The Help page that customers see does not change.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Early concept: rules and plans](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4075-136799)
 

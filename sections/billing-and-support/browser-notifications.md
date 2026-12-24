@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Billing, support and system emails](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 ICE can show a notification on the computer even when its page is not in front. The browser asks for permission first, so ICE explains why before that question appears.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Push and SMS settings are hidden at launch.
 - ICE asks first, and only then the browser's own question opens.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Notification settings: ways to receive them](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43184-596703)
 - [Notification settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6132-284947)

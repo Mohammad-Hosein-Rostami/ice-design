@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Not built yet · Launch or later: not decided
 
 Someone who was removed from their organisation signs in and is offered a Nomad account (an account for a person with no organisation). Figma has two copies of this flow.

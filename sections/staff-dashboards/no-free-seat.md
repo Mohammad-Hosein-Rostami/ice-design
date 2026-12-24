@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 A paid plan has a number of seats, one for each staff member. When all are taken, the person who invites is stopped and sees what to do; an invited person who comes too late gets a friendly page.

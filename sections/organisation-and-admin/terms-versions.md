@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 When the Terms or the Privacy Policy change, people are asked to agree again. An admin can see the versions and who agreed.
@@ -28,7 +30,7 @@ When the Terms or the Privacy Policy change, people are asked to agree again. An
 
 - Can a person keep using ICE before they agree to the new version?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Map of the admin pages, which only names this](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8633-183967)
 - [Nearest frame for the log: Activity Log](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9458-207271)

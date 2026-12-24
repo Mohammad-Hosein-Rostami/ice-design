@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 A parent pays for their child: they open a waiting payment, choose a card and press "Pay Now". A window then shows the result.
@@ -27,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Only parents pay, and only for their own children.
 - No real payment happens yet.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Payment panels](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68650)
 - [Small window in Payments](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=8768-68649)

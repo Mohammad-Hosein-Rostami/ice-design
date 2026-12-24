@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Files in an ICE Email, while writing and in a received mail. Each file is checked for viruses first.
@@ -27,7 +29,7 @@ Files in an ICE Email, while writing and in a received mail. Each file is checke
 - A mail can have up to 10 files, 25 MB in total.
 - A file can be opened only after the virus check.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Add an attachment](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-585704)
 - [Note about attachments](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26786-441927)

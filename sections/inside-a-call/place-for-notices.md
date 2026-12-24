@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 During a call, short notices show as one small rounded box at the top right, under the top bar. They never cover the videos or the buttons.
@@ -29,10 +31,26 @@ During a call, short notices show as one small rounded box at the top right, und
 - The text is short. A long text gets a short form.
 - On a phone it is as wide as the screen.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the bar about waiting people, at nearly the same place](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786)
 - [Nearest frame, not this part itself: a newer look of short messages, not used in calls so far](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25378-477985)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**A notice with text only: who has answered so far.** (computer)
+
+<img src="../../pictures/inside-a-call/place-for-notices-01-computer.png" alt="A notice with text only: who has answered so far.">
+
+**A notice on a phone: a full-width row under the top bar.** (phone)
+
+<img src="../../pictures/inside-a-call/place-for-notices-02-phone.png" alt="A notice on a phone: a full-width row under the top bar." width="300">
+
+**Two notices at the same moment, one with a button.** (computer)
+
+<img src="../../pictures/inside-a-call/place-for-notices-03-computer.png" alt="Two notices at the same moment, one with a button.">
+
+**A short message that comes and goes by itself during a call.** (computer)
+
+<img src="../../pictures/inside-a-call/place-for-notices-04-computer.png" alt="A short message that comes and goes by itself during a call.">
 

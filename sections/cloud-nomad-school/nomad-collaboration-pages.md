@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 A Nomad is a person who uses ICE without an organisation. In Collaboration they keep contacts and cards, and use messages, email, calls and groups, much like the staff of an organisation.

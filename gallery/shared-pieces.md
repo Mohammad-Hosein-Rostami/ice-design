@@ -4,6 +4,8 @@
 
 ## [Question window: confirm or cancel](../sections/shared-pieces/question-window.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Quick Links: delete question** (computer)
 
 <img src="../pictures/shared-pieces/question-window-01-computer.png" alt="Quick Links: delete question">
@@ -30,6 +32,8 @@
 
 ## [Toast: the short message at the top](../sections/shared-pieces/toasts.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Error toast on a computer** (computer)
 
 <img src="../pictures/shared-pieces/toasts-01-computer.png" alt="Error toast on a computer">
@@ -52,6 +56,8 @@
 
 ## [Empty page and empty list](../sections/shared-pieces/empty-page-and-list.md)
 
+**🟠 Not from Figma: our own design**
+
 **Messages before a chat is chosen, with its own robot** (computer)
 
 <img src="../pictures/shared-pieces/empty-page-and-list-01-computer.png" alt="Messages before a chat is chosen, with its own robot">
@@ -70,6 +76,8 @@
 
 ## [No search result](../sections/shared-pieces/no-search-result.md)
 
+**🟠 Not from Figma: our own design**
+
 **Add Quick Links: nothing found** (computer)
 
 <img src="../pictures/portal-and-help/quick-links-no-results-01-computer.png" alt="Add Quick Links: nothing found">
@@ -83,6 +91,8 @@
 <img src="../pictures/portal-and-help/aya-panel-01-computer.png" alt="AYA: no matching answer">
 
 ## [Loading: rows, page and button](../sections/shared-pieces/loading.md)
+
+**🟠 Not from Figma: our own design**
 
 **Grey bars: Help page** (computer)
 
@@ -102,6 +112,8 @@
 
 ## ["Could not load": in a page and as a full page](../sections/shared-pieces/could-not-load.md)
 
+**🟠 Not from Figma: our own design**
+
 **Full page: a setup step** (computer)
 
 <img src="../pictures/organisation-and-admin/setup-step-states-02-computer.png" alt="Full page: a setup step">
@@ -120,6 +132,8 @@
 
 ## [No access](../sections/shared-pieces/no-access.md)
 
+**🟠 Not from Figma: our own design**
+
 **Full page, inside the header and menu** (computer)
 
 <img src="../pictures/portal-and-help/home-no-access-not-found-01-computer.png" alt="Full page, inside the header and menu">
@@ -133,6 +147,8 @@
 <img src="../pictures/contacts/data-contacts-list-states-01-computer.png" alt="The quiet notice on Data Contacts">
 
 ## [Error under a field](../sections/shared-pieces/field-error.md)
+
+**🟠 Not from Figma: our own design**
 
 **Wrong phone number** (computer)
 
@@ -156,17 +172,23 @@
 
 ## [Copied to clipboard](../sections/shared-pieces/copied.md)
 
+**🟠 Not from Figma: our own design**
+
 **"Answer copied" in AYA** (computer)
 
 <img src="../pictures/shared-pieces/copied-01-computer.png" alt="'Answer copied' in AYA">
 
 ## [Coming soon](../sections/shared-pieces/coming-soon.md)
 
+**🟠 Not from Figma: our own design**
+
 **Inside the Collaboration Zone (with an error toast above it)** (computer)
 
 <img src="../pictures/shared-pieces/coming-soon-01-computer.png" alt="Inside the Collaboration Zone (with an error toast above it)">
 
 ## [Session ended: sign in again](../sections/shared-pieces/session-ended.md)
+
+**🟠 Not from Figma: planned by us**
 
 **Today: a sign-in that ended while a code was asked** (computer)
 

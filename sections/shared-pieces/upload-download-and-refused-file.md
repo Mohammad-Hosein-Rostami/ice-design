@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What a person sees while a file goes up or comes down, and when ICE does not accept a file. It also covers the window that crops a picture. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -45,7 +47,7 @@ What a person sees while a file goes up or comes down, and when ICE does not acc
 
 - Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Upload a new photo, the drawn flow; not compared with our crop window one by one](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26388-478854)
 - [Nearest frame for the download card: the button that starts it](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109)

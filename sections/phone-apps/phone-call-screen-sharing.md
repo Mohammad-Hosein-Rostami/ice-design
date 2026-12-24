@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · After launch
 
 Only one person shares a screen at a time. This part is what people see when they want to share while someone else does, and when a shared screen stands still or cannot start.
@@ -27,7 +29,7 @@ Only one person shares a screen at a time. This part is what people see when the
 - A host may take over. Others ask first.
 - On the website, section "Inside a call": see "Take over a screen share" and "Screen share could not start".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The question before sharing](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22978-143674)
 - [The bar while sharing](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22722-165627)

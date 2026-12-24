@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The small messages of the Notifications tab: after saving, after going back to the first settings, and when the browser cannot show notifications.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser&part=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser)
 
-> The product owner chose this on purpose: the switches are locked while they are being saved. No picture exists. More pictures of this part are coming.
+> The product owner chose this on purpose: the switches are locked while they are being saved. More pictures of this part are coming.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
 
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Reset to Default brings back the first settings.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The row that asks for permission](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43209-599391)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)

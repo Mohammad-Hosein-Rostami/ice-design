@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 Every email that ICE sends should look like one family. Figma has a card with a picture, a greeting, a title, a text and a button. Some of our emails use it today; many more need it, some with parts the card does not have yet.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Sign-in and sign-up](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 People open the links from our emails on their phone, so these pages are often seen in a phone browser. Figma draws them for a computer and for the phone app, not for the browser on a phone.

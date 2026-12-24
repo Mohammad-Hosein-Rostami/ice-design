@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Setting up an organisation needs a computer or a tablet, so a person can send themselves a link and go on there. Three more emails tell the organisation how the nomination of its Admin Controller (the person who runs it in ICE) went. All five are plain text today.
@@ -26,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - They use the shared email card, the first part of this section.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 

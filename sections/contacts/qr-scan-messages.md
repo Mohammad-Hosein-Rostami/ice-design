@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 People can scan each other's QR code to add a card to their card holder (the cards other people shared with them). These messages show when a scan cannot add a card. When it works, the owner of the code gets a line in the bell.
@@ -43,7 +45,15 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Code too old, the warning itself](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31154-458961)
 - [Share back after a scan, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34983-443499)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**After a good scan, the question whether to share your own card back.** (phone)
+
+<img src="../../pictures/contacts/qr-scan-messages-01-phone.png" alt="After a good scan, the question whether to share your own card back." width="300">
+
+**Scanning a QR code that has expired.** (phone)
+
+<img src="../../pictures/contacts/qr-scan-messages-02-phone.png" alt="Scanning a QR code that has expired." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.03.03, ICE-01.52.03, ICE-01.52.07.01</sub>

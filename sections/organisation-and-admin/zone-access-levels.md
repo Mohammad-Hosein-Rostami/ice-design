@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Launch or later: not decided
 
 For each zone, an admin chooses what one person may do: Zone Operator, Zone Observer or No access.

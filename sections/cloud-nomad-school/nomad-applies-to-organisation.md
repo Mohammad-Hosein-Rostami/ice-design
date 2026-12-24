@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · After launch
 
 A Nomad is a person who uses ICE without an organisation. They send a request with a short cover letter to an organisation, and follow the answer in a list called My Applications.

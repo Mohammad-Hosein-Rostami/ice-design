@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 ICE Contacts is where people find other ICE users and keep the cards they shared. These states take the place of the people list, the card holder and the card requests while they load, when they fail, and when a search finds nobody.
@@ -32,7 +34,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - When the card holder is empty, its two dropdowns are switched off. With a filter set they stay on, so the person can undo it.
 - The people list shows people from the person's own organisations only.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [First-use people list, already drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=14844-418549)
 - [Rule about the dropdowns](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40628-474423)
@@ -56,6 +58,10 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **A search in ICE Contacts that finds nobody.** (computer)
 
 <img src="../../pictures/contacts/contacts-list-loading-and-no-results-03-computer.png" alt="A search in ICE Contacts that finds nobody.">
+
+**ICE Contacts on a phone for somebody without access.** (phone)
+
+<img src="../../pictures/contacts/contacts-list-loading-and-no-results-04-phone.png" alt="ICE Contacts on a phone for somebody without access." width="300">
 
 ---
 <sub>Our list number: ICE-01.52.09.02, ICE-01.52.09, ICE-01.52.09.04</sub>

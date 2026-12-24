@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 After setup, the Admin Controller (the person who runs the organisation) adds, renames and deletes roles here, and decides what each role may do.
@@ -42,7 +44,7 @@ After setup, the Admin Controller (the person who runs the organisation) adds, r
 
 - Your notes show both: where does a role that an admin just made appear, here and in the staff step of the setup? A: at the top, so the admin sees it at once. B: at the bottom, after the standard roles, so the order stays the same. We plan B until you choose.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8934-209337)
 - [What a role may do](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9032-311832)

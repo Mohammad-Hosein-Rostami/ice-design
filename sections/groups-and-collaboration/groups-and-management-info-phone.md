@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. M.I. (Management Information) is the area with counts of cards, contacts, calls and messages. All these pages must also work in the browser of a phone.
@@ -25,7 +27,7 @@ A Collab Group is a group of ICE users who work together. M.I. (Management Infor
 - It must work in a phone browser down to 360 pixels wide.
 - The phone app is a separate product. Its frames are a guide for the browser.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: an empty group page in the phone app. We found no phone frame for M.I.](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=45663-315843)
 

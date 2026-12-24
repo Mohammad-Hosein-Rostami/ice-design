@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in the ICE chat when their role or their organisation's plan does not allow an action, such as sending, attaching a file, or making a group or topic.
@@ -28,7 +30,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - When a button is grey, should a short text say why?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Messages, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=870-120728)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 An admin uploads a list of people as a CSV file (a simple table file). When ICE cannot use the file, it says why and what to do.
@@ -41,7 +43,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The upload card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=369-19055)
 - [Newer Fix Errors pages: Upload Staff. Not checked yet](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10903-625904)

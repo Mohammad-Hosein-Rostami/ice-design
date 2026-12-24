@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Built with our own simple design · After launch
 
 The account pages are settings, security, two-step sign-in and My Memberships. The bell opens the list of notifications. The pages and the list are drawn; these states are not.

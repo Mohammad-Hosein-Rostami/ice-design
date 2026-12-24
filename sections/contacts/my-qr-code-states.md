@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The panel "Share My QR Code" on the scan page shows a person's own code, so others can scan it and get their card.
@@ -23,7 +25,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - A code works for 24 hours.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Scan page with the panel, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 What a person sees when a page, list, tab or panel has nothing in it yet. Today most lists show one general robot picture and one general line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -40,7 +42,7 @@ What a person sees when a page, list, tab or panel has nothing in it yet. Today 
 
 - Which pages deserve a picture of their own, and which can share the general robot?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 - ["No Quick Links Yet"](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=4049-104869)

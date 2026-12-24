@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What a person sees when they open a page and it does not arrive, for example on a bad connection. One button loads the page again.
@@ -31,7 +33,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - Should this look the same as the crash page, with other words, or calmer, because only the connection failed?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

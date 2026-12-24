@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The website's calls page, calendar, drawers and forms in a small window or in a phone browser. Cards and form fields stack one below the other.
@@ -25,7 +27,7 @@ The website's calls page, calendar, drawers and forms in a small window or in a 
 - Everything works down to 360 pixels wide.
 - The texts are the same as on a computer.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the calendar in the phone app](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=31832-239645)
 - [Nearest frame, not this part itself: the phone's calendar](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=39752-274751)

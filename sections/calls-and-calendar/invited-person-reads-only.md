@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 You open a meeting, a task or a reminder that somebody else made. You see everything in it and who owns it, but you cannot change it.
@@ -29,7 +31,7 @@ You open a meeting, a task or a reminder that somebody else made. You see everyt
 - Until we know who the owner is, the item is read only.
 - You see the names and pictures of all people in it, also of those who are not your contacts.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the drawer of a meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25618-480071)
 

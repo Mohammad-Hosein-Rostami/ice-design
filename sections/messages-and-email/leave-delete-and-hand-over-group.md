@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 From the three-dot menu of a group chat in ICE, a member leaves the group. The owner can hand the group over to someone else, or delete it.

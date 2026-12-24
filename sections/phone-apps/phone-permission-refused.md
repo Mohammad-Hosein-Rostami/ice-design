@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · After launch
 
 When a person did not allow the camera or microphone, a line before and during a call says so and opens the phone's settings. For notifications the calls pages say nothing, so people do not know that calls will not ring.

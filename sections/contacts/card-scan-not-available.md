@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 People can take a photo of a paper business card, and ICE reads the details from it. This part is what they see when that service is not ready.
@@ -31,7 +33,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Is one line in the panel enough, or do you want a small picture with it?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Scan page, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25133-464642)
 - [Camera view](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=25208-471345)

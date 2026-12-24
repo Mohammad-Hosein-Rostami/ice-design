@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Launch or later: not decided
 
 A notice in the bell for a person who was made Zone Controller or Module Controller (the person who runs one zone or one module), with a link to their new page.

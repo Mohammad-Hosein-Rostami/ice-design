@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The states of the notification list that opens from the bell. Figma draws only the full list.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20loading%2C%20empty%2C%20could%20not%20load%20and%20more&part=ICE-01.18.23%20Bell%3A%20loading%2C%20empty%2C%20could%20not%20load%20and%20more)
 
-> Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: "All", "Innovation", "School" and "Health".
+> Try again and the always-there See all are planned, not built yet. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: "All", "Innovation", "School" and "Health".
 
 ## Screens and states to draw
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · Needed for launch
 
 On the Organisation page a person who was named Admin Controller (to run the organisation in ICE) but has not accepted yet shows as "Pending". The admin can take the nomination back.
@@ -27,7 +29,7 @@ On the Organisation page a person who was named Admin Controller (to run the org
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Organisation page, with the card](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8866-185969)
 - [Naming an Admin Controller during setup](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=206-9209)

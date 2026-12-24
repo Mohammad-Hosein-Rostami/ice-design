@@ -8,6 +8,7 @@
    "title": "Organisation setup: loading, failed and other states",
    "what": "Setup is the set of steps a new organisation goes through before it starts using ICE. Figma draws each step when all is well; these are the moments when it loads, fails, or is opened by someone who may not change it.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -106,6 +107,7 @@
    "title": "Organisation setup: messages when a save fails or must wait",
    "what": "In any setup step a person presses Save, Delete, Upload or Go Live. When it does not work, or ICE is still busy, a short message shows at the bottom.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -148,6 +150,7 @@
    "title": "Naming the first Admin Controller: resend the email, and the page on a phone",
    "what": "Before setup starts, a person names the Admin Controller (who runs the organisation in ICE) and waits for them to accept. They can send the email again. The question for this is drawn; what comes after it is not.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -198,6 +201,7 @@
    "title": "Staff step: delete a role that people hold",
    "what": "In the Staff step an admin deletes a role that uploaded people already have. ICE first asks which role these people move to.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -238,6 +242,7 @@
    "title": "Staff step: when a role cannot be added, changed or removed",
    "what": "Small messages and notes while an admin chooses, adds, renames or deletes roles in the Staff and Sponsored Members steps.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -288,6 +293,7 @@
    "title": "Uploading people: the file is not right",
    "what": "An admin uploads a list of people as a CSV file (a simple table file). When ICE cannot use the file, it says why and what to do.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -337,6 +343,7 @@
    "title": "Preview CSV: empty, nothing found, and \"Discard your changes?\"",
    "what": "In the Upload step an admin opens a window with all uploaded people and corrects cells in the table.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -385,6 +392,7 @@
    "title": "Adding people one by one, Add Roles and Review: messages",
    "what": "Besides a file, an admin can type people in one by one, then give them roles and review the list. These are the messages on the way.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -434,6 +442,7 @@
    "title": "Fix Errors: empty, saving, done, and the same person twice",
    "what": "After an upload, the Fix Errors page lists rows with a problem, in the tabs Errors and Fixed. These are its quiet moments, and rows that hold the same person twice.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -507,6 +516,7 @@
    "title": "Zones step: the words on the zone cards",
    "what": "In setup a person chooses zones, the big areas of ICE, from cards. Figma shows \"Lorem Ipsum\" as the text on each card. We wrote real words.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -543,6 +553,7 @@
    "title": "Zones step: finding a controller, and nobody found",
    "what": "In the Zones step an admin searches for the person who will run a zone or a module (a Zone or Module Controller), and sets what each role may do.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -589,6 +600,7 @@
    "title": "Modules step in the setup",
    "what": "A new ninth setup step, between Zones and Invitations. Here the organisation names who runs a module (a Module Controller).",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -645,6 +657,7 @@
    "title": "Invitations step: locked group, choosing people, date and time",
    "what": "In the Invitations step an admin puts people in groups and sets when each group gets its invitation. These are the moments that the frames do not show.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -707,6 +720,7 @@
    "title": "Organisation setup: Security step",
    "what": "The setup step where an organisation sees who manages it and chooses what each kind of controller may do, with one card for Admin, Zone and Module Controllers (people who run the organisation, one zone or one module).",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -794,6 +808,7 @@
    "title": "\"Setup is already in progress\" pop-up",
    "what": "Only one Admin Controller (a person who runs the organisation in ICE) can do the setup at a time. A second one who opens it sees this pop-up. You have drawn it; only the points below are missing.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -839,6 +854,7 @@
    "title": "Go Live: summary before the start",
    "what": "The last setup step. The Admin Controller (the person who runs the organisation in ICE) checks everything on one page and presses \"Go Live Now\".",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -891,6 +907,7 @@
    "title": "Nomad setup: loading, failed and refused",
    "what": "A Nomad (a person with no organisation) has a short setup of their own: choose zones, then go live.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -927,6 +944,7 @@
    "title": "Nomad setup: the steps Subscription Details and Security",
    "what": "The row of steps in the setup of a Nomad (a person with no organisation) names two steps that have no page. Either they leave the row, or they get a page.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -972,6 +990,7 @@
    "title": "Nomad with an organisation of their own: setup after the first step",
    "what": "A Nomad (a person with no organisation) can start a small organisation of their own, called NOMAD MICROSystem. The first page is there: logo and symbol. The next steps are not.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1006,6 +1025,7 @@
    "title": "Admin dashboard: number cards and progress",
    "what": "The first page of Admin Control, with four number cards, the progress of the setup, the active administrators and quick actions. Figma draws it full; today it is a plain page with a heading and one card.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1052,6 +1072,7 @@
    "title": "Admin dashboard: organisation card and logo",
    "what": "A card on the admin dashboard with the title \"Organisation\", the organisation's name and its logo. The Admin Controller (the person who runs the organisation in ICE) can upload, change or remove the logo; others only see it.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1105,6 +1126,7 @@
    "title": "Admin side menu for each role",
    "what": "The menu at the left of every admin page. Figma draws it with ten entries and \"Add to My Sidebar\"; not drawn is what each role sees. Today it has four: \"Admin Hub\", \"Setup\", \"Members\", \"Zone members\".",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1152,6 +1174,7 @@
    "title": "Admin pages you drew: loading, empty, failed, saved and phone",
    "what": "Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1217,6 +1240,7 @@
    "title": "Admin: members list and its actions",
    "what": "The page where an Admin Controller (a person who runs the organisation in ICE) sees everyone in the organisation, and can suspend, bring back or remove a person. You have drawn two of its windows, named \"Deactivate\" and \"Activate\".",
    "state": "needs-decision",
+   "origin": "none",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -1300,6 +1324,7 @@
    "title": "Admin: Add Staff and Add Sponsored Member",
    "what": "After Go Live, an Admin Controller (a person who runs the organisation in ICE) invites more people. They choose people from the setup's list or type in somebody new, give roles, write a message and send. Sponsored members are outside people the organisation brings in; they get the same page with their own roles.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1386,6 +1411,7 @@
    "title": "Admin: the Invitations page, with its groups",
    "what": "A page of its own in the menu, as you drew it. An Admin Controller (a person who runs the organisation in ICE) sees every invitation and how it stands, sends one again or cancels it, and makes groups of people who are invited together.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1477,6 +1503,7 @@
    "title": "Zone members and inviting to a zone",
    "what": "A Zone Controller is a person who runs one zone (one big area of ICE). Here they see the people in their zone, invite new ones and remove people from the zone.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1559,6 +1586,7 @@
    "title": "Take a person out of one zone, and give it back",
    "what": "A person who runs the organisation or a zone (Admin or Zone Controller) takes someone out of one zone. The person stays in the organisation, and the zone can be given back later.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1600,6 +1628,7 @@
    "title": "Access of one person in one zone: Operator, Observer, No access",
    "what": "For each zone, an admin chooses what one person may do: Zone Operator, Zone Observer or No access.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": null,
    "draw": [
@@ -1650,6 +1679,7 @@
    "title": "Zone Controller pages",
    "what": "The small admin area of a Zone Controller (a person who runs one zone): dashboard, members, roles, zones, modules and activity.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1743,6 +1773,7 @@
    "title": "Requests to join an organisation",
    "what": "A person asks to join an organisation. The people who run it see the waiting requests and accept or decline them.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -1788,6 +1819,7 @@
    "title": "When a membership ends",
    "what": "A person is removed from an organisation or leaves it. They get an email and a bell notice, and their old chats can only be read.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1834,6 +1866,7 @@
    "title": "Where a membership notice leads",
    "what": "The bell tells a person that something changed in their membership. A click on it opens nothing today; it needs a page.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1875,6 +1908,7 @@
    "title": "Remove an Admin Controller, and Contact us",
    "what": "On the Organisation page, an Admin Controller (a person who runs the organisation in ICE) can be taken away. The Authorised Person, who is legally responsible for the organisation, also has a \"Contact us\" button there.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1929,6 +1963,7 @@
    "title": "Withdraw a waiting admin nomination",
    "what": "On the Organisation page a person who was named Admin Controller (to run the organisation in ICE) but has not accepted yet shows as \"Pending\". The admin can take the nomination back.",
    "state": "needs-decision",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -1967,6 +2002,7 @@
    "title": "Waiting for the first Admin Controller: a page of its own",
    "what": "An Admin Controller is the person who runs an organisation in ICE. The Authorised Person, who is legally responsible for the organisation, invites one. Until someone accepts, this page shows the invitation and lets them correct it, send it again, or invite someone. They reach it from a link in the emails.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2007,6 +2043,7 @@
    "title": "Password again before giving admin rights or changing roles",
    "what": "In an organisation that is live, an admin names someone to run a zone or a module, changes the email of a named admin, or changes roles or security settings. ICE asks for the password, then saves by itself.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2056,6 +2093,7 @@
    "title": "Hand over Admin Control",
    "what": "An Admin Controller (the person who runs the organisation in ICE) hands the job to someone else.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2104,6 +2142,7 @@
    "title": "Admin: Roles & Permissions",
    "what": "After setup, the Admin Controller (the person who runs the organisation) adds, renames and deletes roles here, and decides what each role may do.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2163,6 +2202,7 @@
    "title": "Admin: zones and modules, and turning a zone off",
    "what": "After setup, an admin can turn zones and modules on or off. Turning off a zone that people use needs a clear warning first. Roles have their own part, \"Admin: Roles & Permissions\".",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2268,6 +2308,7 @@
    "title": "Modules list, and a module's own page",
    "what": "The menu entry \"Modules\" opens a list of the modules a person runs or may see. From there, Admin, Zone and Module Controllers open one module and see if it is on, who runs it, who can use it and what happened in it.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -2360,6 +2401,7 @@
    "title": "Admin: Security page and Activity Log",
    "what": "Two pages for the admin after setup. Security holds the organisation's sign-in rules; the Activity Log shows who did what.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2432,6 +2474,7 @@
    "title": "Admin: the organisation's own look",
    "what": "An admin gives ICE the organisation's own brand: logo and colours, own web address, email header and theme.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2473,6 +2516,7 @@
    "title": "New versions of the Terms, and asking people to agree again",
    "what": "When the Terms or the Privacy Policy change, people are asked to agree again. An admin can see the versions and who agreed.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2510,6 +2554,7 @@
    "title": "Admin: privacy page",
    "what": "A page where an admin sets the organisation's data protection choices and handles requests from people who want their data deleted.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -2546,6 +2591,7 @@
    "title": "My Hub: empty zone card, and contact card saved",
    "what": "Two small moments on My Hub, the first page after sign-in: a zone card with nothing in it, and the end of the first set-up of the person's contact card.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -2585,6 +2631,7 @@
    "title": "ICE operator: \"Enter an organisation\" in the side rail",
    "what": "An ICE operator is our own staff. They can enter a customer's organisation to help. The entry is in the account menu today; this adds it to the organisation pop-up in the side rail.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2612,6 +2659,7 @@
    "what": "While the Admin Controller (the person who runs the organisation) does the setup, the founder and the Authorised Person cannot do it themselves. They land on this page: it says that the organisation is being set up, who does it and how far it is.",
    "size": "full",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -2643,6 +2691,7 @@
    "what": "An admin chooses several people in the list, then suspends them, invites them again or changes their role.",
    "size": "full",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [
@@ -2665,6 +2714,7 @@
    "what": "An admin chooses which admin notices they get.",
    "size": "full",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": false,
    "draw": [

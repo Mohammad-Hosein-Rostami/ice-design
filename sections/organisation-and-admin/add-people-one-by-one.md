@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Besides a file, an admin can type people in one by one, then give them roles and review the list. These are the messages on the way.
@@ -27,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Review](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2190-85933)
 - [Add Roles](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=10514-307841)

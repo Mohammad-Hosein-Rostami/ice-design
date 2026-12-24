@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The organiser changes or cancels a meeting while you use ICE. A short message tells you, on whatever Collaboration page you are.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The same change shows only once.
 - It looks like the other short messages.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the message after creating a meeting](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1105-108107)
 

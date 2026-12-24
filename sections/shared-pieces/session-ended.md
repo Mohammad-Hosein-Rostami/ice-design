@@ -2,13 +2,15 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 What a person sees when their sign-in has ended while they were in ICE, or when a page was open too long. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Session%20ended%3A%20sign%20in%20again&part=Session%20ended%3A%20sign%20in%20again)
 
-> The lines for a wrong code and for sign-up are built. The notice after a quiet time is not. The warning before the end is an idea; for the product owner: do we want it at launch?
+> The lines for a wrong code and for sign-up are built. The notice after a quiet time and the warning before it are not. Decided: the warning is there at launch.
 
 ## Screens and states to draw
 
@@ -32,12 +34,9 @@ What a person sees when their sign-in has ended while they were in ICE, or when 
 - It is a notice, not an error: the person did nothing wrong.
 - The sign-in page with the reason is also in the part "You were signed out" notice in the portal section: draw it once.
 - It must work in a phone browser down to 360 px wide.
+- The warning comes two minutes before the end, after 13 quiet minutes. Only Admin Controllers and ICE's own staff get it.
 
-## Questions for you
-
-- Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window.
-
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: start of the sign-in page](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-218982)
 - [Written list of sign-in messages](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8755-256603)
@@ -53,4 +52,4 @@ What a person sees when their sign-in has ended while they were in ICE, or when 
 <img src="../../pictures/shared-pieces/session-ended-02-phone.png" alt="The same on a phone" width="300">
 
 ---
-<sub>Our list number: ICE-01.09.35</sub>
+<sub>Our list number: ICE-01.09.35, ICE-01.106.06</sub>

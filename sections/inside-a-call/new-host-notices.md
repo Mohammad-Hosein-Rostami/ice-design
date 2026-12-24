@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Short messages when a person's role in a call changes, for example when the host leaves.
@@ -30,11 +32,27 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Losing the role closes the host's open panels.
 - A hand-over is told once.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the people list with the host's controls](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=1143-149434)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The host left and you are the host now.** (computer)
+
+<img src="../../pictures/inside-a-call/new-host-notices-01-computer.png" alt="The host left and you are the host now.">
+
+**Another person is the host now.** (computer)
+
+<img src="../../pictures/inside-a-call/new-host-notices-02-computer.png" alt="Another person is the host now.">
+
+**You are no longer a co-host.** (computer)
+
+<img src="../../pictures/inside-a-call/new-host-notices-03-computer.png" alt="You are no longer a co-host.">
+
+**You became a co-host, on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/new-host-notices-04-phone.png" alt="You became a co-host, on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.22.02.20</sub>

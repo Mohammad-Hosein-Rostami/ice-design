@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Three small screens: choose which of your profiles to use, choose the language, and, for ICE staff only, enter a customer's organisation to help.
@@ -35,7 +37,7 @@ Three small screens: choose which of your profiles to use, choose the language, 
 - ICE staff see basic facts by default, never the content of chats, mail or files.
 - Searching an organisation to enter, its states and its refusals are in the section "ICE staff dashboard".
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Profile menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-204833)
 - [Account settings side menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468)

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records a person keeps about people who may not use ICE. The Role field is where they pick that person's job. Figma lets people make their own roles. Our version has a fixed list.
@@ -39,7 +41,11 @@ Data Contacts are private records a person keeps about people who may not use IC
 - [Make your own role, not at launch](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504111)
 - [Role window, newer copy, not at launch](https://www.figma.com/design/RVSkIguzTjWuV3RpS7d2L4/?node-id=2221-312771)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The form of a person in Data Contacts, with the Role field closed.** (computer)
+
+<img src="../../pictures/contacts/data-contacts-role-field-01-computer.png" alt="The form of a person in Data Contacts, with the Role field closed.">
 
 ---
 <sub>Our list number: ICE-01.56.01.01, ICE-01.56.01, ICE-01.56.01.02, ICE-01.56.01.05</sub>

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from a list.
@@ -22,7 +24,7 @@ In a new ICE Email, a person types a name in To, Cc or Bcc and picks people from
 - Only people the sender may write to are in the list.
 - A free email address cannot be typed until outside mailboxes are connected.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [To, Cc and Bcc fields. The list with help line is not drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=26740-441634)
 

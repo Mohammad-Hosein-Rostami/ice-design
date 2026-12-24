@@ -8,6 +8,7 @@
    "title": "Permission page for the phone apps",
    "what": "When someone signs in to the ICE phone app, this page asks whether the app may use their ICE account.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": null,
    "draw": [
@@ -59,6 +60,7 @@
    "title": "Error messages: sign-in, sign-up, new password, invitations",
    "what": "What people see when something goes wrong. Figma has these only as a written list, with no screens.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -197,6 +199,7 @@
    "title": "New password: after asking, and when it is refused",
    "what": "Someone who forgot their password asks for a link by email and then chooses a new password. These are the page after asking and the messages around it.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -254,7 +257,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists. Built today: the line \"You will be signed out on every device.\" is not on the screen; only a screen reader reads it out.",
+   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. Built today: the line \"You will be signed out on every device.\" is not on the screen; only a screen reader reads it out.",
    "size": "small",
    "kind": "message"
   },
@@ -267,6 +270,7 @@
    "title": "Sign-in: problems with choosing or asking for a code",
    "what": "After the password, a person chooses where the sign-in code goes and types it. These are the messages when that does not work.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -344,7 +348,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. Built today: the code step says \"We've sent a Code on your Email [email]\" and \"Resend Code in 53 Second\".",
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. Built today: the code step says \"We've sent a Code on your Email [email]\" and \"Resend Code in 53 Second\".",
    "size": "small",
    "kind": "message"
   },
@@ -354,6 +358,7 @@
    "title": "Sign-in code step: \"Trust this device for 30 days\"",
    "what": "On the step where a person types the sign-in code they can tick a box. For 30 days ICE then asks only for the password in that browser, and no code.",
    "state": "not-built",
+   "origin": "none",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -388,6 +393,7 @@
    "title": "Sign-up: messages on the forms",
    "what": "What people read under the fields when something is missing or wrong at sign-up, in an invitation or in a nomination. Figma has only a written list of names of errors.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -470,7 +476,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong. No picture exists.",
+   "note": "The product owner chose this on purpose: the step waits for the check, names can be long, and the phone messages say exactly what is wrong.",
    "size": "small",
    "kind": "message"
   },
@@ -480,6 +486,7 @@
    "title": "Choosing a password: messages when it is refused",
    "what": "Wherever a person chooses a password before they are in ICE: sign-up, invitation, nomination and new password. The rules tick while they type, and a line says what is missing.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -547,7 +554,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists. Built today: when several things are missing, the error has one short sentence for each, such as \"Add an upper-case letter. Add a number. Add a symbol.\"",
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. Built today: when several things are missing, the error has one short sentence for each, such as \"Add an upper-case letter. Add a number. Add a symbol.\"",
    "size": "small",
    "kind": "message"
   },
@@ -557,6 +564,7 @@
    "title": "Verify your email: the pages behind the link",
    "what": "After sign-up a person presses the link in the email. These are the page that confirms the address, the problems with the link, and the page after it worked.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -626,7 +634,7 @@
      "device": "computer"
     }
    ],
-   "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too. No picture exists.",
+   "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too.",
    "size": "full"
   },
   {
@@ -635,6 +643,7 @@
    "title": "Verify your email: sending it again",
    "what": "After sign-up a page tells the person to check their inbox. They can ask for the email again.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -706,7 +715,7 @@
      "device": "phone"
     }
    ],
-   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists. Built today: \"Sending email…\", \"Email has been Resent Successfully\" and \"We could not send the email. Try again.\" show on phones only. On a computer the page loads again and says \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
+   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. Built today: \"Sending email…\", \"Email has been Resent Successfully\" and \"We could not send the email. Try again.\" show on phones only. On a computer the page loads again and says \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
    "size": "full"
   },
   {
@@ -715,6 +724,7 @@
    "title": "Invitation: you already have an account, or are already a member",
    "what": "The link in an invitation opens one of these pages when the person already has an ICE account, or already belongs to that organisation.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -760,7 +770,7 @@
      "device": "computer"
     }
    ],
-   "note": "Figma draws only the step after this one. No picture exists.",
+   "note": "Figma draws only the step after this one.",
    "size": "full"
   },
   {
@@ -773,6 +783,7 @@
    "title": "Language list on the sign-in pages",
    "what": "In the corner of every sign-in and sign-up page a person can choose the language. Figma draws only the closed button.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": false,
    "draw": [
@@ -815,6 +826,7 @@
    "title": "The main sign-in and sign-up pages on a phone",
    "what": "People open the links from our emails on their phone, so these pages are often seen in a phone browser. Figma draws them for a computer and for the phone app, not for the browser on a phone.",
    "state": "built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
@@ -867,6 +879,7 @@
    "title": "Authenticator app code and backup code",
    "what": "The second step of sign-in, for people who use an authenticator app. If they lose their phone they use a backup code.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -937,6 +950,7 @@
    "title": "Signing out, the hand-off screen and account deleted",
    "what": "The pages around leaving ICE.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1056,6 +1070,7 @@
    "title": "Closed account message",
    "what": "Someone tries to sign in to an account that was closed. ICE can bring it back until the date shown, when the person asks support.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1107,6 +1122,7 @@
    "title": "Registration link and continuing the setup",
    "what": "A person registering an organisation can send themselves a link and carry on from another device.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1180,16 +1196,40 @@
    "id": "ICE-01.63.30",
    "slug": "bot-check-and-age",
    "title": "Bot check and \"16 or over\" on sign-up",
-   "what": "Two things must be added to the sign-up forms: a check that the visitor is not a robot, and a confirmation that they are 16 or over.",
+   "what": "Two things must be added to the sign-up forms: a check that the visitor is not a robot, and the date of birth, to check that they are 16 or over.",
    "state": "not-built",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
     "Nomad sign-up with both additions",
-    "Organisation sign-up with both additions"
+    "Organisation sign-up with both additions",
+    "Bot check: a quiet row above the button that creates the account, on the last step: \"Checking\", then \"Done\"",
+    "Bot check, started by hand",
+    "Bot check could not run or did not load: a clear text with \"Try again\"",
+    "The browser has JavaScript switched off: sign-up needs it, and ICE support can help",
+    "The form again after a refusal: everything is kept but the passwords",
+    "Field \"Date of birth\" after the names, with the line \"We ask to check that you are 16 or over. We do not keep your date of birth.\"",
+    "Empty: \"This field is required.\"",
+    "Not a real date: \"Enter your real date of birth.\"",
+    "Too young: \"You need to be 16 or over to create an ICE account.\"",
+    "The same field in the drawer where a person corrects their details before finishing"
    ],
-   "rules": [],
-   "figma": [],
+   "rules": [
+    "There is nothing to solve: no puzzle and no pictures to pick.",
+    "The check runs by itself. When the button is pressed too early, the form waits for the check.",
+    "A person who stays long on the page gets a fresh check by itself after 20 minutes.",
+    "The check is only at sign-up, not at sign-in and not for invited people.",
+    "It must work at 320 px wide, in dark mode and with high contrast.",
+    "It is asked of a Nomad and of the person who registers an organisation. Invited and nominated people are not asked.",
+    "The last page with all the details does not repeat the date."
+   ],
+   "figma": [
+    {
+     "label": "The sign-up form: nearest frame",
+     "url": "https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=8169-232559"
+    }
+   ],
    "questions": [],
    "pictures": [
     {
@@ -1213,9 +1253,13 @@
      "device": "phone"
     }
    ],
-   "note": "Not built yet. These are today’s forms, so you can choose where both should go. The bot-check tool and the exact age wording are not decided yet.",
+   "note": "Not built yet. The pictures show today’s forms, so you can choose where both should go. The words are our plan; a lawyer may still change the ones about age.",
    "size": "small",
-   "kind": "detail"
+   "kind": "detail",
+   "also": [
+    "ICE-01.63.09",
+    "ICE-01.63.11"
+   ]
   },
   {
    "id": "ICE-01.63.31",
@@ -1223,6 +1267,7 @@
    "title": "\"You’re signed in\" page and the Terms and Privacy page",
    "what": "A small page for someone already signed in, and the public page with the legal texts.",
    "state": "built",
+   "origin": "partly",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1274,6 +1319,7 @@
    "title": "Pages for a nominated person",
    "what": "An organisation can nominate its authorised person or an admin controller. They open this page from an email and complete their account.",
    "state": "built",
+   "origin": "none",
    "need": "redraw",
    "launch": true,
    "draw": [
@@ -1350,6 +1396,7 @@
    "title": "Bring back a closed account yourself",
    "what": "An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.",
    "state": "not-built",
+   "origin": "none",
    "need": "choose",
    "launch": false,
    "draw": [
@@ -1385,6 +1432,7 @@
    "title": "Removed staff: the offer to become a Nomad",
    "what": "Someone who was removed from their organisation signs in and is offered a Nomad account (an account for a person with no organisation). Figma has two copies of this flow.",
    "state": "not-built",
+   "origin": "partly",
    "need": "choose",
    "launch": null,
    "draw": [

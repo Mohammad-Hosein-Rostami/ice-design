@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 You tick a reminder in the calendar and it cannot be saved. Now nothing happens on screen. A message must say so. When the reminder belongs to someone else, you only see if it is done.
@@ -27,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Only the owner can tick a reminder.
 - Past reminders can be ticked, and past tasks can be finished.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The done switch on a task](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2053-93704)
 - [Nearest frame, not this part itself: the month view](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-92453)

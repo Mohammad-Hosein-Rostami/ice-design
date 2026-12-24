@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · After launch
 
 Two short text messages with a code can go to a phone: one to sign in, and one to confirm a new phone number. The phone draws them, so only the words can be checked.

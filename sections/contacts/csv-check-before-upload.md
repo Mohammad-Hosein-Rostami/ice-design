@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Data Contacts are private records about people who may not use ICE. People can add many at once from a CSV file (a simple spreadsheet). This page shows the rows first, so mistakes can be fixed.
@@ -46,7 +48,23 @@ Data Contacts are private records about people who may not use ICE. People can a
 - [Delete the whole file, nearest frame for deleting a row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505412)
 - [Unsaved changes, drawn](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-505414)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The rows of a CSV file checked before they are added, with a repeated person and a missing role.** (computer)
+
+<img src="../../pictures/contacts/csv-check-before-upload-01-computer.png" alt="The rows of a CSV file checked before they are added, with a repeated person and a missing role.">
+
+**The question before one row is taken out of the file.** (computer)
+
+<img src="../../pictures/contacts/csv-check-before-upload-02-computer.png" alt="The question before one row is taken out of the file.">
+
+**The rows of a CSV file checked on a phone.** (phone)
+
+<img src="../../pictures/contacts/csv-check-before-upload-03-phone.png" alt="The rows of a CSV file checked on a phone." width="300">
+
+**The filter panel of the CSV check.** (computer)
+
+<img src="../../pictures/contacts/csv-check-before-upload-04-computer.png" alt="The filter panel of the CSV check.">
 
 ---
 <sub>Our list number: ICE-01.56.03.03, ICE-01.56.01.02</sub>

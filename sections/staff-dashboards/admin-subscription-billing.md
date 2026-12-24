@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please redesign** · Not built yet · After launch
 
 The page where an Admin Controller (the person who runs an organisation in ICE) sees the plan, the seats, the card and the invoices of the organisation. Billing contacts, people who only look after the bills, can look and download.
@@ -32,7 +34,7 @@ The page where an Admin Controller (the person who runs an organisation in ICE) 
 - Planned: billing contacts can only view and download.
 - Planned: the page stays hidden until payments start on 15 February 2027.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Subscription and billing page of an organisation. It differs from the newer rules below](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=9703-202155)
 

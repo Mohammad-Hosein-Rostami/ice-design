@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 What people see in ICE chats and emails in place of a person who closed the account or cannot be found any more.
@@ -28,7 +30,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - No picture, no contact card and no call button show.
 - The same words are used everywhere, in chats and in emails.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [All states of a chat row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39297-452185)
 

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE staff dashboard](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please check and approve** · Not built yet · Needed for launch
 
 Four actions on a person's page for the ICE operator (a member of ICE's own staff): send an invitation again, send a password-reset email, let someone try to sign in again, and restore a deleted account.

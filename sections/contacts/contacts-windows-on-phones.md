@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The ICE Contacts and Data Contacts pages and their windows, such as the card details and the card form, opened in a phone browser or a narrow window.
@@ -43,7 +45,7 @@ The ICE Contacts and Data Contacts pages and their windows, such as the card det
 - Should these windows fill the whole phone screen, or slide up from the bottom? Full screen gives long forms more room. A slide-up keeps the page visible behind.
 - On a phone, should the Data Contacts table scroll sideways, as today, or turn into cards? Cards are easier to read. A table shows more people at once.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Phone app: contacts, nearest frame](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=18615-26906)
 - [Card details on a computer](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=767-103096)

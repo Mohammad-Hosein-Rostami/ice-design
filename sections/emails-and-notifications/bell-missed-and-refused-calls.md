@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 An ICE Call is a call inside ICE. The bell keeps the calls a person missed, and tells a caller that nobody took their call and why. A click opens the call in ICE Calls.
@@ -26,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Several refused calls make one row with a number.
 - The rows use the shared bell row of this section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 

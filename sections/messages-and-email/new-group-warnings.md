@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Making a new chat group in ICE takes two steps: pick people, then give it a name and a picture. These are the warnings on the way.
@@ -25,7 +27,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - A chat group has 2 to 100 people.
 - A refused picture never makes a second group.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Making a new group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-442280)
 - [After success: "New Group Created Successfully"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=20728-446379)

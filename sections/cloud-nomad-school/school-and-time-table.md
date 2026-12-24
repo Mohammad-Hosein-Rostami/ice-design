@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · After launch
 
 The part of ICE for schools: staff, teachers, parents and pupils each get their own pages for attendance, behaviour, clubs, documents and events. The Time Table page shows the lessons of the week.
@@ -33,7 +35,7 @@ The part of ICE for schools: staff, teachers, parents and pupils each get their 
 - School and Time Table are built after launch.
 - What a parent sees before they are linked to a pupil is decided when the School work starts.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [School: staff who run the school](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7157-368872)
 - [School: school staff](https://www.figma.com/design/U8tF9R9HaOPgaxZjQ5Uoy5/?node-id=7172-370511)

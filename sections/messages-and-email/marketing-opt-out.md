@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Waits for a decision · After launch
 
 A setting where a person says they do not want marketing messages. People who chat with them then see a short alert. Figma has the alert, but no screen for the setting.

@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Sometimes ICE cannot save or change a calendar item. Today people mostly read "Action failed. Please try again.". Each case gets its own short sentence.

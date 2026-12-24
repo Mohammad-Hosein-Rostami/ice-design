@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 ICE support helps a person in two ways that may need an email. It answers their support request, and it can help someone who can no longer sign in. For a Nomad (a person with no organisation) that second kind of help always ends with an email.
@@ -24,7 +26,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - They use the shared email card, the first part of this section.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)
 

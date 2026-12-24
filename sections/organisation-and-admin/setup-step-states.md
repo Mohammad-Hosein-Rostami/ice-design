@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 Setup is the set of steps a new organisation goes through before it starts using ICE. Figma draws each step when all is well; these are the moments when it loads, fails, or is opened by someone who may not change it.

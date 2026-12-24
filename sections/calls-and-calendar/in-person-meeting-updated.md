@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A short green message at the top after you make, change or delete something in the calendar. A red one shows when it did not work. Figma draws only the one for a new in-person meeting.

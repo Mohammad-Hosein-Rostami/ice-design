@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Waits for a decision · After launch
 
 A person asked to join an organisation, or a Nomad (a person with no organisation) applied to one. When the organisation answers, ICE tells them.
@@ -26,7 +28,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - The answer to a Nomad's application comes in the bell and by email.
 - The emails use the shared email card and the rows the shared bell row of this section.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 - [Nearest frame: the designed email card, four examples](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=4803-192682)

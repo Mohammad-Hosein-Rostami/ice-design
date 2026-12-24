@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Questions before deleting or leaving: iPhone uses the phone's own window
 
+**🟠 Not from Figma: our own design**
+
 Before something is deleted, cleared or left without saving, the app asks first. You drew an ICE window for this. Android uses it; iPhone shows the phone's plain window with other words.
 
 - Leave without saving. iPhone: "Discard Changes?" / "Are you sure you want to discard all changes?" Android: "Discard Changes"
@@ -32,6 +34,8 @@ Before something is deleted, cleared or left without saving, the app asks first.
 <sub>[Rules and Figma links](../sections/phone-apps/phone-question-windows.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%20before%20deleting%20or%20leaving%3A%20iPhone%20uses%20the%20phone%27s%20own%20window&part=Questions%20before%20deleting%20or%20leaving%3A%20iPhone%20uses%20the%20phone%27s%20own%20window)</sub>
 
 ### 2. Questions the phone asks: camera, microphone, contacts, photos and more
+
+**🟠 Not from Figma: our own design**
 
 The first time ICE needs the camera, the microphone, contacts, photos, Bluetooth or notifications, the phone asks the person. Android also asks before the screen is recorded. ICE shows nothing before the question to explain it.
 
@@ -60,6 +64,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 3. Links to the terms and the privacy policy
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 The phone apps mention the terms and the privacy policy when someone creates an account and when a call is recorded. These words should become links that open the page with the full text.
 
 - Create account form with the two links. The line today: "By Creating an Account, I agree to the ICE Terms of Service and Privacy Policy"
@@ -71,6 +77,8 @@ The phone apps mention the terms and the privacy policy when someone creates an 
 <sub>[Rules and Figma links](../sections/phone-apps/phone-terms-and-privacy-links.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Links%20to%20the%20terms%20and%20the%20privacy%20policy&part=ICE-01.29%20Links%20to%20the%20terms%20and%20the%20privacy%20policy)</sub>
 
 ### 4. Signing in on a phone: messages when it is refused, and "sign in again"
+
+**🟠 Not from Figma: our own design**
 
 What a person reads when signing in, a code, a new password or a new account is refused, and when their sign-in ends while they use the app. iPhone shows a red ICE toast at the top, and red text under a field that is filled in wrongly. Android shows the phone's own grey message.
 
@@ -94,6 +102,8 @@ What a person reads when signing in, a code, a new password or a new account is 
 
 ### 5. Notice: make your account on a computer
 
+**🟠 Not from Figma: planned by us**
+
 Both apps keep a text that sends people to the website to make an account. We found no screen that shows it, and both apps have a sign-up form.
 
 - Please wait with drawing. After the decision, only if the notice stays: "Please go to our website on desktop devices to create an account"
@@ -103,6 +113,8 @@ Both apps keep a text that sends people to the website to make an account. We fo
 <sub>[Rules and Figma links](../sections/phone-apps/phone-make-account-on-a-computer.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notice%3A%20make%20your%20account%20on%20a%20computer&part=Notice%3A%20make%20your%20account%20on%20a%20computer)</sub>
 
 ### 6. Short messages and field errors on a phone
+
+**🟠 Not from Figma: our own design**
 
 A toast is a short message at the top after an action. Your toast sheet has most of Android's words; iPhone says other words, and two plain outcomes are red there, as if they were errors. This part also has the message for a form field that is empty or wrong.
 
@@ -124,6 +136,8 @@ A toast is a short message at the top after an action. Your toast sheet has most
 
 ### 7. The line about end-to-end encryption goes away
 
+**🟠 Not from Figma: our own design**
+
 Today a line about end-to-end encryption stands at the top of a chat on iPhone, and on the calls pages of both apps. The line goes away on phones, as on the website.
 
 - Top of a chat on iPhone, without the line
@@ -138,6 +152,8 @@ Today a line about end-to-end encryption stands at the top of a chat on iPhone, 
 <sub>[Rules and Figma links](../sections/phone-apps/phone-encryption-line.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=The%20line%20about%20end-to-end%20encryption%20goes%20away&part=The%20line%20about%20end-to-end%20encryption%20goes%20away)</sub>
 
 ### 8. Inside a call on a phone: short notices, a lost connection and a second call
+
+**🟠 Not from Figma: our own design**
 
 Small lines and cards over the picture during a call. They say that the connection is lost, that something changed in the call, or that another person is calling.
 
@@ -156,6 +172,8 @@ Small lines and cards over the picture during a call. They say that the connecti
 <sub>[Rules and Figma links](../sections/phone-apps/phone-call-notices.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Inside%20a%20call%20on%20a%20phone%3A%20short%20notices%2C%20a%20lost%20connection%20and%20a%20second%20call&part=Inside%20a%20call%20on%20a%20phone%3A%20short%20notices%2C%20a%20lost%20connection%20and%20a%20second%20call)</sub>
 
 ### 9. The person said no to camera, microphone or notifications
+
+**🟠 Not from Figma: our own design**
 
 When a person did not allow the camera or microphone, a line before and during a call says so and opens the phone's settings. For notifications the calls pages say nothing, so people do not know that calls will not ring.
 
@@ -176,6 +194,8 @@ A short text and maybe a small picture, inside a page that is already designed.
 
 ### 10. Choose your ECOSystem: loading, none and could not load
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 After signing in, a person who belongs to more than one organisation picks one (ICE calls an organisation an ECOSystem). The list itself is drawn. Waiting, an empty list and a list that could not load are not.
 
 - Loading. iPhone: "Loading microsystems...", a word people do not know. Android: a round loader with no words
@@ -188,6 +208,8 @@ After signing in, a person who belongs to more than one organisation picks one (
 <sub>[Rules and Figma links](../sections/phone-apps/phone-choose-ecosystem-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choose%20your%20ECOSystem%3A%20loading%2C%20none%20and%20could%20not%20load&part=Choose%20your%20ECOSystem%3A%20loading%2C%20none%20and%20could%20not%20load)</sub>
 
 ### 11. Loading, "could not load" and no internet on a phone
+
+**🟠 Not from Figma: our own design**
 
 What every list and page of the phone apps shows while it loads, when it cannot load or save, and when the phone has no internet. Lists of emails and messages can also be pulled down to load again.
 
@@ -210,6 +232,8 @@ What every list and page of the phone apps shows while it loads, when it cannot 
 
 ### 12. Empty lists, and a search that finds nothing, on a phone
 
+**🟠 Not from Figma: our own design**
+
 What a list shows when it has nothing in it, and when a search or a filter finds nothing. You drew the empty pages, and Android follows your words. iPhone has its own words and its own card.
 
 - Empty lists, Android, as drawn: "Your Messages is Empty!", "Your Emails is Empty!", "Your ICE Contacts is Empty!", "Your Card Holder is Empty!", "Your Card Requests is Empty!", "Your Data Contacts is Empty!"
@@ -228,6 +252,8 @@ What a list shows when it has nothing in it, and when a search or a filter finds
 
 ### 13. The phone's own contacts: the person said no
 
+**🟠 Not from Figma: our own design**
+
 In ICE Contacts, the list "Mobile Contacts" shows the people saved in the phone. The phone asks first whether ICE may read them. When the person says no, both apps show an empty list, with no reason and no way to change it.
 
 - After "no": why the list is empty, with a button "Open settings". Today it says "Your Mobile Contacts is Empty!"
@@ -243,6 +269,8 @@ In ICE Contacts, the list "Mobile Contacts" shows the people saved in the phone.
 One button, chip, row or label on a page that is already designed.
 
 ### 14. Notification settings on a phone
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 In the account, a person chooses which notifications they get and where. The page is drawn, but its box asks for permission from a browser. A phone app has no browser: the permission is in the phone's own settings.
 

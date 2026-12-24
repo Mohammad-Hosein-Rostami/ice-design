@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 Some cards in Figma have nothing real behind them yet: payment cards, connected email and social accounts, and API keys (keys that let other software use ICE). They are hidden at launch.
@@ -22,7 +24,7 @@ Some cards in Figma have nothing real behind them yet: payment cards, connected 
 - No card shows made-up content.
 - A card that is not ready is hidden, not shown empty.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Security page, for the card style](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=47922-526339)
 - [Connections](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)

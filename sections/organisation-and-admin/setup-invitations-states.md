@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the Invitations step an admin puts people in groups and sets when each group gets its invitation. These are the moments that the frames do not show.
@@ -37,7 +39,7 @@ In the Invitations step an admin puts people in groups and sets when each group 
 - A mark and "cannot be chosen" are two things: somebody can have a mark and still be chosen.
 - "Select all" skips people who cannot be chosen.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Board of groups](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=3419-125471)
 - [Board of groups, second frame](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=2735-90223)

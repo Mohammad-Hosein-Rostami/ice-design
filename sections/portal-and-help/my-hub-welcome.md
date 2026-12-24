@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please choose** · Waits for a decision · Needed for launch
 
 My Hub is the first page after sign-in. Today everyone in an organisation sees only a robot and a welcome line there; the plan is a full page with cards from every zone.
@@ -27,7 +29,7 @@ My Hub is the first page after sign-in. Today everyone in an organisation sees o
 
 - When the full My Hub is ready, does this welcome page stay for people with nothing to show yet, or does the empty My Hub frame replace it?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [My Hub, empty](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=672-114497)
 - [My Hub, filled](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=1660-112290)

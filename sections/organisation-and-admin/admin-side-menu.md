@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · Needed for launch
 
 The menu at the left of every admin page. Figma draws it with ten entries and "Add to My Sidebar"; not drawn is what each role sees. Today it has four: "Admin Hub", "Setup", "Members", "Zone members".

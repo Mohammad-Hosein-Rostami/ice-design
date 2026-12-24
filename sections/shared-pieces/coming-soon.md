@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Shared pieces: one look for every small thing](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 A page or a button for something that is not ready yet. The page has a robot, a title and one line. One approved look here covers every screen named below. A text in [square brackets] changes, for example [name].
@@ -33,7 +35,7 @@ A page or a button for something that is not ready yet. The page has a robot, a 
 
 - The full page and the page inside Collaboration show different robots today. Which one should all of them use?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: empty pages of the Collaboration Zone](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39778-451719)
 

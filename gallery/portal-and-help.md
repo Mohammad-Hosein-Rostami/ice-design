@@ -4,6 +4,8 @@
 
 ## [Help page](../sections/portal-and-help/help-page.md)
 
+**🟠 Not from Figma: our own design**
+
 **An answer with matching articles** (computer)
 
 <img src="../pictures/portal-and-help/help-page-01-computer.png" alt="An answer with matching articles">
@@ -38,6 +40,8 @@
 
 ## [Home, no access and page not found](../sections/portal-and-help/home-no-access-not-found.md)
 
+**🟠 Not from Figma: our own design**
+
 **No access, inside the header and menu** (computer)
 
 <img src="../pictures/portal-and-help/home-no-access-not-found-01-computer.png" alt="No access, inside the header and menu">
@@ -47,6 +51,8 @@
 <img src="../pictures/portal-and-help/home-no-access-not-found-02-computer.png" alt="No access, on a bare page">
 
 ## [Signing out and loading screens](../sections/portal-and-help/sign-out-and-loading.md)
+
+**🟠 Not from Figma: our own design**
 
 **Confirm signing out** (computer)
 
@@ -82,11 +88,15 @@
 
 ## [Profile picker, language and Enter organisation](../sections/portal-and-help/profile-language-organisation.md)
 
+**🟠 Not from Figma: our own design**
+
 **The profile menu, with the language row** (computer)
 
 <img src="../pictures/portal-and-help/profile-language-organisation-01-computer.png" alt="The profile menu, with the language row">
 
 ## [Header, zone menu and the menu on small screens](../sections/portal-and-help/header-menus-and-narrow-menu.md)
+
+**🟠 Not from Figma: our own design**
 
 **Header, wide screen** (computer)
 
@@ -122,6 +132,8 @@
 
 ## [Narrow left bar: locked during setup, and no organisations](../sections/portal-and-help/left-bar-locked.md)
 
+**🟠 Not from Figma: our own design**
+
 **During setup: three links are faded** (computer)
 
 <img src="../pictures/portal-and-help/left-bar-locked-01-computer.png" alt="During setup: three links are faded">
@@ -131,6 +143,8 @@
 <img src="../pictures/portal-and-help/left-bar-locked-02-phone.png" alt="The bar in the drawer on a phone, all links on" width="300">
 
 ## [Outline for people who use the keyboard](../sections/portal-and-help/keyboard-focus.md)
+
+**🟠 Not from Figma: our own design**
 
 **Outline on an organisation tile** (computer)
 
@@ -149,6 +163,8 @@
 <img src="../pictures/portal-and-help/keyboard-focus-04-computer.png" alt="Outline in the member menu">
 
 ## [AYA, the ICE helper](../sections/portal-and-help/aya-panel.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 **No matching answer** (computer)
 
@@ -184,11 +200,15 @@
 
 ## [Choose a picture, card permissions and card loading](../sections/portal-and-help/avatar-and-card-extras.md)
 
+**🟠 Not from Figma: our own design**
+
 **The Settings tab of the contact card: how the person wants to be contacted.** (computer)
 
 <img src="../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
 
 ## [My Hub welcome page](../sections/portal-and-help/my-hub-welcome.md)
+
+**🟠 Not from Figma: planned by us**
 
 **Welcome page in an organisation** (computer)
 
@@ -204,6 +224,8 @@
 
 ## [Terms and Privacy page](../sections/portal-and-help/legal-page.md)
 
+**🟠 Not from Figma: our own design**
+
 **The page on a computer** (computer)
 
 <img src="../pictures/portal-and-help/legal-page-01-computer.png" alt="The page on a computer">
@@ -213,6 +235,8 @@
 <img src="../pictures/portal-and-help/legal-page-02-phone.png" alt="The page on a phone" width="300">
 
 ## [Add Quick Links: nothing found](../sections/portal-and-help/quick-links-no-results.md)
+
+**🟠 Not from Figma: our own design**
 
 **Nothing found** (computer)
 
@@ -232,6 +256,8 @@
 
 ## [Quick Links: delete question, saved and failed](../sections/portal-and-help/quick-links-delete-and-failed.md)
 
+**🟠 Not from Figma: our own design**
+
 **Delete question** (computer)
 
 <img src="../pictures/portal-and-help/quick-links-delete-and-failed-01-computer.png" alt="Delete question">
@@ -246,6 +272,8 @@
 
 ## [Quick Links and My Sidebar: loading, failed and empty](../sections/portal-and-help/quick-links-sidebar-states.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Today: a Quick Link could not be saved** (computer)
 
 <img src="../pictures/portal-and-help/quick-links-sidebar-states-01-computer.png" alt="Today: a Quick Link could not be saved">
@@ -256,11 +284,15 @@
 
 ## [Dark mode](../sections/portal-and-help/dark-mode.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Our first try: some text cannot be read** (computer)
 
 <img src="../pictures/portal-and-help/dark-mode-01-computer.png" alt="Our first try: some text cannot be read">
 
 ## [Arabic layout: everything from right to left](../sections/portal-and-help/right-to-left.md)
+
+**🟠 Not from Figma: planned by us**
 
 **Account settings in Arabic, a first try** (computer)
 

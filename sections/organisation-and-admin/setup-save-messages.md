@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In any setup step a person presses Save, Delete, Upload or Go Live. When it does not work, or ICE is still busy, a short message shows at the bottom.

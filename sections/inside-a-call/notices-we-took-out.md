@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Inside a call](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 Some notices were made for the call screen and then taken out on purpose. This list is here so that nobody designs them again.
@@ -27,7 +29,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - No recording sign for the whole call. Only the video of the person who records has one.
 - No signs for connection quality or the kind of connection.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the call screen and its notes](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22054-411898)
 

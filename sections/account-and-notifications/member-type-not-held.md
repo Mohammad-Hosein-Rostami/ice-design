@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The Member button in the mini sidebar opens a small menu with the member types: Nomad (a person with no organisation), Staff and Sponsored. Types the person does not have are grey.
@@ -24,7 +26,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Figma has two versions of the Member menu. Which one is current?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Member menu](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=2215-96573)
 - [Nearest frame only: Member menu, another version](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10879-300113)

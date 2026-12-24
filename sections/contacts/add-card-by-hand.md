@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please choose** · Waits for a decision · Needed for launch
 
 People can type the details of a contact instead of scanning them. Today there are two forms for this: one on the scan page and one in the card form.

@@ -14,11 +14,14 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Remove your phone number
 
+**🟠 Not from Figma: our own design**
+
 When a person clears their phone number, this window asks for their current password before the number is removed.
 
 - Asks for the password: "Remove your phone number?", "You will no longer be able to sign in with this number. Enter your password to remove it.", field "Password", buttons "Cancel" and "Remove"
 - Wrong password: "This password is wrong, so your number was not removed. Check it and try again."
 - The window on a phone
+- Too many tries, under the password: "Too many attempts. Try again in [time]."
 
 **The window that removes the phone number** (computer)
 
@@ -32,6 +35,8 @@ When a person clears their phone number, this window asks for their current pass
 
 ### 2. Delete your account: the password field
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 The last window before an account is closed now also asks for the current password. Figma draws this window without it.
 
 - Window with the password field: "Are You Sure You Want to Delete Your ICE Account?", "Your account closes at once. ICE support can restore it within 30 days; after that, all your data is permanently removed.", field "Password", buttons "Cancel" and "Delete Account"
@@ -41,6 +46,7 @@ The last window before an account is closed now also asks for the current passwo
 - Goodbye page: "We're sad to see you are leaving ICE 💔", "ICE support can restore your account within 30 days; after that, all your data is permanently removed. If you ever want to return, we'd love to have you back!"
 - Goodbye page with the exact date the account will be erased, in place of "30 days"
 - The window on a phone, with the full button text
+- Too many tries, with the time, under the password: "Too many attempts. Try again in [time]."
 
 **Wrong password in the delete window** (computer)
 
@@ -70,6 +76,8 @@ Only words: a message, a line under a field, a bell row or an email. Check the w
 
 ### 3. Notifications tab: saved, reset and blocked browser
 
+**🟠 Not from Figma: our own design**
+
 The small messages of the Notifications tab: after saving, after going back to the first settings, and when the browser cannot show notifications.
 
 - Toast: "Changes Saved"
@@ -87,6 +95,8 @@ The small messages of the Notifications tab: after saving, after going back to t
 <sub>[Rules and Figma links](../sections/account-and-notifications/notifications-saved-and-blocked-browser.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser&part=Notifications%20tab%3A%20saved%2C%20reset%20and%20blocked%20browser)</sub>
 
 ### 4. Account Settings: saved, half saved and city messages
+
+**🟠 Not from Figma: our own design**
 
 The messages after a person saves Account Settings. When one field could not be saved, only that field is marked. A city needs a country first.
 
@@ -112,6 +122,8 @@ The messages after a person saves Account Settings. When one field could not be 
 <sub>[Rules and Figma links](../sections/account-and-notifications/account-settings-saved-and-city.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%3A%20saved%2C%20half%20saved%20and%20city%20messages&part=ICE-01.99.10%20Account%20Settings%3A%20saved%2C%20half%20saved%20and%20city%20messages)</sub>
 
 ### 5. Profile picture: warning, done and refused file
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 Changing or removing the profile picture first shows a warning, because the picture on the person's Primary Card (their main contact card) changes too. A file that does not fit is refused.
 
@@ -145,6 +157,8 @@ Changing or removing the profile picture first shows a warning, because the pict
 
 ### 6. Connections: messages of email accounts
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 On Connections a person adds their own email accounts to ICE and picks a default one. These are the small windows, empty lines and toasts around that card.
 
 - Toast: "Your New Email Account has been Added Successfully"
@@ -173,6 +187,8 @@ On Connections a person adds their own email accounts to ICE and picks a default
 <sub>[Rules and Figma links](../sections/account-and-notifications/connections-email-accounts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Connections%3A%20messages%20of%20email%20accounts&part=ICE-01.07.10.05%20Connections%3A%20messages%20of%20email%20accounts)</sub>
 
 ### 7. Connections: messages of connected and social accounts
+
+**🟠 Not from Figma: our own design**
 
 On Connections a person links other services, such as a calendar service, and their social profiles. These are the small windows, errors and toasts of the two cards.
 
@@ -209,6 +225,8 @@ A short text and maybe a small picture, inside a page that is already designed.
 
 ### 8. Account Settings and Billing: loading and could not load
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 What Account Settings and Billings and Plans show while they load, and when they could not load. Figma draws only the filled form.
 
 - Loading: grey bars in the shape of the form
@@ -231,6 +249,8 @@ What Account Settings and Billings and Plans show while they load, and when they
 <sub>[Rules and Figma links](../sections/account-and-notifications/account-pages-loading-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)</sub>
 
 ### 9. My Memberships: loading, empty and could not load
+
+**🟠 Not from Figma: our own design**
 
 What My Memberships shows while it loads, when there is nothing to show, and when it could not load.
 
@@ -255,6 +275,8 @@ What My Memberships shows while it loads, when there is nothing to show, and whe
 
 ### 10. Notifications tab: loading and could not load
 
+**🟠 Not from Figma: our own design**
+
 What the Notifications tab shows while it loads and when it could not load.
 
 - Loading: grey bars in the shape of the list
@@ -273,9 +295,11 @@ What the Notifications tab shows while it loads and when it could not load.
 
 ### 11. My Sidebar could not load
 
+**🟠 Not from Figma: our own design**
+
 My Sidebar is the menu a person arranges themselves. When it cannot load, they get the normal menu and no message.
 
-- Could not load, with Try again
+- Text, one line above the normal menu: "Your sidebar could not be loaded", with "Try again"
 
 **Today: it could not load and nothing says so** (computer)
 
@@ -292,6 +316,8 @@ My Sidebar is the menu a person arranges themselves. When it cannot load, they g
 One button, chip, row or label on a page that is already designed.
 
 ### 12. Extra rows in the account menu
+
+**🟠 Not from Figma: our own design**
 
 Three rows we added to the account menu: Support requests, Support desk and Enter an organisation. Everyone sees Support requests. Only an ICE operator (the account of ICE's own staff) sees the other two.
 
@@ -311,6 +337,8 @@ Three rows we added to the account menu: Support requests, Support desk and Ente
 <sub>[Rules and Figma links](../sections/account-and-notifications/sidebar-extra-rows.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Extra%20rows%20in%20the%20account%20menu&part=ICE-01.18.01%20Extra%20rows%20in%20the%20account%20menu)</sub>
 
 ### 13. Refresh buttons in the page headers
+
+**🟠 Not from Figma: our own design**
 
 Security, Billings and Plans, Connections, Support requests and Support desk each have a Refresh button beside the page title. Figma has no such button.
 
@@ -337,6 +365,8 @@ Security, Billings and Plans, Connections, Support requests and Support desk eac
 <sub>[Rules and Figma links](../sections/account-and-notifications/header-refresh-buttons.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Refresh%20buttons%20in%20the%20page%20headers&part=ICE-01.18.02%20Refresh%20buttons%20in%20the%20page%20headers)</sub>
 
 ### 14. Time zone in Account Settings
+
+**🟠 Not from Figma: our own design**
 
 A person picks their time zone here. It is a list like Language, on its own row under Post code and Language.
 
@@ -365,6 +395,8 @@ A person picks their time zone here. It is a list like Language, on its own row 
 
 ### 15. Notifications tab: the Mute row
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 One switch that quiets everything. The text is "Mute Notifications: No pop-ups, sounds or badges. You still see every notice in the bell."
 
 - Mute off: "Mute Notifications", "No pop-ups, sounds or badges. You still see every notice in the bell."
@@ -387,6 +419,8 @@ One switch that quiets everything. The text is "Mute Notifications: No pop-ups, 
 
 ### 16. Mini sidebar: a member type you do not have
 
+**🟠 Not from Figma: our own design**
+
 The Member button in the mini sidebar opens a small menu with the member types: Nomad (a person with no organisation), Staff and Sponsored. Types the person does not have are grey.
 
 - Menu with one type held and two grey
@@ -408,6 +442,8 @@ The Member button in the mini sidebar opens a small menu with the member types: 
 
 ### 17. My Memberships without School
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 Figma shows three cards: Innovation, School and Nomad (a person with no organisation). School is hidden at launch, so the row needs a look without it.
 
 - Row with two cards: Innovation and Nomad
@@ -421,6 +457,8 @@ Figma shows three cards: Innovation, School and Nomad (a person with no organisa
 <sub>[Rules and Figma links](../sections/account-and-notifications/memberships-without-school.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=My%20Memberships%20without%20School&part=ICE-01.45.04%20My%20Memberships%20without%20School)</sub>
 
 ### 18. Bell: which version is current
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 Figma has more than one version of the notification list that opens from the bell. We need to know which one to follow.
 
@@ -437,6 +475,8 @@ Figma has more than one version of the notification list that opens from the bel
 <sub>[Rules and Figma links](../sections/account-and-notifications/bell-which-version.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20which%20version%20is%20current&part=ICE-01.08%20Bell%3A%20which%20version%20is%20current)</sub>
 
 ### 19. Phone number: the country code list
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 The list of country codes in the phone field. Near the bottom of the screen it opens upward. Figma has only the closed field.
 

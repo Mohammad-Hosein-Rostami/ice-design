@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Nomad, School and Time Table](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please draw** · Not built yet · After launch
 
 A Nomad is a person who uses ICE without an organisation. A person who already has ICE through an organisation can add a Nomad membership of their own to the same account.

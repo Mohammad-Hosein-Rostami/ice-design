@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Organisation setup and Admin Control](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 In the Zones step an admin searches for the person who will run a zone or a module (a Zone or Module Controller), and sets what each role may do.
@@ -29,7 +31,7 @@ In the Zones step an admin searches for the person who will run a zone or a modu
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Search for a Zone Controller](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6836-171634)
 - [Roles & Permissions](https://www.figma.com/design/i6IW08mfaxOUOBQTw4MRJH/?node-id=6840-171441)

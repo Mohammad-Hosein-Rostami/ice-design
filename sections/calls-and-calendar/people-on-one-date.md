@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 The owner adds someone to just one date of a repeating event, for example a guest for one week.
@@ -14,13 +16,21 @@ The owner adds someone to just one date of a repeating event, for example a gues
 
 - The people field in the form for one date
 - A line that says the change is for this date only
+- The people of the whole series, shown locked, and the people added for this date, who can be taken away again
+- The line "Changes apply to [date] only"; when the date was moved, it names the new day
+- In the list of people: someone who is already in the series cannot be picked, and the row says so
+- Refused, with the reason at the field: the date is over, or there are too many people. The chosen people stay
+- What an invited person sees: the names, and nothing to change
+- A long list of people, the phone layout, and Arabic
 
 ## Rules the design must follow
 
 - Someone can be added to a single date, and the other dates keep their people.
 - Only the owner can change the people.
+- It works for ICE Calls, in-person meetings and tasks. A reminder never repeats, so it has no such field.
+- People of the whole series cannot be taken out of one date (planned, not confirmed).
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: the form that plans a meeting, with its people field](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94112)
 - [Nearest frame, not this part itself: the drawer of a meeting with its people](https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-93256)
@@ -32,4 +42,4 @@ The owner adds someone to just one date of a repeating event, for example a gues
 <img src="../../pictures/calls-and-calendar/people-on-one-date-01-computer.png" alt="The people field 'Required Attendance' in the form for a whole series. The form for one date needs it too.">
 
 ---
-<sub>Our list number: ICE-01.36</sub>
+<sub>Our list number: ICE-01.36, ICE-01.36.04</sub>

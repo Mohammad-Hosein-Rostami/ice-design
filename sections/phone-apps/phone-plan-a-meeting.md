@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Phone apps](README.md)
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 **Please redesign** · Built with our own simple design · After launch
 
 The form "Schedule Call" plans a meeting. The basic form is drawn. The extra settings, the part for one date of a repeating meeting and the messages when it cannot be saved are not.

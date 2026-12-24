@@ -12,7 +12,8 @@ This repo is how the ICE build team and the design team share designs. People re
 - GitHub issues: the design team's answers. An open issue is an answer the build team has not used yet.
 
 Fields of a part: `size` (full = a page, panel or flow; small = only words, a confirm window or a small state) with
-`kind` for a small one (question, message, state, detail), `state` (built, not-built, needs-decision), `need` (redraw, draw, approve, choose), `launch`
+`kind` for a small one (question, message, state, detail), `state` (built, not-built, needs-decision), `origin` (none = not from Figma, our own design;
+partly = Figma has the main screen, the listed states are ours), `need` (redraw, draw, approve, choose), `launch`
 (true, false, null = not decided), `answer` (approved, designed, answered; missing = still waits for the design team).
 
 ## If you work for the design team
@@ -42,5 +43,9 @@ Fields of a part: `size` (full = a page, panel or flow; small = only words, a co
 - Used an answer: set the part's `answer` and `answer_note`, run `python3 tools/build.py`, add a line to `NEWS.md`,
   push, then comment on the issue what changed and close it. "I will redesign it later" stays open.
 - A question for the design team goes into `questions` of its part, never only into a chat.
-- Designed or changed a part yourself: add it to `data/` with its size, and with pictures once it is built, build, add a line to `NEWS.md`, push.
+- Designed or changed a part yourself: add it to `data/` in the same step, with its size, its `origin` and the number
+  of its work item (`id`, or `also` when it joins a part that exists); the build stops when `origin` is missing.
+  Once it is built, add pictures of every state. Then build, add a line to `NEWS.md`, push.
+- "Not needed, remove it": ask the owner when it takes something away from people, then take it out of ICE and set the
+  part's `answer` and `answer_note`. The part stays here as the record.
 - Never put in: passwords, keys, server addresses, real people's details, security weaknesses, prices or contracts.

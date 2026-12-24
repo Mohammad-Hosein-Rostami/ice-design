@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A call group is a saved group of people you call together. A member can leave it, and the person who runs it can add and remove members.
@@ -27,7 +29,7 @@ A call group is a saved group of people you call together. A member can leave it
 - Only the person who runs the group can add or remove others.
 - A saved call group has its own chat.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: Create new group, with its list of people](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6850-242555)
 

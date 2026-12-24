@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A list of the apps a person has allowed to use their ICE account. They can remove any of them.
@@ -33,7 +35,7 @@ A list of the apps a person has allowed to use their ICE account. They can remov
 
 - The other cards on this tab are hidden at launch. Keep the tab with this one card, or hide the tab until the others are ready? Hiding it needs another place for this list.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Connections, without this card](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=10200-283138)
 - [Connections, another state](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40269-461640)

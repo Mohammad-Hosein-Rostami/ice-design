@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · After launch
 
 A page behind the AI Network tile in the apps menu. For now it only says it is coming soon.
@@ -27,7 +29,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - What is AI Network meant to be? Figma has only the tile, so no page can be drawn beyond "coming soon" until this is known.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The AI Network tile in the apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591359)
 - [The whole apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)

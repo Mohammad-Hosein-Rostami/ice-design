@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please draw** · Built with our own simple design · Needed for launch
 
 A short message shows when something a person did in ICE Contacts could not be done. Each action needs its own words, so people know what did not happen.
@@ -29,7 +31,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - Each message names the action that failed.
 - The plan limit message sends only the person who pays to Billing. Everyone else is told to ask their admin.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Message for a sent card, for the look only](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=3358-382887)
 
@@ -38,6 +40,14 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 **A contact action while there is no internet connection.** (computer)
 
 <img src="../../pictures/contacts/contacts-failure-messages-01-computer.png" alt="A contact action while there is no internet connection.">
+
+**A contact action after too many tries in a short time.** (computer)
+
+<img src="../../pictures/contacts/contacts-failure-messages-02-computer.png" alt="A contact action after too many tries in a short time.">
+
+**A contact action for a person who is no longer on ICE.** (computer)
+
+<img src="../../pictures/contacts/contacts-failure-messages-03-computer.png" alt="A contact action for a person who is no longer on ICE.">
 
 ---
 <sub>Our list number: ICE-01.52.48, ICE-01.52.46</sub>

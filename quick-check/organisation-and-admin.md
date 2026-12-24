@@ -14,6 +14,8 @@ A confirm window: check the question and the names of the buttons.
 
 ### 1. Staff step: delete a role that people hold
 
+**🟠 Not from Figma: our own design**
+
 In the Staff step an admin deletes a role that uploaded people already have. ICE first asks which role these people move to.
 
 - Window for one role: "Are you sure you want to Delete this Role?", "Members hold this Role. Choose the Role they move to, then Delete."
@@ -29,6 +31,8 @@ In the Staff step an admin deletes a role that uploaded people already have. ICE
 <sub>[Rules and Figma links](../sections/organisation-and-admin/delete-role-with-members.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20delete%20a%20role%20that%20people%20hold&part=SETUP-NEW-02%20Staff%20step%3A%20delete%20a%20role%20that%20people%20hold)</sub>
 
 ### 2. "Setup is already in progress" pop-up
+
+**🟠 Not from Figma: planned by us**
 
 Only one Admin Controller (a person who runs the organisation in ICE) can do the setup at a time. A second one who opens it sees this pop-up. You have drawn it; only the points below are missing.
 
@@ -50,6 +54,8 @@ Only one Admin Controller (a person who runs the organisation in ICE) can do the
 Only words: a message, a line under a field, a bell row or an email. Check the wording.
 
 ### 3. Organisation setup: messages when a save fails or must wait
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 In any setup step a person presses Save, Delete, Upload or Go Live. When it does not work, or ICE is still busy, a short message shows at the bottom.
 
@@ -73,6 +79,8 @@ In any setup step a person presses Save, Delete, Upload or Go Live. When it does
 
 ### 4. Staff step: when a role cannot be added, changed or removed
 
+**🟠 Not from Figma: our own design**
+
 Small messages and notes while an admin chooses, adds, renames or deletes roles in the Staff and Sponsored Members steps.
 
 - Under the field: "This Role is already in the List"
@@ -90,6 +98,8 @@ Small messages and notes while an admin chooses, adds, renames or deletes roles 
 <sub>[Rules and Figma links](../sections/organisation-and-admin/role-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed&part=SETUP-NEW-03%20Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed)</sub>
 
 ### 5. Uploading people: the file is not right
+
+**🟠 Not from Figma: our own design**
 
 An admin uploads a list of people as a CSV file (a simple table file). When ICE cannot use the file, it says why and what to do.
 
@@ -116,6 +126,8 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 ### 6. Adding people one by one, Add Roles and Review: messages
 
+**🟠 Not from Figma: our own design**
+
 Besides a file, an admin can type people in one by one, then give them roles and review the list. These are the messages on the way.
 
 - Message "Staff Member Added"
@@ -135,6 +147,8 @@ A short text and maybe a small picture, inside a page that is already designed.
 
 ### 7. Preview CSV: empty, nothing found, and "Discard your changes?"
 
+**🟠 Not from Figma: our own design**
+
 In the Upload step an admin opens a window with all uploaded people and corrects cells in the table.
 
 - Empty: "No members have been uploaded yet"
@@ -152,6 +166,8 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 ### 8. Zones step: the words on the zone cards
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 In setup a person chooses zones, the big areas of ICE, from cards. Figma shows "Lorem Ipsum" as the text on each card. We wrote real words.
 
 - Each card with its real text
@@ -167,6 +183,8 @@ In setup a person chooses zones, the big areas of ICE, from cards. Figma shows "
 <sub>[Rules and Figma links](../sections/organisation-and-admin/zone-card-words.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zones%20step%3A%20the%20words%20on%20the%20zone%20cards&part=ICE-01.105.58%20Zones%20step%3A%20the%20words%20on%20the%20zone%20cards)</sub>
 
 ### 9. Nomad setup: loading, failed and refused
+
+**🟠 Not from Figma: our own design**
 
 A Nomad (a person with no organisation) has a short setup of their own: choose zones, then go live.
 
@@ -186,6 +204,8 @@ A Nomad (a person with no organisation) has a short setup of their own: choose z
 
 ### 10. Admin pages you drew: loading, empty, failed, saved and phone
 
+**🟡 Partly from Figma: the states listed here are ours**
+
 Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.
 
 - Organisation: loading, failed, saved, no second Admin Controller yet
@@ -203,6 +223,8 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 <sub>[Rules and Figma links](../sections/organisation-and-admin/admin-pages-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone&part=ICE-01.60.03%20Admin%20pages%20you%20drew%3A%20loading%2C%20empty%2C%20failed%2C%20saved%20and%20phone)</sub>
 
 ### 11. My Hub: empty zone card, and contact card saved
+
+**🟠 Not from Figma: our own design**
 
 Two small moments on My Hub, the first page after sign-in: a zone card with nothing in it, and the end of the first set-up of the person's contact card.
 
@@ -224,6 +246,8 @@ One button, chip, row or label on a page that is already designed.
 
 ### 12. Nomad setup: the steps Subscription Details and Security
 
+**🟠 Not from Figma: planned by us**
+
 The row of steps in the setup of a Nomad (a person with no organisation) names two steps that have no page. Either they leave the row, or they get a page.
 
 - The row with two steps, "Zone Selection" and "Go Live", each taking half of the width
@@ -239,6 +263,8 @@ The row of steps in the setup of a Nomad (a person with no organisation) names t
 <sub>[Rules and Figma links](../sections/organisation-and-admin/nomad-setup-empty-steps.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Nomad%20setup%3A%20the%20steps%20Subscription%20Details%20and%20Security&part=ICE-01.12.04%20Nomad%20setup%3A%20the%20steps%20Subscription%20Details%20and%20Security)</sub>
 
 ### 13. ICE operator: "Enter an organisation" in the side rail
+
+**🟠 Not from Figma: planned by us**
 
 An ICE operator is our own staff. They can enter a customer's organisation to help. The entry is in the account menu today; this adds it to the organisation pop-up in the side rail.
 

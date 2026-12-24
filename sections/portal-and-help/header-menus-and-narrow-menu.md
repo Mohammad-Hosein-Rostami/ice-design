@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Portal shell, My Hub and Help](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 The bar at the top and the menus on the left, on every page. On a small screen the left menus become a drawer.
@@ -33,13 +35,15 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 - It must work in a phone browser down to 360 px wide.
 - English only at launch.
 - The Tips button hides on pages without tips.
+- A click on the logo, in the header or above the side menu, opens the first page of ICE. The person stays signed in and the page does not load again.
+- On a page without tips the Tips button is gone, not grey.
 
 ## Questions for you
 
 - A click on the organisation's own zone tile does nothing yet. What should it open?
 - Where should the button that folds the side menu sit? Today it is in the header, above the side menu, until you give it a place.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Header parts](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=4117-149013)
 - [Apps menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=49103-591343)
@@ -91,4 +95,4 @@ The bar at the top and the menus on the left, on every page. On a small screen t
 <img src="../../pictures/portal-and-help/header-menus-and-narrow-menu-08-computer.png" alt="Member menu">
 
 ---
-<sub>Our list number: ICE-01.22.11, ICE-01.21.01, ICE-01.62.06</sub>
+<sub>Our list number: ICE-01.22.11, ICE-01.21.01, ICE-01.62.06, ICE-01.62.04.01</sub>

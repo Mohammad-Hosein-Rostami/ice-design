@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Groups, Management Info and Collaboration shell](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 A Collab Group is a group of ICE users who work together. On the card of a group, and in the panel that opens from it, a person joins or asks to join. The button shows where they stand.
@@ -34,7 +36,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Two of your frames disagree about a closed group: one shows "Group Locked", the other "Request to Join". Which one is current? "Group Locked" means nobody can ask to join. "Request to Join" lets them ask.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Cards with Request Sent, Group Locked and Join Group](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23160-426291)
 - [Card states: locked, unlocked and hidden](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=23101-420387)

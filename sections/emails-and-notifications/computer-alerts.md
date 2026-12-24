@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Emails and notifications](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please check and approve** · Built with our own simple design · Needed for launch
 
 The person works in another program or browser tab. Windows or macOS then shows a small box in the corner: something new arrived, or someone is calling. A click brings ICE to the front and opens it.
@@ -32,7 +34,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 - Which picture should an alert show when there is no photo: the ICE logo, or an icon for each kind?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame: bell with two rows: Membership Invitation and Meeting invitation](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43127-550183)
 

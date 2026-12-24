@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Calls and calendar](README.md)
 
+**🟠 Not from Figma: planned by us**
+
 **Please draw** · Not built yet · Needed for launch
 
 A meeting can go from 23:00 to 01:00. The form says that it ends the next day, and the calendar shows the second part on that day.
@@ -27,7 +29,7 @@ A meeting can go from 23:00 to 01:00. The form says that it ends the next day, a
 
 - Are the words "Ends the next day" right?
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame, not this part itself: Schedule New Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=27144-459351)
 - [Nearest frame, not this part itself: Schedule a Meeting](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39155-447423)

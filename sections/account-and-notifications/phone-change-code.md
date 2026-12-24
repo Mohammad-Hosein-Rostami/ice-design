@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [Account settings, bell and mini sidebar](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 When a person changes their phone number and saves, this window asks for a 6-digit code before the new number counts. The same window opens in the drawer where an Admin Controller (the person who runs an organisation) edits their own details.
@@ -22,6 +24,7 @@ When a person changes their phone number and saves, this window asks for a 6-dig
 - Waiting before a new code can be sent
 - Toast: "New code sent"
 - The same window over the edit drawer
+- Too many tries, with the time, under the code: "Too many attempts. Try again in [time]."
 
 ## Rules the design must follow
 
@@ -32,7 +35,7 @@ When a person changes their phone number and saves, this window asks for a 6-dig
 - Resend has a waiting time.
 - Uses the shared look of the section Shared pieces.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [Nearest frame only: Account Settings](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6030-211369)
 - [Nearest frame only: delete account window, for the window style](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=39557-458036)
@@ -53,4 +56,4 @@ When a person changes their phone number and saves, this window asks for a 6-dig
 <img src="../../pictures/account-and-notifications/phone-change-code-03-computer.png" alt="Phone field with a number in the wrong form">
 
 ---
-<sub>Our list number: ICE-01.18.03, ICE-01.07.16</sub>
+<sub>Our list number: ICE-01.18.03, ICE-01.07.16, ICE-01.61.08.03</sub>

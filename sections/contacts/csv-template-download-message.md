@@ -2,6 +2,8 @@
 
 [All sections](../../README.md) › [ICE Contacts and Data Contacts](README.md)
 
+**🟠 Not from Figma: our own design**
+
 **Please redesign** · Built with our own simple design · Needed for launch
 
 People can download an empty example file before they add many Data Contacts (private records about people who may not use ICE) at once. A small card at the bottom right shows the download.
@@ -26,11 +28,23 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - At launch the line only moves. It shows no percentage, because ICE does not measure it yet.
 - After a failed download the card closes too.
 
-## In Figma
+## Nearest frames in Figma (not this part itself)
 
 - [The button for the template, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42779-504109)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The CSV template is being downloaded.** (computer)
+
+<img src="../../pictures/contacts/csv-template-download-message-01-computer.png" alt="The CSV template is being downloaded.">
+
+**The CSV template is downloaded.** (computer)
+
+<img src="../../pictures/contacts/csv-template-download-message-02-computer.png" alt="The CSV template is downloaded.">
+
+**The CSV template could not be downloaded.** (computer)
+
+<img src="../../pictures/contacts/csv-template-download-message-03-computer.png" alt="The CSV template could not be downloaded.">
 
 ---
 <sub>Our list number: ICE-01.56.05.09</sub>

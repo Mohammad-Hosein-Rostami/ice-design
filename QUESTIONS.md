@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-208 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+213 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -30,7 +30,6 @@
 20. One text for all ("Text Copied to your clipboard"), or a text that names the thing ("Link copied", "Answer copied")?<br><sub>[Copied to clipboard](sections/shared-pieces/copied.md)</sub>
 21. Where should the progress of several uploads show: in the list itself, or in one card at the bottom right like the download card? One card stays visible when the person opens another page.<br><sub>[Upload and download: progress and refused file](sections/shared-pieces/upload-download-and-refused-file.md)</sub>
 22. The full page and the page inside Collaboration show different robots today. Which one should all of them use?<br><sub>[Coming soon](sections/shared-pieces/coming-soon.md)</sub>
-23. Should people get a warning one or two minutes before a quiet time ends? It saves their work, but it is one more window.<br><sub>[Session ended: sign in again](sections/shared-pieces/session-ended.md)</sub>
 
 ## Sign-in and sign-up
 
@@ -133,36 +132,33 @@
 
 [Answer the questions of this section](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%3A%20ICE%20Calls%20and%20calendar&part=Questions%3A%20ICE%20Calls%20and%20calendar)
 
-1. When the call no longer exists, the page now says nothing. Should it show one line, for example "This call is no longer available"?<br><sub>[A call opened from a notice in the bell](sections/calls-and-calendar/call-opened-from-the-bell.md)</sub>
-2. Should "nothing found" name what was searched, for example "No calls found"? The text now is the same as in many other lists.<br><sub>[Calls lists: loading, nothing found, no calls yet](sections/calls-and-calendar/calls-lists-loading-and-empty.md)</sub>
-3. Figma uses both "Members" and "Contacts" for the people of a group. Is "Members" right everywhere?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
-4. A scheduled call between two people shows the meeting's name and "2 contacts". Figma shows the person's name, job title and company. Is ours fine, or should it follow Figma?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
-5. Is the small list of people on a card still wanted?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
-6. Our calls page has a switch "List | Grid". In your frame the switch is there but seems to be hidden. A: keep it, people choose between small rows and big cards. B: remove it, the page has one look and is simpler.<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
-7. The website now writes "Canceled" for a call that was called off. Should we use "Canceled" or "Cancelled" everywhere?<br><sub>[Call history: every result, with its icon and colour](sections/calls-and-calendar/history-removed-and-cancelled.md)</sub>
-8. A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it.<br><sub>[Calendar: a plain text for every "no"](sections/calls-and-calendar/calendar-text-for-every-no.md)</sub>
-9. Search box, "Load more", or both? A search is quicker for a known name. "Load more" is what the calls list already uses.<br><sub>[Call someone: loading, could not load, and more than 100 contacts](sections/calls-and-calendar/find-a-contact-in-a-long-list.md)</sub>
-10. Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
-11. The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
-12. In which places should a call button be? We follow the frames that show one, but have not listed them all yet.<br><sub>[Call someone from a chat or a profile](sections/calls-and-calendar/call-from-chat-or-profile.md)</sub>
-13. "+2 more" is only text now. Should a press on it open the day's full list?<br><sub>[Month view: a full day and an empty day](sections/calls-and-calendar/month-full-and-empty-days.md)</sub>
-14. Is a note needed at launch, when there is only the ICE calendar?<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
-15. Which icon should each row have? Ours are stand-ins.<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
-16. Figma has a split button with an arrow; ours is one button. Is that fine?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
-17. The German "Persönliches Meeting" is too long for the menu and ends in "…". A wider menu, a shorter German word, or keep it with the full text on hover?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
-18. The site uses "In Person Meeting" and "In-person Meeting". Which one should we use everywhere?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
-19. For an ICE call the message says "Event Created", but the form says "Meeting". Which word should we use?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
-20. Should the notice say why the call is cancelled, or only that it is?<br><sub>[Notice: calls cancelled because someone left](sections/calls-and-calendar/member-left-notice.md)</sub>
-21. Is one line in the form enough, or should people confirm it before saving?<br><sub>[Repeating event: a new time from today on](sections/calls-and-calendar/change-series-from-today.md)</sub>
-22. For a repeating meeting: does one answer count for all dates, with single dates able to differ? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
-23. After a "No": does the meeting stay in the calendar and look declined? We recommend this. The product owner has not decided yet.<br><sub>[Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md)</sub>
-24. What should the hint say? For example: "People you assign find this Task in the Workflow Zone".<br><sub>[Task form without sub-tasks](sections/calls-and-calendar/task-form-without-sub-tasks.md)</sub>
-25. Are the words "Ends the next day" right?<br><sub>[A meeting that runs past midnight](sections/calls-and-calendar/meeting-past-midnight.md)</sub>
-26. Do you agree with one bar per item and at most three lines before it scrolls?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
-27. The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
-28. Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?<br><sub>[Calendar: items over several days in month and list](sections/calls-and-calendar/items-over-several-days.md)</sub>
-29. Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?<br><sub>[Day view: cards at their real time, or stacked rows](sections/calls-and-calendar/day-view-cards.md)</sub>
-30. The frames show Google and Apple. Outlook comes before Apple, so where does it go? *(after launch)*<br><sub>[Connect Google, Outlook or Apple calendar](sections/calls-and-calendar/connect-other-calendars.md)</sub>
+1. Should "nothing found" name what was searched, for example "No calls found"? The text now is the same as in many other lists.<br><sub>[Calls lists: loading, nothing found, no calls yet](sections/calls-and-calendar/calls-lists-loading-and-empty.md)</sub>
+2. Figma uses both "Members" and "Contacts" for the people of a group. Is "Members" right everywhere?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
+3. A scheduled call between two people shows the meeting's name and "2 contacts". Figma shows the person's name, job title and company. Is ours fine, or should it follow Figma?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
+4. Is the small list of people on a card still wanted?<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
+5. Our calls page has a switch "List | Grid". In your frame the switch is there but seems to be hidden. A: keep it, people choose between small rows and big cards. B: remove it, the page has one look and is simpler.<br><sub>[Calls cards: number of people and buttons](sections/calls-and-calendar/call-cards-people-and-buttons.md)</sub>
+6. The website now writes "Canceled" for a call that was called off. Should we use "Canceled" or "Cancelled" everywhere?<br><sub>[Call history: every result, with its icon and colour](sections/calls-and-calendar/history-removed-and-cancelled.md)</sub>
+7. A short message at the top, or a line inside the form? A message is seen everywhere; a line in the form stays until the person has read it.<br><sub>[Calendar: a plain text for every "no"](sections/calls-and-calendar/calendar-text-for-every-no.md)</sub>
+8. Search box, "Load more", or both? A search is quicker for a known name. "Load more" is what the calls list already uses.<br><sub>[Call someone: loading, could not load, and more than 100 contacts](sections/calls-and-calendar/find-a-contact-in-a-long-list.md)</sub>
+9. Should the buttons be "Continue Editing" and "Delete Group" as in Figma, or "No" and "Yes"? We suggest Figma's, because they say what happens.<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
+10. The text is hard to read. We have a clearer one: "If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?" May we use it?<br><sub>[Close a group before it is made](sections/calls-and-calendar/close-a-half-made-group.md)</sub>
+11. In which places should a call button be? We follow the frames that show one, but have not listed them all yet.<br><sub>[Call someone from a chat or a profile](sections/calls-and-calendar/call-from-chat-or-profile.md)</sub>
+12. "+2 more" is only text now. Should a press on it open the day's full list?<br><sub>[Month view: a full day and an empty day](sections/calls-and-calendar/month-full-and-empty-days.md)</sub>
+13. Is a note needed at launch, when there is only the ICE calendar?<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
+14. Which icon should each row have? Ours are stand-ins.<br><sub>[Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md)</sub>
+15. Figma has a split button with an arrow; ours is one button. Is that fine?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
+16. The German "Persönliches Meeting" is too long for the menu and ends in "…". A wider menu, a shorter German word, or keep it with the full text on hover?<br><sub>[Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md)</sub>
+17. The site uses "In Person Meeting" and "In-person Meeting". Which one should we use everywhere?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
+18. For an ICE call the message says "Event Created", but the form says "Meeting". Which word should we use?<br><sub>[Messages after you save or delete a calendar item](sections/calls-and-calendar/in-person-meeting-updated.md)</sub>
+19. Should the notice say why the call is cancelled, or only that it is?<br><sub>[Notice: calls cancelled because someone left](sections/calls-and-calendar/member-left-notice.md)</sub>
+20. Is one line in the form enough, or should people confirm it before saving?<br><sub>[Repeating event: a new time from today on](sections/calls-and-calendar/change-series-from-today.md)</sub>
+21. What should the hint say? For example: "People you assign find this Task in the Workflow Zone".<br><sub>[Task form without sub-tasks](sections/calls-and-calendar/task-form-without-sub-tasks.md)</sub>
+22. Are the words "Ends the next day" right?<br><sub>[A meeting that runs past midnight](sections/calls-and-calendar/meeting-past-midnight.md)</sub>
+23. Do you agree with one bar per item and at most three lines before it scrolls?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
+24. The older phone frames have no All-Day row and the newer ones do. We follow the newer ones. Is that right?<br><sub>[Calendar: All-Day row in week and day](sections/calls-and-calendar/all-day-row.md)</sub>
+25. Do you agree with repeating the chip on each day, or do you prefer one bar across the days in the month?<br><sub>[Calendar: items over several days in month and list](sections/calls-and-calendar/items-over-several-days.md)</sub>
+26. Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?<br><sub>[Day view: cards at their real time, or stacked rows](sections/calls-and-calendar/day-view-cards.md)</sub>
+27. The frames show Google and Apple. Outlook comes before Apple, so where does it go? *(after launch)*<br><sub>[Connect Google, Outlook or Apple calendar](sections/calls-and-calendar/connect-other-calendars.md)</sub>
 
 ## Inside a call
 
@@ -170,16 +166,24 @@
 
 1. Is this question needed, or should one press on "Decline Call" be enough? A question protects from a wrong press. One press is quicker.<br><sub>[Decline a call: are you sure?](sections/inside-a-call/decline-question.md)</sub>
 2. When the encryption line is gone, the middle of the top bar is empty while nobody shares. Should it stay empty, or should something take its place?<br><sub>[The top of the call: no encryption line](sections/inside-a-call/top-of-the-call.md)</sub>
-3. Before "End for All" in a repeating meeting: should the question say "only this date"? The words are the same for all meetings now.<br><sub>[Leave the call, or end it for everyone](sections/inside-a-call/leave-or-end-the-call.md)</sub>
-4. People find this window only by pressing "?". Should the More menu also have a line for it?<br><sub>[Keyboard shortcuts in a call](sections/inside-a-call/keyboard-shortcuts.md)</sub>
-5. Should the numbers that are zero show, or only the ones that say something?<br><sub>[Group call: who has answered so far](sections/inside-a-call/who-is-being-called.md)</sub>
-6. What should the two texts be, and should the first one have an "Unmute" button?<br><sub>[Messages: you talk while muted, noisy microphone](sections/inside-a-call/talking-while-muted.md)</sub>
-7. Should these use the same dark screen as "Removed from Meeting", with their own words?<br><sub>[The meeting was deleted, or you were taken off it, while you are inside](sections/inside-a-call/meeting-deleted-while-inside.md)</sub>
-8. "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?<br><sub>[Messages: you could not enter the call](sections/inside-a-call/could-not-enter-the-call.md)</sub>
-9. "Invalid Request", "Call Conflict" and "Request Already Processed" are technical. Which plain words should replace them?<br><sub>[Messages: an action in a call did not work](sections/inside-a-call/something-was-refused.md)</sub>
-10. Nine lines are a long menu. Should they be in groups, with the two strong actions (remove, block) at the end?<br><sub>[Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md)</sub>
-11. Should "Remove from Meeting" and "Block from Call" ask "are you sure?" first?<br><sub>[Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md)</sub>
-12. Which words? Our suggestion: "The call screen stopped working" with "Open the call again".<br><sub>[The call screen cannot go on](sections/inside-a-call/call-screen-stopped.md)</sub>
+3. Which words give the reason under a microphone or camera button that the host switched off?<br><sub>[The buttons under the call: microphone and camera colours](sections/inside-a-call/call-buttons-bar.md)</sub>
+4. Before "End for All" in a repeating meeting: should the question say "only this date"? The words are the same for all meetings now.<br><sub>[Leave the call, or end it for everyone](sections/inside-a-call/leave-or-end-the-call.md)</sub>
+5. People find this window only by pressing "?". Should the More menu also have a line for it?<br><sub>[Keyboard shortcuts in a call](sections/inside-a-call/keyboard-shortcuts.md)</sub>
+6. Should the numbers that are zero show, or only the ones that say something?<br><sub>[Group call: who has answered so far](sections/inside-a-call/who-is-being-called.md)</sub>
+7. What should the two texts be, and should the first one have an "Unmute" button?<br><sub>[Messages: you talk while muted, noisy microphone](sections/inside-a-call/talking-while-muted.md)</sub>
+8. Should these use the same dark screen as "Removed from Meeting", with their own words?<br><sub>[The meeting was deleted, or you were taken off it, while you are inside](sections/inside-a-call/meeting-deleted-while-inside.md)</sub>
+9. "Call Authentication Failed" and "Could Not Enter Call Room" mean little to people. Which plain words should replace them?<br><sub>[Messages: you could not enter the call](sections/inside-a-call/could-not-enter-the-call.md)</sub>
+10. "Invalid Request", "Call Conflict" and "Request Already Processed" are technical. Which plain words should replace them?<br><sub>[Messages: an action in a call did not work](sections/inside-a-call/something-was-refused.md)</sub>
+11. Do our words fit: "Something went wrong on this screen. You are still in the call."?<br><sub>[The call screen cannot go on](sections/inside-a-call/call-screen-stopped.md)</sub>
+12. Nine lines are a long menu. Should they be in groups, with the two strong actions (remove, block) at the end?<br><sub>[Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md)</sub>
+13. Should "Remove from Meeting" and "Block from Call" ask "are you sure?" first?<br><sub>[Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md)</sub>
+14. Which short words fit the two rows for the microphone and the camera?<br><sub>[Call settings for the host, with start muted](sections/inside-a-call/meeting-settings.md)</sub>
+15. Which words stand in place of the box, once for "hosts" and once for "nobody"?<br><sub>[Chat in a call: the states Figma does not show](sections/inside-a-call/chat-in-a-call.md)</sub>
+16. Which short words for: the answer is no, nobody answered in time, and someone else has already asked?<br><sub>[Take over a screen share](sections/inside-a-call/take-over-screen-share.md)</sub>
+17. How should the counts look: numbers only, or also bars?<br><sub>[Polls in a call](sections/inside-a-call/polls-in-a-call.md)</sub>
+18. How should we mark a person who has left: a word, a lighter row, or both?<br><sub>[Speaker statistics in a call](sections/inside-a-call/speaker-statistics-in-a-call.md)</sub>
+19. How should a host move a person by hand: drag, a menu on the person, or both? It must also work with the keyboard.<br><sub>[Breakout rooms: the host makes and runs them](sections/inside-a-call/breakout-rooms-for-the-host.md)</sub>
+20. Where should the name of the room and the time left stand in the call screen?<br><sub>[Breakout rooms: for the people in them](sections/inside-a-call/breakout-rooms-for-the-people.md)</sub>
 
 ## Messages and Email
 
@@ -193,23 +197,24 @@
 6. Is the empty email page in Figma final, and is it for every folder?<br><sub>[Email: empty and loading](sections/messages-and-email/email-empty-and-loading.md)</sub>
 7. Should the text change when several mails are moved or deleted, for example with a number?<br><sub>[Email: short messages after an action](sections/messages-and-email/email-success-messages.md)</sub>
 8. Which 8 colours fit the ICE style?<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
-9. We plan to put the signature in Email. Where on the Email page should a person open it?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
-10. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
-11. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-12. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-13. What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-14. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
-15. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
-16. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
-17. What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?<br><sub>[Messages: sending files](sections/messages-and-email/sending-files.md)</sub>
-18. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
-19. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
-20. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-21. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-22. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
-23. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
-24. Which reasons should the list have? Our idea: unwanted messages, rude or threatening, pretends to be someone else, something else. A short list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
-25. Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group? *(after launch)*<br><sub>[Messages: ticks for sent, delivered and read](sections/messages-and-email/message-ticks.md)</sub>
+9. A row in the list shows 2 labels and then "+3". Is 2 the right number? More labels say more. Fewer leave room for the subject.<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
+10. We plan to put the signature in Email. Where on the Email page should a person open it?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
+11. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
+12. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+13. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+14. What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+15. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
+16. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
+17. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
+18. What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?<br><sub>[Messages: sending files](sections/messages-and-email/sending-files.md)</sub>
+19. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
+20. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
+21. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+22. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+23. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
+24. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
+25. Do the five reasons fit? A shorter list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
+26. Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group? *(after launch)*<br><sub>[Messages: ticks for sent, delivered and read](sections/messages-and-email/message-ticks.md)</sub>
 
 ## Groups, Management Info and Collaboration shell
 
