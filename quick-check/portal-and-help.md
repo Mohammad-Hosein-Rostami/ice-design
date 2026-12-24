@@ -259,7 +259,9 @@ Three small parts around the contact card on My Hub: a side panel to choose a pr
 
 - Should the choose-a-picture panel stay? If not, it needs no frame.
 
-*Built. The picture is still to come.*
+**The Settings tab of the contact card: how the person wants to be contacted.** (computer)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
 
 <sub>[Rules and Figma links](../sections/portal-and-help/avatar-and-card-extras.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading&part=ICE-01.22.15%20Choose%20a%20picture%2C%20card%20permissions%20and%20card%20loading)</sub>
 

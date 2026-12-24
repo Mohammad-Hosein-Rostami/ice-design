@@ -17,7 +17,7 @@
 | [Card holder: a sharing change was not saved](card-permission-save-error.md) | Please draw | Not built yet | yes |  |
 | [Contacts pages and windows on a phone](contacts-windows-on-phones.md) | Please draw | Not built yet | yes |  |
 | [Contacts notifications panel](contacts-notifications.md) | Please redesign | Built with our own simple design | yes |  |
-| [ICE Contacts: organisation filters](contacts-organisation-filters.md) | Please redesign | Built with our own simple design | yes |  |
+| [ICE Contacts: organisation filters](contacts-organisation-filters.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Add a card: errors in the form](add-card-errors.md) | Please redesign | Built with our own simple design | yes |  |
 | [Card picture: upload, crop and remove](card-picture.md) | Please choose | Built with our own simple design | yes | 1 |
 | [My Card: loading](my-card-loading.md) | Please check and approve | Built with our own simple design | yes |  |

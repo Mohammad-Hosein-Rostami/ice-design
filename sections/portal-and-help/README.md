@@ -18,7 +18,7 @@
 | [Outline for people who use the keyboard](keyboard-focus.md) | Please check and approve | Built with our own simple design | yes | 4 |
 | [Zones & Modules page](zones-and-modules.md) | Please redesign | Built with our own simple design | yes |  |
 | [AYA, the ICE helper](aya-panel.md) | Please redesign | Built with our own simple design | yes | 8 |
-| [Choose a picture, card permissions and card loading](avatar-and-card-extras.md) | Please redesign | Built with our own simple design | yes |  |
+| [Choose a picture, card permissions and card loading](avatar-and-card-extras.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [My Hub welcome page](my-hub-welcome.md) | Please choose | Waits for a decision | yes | 3 |
 | [Welcome tours: small boxes that explain a page](welcome-tours.md) | Please draw | Not built yet | yes |  |
 | [Terms and Privacy page](legal-page.md) | Please check and approve | Built with our own simple design | yes | 2 |

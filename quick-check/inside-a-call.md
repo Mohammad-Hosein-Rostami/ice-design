@@ -23,7 +23,9 @@ You press "Decline Call" on an incoming call. A small question asks if you are s
 
 - Is this question needed, or should one press on "Decline Call" be enough? A question protects from a wrong press. One press is quicker.
 
-*Built. The picture is still to come.*
+**The question before a call is declined, inside the small call window.** (computer)
+
+<img src="../pictures/inside-a-call/decline-question-in-the-small-window.png" alt="The question before a call is declined, inside the small call window.">
 
 <sub>[Rules and Figma links](../sections/inside-a-call/decline-question.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Decline%20a%20call%3A%20are%20you%20sure%3F&part=Decline%20a%20call%3A%20are%20you%20sure%3F)</sub>
 

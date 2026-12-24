@@ -12,7 +12,7 @@ what we designed ourselves, what we will design next, and everything we want to 
 | 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->220<!-- /n --> |
 | 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->222<!-- /n --> |
 | 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->308<!-- /n --> |
-| 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->378<!-- /n --> |
+| 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->388<!-- /n --> |
 
 Little time? Do 1 and 2: they unblock the most.
 
@@ -37,12 +37,12 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 |---|---|---|---|---|
 | [Shared pieces: one look for every small thing](sections/shared-pieces/README.md) | 14 | 14 | 14 | 11 |
 | [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 21 | 17 | 12 |
-| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 30 |
-| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 23 | 15 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 39 | 39 | 34 | 31 |
+| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 23 | 16 |
 | [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 50 | 50 | 43 | 3 |
-| [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 8 |
+| [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 9 |
 | [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 26 |
-| [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 7 |
+| [Inside a call](sections/inside-a-call/README.md) | 53 | 53 | 48 | 9 |
 | [Messages and Email](sections/messages-and-email/README.md) | 44 | 44 | 40 | 6 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 0 |
 | [ICE Cloud, Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 39 | 39 | 25 | 1 |
@@ -50,7 +50,7 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 | [Phone apps](sections/phone-apps/README.md) | 41 | 41 | 0 | 1 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 34 | 34 | 28 | 3 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 28 | 28 | 19 | 0 |
-| **All** | **530** | **530** | **415** | **125** |
+| **All** | **530** | **530** | **415** | **130** |
 <!-- /table -->
 
 ## Working with your AI

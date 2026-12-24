@@ -41,7 +41,23 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 - [The host's bar about waiting people, with "Admit All"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=22101-411786)
 - [Participants, invite and add, on a phone](https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=22762-150037)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The people list for the host: tabs, who waits, who is in the call, who was invited.** (computer)
+
+<img src="../../pictures/inside-a-call/people-list-for-the-host.png" alt="The people list for the host: tabs, who waits, who is in the call, who was invited.">
+
+**The people list for a normal participant.** (computer)
+
+<img src="../../pictures/inside-a-call/people-list-for-everyone.png" alt="The people list for a normal participant.">
+
+**The list of contacts that opens while you type a name.** (computer)
+
+<img src="../../pictures/inside-a-call/people-list-add-members.png" alt="The list of contacts that opens while you type a name.">
+
+**The people list on a phone.** (phone)
+
+<img src="../../pictures/inside-a-call/people-list-on-a-phone.png" alt="The people list on a phone." width="300">
 
 ---
 <sub>Our list number: ICE-01.53.12</sub>

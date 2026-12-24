@@ -31,7 +31,11 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 - [Filter row, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=2633-201820)
 - [Filter row with the old type filter, nearest frame](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=741-109725)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The two filters above ICE Contacts, showing everybody.** (computer)
+
+<img src="../../pictures/contacts/contacts-organisation-filters-closed.png" alt="The two filters above ICE Contacts, showing everybody.">
 
 ---
 <sub>Our list number: ICE-01.52.36</sub>

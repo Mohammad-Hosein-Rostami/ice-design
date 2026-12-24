@@ -28,7 +28,11 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Should the choose-a-picture panel stay? If not, it needs no frame.
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The Settings tab of the contact card: how the person wants to be contacted.** (computer)
+
+<img src="../../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
 
 ---
 <sub>Our list number: ICE-01.22.15</sub>

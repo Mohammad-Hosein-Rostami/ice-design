@@ -757,7 +757,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/contacts/contacts-organisation-filters-closed.png",
+     "caption": "The two filters above ICE Contacts, showing everybody.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem.",
    "size": "full"
   },

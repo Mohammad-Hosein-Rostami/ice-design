@@ -39,7 +39,11 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [The picture menu](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42531-477339)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The question before the picture is changed.** (computer)
+
+<img src="../../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
 
 ---
 <sub>Our list number: ICE-01.61.10</sub>

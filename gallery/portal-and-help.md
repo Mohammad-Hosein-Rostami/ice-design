@@ -182,6 +182,12 @@
 
 <img src="../pictures/portal-and-help/aya-panel-08-phone.png" alt="Listening, phone" width="300">
 
+## [Choose a picture, card permissions and card loading](../sections/portal-and-help/avatar-and-card-extras.md)
+
+**The Settings tab of the contact card: how the person wants to be contacted.** (computer)
+
+<img src="../pictures/portal-and-help/avatar-and-card-extras-card-permissions.png" alt="The Settings tab of the contact card: how the person wants to be contacted.">
+
 ## [My Hub welcome page](../sections/portal-and-help/my-hub-welcome.md)
 
 **Welcome page in an organisation** (computer)

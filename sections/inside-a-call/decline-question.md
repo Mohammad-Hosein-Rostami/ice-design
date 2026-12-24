@@ -30,5 +30,9 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Nearest frame, not this part itself: the incoming call card, with no question](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=15485-526120)
 - [Nearest frame, not this part itself: the question when you leave a call, for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=5427-152690)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The question before a call is declined, inside the small call window.** (computer)
+
+<img src="../../pictures/inside-a-call/decline-question-in-the-small-window.png" alt="The question before a call is declined, inside the small call window.">
 

@@ -36,7 +36,7 @@
 | [Bell: which version is current](bell-which-version.md) | Please choose | Built with our own simple design | yes |  |
 | [Phone number: the country code list](country-code-list.md) | Please check and approve | Built with our own simple design | yes | 5 |
 | [Account Settings: saved, half saved and city messages](account-settings-saved-and-city.md) | Please redesign | Built with our own simple design | yes | 3 |
-| [Profile picture: warning, done and refused file](profile-picture-messages.md) | Please redesign | Built with our own simple design | yes |  |
+| [Profile picture: warning, done and refused file](profile-picture-messages.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Account cards that are not ready yet](account-cards-not-ready.md) | Please draw | Not built yet | yes | 3 |
 | [Upgrade Plan window](upgrade-plan.md) | Please redesign | Built with our own simple design | later |  |
 | [Connections: messages of email accounts](connections-email-accounts.md) | Please redesign | Built with our own simple design | later | 2 |

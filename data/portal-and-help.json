@@ -1043,7 +1043,13 @@
    "questions": [
     "Should the choose-a-picture panel stay? If not, it needs no frame."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/portal-and-help/avatar-and-card-extras-card-permissions.png",
+     "caption": "The Settings tab of the contact card: how the person wants to be contacted.",
+     "device": "computer"
+    }
+   ],
    "note": "No frame and no picture was found. The choose-a-picture panel may be removed because it may not be used; ask before drawing it. Uploading and cropping a card picture is in the section \"ICE Contacts and Data Contacts\".",
    "size": "small",
    "kind": "detail"

@@ -26,6 +26,12 @@
 
 <img src="../pictures/contacts/data-contacts-list-states-04-computer.png" alt="No access as a full page: a Sponsored member who opens the page by its address">
 
+## [ICE Contacts: organisation filters](../sections/contacts/contacts-organisation-filters.md)
+
+**The two filters above ICE Contacts, showing everybody.** (computer)
+
+<img src="../pictures/contacts/contacts-organisation-filters-closed.png" alt="The two filters above ICE Contacts, showing everybody.">
+
 ## [Card picture: upload, crop and remove](../sections/contacts/card-picture.md)
 
 **Card form with initials and only the upload button** (computer)

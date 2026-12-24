@@ -1863,7 +1863,13 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/profile-picture-messages-confirm.png",
+     "caption": "The question before the picture is changed.",
+     "device": "computer"
+    }
+   ],
    "note": "The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why.",
    "size": "small",
    "kind": "message"

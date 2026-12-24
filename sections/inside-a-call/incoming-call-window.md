@@ -8,7 +8,7 @@ When someone calls you, a small separate window opens at the bottom right of you
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Incoming%20call%20in%20its%20own%20small%20window&part=ICE-01.22.02.09%20Incoming%20call%20in%20its%20own%20small%20window)
 
-> The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts. More pictures of this part are coming.
+> The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts.
 
 ## Screens and states to draw
 
@@ -44,6 +44,14 @@ When someone calls you, a small separate window opens at the bottom right of you
 **An incoming call when the browser does not allow a separate window: the card shows inside the page, with "is calling you", "Accept with video", "Accept with audio" and "Decline Call" (phone browser, October build).** (phone)
 
 <img src="../../pictures/inside-a-call/incoming-call-window-01-phone.png" alt="An incoming call when the browser does not allow a separate window: the card shows inside the page, with 'is calling you', 'Accept with video', 'Accept with audio' and 'Decline Call' (phone browser, October build)." width="300">
+
+**The small window of an incoming call, with the caller and the three answers.** (computer)
+
+<img src="../../pictures/inside-a-call/incoming-call-window-ringing.png" alt="The small window of an incoming call, with the caller and the three answers.">
+
+**A caller with no picture and a very long name.** (computer)
+
+<img src="../../pictures/inside-a-call/incoming-call-window-long-name-no-picture.png" alt="A caller with no picture and a very long name.">
 
 ---
 <sub>Our list number: ICE-01.22.02.09, ICE-01.53.06</sub>

@@ -123,7 +123,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Data Contacts: filter panel](sections/contacts/data-contacts-filters.md) | Please redesign | Built with our own simple design |  |
 | [Contacts pages and windows on a phone](sections/contacts/contacts-windows-on-phones.md) | Please draw | Not built yet |  |
 | [Contacts notifications panel](sections/contacts/contacts-notifications.md) | Please redesign | Built with our own simple design |  |
-| [ICE Contacts: organisation filters](sections/contacts/contacts-organisation-filters.md) | Please redesign | Built with our own simple design |  |
+| [ICE Contacts: organisation filters](sections/contacts/contacts-organisation-filters.md) | Please redesign | Built with our own simple design | 1 |
 | [Card picture: upload, crop and remove](sections/contacts/card-picture.md) | Please choose | Built with our own simple design | 1 |
 | [Add a card by hand](sections/contacts/add-card-by-hand.md) | Please choose | Waits for a decision | 1 |
 | [Card requests I sent](sections/contacts/sent-card-requests.md) | Please redesign | Built with our own simple design |  |
@@ -166,7 +166,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [Incoming call in its own small window](sections/inside-a-call/incoming-call-window.md) | Please check and approve | Built with our own simple design | 1 |
+| [Incoming call in its own small window](sections/inside-a-call/incoming-call-window.md) | Please check and approve | Built with our own simple design | 3 |
 | [Allow call windows: the pop-up permission step](sections/inside-a-call/allow-call-windows.md) | Please redesign | Built with our own simple design | 1 |
 | [Minimized call in its own small window](sections/inside-a-call/minimized-call.md) | Please check and approve | Built with our own simple design | 1 |
 | [Change the layout of a call](sections/inside-a-call/call-layouts.md) | Please redesign | Built with our own simple design |  |
@@ -178,7 +178,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [The place and look of notices during a call](sections/inside-a-call/place-for-notices.md) | Please redesign | Built with our own simple design |  |
 | [Ask someone to unmute](sections/inside-a-call/ask-to-unmute.md) | Please draw | Not built yet |  |
 | [You cannot be in this call: removed, blocked, ended](sections/inside-a-call/removed-from-call.md) | Please redesign | Built with our own simple design | 2 |
-| [People list in a call](sections/inside-a-call/people-list.md) | Please redesign | Built with our own simple design |  |
+| [People list in a call](sections/inside-a-call/people-list.md) | Please redesign | Built with our own simple design | 4 |
 | [Menu on a person in the people list](sections/inside-a-call/menu-on-a-person.md) | Please redesign | Built with our own simple design |  |
 | [Block a person from a call](sections/inside-a-call/block-a-person.md) | Please redesign | Built with our own simple design |  |
 | [Call settings for the host, with start muted](sections/inside-a-call/meeting-settings.md) | Please draw | Not built yet |  |

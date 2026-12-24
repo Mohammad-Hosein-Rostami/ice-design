@@ -4,8 +4,8 @@
 
 | Part | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|
-| [Incoming call in its own small window](incoming-call-window.md) | Please check and approve | Built with our own simple design | yes | 1 |
-| [Decline a call: are you sure?](decline-question.md) | Please redesign | Built with our own simple design | yes |  |
+| [Incoming call in its own small window](incoming-call-window.md) | Please check and approve | Built with our own simple design | yes | 3 |
+| [Decline a call: are you sure?](decline-question.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Allow call windows: the pop-up permission step](allow-call-windows.md) | Please redesign | Built with our own simple design | yes | 1 |
 | [Minimized call in its own small window](minimized-call.md) | Please check and approve | Built with our own simple design | yes | 1 |
 | [The call goes on in another tab](call-in-another-tab.md) | Please redesign | Built with our own simple design | yes |  |
@@ -37,7 +37,7 @@
 | [You cannot be in this call: removed, blocked, ended](removed-from-call.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Messages: you could not enter the call](could-not-enter-the-call.md) | Please redesign | Built with our own simple design | yes |  |
 | [Messages: an action in a call did not work](something-was-refused.md) | Please redesign | Built with our own simple design | yes |  |
-| [People list in a call](people-list.md) | Please redesign | Built with our own simple design | yes |  |
+| [People list in a call](people-list.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Menu on a person in the people list](menu-on-a-person.md) | Please redesign | Built with our own simple design | yes |  |
 | [Messages after a host's action](messages-after-host-actions.md) | Please redesign | Built with our own simple design | yes |  |
 | [Block a person from a call](block-a-person.md) | Please redesign | Built with our own simple design | yes |  |

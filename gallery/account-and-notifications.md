@@ -400,6 +400,12 @@
 
 <img src="../pictures/account-and-notifications/account-settings-saved-and-city-03-computer.png" alt="A city without a country">
 
+## [Profile picture: warning, done and refused file](../sections/account-and-notifications/profile-picture-messages.md)
+
+**The question before the picture is changed.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
+
 ## [Account cards that are not ready yet](../sections/account-and-notifications/account-cards-not-ready.md)
 
 **Billings and Plans today** (computer)

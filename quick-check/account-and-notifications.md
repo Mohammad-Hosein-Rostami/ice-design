@@ -125,7 +125,9 @@ Changing or removing the profile picture first shows a warning, because the pict
 - Error: "There is no profile picture to remove"
 - The warning on a phone
 
-*Built. The picture is still to come.*
+**The question before the picture is changed.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/profile-picture-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Profile%20picture%3A%20warning%2C%20done%20and%20refused%20file&part=ICE-01.61.10%20Profile%20picture%3A%20warning%2C%20done%20and%20refused%20file)</sub>
 

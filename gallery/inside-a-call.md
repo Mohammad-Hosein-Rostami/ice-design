@@ -8,6 +8,20 @@
 
 <img src="../pictures/inside-a-call/incoming-call-window-01-phone.png" alt="An incoming call when the browser does not allow a separate window: the card shows inside the page, with 'is calling you', 'Accept with video', 'Accept with audio' and 'Decline Call' (phone browser, October build)." width="300">
 
+**The small window of an incoming call, with the caller and the three answers.** (computer)
+
+<img src="../pictures/inside-a-call/incoming-call-window-ringing.png" alt="The small window of an incoming call, with the caller and the three answers.">
+
+**A caller with no picture and a very long name.** (computer)
+
+<img src="../pictures/inside-a-call/incoming-call-window-long-name-no-picture.png" alt="A caller with no picture and a very long name.">
+
+## [Decline a call: are you sure?](../sections/inside-a-call/decline-question.md)
+
+**The question before a call is declined, inside the small call window.** (computer)
+
+<img src="../pictures/inside-a-call/decline-question-in-the-small-window.png" alt="The question before a call is declined, inside the small call window.">
+
 ## [Allow call windows: the pop-up permission step](../sections/inside-a-call/allow-call-windows.md)
 
 **The step that asks for call windows, blocked by the browser: "Pop-ups are blocked for this site" in red, how to allow them, and "Check again" (phone browser, October build).** (phone)
@@ -29,6 +43,24 @@
 **The dark full screen "You Cannot Join" on a phone: "A host blocked you from joining this call." with "Return to ICE Calls" (October build).** (phone)
 
 <img src="../pictures/inside-a-call/removed-from-call-02-phone.png" alt="The dark full screen 'You Cannot Join' on a phone: 'A host blocked you from joining this call.' with 'Return to ICE Calls' (October build)." width="300">
+
+## [People list in a call](../sections/inside-a-call/people-list.md)
+
+**The people list for the host: tabs, who waits, who is in the call, who was invited.** (computer)
+
+<img src="../pictures/inside-a-call/people-list-for-the-host.png" alt="The people list for the host: tabs, who waits, who is in the call, who was invited.">
+
+**The people list for a normal participant.** (computer)
+
+<img src="../pictures/inside-a-call/people-list-for-everyone.png" alt="The people list for a normal participant.">
+
+**The list of contacts that opens while you type a name.** (computer)
+
+<img src="../pictures/inside-a-call/people-list-add-members.png" alt="The list of contacts that opens while you type a name.">
+
+**The people list on a phone.** (phone)
+
+<img src="../pictures/inside-a-call/people-list-on-a-phone.png" alt="The people list on a phone." width="300">
 
 ## [Settings: call sounds, do not disturb, call alerts](../sections/inside-a-call/call-sounds-and-alerts-settings.md)
 
