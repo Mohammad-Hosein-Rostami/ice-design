@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
-**🟠 Not from Figma: planned by us**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please draw** · Not built yet · Needed for launch
 
@@ -16,7 +16,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 
 ## Texts and states to check
 
-- Drafts list with a Delete action on one row
+- Drafts list with Delete in the three-dot menu at the top of the list, as you drew it
 - Several drafts selected, with Delete
 - The question before deleting, for one draft and for several
 - The short message (toast) after
@@ -27,7 +27,7 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - A draft can be deleted from the list, without opening it.
 - A deleted draft is gone for good. It does not go to the Deleted folder.
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
 - [Drafts folder](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21906-396572)
 - [Dialog, nearest frame for the look](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-407401)
@@ -35,6 +35,8 @@ Small: small windows that ask something. It is also on the [quick check page](..
 - [Similar question: Move to Inbox](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21891-400257)
 - [Written email flows](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=31638-529906)
 - [Nearest question: "Are You sure You want to Delete this Email?" with Cancel and Delete](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-580133)
+- [Menu of the Draft folder: Mark as Read, Mark as Unread, Delete](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24564-454538)
+- [Question "Are you sure you want to Delete this Email?"](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19824-418457)
 
 *Not built yet, so there is no picture.*
 

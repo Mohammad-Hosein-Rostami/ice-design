@@ -11,11 +11,11 @@
    "title": "Email: search field",
    "what": "ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.",
    "state": "built",
-   "origin": "none",
-   "need": "choose",
+   "origin": "partly",
+   "need": "draw",
    "launch": true,
    "draw": [
-    "Search field empty, with \"Search mail\" in it",
+    "The search field in use: your page draws it empty, with \"Search\" in it",
     "Search field with text, and a way to clear it",
     "Search results",
     "Search finds nothing: \"No conversations match these filters\"",
@@ -29,7 +29,7 @@
    ],
    "figma": [
     {
-     "label": "Email page, nearest frame. It has no search",
+     "label": "Email page with the \"Search\" field, top right",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750"
     },
     {
@@ -37,9 +37,7 @@
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=42628-504691"
     }
    ],
-   "questions": [
-    "Keep the search field, or drop it? Keeping it needs a place in your design. Dropping it follows Figma, but people can then only scroll to find an old mail."
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/messages-and-email/email-search-01-computer.png",
@@ -52,7 +50,7 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam.",
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. Correction: we wrote that your page has no search. It has one, top right; what is missing is the field in use and its results.",
    "size": "small",
    "kind": "detail"
   },
@@ -62,7 +60,7 @@
    "title": "Email: \"Flagged only\" box",
    "what": "In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.",
    "state": "built",
-   "origin": "none",
+   "origin": "partly",
    "need": "choose",
    "launch": true,
    "draw": [
@@ -70,14 +68,14 @@
     "The folder entry for flagged mails",
     "No flagged mails",
     "The box next to the sort icon and its menu (All, Unread, Read)",
-    "Planned: the word \"Starred\" and your star in place of \"Flagged\": \"Starred\", \"Starred only\", \"Star\", \"Remove Star\""
+    "Planned: the flag on each row of the list, outline or filled blue as you drew it; a press flags that mail"
    ],
    "rules": [
     "No short message (toast) shows after a mail is flagged."
    ],
    "figma": [
     {
-     "label": "Flagged mails in Figma, called Starred",
+     "label": "Flagged mails",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198"
     },
     {
@@ -87,11 +85,15 @@
     {
      "label": "Sort icon with All, Unread and Read",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19822-406618"
+    },
+    {
+     "label": "The list with the flag on each row",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-445105"
     }
    ],
    "questions": [
     "Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.",
-    "Is the name Flagged or Starred? Figma uses both. One name should show everywhere."
+    "We use the name Flagged with your flag, because all your email pages show it. Your headings on the canvas say \"Starred\", and so does one message on your toast sheet. Is Flagged right?"
    ],
    "pictures": [
     {
@@ -255,7 +257,7 @@
     "The same inside a long conversation",
     "Or, if they stay: \"Previous\", \"Next\" and the page number, such as \"2 / 7\"",
     "\"Select this page\" at the top of the list",
-    "Planned, with scrolling: the box \"Select all loaded\" at the top of the list, in place of \"Select this page\"",
+    "Planned, with scrolling: your \"Select All\" and \"Unselect All\" at the top of the list, in place of \"Select this page\"",
     "Planned: more than 100 mails chosen and only some could be changed: a message says that some are done. No words yet",
     "The list of drafts, which scrolls in the same way"
    ],
@@ -277,6 +279,10 @@
     {
      "label": "Mail list while it loads",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922"
+    },
+    {
+     "label": "Select All and Unselect All",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19699-447188"
     }
    ],
    "questions": [
@@ -371,6 +377,56 @@
    "kind": "question"
   },
   {
+   "id": "ICE-01.54.04.02",
+   "slug": "email-questions-for-several",
+   "title": "Email: questions for several mails",
+   "what": "In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours.",
+   "state": "not-built",
+   "origin": "partly",
+   "need": "approve",
+   "launch": true,
+   "draw": [
+    "Planned: \"Are You sure You want to Move these Emails to Spam?\"",
+    "Planned: \"Are You sure You want to Move these emails to Inbox?\"",
+    "Planned: \"Are You sure You want to Delete these Emails?\"",
+    "Planned: \"Are You sure You want to Delete these emails Permanently?\"",
+    "Planned: the same question to Inbox when mails come back from the Deleted folder; you drew it from Spam only",
+    "Planned: \"Flag\" and \"Remove Flag\" in the three-dot menu of the list, after your entries"
+   ],
+   "rules": [
+    "Your words are used for one mail, with the button \"Move to Spam\", \"Move to Inbox\" or \"Delete\", and \"Cancel\".",
+    "The question does not close while the mails are being moved or deleted."
+   ],
+   "figma": [
+    {
+     "label": "Move to Spam",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21886-398355"
+    },
+    {
+     "label": "Move to Inbox",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21891-400257"
+    },
+    {
+     "label": "Delete",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19824-418457"
+    },
+    {
+     "label": "Delete permanently",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21929-407401"
+    },
+    {
+     "label": "The three-dot menu of the Inbox",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24560-461014"
+    }
+   ],
+   "questions": [
+    "Should the question before deleting permanently also say that it cannot be undone? Your words do not say it."
+   ],
+   "note": "Today only the two deletes ask first, with other words; moving a mail happens at once.",
+   "size": "small",
+   "kind": "question"
+  },
+  {
    "id": "ICE-01.54.21",
    "also": [
     "ICE-01.54.04"
@@ -379,11 +435,11 @@
    "title": "Email: delete a draft",
    "what": "In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.",
    "state": "not-built",
-   "origin": "none",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
-    "Drafts list with a Delete action on one row",
+    "Drafts list with Delete in the three-dot menu at the top of the list, as you drew it",
     "Several drafts selected, with Delete",
     "The question before deleting, for one draft and for several",
     "The short message (toast) after",
@@ -417,6 +473,14 @@
     {
      "label": "Nearest question: \"Are You sure You want to Delete this Email?\" with Cancel and Delete",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19736-580133"
+    },
+    {
+     "label": "Menu of the Draft folder: Mark as Read, Mark as Unread, Delete",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24564-454538"
+    },
+    {
+     "label": "Question \"Are you sure you want to Delete this Email?\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19824-418457"
     }
    ],
    "questions": [],
@@ -494,17 +558,11 @@
    ],
    "figma": [
     {
-     "label": "Empty email page",
-     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476117"
-    },
-    {
      "label": "Mail list while it loads",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922"
     }
    ],
-   "questions": [
-    "Is the empty email page in Figma final, and is it for every folder?"
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/messages-and-email/email-empty-and-loading-01-computer.png",
@@ -532,7 +590,7 @@
      "device": "computer"
     }
    ],
-   "note": "",
+   "note": "Correction: the page we called \"empty email page\" is a full one. We found no drawing of an empty folder.",
    "size": "small",
    "kind": "state",
    "also": [
@@ -848,13 +906,13 @@
    "id": "ICE-01.54.24",
    "slug": "email-connect-outside-mailbox",
    "title": "Email: connect a Gmail or Outlook mailbox",
-   "what": "A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE Email. The phone app has frames for this. The website has none.",
+   "what": "A person connects an existing Gmail or Outlook mailbox to ICE and uses it in ICE Email. Figma has the first page and the account menu for the website, and more frames for the phone app. The steps in between are missing.",
    "state": "not-built",
-   "origin": "none",
+   "origin": "partly",
    "need": "draw",
    "launch": true,
    "draw": [
-    "No outside mailbox connected yet",
+    "No outside mailbox connected yet: drawn, \"Integrate Email Account\"",
     "Choose Gmail or Outlook",
     "Going to the sign-in page of Google or Microsoft",
     "Back in ICE: connected",
@@ -872,6 +930,14 @@
     "The sign-in itself happens on the page of Google or Microsoft, not in ICE."
    ],
    "figma": [
+    {
+     "label": "Website: \"Integrate Email Account\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476825"
+    },
+    {
+     "label": "Website: account menu with \"All Accounts\" and \"+ Add New Email Account\"",
+     "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-411306"
+    },
     {
      "label": "Phone app: list of accounts with \"+ Add Account\"",
      "url": "https://www.figma.com/design/RfUt2E2bkp0b6T3lcjQcrd/?node-id=28939-200397"
@@ -891,7 +957,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the website are not written yet.",
+   "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the steps you have not drawn are not written yet.",
    "size": "full"
   },
   {

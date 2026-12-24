@@ -2,7 +2,7 @@
 
 [Start](../README.md) › [All quick checks](README.md)
 
-23 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
+24 small things: words, confirm windows, small states. Nothing here needs a new page design. Read, look, and tell us only what to change.
 
 ### [✅ Answer for this whole page](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Quick%20check%3A%20Messages%20and%20Email&part=Quick%20check%3A%20Messages%20and%20Email)
 
@@ -47,13 +47,34 @@ Small windows in the ICE Email writing page. They come up when a draft changed s
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-writing-dialogs.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20dialogs%20while%20writing&part=ICE-01.54.20%20Email%3A%20dialogs%20while%20writing)</sub>
 
-### 2. Email: delete a draft
+### 2. Email: questions for several mails
 
-**🟠 Not from Figma: planned by us**
+**🟡 Partly from Figma: the states listed here are ours**
+
+In ICE Email, a small question comes before mails are moved or deleted. You drew the four questions for one mail. The words for several mails are ours.
+
+- Planned: "Are You sure You want to Move these Emails to Spam?"
+- Planned: "Are You sure You want to Move these emails to Inbox?"
+- Planned: "Are You sure You want to Delete these Emails?"
+- Planned: "Are You sure You want to Delete these emails Permanently?"
+- Planned: the same question to Inbox when mails come back from the Deleted folder; you drew it from Spam only
+- Planned: "Flag" and "Remove Flag" in the three-dot menu of the list, after your entries
+
+**We ask you:**
+
+- Should the question before deleting permanently also say that it cannot be undone? Your words do not say it.
+
+*Not built yet, so there is no picture.*
+
+<sub>[Rules and Figma links](../sections/messages-and-email/email-questions-for-several.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20questions%20for%20several%20mails&part=ICE-01.54.04.02%20Email%3A%20questions%20for%20several%20mails)</sub>
+
+### 3. Email: delete a draft
+
+**🟡 Partly from Figma: the states listed here are ours**
 
 In ICE Email, a person deletes one or more drafts from the Drafts list. A small question comes first.
 
-- Drafts list with a Delete action on one row
+- Drafts list with Delete in the three-dot menu at the top of the list, as you drew it
 - Several drafts selected, with Delete
 - The question before deleting, for one draft and for several
 - The short message (toast) after
@@ -67,7 +88,7 @@ In ICE Email, a person deletes one or more drafts from the Drafts list. A small 
 
 Only words: a message, a line under a field, a bell row or an email. Check the wording.
 
-### 3. Email: notice in the Deleted folder
+### 4. Email: notice in the Deleted folder
 
 **🟠 Not from Figma: our own design**
 
@@ -92,7 +113,7 @@ A notice at the top of the Deleted folder in ICE Email. It tells people how long
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-deleted-notice.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20notice%20in%20the%20Deleted%20folder&part=ICE-01.54.17%20Email%3A%20notice%20in%20the%20Deleted%20folder)</sub>
 
-### 4. Email: error messages
+### 5. Email: error messages
 
 **🟠 Not from Figma: our own design**
 
@@ -132,7 +153,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)</sub>
 
-### 5. Email: short messages after an action
+### 6. Email: short messages after an action
 
 **🟠 Not from Figma: our own design**
 
@@ -170,7 +191,7 @@ A short message (toast) in ICE Email that says an action worked.
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-success-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20short%20messages%20after%20an%20action&part=ICE-01.54.14%20Email%3A%20short%20messages%20after%20an%20action)</sub>
 
-### 6. Email: not allowed, or plan limit reached
+### 7. Email: not allowed, or plan limit reached
 
 **🟠 Not from Figma: our own design**
 
@@ -204,7 +225,7 @@ What people see in ICE Email when their role does not allow something, or when t
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-no-permission-or-plan-limit.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=ICE-01.54.07%20Email%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)</sub>
 
-### 7. Messages: error messages
+### 8. Messages: error messages
 
 **🟠 Not from Figma: our own design**
 
@@ -248,7 +269,7 @@ What people see in the ICE chat when something goes wrong. A red bar comes above
 
 <sub>[Rules and Figma links](../sections/messages-and-email/messages-errors.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20error%20messages&part=ICE-01.55.22%20Messages%3A%20error%20messages)</sub>
 
-### 8. Messages: not allowed, or plan limit reached
+### 9. Messages: not allowed, or plan limit reached
 
 **🟠 Not from Figma: our own design**
 
@@ -277,7 +298,7 @@ What people see in the ICE chat when their role or their organisation's plan doe
 
 <sub>[Rules and Figma links](../sections/messages-and-email/messages-no-permission-or-plan-limit.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached&part=CHAT-NEW-02%20Messages%3A%20not%20allowed%2C%20or%20plan%20limit%20reached)</sub>
 
-### 9. Messages: undo send, the missing states
+### 10. Messages: undo send, the missing states
 
 **🟡 Partly from Figma: the states listed here are ours**
 
@@ -290,7 +311,7 @@ For 2 minutes after sending, a person can take an ICE chat message back. The und
 
 <sub>[Rules and Figma links](../sections/messages-and-email/undo-send.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20undo%20send%2C%20the%20missing%20states&part=ICE-01.55.09.02%20Messages%3A%20undo%20send%2C%20the%20missing%20states)</sub>
 
-### 10. Messages: warnings while making a new group
+### 11. Messages: warnings while making a new group
 
 **🟠 Not from Figma: our own design**
 
@@ -316,7 +337,7 @@ Making a new chat group in ICE takes two steps: pick people, then give it a name
 
 <sub>[Rules and Figma links](../sections/messages-and-email/new-group-warnings.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20warnings%20while%20making%20a%20new%20group&part=ICE-01.55.24%20Messages%3A%20warnings%20while%20making%20a%20new%20group)</sub>
 
-### 11. Messages: lines that ICE writes in a group chat
+### 12. Messages: lines that ICE writes in a group chat
 
 **🟡 Partly from Figma: the states listed here are ours**
 
@@ -332,7 +353,7 @@ A small grey line in the middle of a group chat that says what happened. Figma h
 
 <sub>[Rules and Figma links](../sections/messages-and-email/system-lines-in-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat&part=CHAT-NEW-07%20Messages%3A%20lines%20that%20ICE%20writes%20in%20a%20group%20chat)</sub>
 
-### 12. Old chat that can only be read
+### 13. Old chat that can only be read
 
 **🟠 Not from Figma: planned by us**
 
@@ -347,7 +368,7 @@ When someone leaves an organisation, some of their old chats stay readable but t
 
 <sub>[Rules and Figma links](../sections/messages-and-email/read-only-chat.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Old%20chat%20that%20can%20only%20be%20read&part=ICE-01.60.11.01%20Old%20chat%20that%20can%20only%20be%20read)</sub>
 
-### 13. Turn off marketing messages
+### 14. Turn off marketing messages
 
 **🟡 Partly from Figma: the states listed here are ours**
 
@@ -364,7 +385,7 @@ A setting where a person says they do not want marketing messages. People who ch
 
 A short text and maybe a small picture, inside a page that is already designed.
 
-### 14. Email: empty and loading
+### 15. Email: empty and loading
 
 **🟠 Not from Figma: our own design**
 
@@ -379,10 +400,6 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 - Open mail while it loads
 - Planned, empty folder: "No emails here yet"
 - Planned: five grey rows while the folders load
-
-**We ask you:**
-
-- Is the empty email page in Figma final, and is it for every folder?
 
 **ICE Email with no mail chosen yet: the list of mails, and on the right side "Select a conversation to read its messages".** (computer)
 
@@ -406,7 +423,7 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-empty-and-loading.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)</sub>
 
-### 15. Text editor: error, grey and narrow
+### 16. Text editor: error, grey and narrow
 
 **🟡 Partly from Figma: the states listed here are ours**
 
@@ -435,7 +452,7 @@ The box where a person writes an ICE Email, with buttons for bold, italic, under
 
 <sub>[Rules and Figma links](../sections/messages-and-email/text-editor-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Text%20editor%3A%20error%2C%20grey%20and%20narrow&part=EMAIL-NEW-01%20Text%20editor%3A%20error%2C%20grey%20and%20narrow)</sub>
 
-### 16. File upload box: refused files and loading
+### 17. File upload box: refused files and loading
 
 **🟠 Not from Figma: our own design**
 
@@ -467,7 +484,7 @@ A box where people drop or choose files. It is used for the picture of a new cha
 
 <sub>[Rules and Figma links](../sections/messages-and-email/file-uploader-states.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=File%20upload%20box%3A%20refused%20files%20and%20loading&part=CHAT-NEW-01%20File%20upload%20box%3A%20refused%20files%20and%20loading)</sub>
 
-### 17. Messages: lists of people, empty and loading
+### 18. Messages: lists of people, empty and loading
 
 **🟠 Not from Figma: our own design**
 
@@ -505,22 +522,18 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 
 One button, chip, row or label on a page that is already designed.
 
-### 18. Email: search field
+### 19. Email: search field
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 ICE Email is the mail page inside ICE. A search field above the mail list finds mails by their subject or text.
 
-- Search field empty, with "Search mail" in it
+- The search field in use: your page draws it empty, with "Search" in it
 - Search field with text, and a way to clear it
 - Search results
 - Search finds nothing: "No conversations match these filters"
 - Search used together with read status or flagged mails
 - The field on a phone
-
-**We ask you:**
-
-- Keep the search field, or drop it? Keeping it needs a place in your design. Dropping it follows Figma, but people can then only scroll to find an old mail.
 
 **Search field at the top of the mail list** (computer)
 
@@ -532,9 +545,9 @@ ICE Email is the mail page inside ICE. A search field above the mail list finds 
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-search.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20search%20field&part=ICE-01.54.15%20Email%3A%20search%20field)</sub>
 
-### 19. Email: "Flagged only" box
+### 20. Email: "Flagged only" box
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 In ICE Email, a person can flag important mails. This box above the list shows only those mails. The folder list has a Flagged entry that does the same.
 
@@ -542,12 +555,12 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 - The folder entry for flagged mails
 - No flagged mails
 - The box next to the sort icon and its menu (All, Unread, Read)
-- Planned: the word "Starred" and your star in place of "Flagged": "Starred", "Starred only", "Star", "Remove Star"
+- Planned: the flag on each row of the list, outline or filled blue as you drew it; a press flags that mail
 
 **We ask you:**
 
 - Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.
-- Is the name Flagged or Starred? Figma uses both. One name should show everywhere.
+- We use the name Flagged with your flag, because all your email pages show it. Your headings on the canvas say "Starred", and so does one message on your toast sheet. Is Flagged right?
 
 **"Flagged only" box, and Flagged in the folder list** (computer)
 
@@ -559,7 +572,7 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 <sub>[Rules and Figma links](../sections/messages-and-email/email-flagged-only.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20%22Flagged%20only%22%20box&part=ICE-01.54.16%20Email%3A%20%22Flagged%20only%22%20box)</sub>
 
-### 20. Messages: empty row in Contact Info
+### 21. Messages: empty row in Contact Info
 
 **🟡 Partly from Figma: the states listed here are ours**
 
@@ -582,7 +595,7 @@ The "Contact Info" drawer of an ICE chat shows a person's details. The phone num
 
 <sub>[Rules and Figma links](../sections/messages-and-email/contact-info-empty-row.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20empty%20row%20in%20Contact%20Info&part=ICE-01.55.03%20Messages%3A%20empty%20row%20in%20Contact%20Info)</sub>
 
-### 21. "Deleted user" and "Unknown person"
+### 22. "Deleted user" and "Unknown person"
 
 **🟠 Not from Figma: our own design**
 
@@ -614,7 +627,7 @@ What people see in ICE chats and emails in place of a person who closed the acco
 
 <sub>[Rules and Figma links](../sections/messages-and-email/deleted-user-and-unknown-person.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=%22Deleted%20user%22%20and%20%22Unknown%20person%22&part=CHAT-NEW-06%20%22Deleted%20user%22%20and%20%22Unknown%20person%22)</sub>
 
-### 22. Messages: pinned chats
+### 23. Messages: pinned chats
 
 **🟠 Not from Figma: planned by us**
 
@@ -628,7 +641,7 @@ A person can pin a chat so it stays at the top of the ICE chat list. Pin is hidd
 
 <sub>[Rules and Figma links](../sections/messages-and-email/pinned-chats.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20pinned%20chats&part=ICE-01.55.02%20Messages%3A%20pinned%20chats)</sub>
 
-### 23. Messages: ticks for sent, delivered and read
+### 24. Messages: ticks for sent, delivered and read
 
 **🟠 Not from Figma: planned by us**
 

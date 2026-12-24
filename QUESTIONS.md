@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-213 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+212 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -189,32 +189,31 @@
 
 [Answer the questions of this section](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Questions%3A%20Messages%20and%20Email&part=Questions%3A%20Messages%20and%20Email)
 
-1. Keep the search field, or drop it? Keeping it needs a place in your design. Dropping it follows Figma, but people can then only scroll to find an old mail.<br><sub>[Email: search field](sections/messages-and-email/email-search.md)</sub>
-2. Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.<br><sub>[Email: "Flagged only" box](sections/messages-and-email/email-flagged-only.md)</sub>
-3. Is the name Flagged or Starred? Figma uses both. One name should show everywhere.<br><sub>[Email: "Flagged only" box](sections/messages-and-email/email-flagged-only.md)</sub>
-4. Scroll, or Previous and Next? Scrolling matches Figma and Messages. Pages make it easier to return to the same place.<br><sub>[Email: moving through a long list](sections/messages-and-email/email-long-list.md)</sub>
-5. The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma.<br><sub>[Email: dialogs while writing](sections/messages-and-email/email-writing-dialogs.md)</sub>
-6. Is the empty email page in Figma final, and is it for every folder?<br><sub>[Email: empty and loading](sections/messages-and-email/email-empty-and-loading.md)</sub>
-7. Should the text change when several mails are moved or deleted, for example with a number?<br><sub>[Email: short messages after an action](sections/messages-and-email/email-success-messages.md)</sub>
-8. Which 8 colours fit the ICE style?<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
-9. A row in the list shows 2 labels and then "+3". Is 2 the right number? More labels say more. Fewer leave room for the subject.<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
-10. We plan to put the signature in Email. Where on the Email page should a person open it?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
-11. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
-12. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-13. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-14. What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
-15. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
-16. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
-17. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
-18. What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?<br><sub>[Messages: sending files](sections/messages-and-email/sending-files.md)</sub>
-19. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
-20. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
-21. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-22. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
-23. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
-24. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
-25. Do the five reasons fit? A shorter list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
-26. Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group? *(after launch)*<br><sub>[Messages: ticks for sent, delivered and read](sections/messages-and-email/message-ticks.md)</sub>
+1. Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.<br><sub>[Email: "Flagged only" box](sections/messages-and-email/email-flagged-only.md)</sub>
+2. We use the name Flagged with your flag, because all your email pages show it. Your headings on the canvas say "Starred", and so does one message on your toast sheet. Is Flagged right?<br><sub>[Email: "Flagged only" box](sections/messages-and-email/email-flagged-only.md)</sub>
+3. Scroll, or Previous and Next? Scrolling matches Figma and Messages. Pages make it easier to return to the same place.<br><sub>[Email: moving through a long list](sections/messages-and-email/email-long-list.md)</sub>
+4. The writing page has extra buttons that Figma does not have: Save, Discard and Close, with a short help text. Keep or remove them? They make the choices clear. Without them the page matches Figma.<br><sub>[Email: dialogs while writing](sections/messages-and-email/email-writing-dialogs.md)</sub>
+5. Should the question before deleting permanently also say that it cannot be undone? Your words do not say it.<br><sub>[Email: questions for several mails](sections/messages-and-email/email-questions-for-several.md)</sub>
+6. Should the text change when several mails are moved or deleted, for example with a number?<br><sub>[Email: short messages after an action](sections/messages-and-email/email-success-messages.md)</sub>
+7. Which 8 colours fit the ICE style?<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
+8. A row in the list shows 2 labels and then "+3". Is 2 the right number? More labels say more. Fewer leave room for the subject.<br><sub>[Email: labels](sections/messages-and-email/email-labels.md)</sub>
+9. We plan to put the signature in Email. Where on the Email page should a person open it?<br><sub>[Email: signature](sections/messages-and-email/email-signature.md)</sub>
+10. When a button is grey, should a short text say why?<br><sub>[Email: not allowed, or plan limit reached](sections/messages-and-email/email-no-permission-or-plan-limit.md)</sub>
+11. Is one search field right, or should the three dropdowns from your frame return (All ECOSystems, All MICROSystems, All Contacts)? One field is simpler. The dropdowns help people who have chats in many organisations.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+12. How high may the list of search results grow before it scrolls? A higher list shows more people, but covers the chat. Give a number, or say "you choose".<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+13. What scrolls in the middle column: only the chats, or also the search field above them? If the field stays in place, people can search at any time.<br><sub>[Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md)</sub>
+14. What should the two buttons in the bar say? We suggest "Try again" and "Sign in".<br><sub>[Messages: error messages](sections/messages-and-email/messages-errors.md)</sub>
+15. When a button is grey, should a short text say why?<br><sub>[Messages: not allowed, or plan limit reached](sections/messages-and-email/messages-no-permission-or-plan-limit.md)</sub>
+16. For a person without contacts, should the empty list have a button that leads to finding contacts?<br><sub>[Messages: lists of people, empty and loading](sections/messages-and-email/people-lists-empty-and-loading.md)</sub>
+17. What does a picture or a file in a chat look like when the mouse is over it? For example, do buttons to download and forward appear?<br><sub>[Messages: sending files](sections/messages-and-email/sending-files.md)</sub>
+18. Should an empty row show a text such as "Not set", or should the row be hidden?<br><sub>[Messages: empty row in Contact Info](sections/messages-and-email/contact-info-empty-row.md)</sub>
+19. We call the drawer "New Group Messages". Your frame says "Message Groups". Which name should show?<br><sub>[Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md)</sub>
+20. One tab or two? Figma has one Messages tab. We built Messages and Topics as two tabs. One tab keeps everything together. Two tabs make topics easier to find.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+21. Is a "Category" in Figma the same as a topic? If yes, we use one name. If no, please say what a category is for.<br><sub>[Groups: topics in a group chat](sections/messages-and-email/group-topics.md)</sub>
+22. Is the frame with all states of a chat row final? The caption state in it is marked as a guess.<br><sub>[Messages: video and voice in the chat list](sections/messages-and-email/chat-video-preview.md)</sub>
+23. Your note says more explanation will follow. Is anything missing from the list of states above?<br><sub>[Messages: Saved Messages](sections/messages-and-email/saved-messages.md)</sub>
+24. Do the five reasons fit? A shorter list is quicker to answer.<br><sub>[Report this person](sections/messages-and-email/report-this-person.md)</sub>
+25. Two of your notes disagree about the ticks. A: no tick when sent, one grey tick when it reached ICE, two grey ticks when it reached the other person. B: one grey tick when sent, two grey when delivered, and two green when read. We suggest B. Is it the same for announcements in a group? *(after launch)*<br><sub>[Messages: ticks for sent, delivered and read](sections/messages-and-email/message-ticks.md)</sub>
 
 ## Groups, Management Info and Collaboration shell
 

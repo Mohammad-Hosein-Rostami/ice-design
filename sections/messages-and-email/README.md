@@ -4,13 +4,14 @@
 
 | Part | Figma | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|---|
-| [Email: search field](email-search.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | yes | 2 |
-| [Email: "Flagged only" box](email-flagged-only.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | yes | 2 |
+| [Email: search field](email-search.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | yes | 2 |
+| [Email: "Flagged only" box](email-flagged-only.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 2 |
 | [Email: notice in the Deleted folder](email-deleted-notice.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Email: error messages](email-errors.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Email: moving through a long list](email-long-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Built with our own simple design | yes | 2 |
 | [Email: dialogs while writing](email-writing-dialogs.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
-| [Email: delete a draft](email-delete-draft.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
+| [Email: questions for several mails](email-questions-for-several.md) | 🟡 Partly from Figma: the states listed here are ours | Please check and approve | Not built yet | yes |  |
+| [Email: delete a draft](email-delete-draft.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
 | [Email on phones and tablets](email-on-phones.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 2 |
 | [Email: empty and loading](email-empty-and-loading.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |
 | [Email: short messages after an action](email-success-messages.md) | 🟠 Not from Figma: our own design | Please check and approve | Built with our own simple design | yes | 4 |
@@ -18,7 +19,7 @@
 | [Email: attached files](email-attachments.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Email: labels](email-labels.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Email: signature](email-signature.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Email: connect a Gmail or Outlook mailbox](email-connect-outside-mailbox.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
+| [Email: connect a Gmail or Outlook mailbox](email-connect-outside-mailbox.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
 | [Email: not allowed, or plan limit reached](email-no-permission-or-plan-limit.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Text editor: error, grey and narrow](text-editor-states.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [File upload box: refused files and loading](file-uploader-states.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |

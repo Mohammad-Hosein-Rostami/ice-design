@@ -20,7 +20,7 @@ How people reach older mails in ICE Email. Figma scrolls. Our version has Previo
 - The same inside a long conversation
 - Or, if they stay: "Previous", "Next" and the page number, such as "2 / 7"
 - "Select this page" at the top of the list
-- Planned, with scrolling: the box "Select all loaded" at the top of the list, in place of "Select this page"
+- Planned, with scrolling: your "Select All" and "Unselect All" at the top of the list, in place of "Select this page"
 - Planned: more than 100 mails chosen and only some could be changed: a message says that some are done. No words yet
 - The list of drafts, which scrolls in the same way
 
@@ -43,6 +43,7 @@ How people reach older mails in ICE Email. Figma scrolls. Our version has Previo
 
 - [Email page with a scrolling list](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-406750)
 - [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
+- [Select All and Unselect All](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19699-447188)
 
 ## What it looks like today
 

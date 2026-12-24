@@ -1,7 +1,8 @@
 # What is new
 
+- **2026-12-24**: six email parts are corrected after a look at your email pages. Your pages already have the search field, the flag on each row, "Select All", the Delete menu for drafts and the first page for connecting a mailbox. The name stays "Flagged", not "Starred"; please confirm it. One new small part: the questions for several mails.
 - **2026-12-24**: we compared more parts with your Figma pages: the toast sheet, the ten newer staff setup pages, and School. Decided: a member list file can be up to 25 MB, as on your page. Where you already drew something, the part says so now, for example the two-line phone toast and the window after a School payment. The question about the error icon is gone: it was our mistake.
-- **2026-12-24**: planned words of ours for chats and email are in their parts, please approve or change them: for example undo send, Saved Messages, the lines "[name] joined" and "[name] left" (now decided for launch), and "Starred" in email.
+- **2026-12-24**: planned words of ours for chats and email are in their parts, please approve or change them: for example undo send, Saved Messages, the lines "[name] joined" and "[name] left" (now decided for launch).
 - **2026-12-24**: 336 more pictures: groups, messages, email, setup, calls, contacts and account settings. Every website part that is built has its pictures now, except three small ones. The phone apps have no pictures yet; they come after the website.
 - **2026-12-24**: every part now says where it comes from: 🟠 not from Figma, or 🟡 partly from Figma. You can approve ours, draw your own, change some words, or say it is not needed.
 - **2026-12-24**: all our work was checked against this repo. Six parts that were missing are new, for example polls, speaker statistics and small rooms inside a call, and the staff page for closed accounts. Many parts have more states and rules, and old lines are corrected.

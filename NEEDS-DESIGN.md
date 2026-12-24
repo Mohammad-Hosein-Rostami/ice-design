@@ -209,7 +209,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Email: attached files](sections/messages-and-email/email-attachments.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Email: labels](sections/messages-and-email/email-labels.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Email: signature](sections/messages-and-email/email-signature.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
-| [Email: connect a Gmail or Outlook mailbox](sections/messages-and-email/email-connect-outside-mailbox.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
+| [Email: connect a Gmail or Outlook mailbox](sections/messages-and-email/email-connect-outside-mailbox.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
 | [Messages: search bar above the chats](sections/messages-and-email/messages-search-bar.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 1 |
 | [Messages on phones](sections/messages-and-email/messages-on-phones.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Messages: search inside one chat](sections/messages-and-email/search-in-one-chat.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 3 |

@@ -4,7 +4,7 @@
 
 ## [Email: search field](../sections/messages-and-email/email-search.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Search field at the top of the mail list** (computer)
 
@@ -16,7 +16,7 @@
 
 ## [Email: "Flagged only" box](../sections/messages-and-email/email-flagged-only.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **"Flagged only" box, and Flagged in the folder list** (computer)
 

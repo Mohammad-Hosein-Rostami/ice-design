@@ -2,7 +2,7 @@
 
 [All sections](../../README.md) › [Messages and Email](README.md)
 
-**🟠 Not from Figma: our own design**
+**🟡 Partly from Figma: the states listed here are ours**
 
 **Please choose** · Built with our own simple design · Needed for launch
 
@@ -20,7 +20,7 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 - The folder entry for flagged mails
 - No flagged mails
 - The box next to the sort icon and its menu (All, Unread, Read)
-- Planned: the word "Starred" and your star in place of "Flagged": "Starred", "Starred only", "Star", "Remove Star"
+- Planned: the flag on each row of the list, outline or filled blue as you drew it; a press flags that mail
 
 ## Rules the design must follow
 
@@ -29,13 +29,14 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 ## Questions for you
 
 - Keep the box, or only the folder entry? Both do the same job. One entry gives a calmer list.
-- Is the name Flagged or Starred? Figma uses both. One name should show everywhere.
+- We use the name Flagged with your flag, because all your email pages show it. Your headings on the canvas say "Starred", and so does one message on your toast sheet. Is Flagged right?
 
-## Nearest frames in Figma (not this part itself)
+## In Figma
 
-- [Flagged mails in Figma, called Starred](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198)
+- [Flagged mails](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=21908-400198)
 - [Flag label in Figma](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=24722-450717)
 - [Sort icon with All, Unread and Read](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19822-406618)
+- [The list with the flag on each row](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19697-445105)
 
 ## What it looks like today
 

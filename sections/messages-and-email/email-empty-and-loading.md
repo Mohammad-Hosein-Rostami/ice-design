@@ -10,6 +10,8 @@ What people see in ICE Email when a folder is empty, when no mail is open, and w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20empty%20and%20loading&part=ICE-01.54.01%20Email%3A%20empty%20and%20loading)
 
+> Correction: the page we called "empty email page" is a full one. We found no drawing of an empty folder.
+
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
 ## Texts and states to check
@@ -28,13 +30,8 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 
 - An empty folder and a search without a result need two texts. Today both say "No conversations match these filters".
 
-## Questions for you
-
-- Is the empty email page in Figma final, and is it for every folder?
-
 ## Nearest frames in Figma (not this part itself)
 
-- [Empty email page](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=40632-476117)
 - [Mail list while it loads](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19718-571922)
 
 ## What it looks like today
