@@ -8,7 +8,7 @@ In the month view a day has room for only a few items. A full day says how many 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Month%20view%3A%20a%20full%20day%20and%20an%20empty%20day&part=Month%20view%3A%20a%20full%20day%20and%20an%20empty%20day)
 
-> Figma cuts the third item off; we show "+2 more" in its place. Ships as built; the new design can come after launch.
+> Figma cuts the third item off; we show "+2 more" in its place. Ships as built; the new design can come after launch. Built today: the side list also says "No events on this day" while the calendar loads and after a failure.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

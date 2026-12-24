@@ -8,7 +8,7 @@ When someone calls you, a small separate window opens at the bottom right of you
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Incoming%20call%20in%20its%20own%20small%20window&part=ICE-01.22.02.09%20Incoming%20call%20in%20its%20own%20small%20window)
 
-> The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts.
+> The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts. Built today: no "Call Declined" message shows after a decline; the window just closes.
 
 ## Screens and states to draw
 

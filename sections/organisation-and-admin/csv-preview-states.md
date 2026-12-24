@@ -8,7 +8,7 @@ In the Upload step an admin opens a window with all uploaded people and corrects
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22&part=SETUP-NEW-04%20Preview%20CSV%3A%20empty%2C%20nothing%20found%2C%20and%20%22Discard%20your%20changes%3F%22)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the buttons of "Discard your changes?" are "No" and "Discard".
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 

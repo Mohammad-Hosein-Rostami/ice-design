@@ -8,7 +8,7 @@ When your calls cannot be loaded, the page shows a short message in the middle w
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20page%20could%20not%20load&part=ICE-01.22.02.04%20Calls%20page%20could%20not%20load)
 
-> Ships as built; the new design can come after launch.
+> Ships as built; the new design can come after launch. Built today: the message reads "Unable to connect — try again".
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

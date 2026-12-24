@@ -8,7 +8,7 @@ What the calls page shows while its lists load, when a search or filter finds no
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Calls%20lists%3A%20loading%2C%20nothing%20found%2C%20no%20calls%20yet&part=Calls%20lists%3A%20loading%2C%20nothing%20found%2C%20no%20calls%20yet)
 
-> The empty page is drawn. The spinner and the "nothing found" text are ours. Ships as built; the new design can come after launch.
+> The empty page is drawn. The spinner and the "nothing found" text are ours. Ships as built; the new design can come after launch. Built today: a search or filter that empties both lists shows the big page "No Call history found!".
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

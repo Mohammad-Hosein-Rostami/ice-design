@@ -482,7 +482,7 @@
     "Side panel as in Figma, or a window in the middle as today? The panel keeps the page in view; the window needs less space on a phone."
    ],
    "pictures": [],
-   "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists.",
+   "note": "Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists. Built today: the form sends nothing yet. There are two versions: a panel at the side on My Hub, where \"Send\" only closes it, and a window in the middle on two older pages, where \"Send\" closes it and shows a message with raw code words.",
    "also": [
     "ICE-01.09.10.02"
    ],

@@ -545,7 +545,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet.",
+   "note": "The product owner chose this on purpose: a suspended organisation stays in My Memberships, marked Suspended. The pictures show the Admin Control card; the suspended card and the Zone Control card have no picture yet. Built today: the card of a Zone Controller says \"Zone Controller\", not \"Zone Control\", and does not name the zone.",
    "size": "full"
   },
   {
@@ -623,7 +623,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists.",
+   "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists. Built today: the plans stand under each other as radio buttons (round buttons), each with its price; there is no list that opens.",
    "size": "full"
   },
   {
@@ -1357,7 +1357,7 @@
     "Should a row name the organisation? We plan to show it only for people in several organisations."
    ],
    "pictures": [],
-   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several.",
+   "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: \"All\", \"Innovation\", \"School\" and \"Health\".",
    "size": "full"
   },
   {

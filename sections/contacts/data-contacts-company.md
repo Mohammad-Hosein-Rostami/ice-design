@@ -8,7 +8,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20Company%20field%20and%20new%20company&part=ICE-01.56.14%20Data%20Contacts%3A%20Company%20field%20and%20new%20company)
 
-> The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. The search box and Add new inside the list are not.
+> The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. So is "Add New Company", the last line of the list. The search box inside the list is not.
 
 ## Screens and states to draw
 

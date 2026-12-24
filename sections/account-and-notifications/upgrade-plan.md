@@ -8,7 +8,7 @@ The window where an organisation picks a bigger plan. Figma has only the buttons
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Upgrade%20Plan%20window&part=ICE-01.18.12%20Upgrade%20Plan%20window)
 
-> Built with sample content only and hidden at launch, so it can wait. No picture exists.
+> Built with sample content only and hidden at launch, so it can wait. No picture exists. Built today: the plans stand under each other as radio buttons (round buttons), each with its price; there is no list that opens.
 
 ## Screens and states to draw
 

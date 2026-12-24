@@ -8,7 +8,7 @@ One page of cards with all zones (the big areas of ICE) and modules (the tools i
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zones%20%26%20Modules%20page&part=ICE-01.22.12%20Zones%20%26%20Modules%20page)
 
-> No picture of this page was found.
+> No picture of this page was found. Built today: no zone or module says "coming soon" yet; the label is "Active", "Suspended" or "Not subscribed".
 
 ## Screens and states to draw
 

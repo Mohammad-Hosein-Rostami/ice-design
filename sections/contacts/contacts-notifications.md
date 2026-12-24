@@ -8,7 +8,7 @@ A panel in ICE Contacts that lists news about cards, such as a new card request 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contacts%20notifications%20panel&part=ICE-01.52.35%20Contacts%20notifications%20panel)
 
-> Figma has no frame for this panel. The bell in the page header is another part.
+> Figma has no frame for this panel. The bell in the page header is another part. Built today: the panel has four kinds of line: "New Card Request", "Card Request Accepted", "Card Request Declined" and "Reciprocal Card Sharing Declined". A request sent again and a card taken back have no line of their own.
 
 ## Screens and states to draw
 

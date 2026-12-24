@@ -8,7 +8,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20the%20file%20cannot%20be%20used&part=ICE-01.56.03%20Data%20Contacts%3A%20the%20file%20cannot%20be%20used)
 
-> All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number.
+> All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number. Built today: when ICE refuses the file, the message is in a red box at the top of the panel, above the tabs. A file over 5 MB or of the wrong kind is stopped earlier, with other words in a red box under the file field.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

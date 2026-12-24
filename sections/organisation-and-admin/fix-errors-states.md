@@ -8,7 +8,7 @@ After an upload, the Fix Errors page lists rows with a problem, in the tabs Erro
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice&part=ICE-01.09.13%20Fix%20Errors%3A%20empty%2C%20saving%2C%20done%2C%20and%20the%20same%20person%20twice)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the word "Saving…" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the "Save" button.
 
 ## Screens and states to draw
 

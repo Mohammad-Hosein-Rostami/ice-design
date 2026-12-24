@@ -8,7 +8,7 @@ Small messages and notes while an admin chooses, adds, renames or deletes roles 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed&part=SETUP-NEW-03%20Staff%20step%3A%20when%20a%20role%20cannot%20be%20added%2C%20changed%20or%20removed)
 
-> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.
+> No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the messages about a role name show as a red short message (toast), not under the field.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 

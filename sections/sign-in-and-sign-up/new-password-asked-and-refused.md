@@ -8,7 +8,7 @@ Someone who forgot their password asks for a link by email and then chooses a ne
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused&part=New%20password%3A%20after%20asking%2C%20and%20when%20it%20is%20refused)
 
-> The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists.
+> The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists. Built today: the line "You will be signed out on every device." is not on the screen; only a screen reader reads it out.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
 

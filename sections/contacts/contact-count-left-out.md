@@ -8,7 +8,7 @@ Figma shows a line such as "53 Contacts" in a person's card details. ICE does no
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts&part=ICE-01.52.08%20Card%20details%3A%20Message%2C%20ICE%20Calls%2C%20and%20no%20number%20of%20contacts)
 
-> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming.
+> Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming. Built today: the window that opens from the people list shows only the picture, name, role, company and the "about" text: no contacts line and no Message or ICE Calls row.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

@@ -8,7 +8,7 @@ An admin uploads a list of people as a CSV file (a simple table file). When ICE 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Uploading%20people%3A%20the%20file%20is%20not%20right&part=ICE-01.09.31%20Uploading%20people%3A%20the%20file%20is%20not%20right)
 
-> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found.
+> The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/organisation-and-admin.md) of this section.
 

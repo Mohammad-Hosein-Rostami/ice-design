@@ -223,7 +223,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists.",
+   "note": "The product owner chose this on purpose: the new password must differ from the current one. The page for an expired link is in the part Error messages. No picture exists. Built today: the line \"You will be signed out on every device.\" is not on the screen; only a screen reader reads it out.",
    "size": "small",
    "kind": "message"
   },
@@ -283,7 +283,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. More pictures of this part are coming.",
+   "note": "The product owner chose this on purpose: the Phone choice is hidden until text messages work. Figma draws 5 boxes for the code; ours are 6. No picture exists. More pictures of this part are coming. Built today: the code step says \"We've sent a Code on your Email [email]\" and \"Resend Code in 53 Second\".",
    "size": "small",
    "kind": "message"
   },
@@ -404,7 +404,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists.",
+   "note": "The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists. Built today: when several things are missing, the error has one short sentence for each, such as \"Add an upper-case letter. Add a number. Add a symbol.\"",
    "size": "small",
    "kind": "message"
   },
@@ -481,7 +481,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists.",
+   "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. No picture exists. Built today: \"Sending email…\", \"Email has been Resent Successfully\" and \"We could not send the email. Try again.\" show on phones only. On a computer the page loads again and says \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
    "size": "full"
   },
   {

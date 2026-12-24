@@ -8,6 +8,8 @@ The ICE chat page in a phone browser: the chat list, and one open chat with its 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%20on%20phones&part=ICE-01.55.23%20Messages%20on%20phones)
 
+> Built today: the page opens with an empty chat area, "Select a Chat to start a Conversation" and the button "Select Contact"; the chat list opens after a press. An open chat has a menu icon with lines in place of the back arrow.
+
 ## Screens and states to draw
 
 - Chat list on a phone

@@ -278,7 +278,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the messages about a role name show as a red short message (toast), not under the field.",
    "size": "small",
    "kind": "message"
   },
@@ -327,7 +327,7 @@
     "Today each of these is a short message at the bottom. Should the reason stay on the upload card, so that people can read it while they correct the file?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found.",
+   "note": "The product owner chose this on purpose: one role can have several files, and a new file does not replace an older one. No picture was found. Built today: every refusal shows as a red short message (toast), not on the upload card, and the largest file is 2 MB.",
    "size": "small",
    "kind": "message"
   },
@@ -375,7 +375,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
    "size": "small",
    "kind": "state"
   },
@@ -495,7 +495,7 @@
     "Figma has two sets of Fix Errors pages: the one we follow and a newer one, numbered 01 to 10. Which one is current? If it is the newer one, we rebuild these pages like it."
    ],
    "pictures": [],
-   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link.",
+   "note": "No picture was found. We could not check the newer Fix Errors pages yet; if you already drew this there, send us the link. Built today: the word \"Saving…\" is not on the screen; only a screen reader reads it out. In Bulk Edit a small gray circle turns in the cell while it saves, and in the side panel a circle turns in the \"Save\" button.",
    "size": "full"
   },
   {
@@ -1543,7 +1543,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words \"Name not available\" and \"Invited person\" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found.",
+   "note": "The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words \"Name not available\" and \"Invited person\" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found. Built today: the list also has the column \"Email\", between \"Name\" and \"Membership\".",
    "size": "full"
   },
   {

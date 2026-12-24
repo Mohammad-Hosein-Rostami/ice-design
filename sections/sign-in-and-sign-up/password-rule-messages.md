@@ -8,7 +8,7 @@ Wherever a person chooses a password before they are in ICE: sign-up, invitation
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused&part=Choosing%20a%20password%3A%20messages%20when%20it%20is%20refused)
 
-> The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists.
+> The product owner chose this on purpose: we keep our rules and take only Figma's look. Figma says at least 8 characters. No picture exists. Built today: when several things are missing, the error has one short sentence for each, such as "Add an upper-case letter. Add a number. Add a symbol."
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/sign-in-and-sign-up.md) of this section.
 

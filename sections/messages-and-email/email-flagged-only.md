@@ -8,7 +8,7 @@ In ICE Email, a person can flag important mails. This box above the list shows o
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20%22Flagged%20only%22%20box&part=ICE-01.54.16%20Email%3A%20%22Flagged%20only%22%20box)
 
-> The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a "Read status" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message.
+> The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a "Read status" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message "Flags updated" shows.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 

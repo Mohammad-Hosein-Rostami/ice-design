@@ -8,7 +8,7 @@ What people see in the ICE chat when something goes wrong. A red bar comes above
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20error%20messages&part=ICE-01.55.22%20Messages%3A%20error%20messages)
 
-> The texts are the ones people see today. You may suggest better ones.
+> The texts are the ones people see today. You may suggest better ones. Built today: the two buttons in the red bar show the raw words "RETRY" and "SIGN_IN".
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 

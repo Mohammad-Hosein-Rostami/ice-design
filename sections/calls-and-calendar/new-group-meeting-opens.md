@@ -8,7 +8,7 @@ You press "Create" for a new group. The drawer "New Group Meeting" opens at once
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself&part=After%20making%20a%20group%3A%20%22New%20Group%20Meeting%22%20opens%20by%20itself)
 
-> The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and "Meeting Type" has no star. The drawer itself is drawn; that it opens by itself is ours.
+> The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and "Meeting Type" has no star. The drawer itself is drawn; that it opens by itself is ours. Built today: when the group cannot be made, the message usually says "Something went wrong. Try again."
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

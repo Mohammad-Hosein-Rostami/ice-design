@@ -66,7 +66,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts.",
+   "note": "The product owner chose this on purpose: an incoming call opens in its own separate window at the bottom right, looks exactly like the minimized call, and keeps the card that Figma draws. Figma shows that card inside the page, at the top right. Please keep the separate window. He also decided that muting never silences a call. The question after Decline, the step that allows the window, and the notes about a second call and a declined call have their own parts. Built today: no \"Call Declined\" message shows after a decline; the window just closes.",
    "size": "full"
   },
   {
@@ -1370,7 +1370,7 @@
      "device": "phone"
     }
    ],
-   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch. Built today: \"Download Attendance List\" is built but switched off.",
+   "note": "Figma draws one group \"Members\". The tabs, the other groups, the marks and \"Invite\" are ours. The product owner chose this on purpose: the bar \"'...' is waiting in the Lobby\" shows only for calls with a waiting room and for people who asked to come in. The new messages for \"Admit All\" are not built yet. Ships as built; the new design can come after launch. Built today: \"Download Attendance List\" is built but switched off. Also today: \"Host\" and \"Invited\" are headings above the names; only \"Co-Host\" is a mark beside a name. The list \"Add Members\" opens while the host types in the search field. Before that, the button at the bottom says \"Share Invite\".",
    "size": "full"
   },
   {
@@ -2041,7 +2041,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: captions are built but switched off.",
+   "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. More pictures of this part are coming. Built today: captions are built but switched off. Also today: the link before joining is written \"See all\".",
    "size": "full"
   },
   {

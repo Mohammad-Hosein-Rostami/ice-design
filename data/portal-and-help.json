@@ -896,7 +896,7 @@
     "Which look is right for this page? A: cards with labels only, so people quickly see what they may open (this is what we built). B: the look of the filled My Hub, with what is new in each zone. That is richer, but almost the same as My Hub."
    ],
    "pictures": [],
-   "note": "No picture of this page was found.",
+   "note": "No picture of this page was found. Built today: no zone or module says \"coming soon\" yet; the label is \"Active\", \"Suspended\" or \"Not subscribed\".",
    "also": [
     "ICE-01.62.06"
    ],

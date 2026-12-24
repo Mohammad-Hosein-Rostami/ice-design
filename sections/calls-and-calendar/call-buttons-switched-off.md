@@ -8,7 +8,7 @@ Sometimes nobody can start a call for a short time, for example during work on I
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while&part=Call%20buttons%20that%20are%20switched%20off%20for%20a%20while)
 
-> The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and "Rejoin" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch.
+> The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and "Rejoin" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch. Built today: the New Call button keeps its colour and its menu shrinks to "Calendar". The "Call" and "Go To Call" buttons do turn gray.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

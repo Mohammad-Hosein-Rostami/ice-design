@@ -8,7 +8,7 @@ What people see in ICE Email when folders or mails cannot load, or when a mail c
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20error%20messages&part=ICE-01.54.18%20Email%3A%20error%20messages)
 
-> The texts are the ones people see today. You may suggest better ones.
+> The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no "Retry" button; the person presses "Send" again.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 

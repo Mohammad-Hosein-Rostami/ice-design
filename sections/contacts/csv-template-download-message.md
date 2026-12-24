@@ -8,7 +8,7 @@ People can download an empty example file before they add many Data Contacts (pr
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20template%20download%20message&part=ICE-01.56.05.09%20Data%20Contacts%3A%20template%20download%20message)
 
-> The card is built. It may already be on the message sheet of the phone app; that is being checked.
+> The card is built. It may already be on the message sheet of the phone app; that is being checked. Built today: after a failed download the error message shows, but the card stays open with its moving line until the person closes it.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

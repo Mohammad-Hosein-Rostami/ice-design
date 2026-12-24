@@ -8,7 +8,7 @@ The info drawer of an ICE chat has a list of all pictures, videos, files and aud
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20shared%20media&part=ICE-01.53.34%20Messages%3A%20shared%20media)
 
-> Print is not built yet.
+> Print is not built yet. Built today: after a download from the big view of a picture or video, the message "File Downloaded" shows.
 
 ## Screens and states to draw
 

@@ -8,7 +8,7 @@ A person who is setting up an organisation as Admin Controller (the person who r
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Contact%20us%20window&part=ICE-01.22.01.09%20Contact%20us%20window)
 
-> Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists.
+> Figma draws a panel at the side; ours is a window in the middle. No words are written yet for the sent message. The button on the Organisation page is in the section about organisations. No picture exists. Built today: the form sends nothing yet. There are two versions: a panel at the side on My Hub, where "Send" only closes it, and a window in the middle on two older pages, where "Send" closes it and shows a message with raw code words.
 
 ## Screens and states to draw
 

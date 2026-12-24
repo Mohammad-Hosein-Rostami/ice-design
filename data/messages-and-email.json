@@ -102,7 +102,7 @@
      "device": "phone"
     }
    ],
-   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message.",
+   "note": "The picture still shows the folder names Trash and Junk. They become Deleted and Spam. It also shows a \"Read status\" list; that goes back to the sort icon you drew. The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message \"Flags updated\" shows.",
    "size": "small",
    "kind": "detail"
   },
@@ -176,7 +176,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The texts are the ones people see today. You may suggest better ones.",
+   "note": "The texts are the ones people see today. You may suggest better ones. Built today: when a mail could not be sent, the message has no \"Retry\" button; the person presses \"Send\" again.",
    "size": "small",
    "kind": "message"
   },
@@ -450,7 +450,7 @@
     "Should the text change when several mails are moved or deleted, for example with a number?"
    ],
    "pictures": [],
-   "note": "The product owner chose this on purpose: flagging a mail shows no short message.",
+   "note": "The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message \"Flags updated\" shows.",
    "size": "small",
    "kind": "message"
   },
@@ -852,7 +852,7 @@
     "What should the two buttons in the bar say? We suggest \"Try again\" and \"Sign in\"."
    ],
    "pictures": [],
-   "note": "The texts are the ones people see today. You may suggest better ones.",
+   "note": "The texts are the ones people see today. You may suggest better ones. Built today: the two buttons in the red bar show the raw words \"RETRY\" and \"SIGN_IN\".",
    "size": "small",
    "kind": "message"
   },
@@ -883,7 +883,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "",
+   "note": "Built today: the page opens with an empty chat area, \"Select a Chat to start a Conversation\" and the button \"Select Contact\"; the chat list opens after a press. An open chat has a menu icon with lines in place of the back arrow.",
    "size": "full"
   },
   {
@@ -990,7 +990,7 @@
     "For a person without contacts, should the empty list have a button that leads to finding contacts?"
    ],
    "pictures": [],
-   "note": "",
+   "note": "Built today: there is no \"3 Selected\" counter, and \"There isn't any data to show\" is also the text when the search finds nobody.",
    "size": "small",
    "kind": "state"
   },
@@ -1131,7 +1131,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Print is not built yet.",
+   "note": "Print is not built yet. Built today: after a download from the big view of a picture or video, the message \"File Downloaded\" shows.",
    "size": "full"
   },
   {

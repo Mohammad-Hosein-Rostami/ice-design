@@ -8,7 +8,7 @@ You choose people for a new group call and close the drawer before the group exi
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Close%20a%20group%20before%20it%20is%20made&part=Close%20a%20group%20before%20it%20is%20made)
 
-> Nobody chose "No" and "Yes" on purpose; they are the usual buttons of our question windows.
+> Nobody chose "No" and "Yes" on purpose; they are the usual buttons of our question windows. Built today: the question comes only on the second step, where the group gets its name. On the first step the panel closes at once and the chosen people are dropped.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

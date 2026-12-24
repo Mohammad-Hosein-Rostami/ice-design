@@ -8,7 +8,7 @@ Small coloured chips on a task in the calendar and in its details. One says how 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Status%20and%20priority%20chips%20on%20tasks&part=Status%20and%20priority%20chips%20on%20tasks)
 
-> "New", "Done", "Overdue" and "Medium" are in the frames. We found none for "In Progress", "On Hold", "Low" and "High". Ships as built; the new design can come after launch.
+> "New", "Done", "Overdue" and "Medium" are in the frames. We found none for "In Progress", "On Hold", "Low" and "High". Ships as built; the new design can come after launch. Built today: the task form says "Over Due", while the chip says "Overdue".
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/calls-and-calendar.md) of this section.
 

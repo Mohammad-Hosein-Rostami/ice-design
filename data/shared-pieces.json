@@ -128,7 +128,7 @@
     "Which form should every screen use: \"Save Changes\" and \"Discard Changes\", or \"Cancel\" and \"Discard\"? The first lets a person save on the way out; the second is shorter."
    ],
    "pictures": [],
-   "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found.",
+   "note": "Account settings, admin pages and group settings do not ask yet. No picture of this question was found. Built today: in Setup, the buttons of \"Discard your changes?\" are \"No\" and \"Discard\".",
    "size": "full"
   },
   {

@@ -8,7 +8,7 @@ Data Contacts are private records a person keeps about people who may not use IC
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo&part=ICE-01.56.13%20Data%20Contacts%3A%20delete%20a%20record%2C%20and%20undo)
 
-> Figma has the messages "Contact Deleted" and "Contact Restored", so they need no new drawing. The question, and an Undo that fails, are ours.
+> Figma has the messages "Contact Deleted" and "Contact Restored", so they need no new drawing. The question, and an Undo that fails, are ours. Built today: when Undo fails, the button still says "Undo", and the reason is in a red box under the message.
 
 Small: small windows that ask something. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

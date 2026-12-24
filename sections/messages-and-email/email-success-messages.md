@@ -8,7 +8,7 @@ A short message (toast) in ICE Email that says an action worked.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Email%3A%20short%20messages%20after%20an%20action&part=ICE-01.54.14%20Email%3A%20short%20messages%20after%20an%20action)
 
-> The product owner chose this on purpose: flagging a mail shows no short message.
+> The product owner chose this on purpose: flagging a mail shows no short message. Built today: after a mail is flagged, the short message "Flags updated" shows.
 
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 

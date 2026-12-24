@@ -8,7 +8,7 @@ A card request asks another ICE user for their card. This window lists the reque
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Card%20requests%20I%20sent&part=ICE-01.52.42%20Card%20requests%20I%20sent)
 
-> The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures.
+> The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures. Built today: a waiting request can be sent again straight away, once. After that the "Resend" button is gone. There is no switched-off button with a date.
 
 ## Screens and states to draw
 

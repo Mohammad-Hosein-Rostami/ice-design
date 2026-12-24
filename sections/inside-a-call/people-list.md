@@ -8,7 +8,7 @@ The people button opens a panel at the side. Everyone sees who is in the call. T
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=People%20list%20in%20a%20call&part=ICE-01.53.12%20People%20list%20in%20a%20call)
 
-> Figma draws one group "Members". The tabs, the other groups, the marks and "Invite" are ours. The product owner chose this on purpose: the bar "'...' is waiting in the Lobby" shows only for calls with a waiting room and for people who asked to come in. The new messages for "Admit All" are not built yet. Ships as built; the new design can come after launch. Built today: "Download Attendance List" is built but switched off.
+> Figma draws one group "Members". The tabs, the other groups, the marks and "Invite" are ours. The product owner chose this on purpose: the bar "'...' is waiting in the Lobby" shows only for calls with a waiting room and for people who asked to come in. The new messages for "Admit All" are not built yet. Ships as built; the new design can come after launch. Built today: "Download Attendance List" is built but switched off. Also today: "Host" and "Invited" are headings above the names; only "Co-Host" is a mark beside a name. The list "Add Members" opens while the host types in the search field. Before that, the button at the bottom says "Share Invite".
 
 ## Screens and states to draw
 

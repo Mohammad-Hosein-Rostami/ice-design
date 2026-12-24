@@ -8,7 +8,7 @@ ICE has short tours that explain a page. They start from the T button in the hea
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Page%20tips%3A%20the%20first%20pop-up&part=ICE-01.56.06%20Page%20tips%3A%20the%20first%20pop-up)
 
-> The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones.
+> The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones. Built today: on Data Contacts the first pop-up does not open by itself; it opens when the person presses T in the header. On My Hub it does open by itself.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/contacts.md) of this section.
 

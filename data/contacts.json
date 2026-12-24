@@ -379,7 +379,7 @@
     "We plan to use the twelve roles from Figma: Director, Manager, Team Lead, Finance, HR, Sales, Support, Administration, Affiliate, Associate, Consultant and Partner. Is that list right? It sets what people can pick."
    ],
    "pictures": [],
-   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner).",
+   "note": "The windows for own roles are drawn, but they are planned to go away at launch, so they need no work now. The product owner chose this on purpose: a role is required. The rules marked Planned still wait for a final yes from the product owner. The screen today still has four other roles (Manager, Developer, Designer and Product Owner). Built today: the role list still ends with \"Customise Role\", which opens windows to add, edit and delete own roles.",
    "size": "full"
   },
   {
@@ -721,7 +721,7 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "Figma has no frame for this panel. The bell in the page header is another part.",
+   "note": "Figma has no frame for this panel. The bell in the page header is another part. Built today: the panel has four kinds of line: \"New Card Request\", \"Card Request Accepted\", \"Card Request Declined\" and \"Reciprocal Card Sharing Declined\". A request sent again and a card taken back have no line of their own.",
    "size": "full"
   },
   {
@@ -764,7 +764,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem.",
+   "note": "The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem. Built today: the chosen ecosystem does not shorten the list of organisations; both lists always show everything the person belongs to.",
    "size": "full"
   },
   {
@@ -1022,7 +1022,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures.",
+   "note": "The product owner chose this on purpose: one resend, after 14 days. The 14-day wait is not built yet. Figma has no frame for the list itself. The empty pages are drawn, so please do not draw them again. The rows are plain text today, without pictures. Built today: a waiting request can be sent again straight away, once. After that the \"Resend\" button is gone. There is no switched-off button with a date.",
    "also": [
     "ICE-01.52.18",
     "ICE-01.52.09.04"
@@ -1183,7 +1183,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours.",
+   "note": "Figma has the messages \"Contact Deleted\" and \"Contact Restored\", so they need no new drawing. The question, and an Undo that fails, are ours. Built today: when Undo fails, the button still says \"Undo\", and the reason is in a red box under the message.",
    "size": "small",
    "kind": "question"
   },
@@ -1225,7 +1225,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. The search box and Add new inside the list are not.",
+   "note": "The product owner chose this on purpose: a company is required, and each person has their own company list. The field and the window are built. So is \"Add New Company\", the last line of the list. The search box inside the list is not.",
    "also": [
     "ICE-01.56.15",
     "ICE-01.56.15.01"
@@ -1360,7 +1360,7 @@
     "What should the first line say to a Nomad (a person with no organisation)? It names an organisation today."
    ],
    "pictures": [],
-   "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones.",
+   "note": "The look is drawn and built. Only the words of the later steps are not final. The product owner chose this on purpose: our team updates the tours and adds the missing ones. Built today: on Data Contacts the first pop-up does not open by itself; it opens when the person presses T in the header. On My Hub it does open by itself.",
    "size": "small",
    "kind": "detail"
   },
@@ -1482,7 +1482,7 @@
      "device": "computer"
     }
    ],
-   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming.",
+   "note": "Built today with a dash in place of the number. The rules marked Planned still wait for a final yes from the product owner. More pictures of this part are coming. Built today: the window that opens from the people list shows only the picture, name, role, company and the \"about\" text: no contacts line and no Message or ICE Calls row.",
    "also": [
     "ICE-01.52.08.01"
    ],
@@ -1912,7 +1912,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number.",
+   "note": "All three are built. Still open for the product owner: is the size limit 5 MB or 10 MB? The message does not name the limit today, so please leave room for the number. Built today: when ICE refuses the file, the message is in a red box at the top of the panel, above the tabs. A file over 5 MB or of the wrong kind is stopped earlier, with other words in a red box under the file field.",
    "size": "small",
    "kind": "message"
   },
@@ -1944,7 +1944,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked.",
+   "note": "The card is built. It may already be on the message sheet of the phone app; that is being checked. Built today: after a failed download the error message shows, but the card stays open with its moving line until the person closes it.",
    "size": "small",
    "kind": "message"
   },

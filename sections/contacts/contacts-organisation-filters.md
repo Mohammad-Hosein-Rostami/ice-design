@@ -8,7 +8,7 @@ Filters above the list of ICE users. A person first picks an ecosystem (a kind o
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=ICE%20Contacts%3A%20organisation%20filters&part=ICE-01.52.36%20ICE%20Contacts%3A%20organisation%20filters)
 
-> The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem.
+> The product owner chose this on purpose: the filter by type of contact or role, which Figma draws, is left out at launch. A MICROSystem is one organisation's own space inside an ecosystem. Built today: the chosen ecosystem does not shorten the list of organisations; both lists always show everything the person belongs to.
 
 ## Screens and states to draw
 

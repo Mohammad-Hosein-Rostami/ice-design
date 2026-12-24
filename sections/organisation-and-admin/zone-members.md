@@ -8,7 +8,7 @@ A Zone Controller is a person who runs one zone (one big area of ICE). Here they
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Zone%20members%20and%20inviting%20to%20a%20zone&part=ICE-01.22.01.07%20Zone%20members%20and%20inviting%20to%20a%20zone)
 
-> The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words "Name not available" and "Invited person" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found.
+> The page and the invite window are built. Sending an invitation again, seeing only the own zones' invitations, and names in place of email addresses are not built yet. The words "Name not available" and "Invited person" are not final: better ones are welcome. The product owner chose this on purpose: names only, no email addresses in this list. The frames are in a general style, not in ICE's look. No picture was found. Built today: the list also has the column "Email", between "Name" and "Membership".
 
 ## Screens and states to draw
 

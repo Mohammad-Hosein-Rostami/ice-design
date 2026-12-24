@@ -8,6 +8,8 @@ The list where a person picks people in the ICE chat: New Message, Add Member, F
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading&part=CHAT-NEW-04%20Messages%3A%20lists%20of%20people%2C%20empty%20and%20loading)
 
+> Built today: there is no "3 Selected" counter, and "There isn't any data to show" is also the text when the search finds nobody.
+
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/messages-and-email.md) of this section.
 
 ## Texts and states to check

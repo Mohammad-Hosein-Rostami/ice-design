@@ -202,7 +202,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "Ships as built; the new design can come after launch.",
+   "note": "Ships as built; the new design can come after launch. Built today: the message reads \"Unable to connect — try again\".",
    "size": "small",
    "kind": "state"
   },
@@ -271,7 +271,7 @@
     "Should \"nothing found\" name what was searched, for example \"No calls found\"? The text now is the same as in many other lists."
    ],
    "pictures": [],
-   "note": "The empty page is drawn. The spinner and the \"nothing found\" text are ours. Ships as built; the new design can come after launch.",
+   "note": "The empty page is drawn. The spinner and the \"nothing found\" text are ours. Ships as built; the new design can come after launch. Built today: a search or filter that empties both lists shows the big page \"No Call history found!\".",
    "size": "small",
    "kind": "state"
   },
@@ -925,7 +925,7 @@
     "The text is hard to read. We have a clearer one: \"If you Close this now, before creating the Group, your selections will be Lost. Are you sure you want to Close?\" May we use it?"
    ],
    "pictures": [],
-   "note": "Nobody chose \"No\" and \"Yes\" on purpose; they are the usual buttons of our question windows.",
+   "note": "Nobody chose \"No\" and \"Yes\" on purpose; they are the usual buttons of our question windows. Built today: the question comes only on the second step, where the group gets its name. On the first step the panel closes at once and the chosen people are dropped.",
    "size": "small",
    "kind": "question"
   },
@@ -959,7 +959,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and \"Meeting Type\" has no star. The drawer itself is drawn; that it opens by itself is ours.",
+   "note": "The product owner chose this on purpose: the drawer opens right after the group is made, with its values filled in, and \"Meeting Type\" has no star. The drawer itself is drawn; that it opens by itself is ours. Built today: when the group cannot be made, the message usually says \"Something went wrong. Try again.\"",
    "size": "small",
    "kind": "detail"
   },
@@ -1045,7 +1045,7 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch.",
+   "note": "The product owner chose this on purpose: gray buttons during maintenance, only one sentence when access cannot be checked, and \"Rejoin\" after a change of profile. We found no frame for these. There is also no phone keypad and no live stream button for now, by his choice. Ships as built; the new design can come after launch. Built today: the New Call button keeps its colour and its menu shrinks to \"Calendar\". The \"Call\" and \"Go To Call\" buttons do turn gray.",
    "size": "small",
    "kind": "detail"
   },
@@ -1131,7 +1131,7 @@
     "\"+2 more\" is only text now. Should a press on it open the day's full list?"
    ],
    "pictures": [],
-   "note": "Figma cuts the third item off; we show \"+2 more\" in its place. Ships as built; the new design can come after launch.",
+   "note": "Figma cuts the third item off; we show \"+2 more\" in its place. Ships as built; the new design can come after launch. Built today: the side list also says \"No events on this day\" while the calendar loads and after a failure.",
    "size": "small",
    "kind": "detail"
   },
@@ -1200,7 +1200,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "\"New\", \"Done\", \"Overdue\" and \"Medium\" are in the frames. We found none for \"In Progress\", \"On Hold\", \"Low\" and \"High\". Ships as built; the new design can come after launch.",
+   "note": "\"New\", \"Done\", \"Overdue\" and \"Medium\" are in the frames. We found none for \"In Progress\", \"On Hold\", \"Low\" and \"High\". Ships as built; the new design can come after launch. Built today: the task form says \"Over Due\", while the chip says \"Overdue\".",
    "size": "small",
    "kind": "detail"
   },

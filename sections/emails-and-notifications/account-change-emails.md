@@ -8,6 +8,8 @@ Two emails tell a person that something important happened to their own account.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Emails%3A%20password%20changed%20and%20account%20closed&part=MSG-NEW-05%20Emails%3A%20password%20changed%20and%20account%20closed)
 
+> Built today: the account closed email starts with "Hello," and also gives the email address of ICE support.
+
 Small: short messages and texts. It is also on the [quick check page](../../quick-check/emails-and-notifications.md) of this section.
 
 ## Texts and states to check

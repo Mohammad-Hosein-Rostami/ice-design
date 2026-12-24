@@ -8,7 +8,7 @@ A question that comes when a person closes a form, a panel or a page before savi
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Warning%20before%20leaving%20with%20unsaved%20changes&part=Warning%20before%20leaving%20with%20unsaved%20changes)
 
-> Account settings, admin pages and group settings do not ask yet. No picture of this question was found.
+> Account settings, admin pages and group settings do not ask yet. No picture of this question was found. Built today: in Setup, the buttons of "Discard your changes?" are "No" and "Discard".
 
 ## Screens and states to draw
 
