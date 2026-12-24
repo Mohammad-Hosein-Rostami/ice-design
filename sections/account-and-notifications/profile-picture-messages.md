@@ -45,5 +45,17 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 
 <img src="../../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
 
+**The message after a new picture was saved.** (computer)
+
+<img src="../../pictures/account-and-notifications/profile-picture-messages-02-computer.png" alt="The message after a new picture was saved.">
+
+**The message when the server does not accept the picture.** (computer)
+
+<img src="../../pictures/account-and-notifications/profile-picture-messages-03-computer.png" alt="The message when the server does not accept the picture.">
+
+**The message after the picture was removed.** (computer)
+
+<img src="../../pictures/account-and-notifications/profile-picture-messages-04-computer.png" alt="The message after the picture was removed.">
+
 ---
 <sub>Our list number: ICE-01.61.10</sub>

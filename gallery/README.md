@@ -8,7 +8,7 @@ Everything we designed and built ourselves, as it looks today.
 |---|---|---|---|
 | [Shared pieces: one look for every small thing](shared-pieces.md) | 12 | 10 | 38 |
 | [Sign-in and sign-up](sign-in-and-sign-up.md) | 17 | 11 | 85 |
-| [Account settings, bell and mini sidebar](account-and-notifications.md) | 32 | 28 | 93 |
+| [Account settings, bell and mini sidebar](account-and-notifications.md) | 32 | 32 | 108 |
 | [Portal shell, My Hub and Help](portal-and-help.md) | 17 | 12 | 59 |
 | [Organisation setup and Admin Control](organisation-and-admin.md) | 15 | 3 | 11 |
 | [ICE Contacts and Data Contacts](contacts.md) | 36 | 8 | 13 |

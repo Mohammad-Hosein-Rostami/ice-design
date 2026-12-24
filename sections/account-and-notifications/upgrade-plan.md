@@ -28,7 +28,19 @@ The window where an organisation picks a bigger plan. Figma has only the buttons
 
 - [Billings and Plans: only the buttons that open the window](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6134-293409)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The current plan of an organisation, with the button to upgrade it.** (computer)
+
+<img src="../../pictures/account-and-notifications/upgrade-plan-01-computer.png" alt="The current plan of an organisation, with the button to upgrade it.">
+
+**The window when no other plan is available.** (computer)
+
+<img src="../../pictures/account-and-notifications/upgrade-plan-02-computer.png" alt="The window when no other plan is available.">
+
+**The message after the plan was changed.** (computer)
+
+<img src="../../pictures/account-and-notifications/upgrade-plan-03-computer.png" alt="The message after the plan was changed.">
 
 ---
 <sub>Our list number: ICE-01.18.12</sub>

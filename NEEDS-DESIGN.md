@@ -55,7 +55,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md) | Please redesign | Built with our own simple design | 2 |
 | [Sign-in history](sections/account-and-notifications/sign-in-history.md) | Please redesign | Built with our own simple design | 2 |
 | [Help: support requests](sections/account-and-notifications/support-requests.md) | Please redesign | Built with our own simple design | 5 |
-| [Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md) | Please redesign | Built with our own simple design |  |
+| [Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md) | Please redesign | Built with our own simple design | 4 |
 | [All notifications page](sections/account-and-notifications/all-notifications-page.md) | Please draw | Not built yet |  |
 | [Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md) | Please draw | Not built yet | 8 |
 | [Bell on a phone](sections/account-and-notifications/bell-on-phone.md) | Please draw | Not built yet |  |
@@ -307,7 +307,7 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 
 | Part | What we need from you | Today | Pictures |
 |---|---|---|---|
-| [Upgrade Plan window](sections/account-and-notifications/upgrade-plan.md) | Please redesign | Built with our own simple design |  |
+| [Upgrade Plan window](sections/account-and-notifications/upgrade-plan.md) | Please redesign | Built with our own simple design | 3 |
 | [Change the email you sign in with](sections/account-and-notifications/change-sign-in-email.md) | Please draw | Not built yet | 1 |
 | [API keys](sections/account-and-notifications/api-keys.md) | Please draw | Not built yet |  |
 

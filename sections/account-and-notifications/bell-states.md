@@ -45,7 +45,23 @@ The states of the notification list that opens from the bell. Figma draws only t
 - [Bell, another version](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=43143-596530)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**The notification panel while it loads.** (computer)
+
+<img src="../../pictures/account-and-notifications/bell-states-01-computer.png" alt="The notification panel while it loads.">
+
+**The notification panel with nothing in it.** (computer)
+
+<img src="../../pictures/account-and-notifications/bell-states-02-computer.png" alt="The notification panel with nothing in it.">
+
+**The notification panel when the list could not load.** (computer)
+
+<img src="../../pictures/account-and-notifications/bell-states-03-computer.png" alt="The notification panel when the list could not load.">
+
+**After "View Invitation", a message sends the person to their email.** (computer)
+
+<img src="../../pictures/account-and-notifications/bell-states-04-computer.png" alt="After 'View Invitation', a message sends the person to their email.">
 
 ---
 <sub>Our list number: ICE-01.18.23</sub>

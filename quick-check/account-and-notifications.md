@@ -129,6 +129,18 @@ Changing or removing the profile picture first shows a warning, because the pict
 
 <img src="../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
 
+**The message after a new picture was saved.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-02-computer.png" alt="The message after a new picture was saved.">
+
+**The message when the server does not accept the picture.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-03-computer.png" alt="The message when the server does not accept the picture.">
+
+**The message after the picture was removed.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-04-computer.png" alt="The message after the picture was removed.">
+
 <sub>[Rules and Figma links](../sections/account-and-notifications/profile-picture-messages.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Profile%20picture%3A%20warning%2C%20done%20and%20refused%20file&part=ICE-01.61.10%20Profile%20picture%3A%20warning%2C%20done%20and%20refused%20file)</sub>
 
 ### 6. Connections: messages of email accounts
@@ -177,7 +189,17 @@ On Connections a person links other services, such as a calendar service, and th
 - Loading: grey bars
 - The cards on a phone
 
-*Built. The picture is still to come.*
+**Connected accounts: the services on the page and the social accounts, some linked.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-01-computer.png" alt="Connected accounts: the services on the page and the social accounts, some linked.">
+
+**Adding a social account, with the message for a link that is not valid.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-02-computer.png" alt="Adding a social account, with the message for a link that is not valid.">
+
+**The question before a social account is unlinked.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/connections-linked-accounts.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Connections%3A%20messages%20of%20connected%20and%20social%20accounts&part=ICE-01.07.02%20Connections%3A%20messages%20of%20connected%20and%20social%20accounts)</sub>
 
@@ -201,6 +223,10 @@ What Account Settings and Billings and Plans show while they load, and when they
 **The same Account Settings page on a phone: two parts could not load, with "Try again" and red messages at the top.** (phone)
 
 <img src="../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
+
+**Account settings when the details could not load, with a button to try again.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/account-pages-loading-error.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)</sub>
 
@@ -404,7 +430,9 @@ Figma has more than one version of the notification list that opens from the bel
 
 - Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute.
 
-*Built. The picture is still to come.*
+**The bell and its panel as they are built today, on a normal day.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-which-version-01-computer.png" alt="The bell and its panel as they are built today, on a normal day.">
 
 <sub>[Rules and Figma links](../sections/account-and-notifications/bell-which-version.md) · [Answer only about this one](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bell%3A%20which%20version%20is%20current&part=ICE-01.08%20Bell%3A%20which%20version%20is%20current)</sub>
 

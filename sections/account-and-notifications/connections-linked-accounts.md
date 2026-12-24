@@ -39,7 +39,19 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - [Tiles of the providers](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=19053-509406)
 - [The look of a toast (other words)](https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=34990-444010)
 
-*Built. The picture is still to come.*
+## What it looks like today
+
+**Connected accounts: the services on the page and the social accounts, some linked.** (computer)
+
+<img src="../../pictures/account-and-notifications/connections-linked-accounts-01-computer.png" alt="Connected accounts: the services on the page and the social accounts, some linked.">
+
+**Adding a social account, with the message for a link that is not valid.** (computer)
+
+<img src="../../pictures/account-and-notifications/connections-linked-accounts-02-computer.png" alt="Adding a social account, with the message for a link that is not valid.">
+
+**The question before a social account is unlinked.** (computer)
+
+<img src="../../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
 
 ---
 <sub>Our list number: ICE-01.07.02</sub>

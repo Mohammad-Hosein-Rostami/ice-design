@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-24**: pictures of the last screens in "Account settings, bell and mini sidebar": the bell, Upgrade Plan, profile picture and linked accounts. The other sections follow today.
 - **2026-12-24**: 42 parts say more exactly what is built: look for "Built today" in the grey box of a part.
 - **2026-12-24**: ICE Cloud is not part of the launch, so its 22 parts and the storage notice are out of this repo. They come back when ICE Cloud does. Modules with a controller of their own move to after launch.
 - **2026-12-24**: decided: a page "Your organisation is being set up", and the question "Share earlier messages?" when you invite someone to a call. Both are for launch.

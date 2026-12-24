@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | [Extra rows in the account menu](sidebar-extra-rows.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Refresh buttons in the page headers](header-refresh-buttons.md) | Please choose | Built with our own simple design | yes | 3 |
-| [Account Settings and Billing: loading and could not load](account-pages-loading-error.md) | Please redesign | Built with our own simple design | yes | 2 |
+| [Account Settings and Billing: loading and could not load](account-pages-loading-error.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [Change your phone number: the code window](phone-change-code.md) | Please redesign | Built with our own simple design | yes | 3 |
 | [Remove your phone number](phone-remove.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Time zone in Account Settings](time-zone.md) | Please redesign | Built with our own simple design | yes | 4 |
@@ -26,20 +26,20 @@
 | [Recent Devices: sign out](recent-devices-actions.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Sign-in history](sign-in-history.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Help: support requests](support-requests.md) | Please redesign | Built with our own simple design | yes | 5 |
-| [Bell: loading, empty, could not load and more](bell-states.md) | Please redesign | Built with our own simple design | yes |  |
+| [Bell: loading, empty, could not load and more](bell-states.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [All notifications page](all-notifications-page.md) | Please draw | Not built yet | yes |  |
 | [Mini sidebar: a member type you do not have](member-type-not-held.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [My Sidebar could not load](my-sidebar-failed.md) | Please redesign | Built with our own simple design | yes | 2 |
 | [Account pages and Help on a phone](account-and-help-on-phone.md) | Please draw | Not built yet | yes | 8 |
 | [Bell on a phone](bell-on-phone.md) | Please draw | Not built yet | yes |  |
 | [My Memberships without School](memberships-without-school.md) | Please check and approve | Built with our own simple design | yes | 1 |
-| [Bell: which version is current](bell-which-version.md) | Please choose | Built with our own simple design | yes |  |
+| [Bell: which version is current](bell-which-version.md) | Please choose | Built with our own simple design | yes | 1 |
 | [Phone number: the country code list](country-code-list.md) | Please check and approve | Built with our own simple design | yes | 5 |
 | [Account Settings: saved, half saved and city messages](account-settings-saved-and-city.md) | Please redesign | Built with our own simple design | yes | 3 |
-| [Profile picture: warning, done and refused file](profile-picture-messages.md) | Please redesign | Built with our own simple design | yes | 1 |
+| [Profile picture: warning, done and refused file](profile-picture-messages.md) | Please redesign | Built with our own simple design | yes | 4 |
 | [Account cards that are not ready yet](account-cards-not-ready.md) | Please draw | Not built yet | yes | 3 |
-| [Upgrade Plan window](upgrade-plan.md) | Please redesign | Built with our own simple design | later |  |
+| [Upgrade Plan window](upgrade-plan.md) | Please redesign | Built with our own simple design | later | 3 |
 | [Connections: messages of email accounts](connections-email-accounts.md) | Please redesign | Built with our own simple design | later | 2 |
-| [Connections: messages of connected and social accounts](connections-linked-accounts.md) | Please redesign | Built with our own simple design | later |  |
+| [Connections: messages of connected and social accounts](connections-linked-accounts.md) | Please redesign | Built with our own simple design | later | 3 |
 | [Change the email you sign in with](change-sign-in-email.md) | Please draw | Not built yet | ? | 1 |
 | [API keys](api-keys.md) | Please draw | Not built yet | later |  |

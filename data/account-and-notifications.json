@@ -147,9 +147,14 @@
      "src": "pictures/account-and-notifications/account-pages-loading-error-02-phone.png",
      "caption": "The same Account Settings page on a phone: two parts could not load, with \"Try again\" and red messages at the top.",
      "device": "phone"
+    },
+    {
+     "src": "pictures/account-and-notifications/account-pages-loading-error-03-computer.png",
+     "caption": "Account settings when the details could not load, with a button to try again.",
+     "device": "computer"
     }
    ],
-   "note": "The message at the Country field is planned, not built. No picture exists. More pictures of this part are coming.",
+   "note": "The message at the Country field is planned, not built. No picture exists.",
    "size": "small",
    "kind": "state"
   },
@@ -622,7 +627,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/upgrade-plan-01-computer.png",
+     "caption": "The current plan of an organisation, with the button to upgrade it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/upgrade-plan-02-computer.png",
+     "caption": "The window when no other plan is available.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/upgrade-plan-03-computer.png",
+     "caption": "The message after the plan was changed.",
+     "device": "computer"
+    }
+   ],
    "note": "Built with sample content only and hidden at launch, so it can wait. No picture exists. Built today: the plans stand under each other as radio buttons (round buttons), each with its price; there is no list that opens.",
    "size": "full"
   },
@@ -1356,7 +1377,28 @@
     "With only one ecosystem, should the tabs disappear? We plan to hide them.",
     "Should a row name the organisation? We plan to show it only for people in several organisations."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/bell-states-01-computer.png",
+     "caption": "The notification panel while it loads.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/bell-states-02-computer.png",
+     "caption": "The notification panel with nothing in it.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/bell-states-03-computer.png",
+     "caption": "The notification panel when the list could not load.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/bell-states-04-computer.png",
+     "caption": "After \"View Invitation\", a message sends the person to their email.",
+     "device": "computer"
+    }
+   ],
    "note": "Try again and the always-there See all are planned, not built yet. No picture exists. The product owner chose this on purpose: the chip stays at 0, View Invitation points to the email, and the tabs show only the person's own ecosystems. Our choice so far: no tabs with one ecosystem, and the name of the organisation only for people in several. Built today: the bell always shows four tabs: \"All\", \"Innovation\", \"School\" and \"Health\".",
    "size": "full"
   },
@@ -1699,7 +1741,13 @@
    "questions": [
     "Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute."
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/bell-which-version-01-computer.png",
+     "caption": "The bell and its panel as they are built today, on a normal day.",
+     "device": "computer"
+    }
+   ],
    "note": "Our bell matches version 1. No picture exists.",
    "size": "small",
    "kind": "detail"
@@ -1868,6 +1916,21 @@
      "src": "pictures/account-and-notifications/profile-picture-messages-confirm.png",
      "caption": "The question before the picture is changed.",
      "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/profile-picture-messages-02-computer.png",
+     "caption": "The message after a new picture was saved.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/profile-picture-messages-03-computer.png",
+     "caption": "The message when the server does not accept the picture.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/profile-picture-messages-04-computer.png",
+     "caption": "The message after the picture was removed.",
+     "device": "computer"
     }
    ],
    "note": "The product owner chose this on purpose: picture and Primary Cards follow each other, also when the picture is removed, and a confirm window comes first. Figma draws this window only for Save Changes. Making big pictures smaller by itself is planned. Today a refused file often shows only the general error, which does not say why.",
@@ -2031,7 +2094,23 @@
     }
    ],
    "questions": [],
-   "pictures": [],
+   "pictures": [
+    {
+     "src": "pictures/account-and-notifications/connections-linked-accounts-01-computer.png",
+     "caption": "Connected accounts: the services on the page and the social accounts, some linked.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/connections-linked-accounts-02-computer.png",
+     "caption": "Adding a social account, with the message for a link that is not valid.",
+     "device": "computer"
+    },
+    {
+     "src": "pictures/account-and-notifications/connections-linked-accounts-03-computer.png",
+     "caption": "The question before a social account is unlinked.",
+     "device": "computer"
+    }
+   ],
    "note": "Hidden at launch, so it can wait. No picture of these windows exists.",
    "size": "small",
    "kind": "message"

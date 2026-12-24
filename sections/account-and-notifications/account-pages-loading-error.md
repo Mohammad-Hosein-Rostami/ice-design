@@ -8,7 +8,7 @@ What Account Settings and Billings and Plans show while they load, and when they
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load&part=ICE-01.07.23%20Account%20Settings%20and%20Billing%3A%20loading%20and%20could%20not%20load)
 
-> The message at the Country field is planned, not built. No picture exists. More pictures of this part are coming.
+> The message at the Country field is planned, not built. No picture exists.
 
 Small: loading, empty and could not load. It is also on the [quick check page](../../quick-check/account-and-notifications.md) of this section.
 
@@ -40,6 +40,10 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 **The same Account Settings page on a phone: two parts could not load, with "Try again" and red messages at the top.** (phone)
 
 <img src="../../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
+
+**Account settings when the details could not load, with a button to try again.** (computer)
+
+<img src="../../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
 
 ---
 <sub>Our list number: ICE-01.07.23, ICE-01.99.55</sub>

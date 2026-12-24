@@ -36,6 +36,10 @@
 
 <img src="../pictures/account-and-notifications/account-pages-loading-error-02-phone.png" alt="The same Account Settings page on a phone: two parts could not load, with 'Try again' and red messages at the top." width="300">
 
+**Account settings when the details could not load, with a button to try again.** (computer)
+
+<img src="../pictures/account-and-notifications/account-pages-loading-error-03-computer.png" alt="Account settings when the details could not load, with a button to try again.">
+
 ## [Change your phone number: the code window](../sections/account-and-notifications/phone-change-code.md)
 
 **Code window over the edit drawer** (computer)
@@ -304,6 +308,24 @@
 
 <img src="../pictures/account-and-notifications/support-requests-05-phone.png" alt="Conversation on a phone" width="300">
 
+## [Bell: loading, empty, could not load and more](../sections/account-and-notifications/bell-states.md)
+
+**The notification panel while it loads.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-states-01-computer.png" alt="The notification panel while it loads.">
+
+**The notification panel with nothing in it.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-states-02-computer.png" alt="The notification panel with nothing in it.">
+
+**The notification panel when the list could not load.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-states-03-computer.png" alt="The notification panel when the list could not load.">
+
+**After "View Invitation", a message sends the person to their email.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-states-04-computer.png" alt="After 'View Invitation', a message sends the person to their email.">
+
 ## [Mini sidebar: a member type you do not have](../sections/account-and-notifications/member-type-not-held.md)
 
 **Menu of a staff member** (computer)
@@ -364,6 +386,12 @@
 
 <img src="../pictures/account-and-notifications/memberships-without-school-01-phone.png" alt="Today, with School still there" width="300">
 
+## [Bell: which version is current](../sections/account-and-notifications/bell-which-version.md)
+
+**The bell and its panel as they are built today, on a normal day.** (computer)
+
+<img src="../pictures/account-and-notifications/bell-which-version-01-computer.png" alt="The bell and its panel as they are built today, on a normal day.">
+
 ## [Phone number: the country code list](../sections/account-and-notifications/country-code-list.md)
 
 **Opens downward** (computer)
@@ -406,6 +434,18 @@
 
 <img src="../pictures/account-and-notifications/profile-picture-messages-confirm.png" alt="The question before the picture is changed.">
 
+**The message after a new picture was saved.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-02-computer.png" alt="The message after a new picture was saved.">
+
+**The message when the server does not accept the picture.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-03-computer.png" alt="The message when the server does not accept the picture.">
+
+**The message after the picture was removed.** (computer)
+
+<img src="../pictures/account-and-notifications/profile-picture-messages-04-computer.png" alt="The message after the picture was removed.">
+
 ## [Account cards that are not ready yet](../sections/account-and-notifications/account-cards-not-ready.md)
 
 **Billings and Plans today** (computer)
@@ -420,6 +460,20 @@
 
 <img src="../pictures/account-and-notifications/account-cards-not-ready-03-computer.png" alt="Security today">
 
+## [Upgrade Plan window](../sections/account-and-notifications/upgrade-plan.md)
+
+**The current plan of an organisation, with the button to upgrade it.** (computer)
+
+<img src="../pictures/account-and-notifications/upgrade-plan-01-computer.png" alt="The current plan of an organisation, with the button to upgrade it.">
+
+**The window when no other plan is available.** (computer)
+
+<img src="../pictures/account-and-notifications/upgrade-plan-02-computer.png" alt="The window when no other plan is available.">
+
+**The message after the plan was changed.** (computer)
+
+<img src="../pictures/account-and-notifications/upgrade-plan-03-computer.png" alt="The message after the plan was changed.">
+
 ## [Connections: messages of email accounts](../sections/account-and-notifications/connections-email-accounts.md)
 
 **Connections page while these cards are not ready** (computer)
@@ -429,6 +483,20 @@
 **The same page on a phone** (phone)
 
 <img src="../pictures/account-and-notifications/connections-email-accounts-02-phone.png" alt="The same page on a phone" width="300">
+
+## [Connections: messages of connected and social accounts](../sections/account-and-notifications/connections-linked-accounts.md)
+
+**Connected accounts: the services on the page and the social accounts, some linked.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-01-computer.png" alt="Connected accounts: the services on the page and the social accounts, some linked.">
+
+**Adding a social account, with the message for a link that is not valid.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-02-computer.png" alt="Adding a social account, with the message for a link that is not valid.">
+
+**The question before a social account is unlinked.** (computer)
+
+<img src="../pictures/account-and-notifications/connections-linked-accounts-03-computer.png" alt="The question before a social account is unlinked.">
 
 ## [Change the email you sign in with](../sections/account-and-notifications/change-sign-in-email.md)
 
