@@ -44,7 +44,7 @@ An ICE operator (a member of ICE's own staff) stops a whole organisation, or ope
 - Planned: an organisation blocked for an unpaid bill is not opened here. It opens when the bill is paid.
 - A Nomad is a person with no organisation. Their shared space cannot be suspended.
 - Planned: the Admin Controllers are told, without the reason and without the staff member's name.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - Planned: the window for bringing it back names the status it returns to.
 - The keyboard focus never starts on a red button.
 

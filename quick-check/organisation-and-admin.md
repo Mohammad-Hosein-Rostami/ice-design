@@ -275,6 +275,7 @@ Figma draws these admin pages when all is well: Organisation, one member, edit a
 - Edit a member: wrong value under a field, saving, saved, failed, leaving without saving
 - Each page for a person who may only look
 - Phone layout of each page
+- One member, changing which zones the person may use: a field for the reason, the same one-line field as in the suspend window. It may stay empty
 
 **We ask you:**
 

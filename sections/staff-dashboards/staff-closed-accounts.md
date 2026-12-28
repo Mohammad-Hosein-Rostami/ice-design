@@ -40,7 +40,7 @@ A person who deleted their ICE account can still ask to have it back for 30 days
 - Dates are in the operator's own time zone, and the zone is named.
 - The support desk has no shortcut to this page.
 - Every change is recorded in the staff log.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 
 *Not built yet, so there is no picture.*
 

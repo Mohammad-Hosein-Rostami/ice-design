@@ -39,7 +39,7 @@ The list of all plans that ICE offers. An ICE operator (a member of ICE's own st
 - At launch every plan is unlimited, so staff mostly read this page.
 - After a price change, a customer keeps the old price until the next renewal and hears about it 30 days before.
 - A published version is never edited. A change is always a new version.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - Every organisation stays on its version until an operator moves it on the organisation's own page.
 - A new version does not become the default by itself.
 - Call minutes always "Only warns", with no choice.

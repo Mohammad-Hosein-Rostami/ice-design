@@ -21,6 +21,7 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 - Edit a member: wrong value under a field, saving, saved, failed, leaving without saving
 - Each page for a person who may only look
 - Phone layout of each page
+- One member, changing which zones the person may use: a field for the reason, the same one-line field as in the suspend window. It may stay empty
 
 ## Rules the design must follow
 
@@ -48,4 +49,4 @@ Small: loading, empty and could not load. It is also on the [quick check page](.
 *Not built yet, so there is no picture.*
 
 ---
-<sub>Our list number: ICE-01.60.03</sub>
+<sub>Our list number: ICE-01.60.03, ICE-01.60.38</sub>

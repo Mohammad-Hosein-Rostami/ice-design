@@ -330,42 +330,6 @@
 
 <img src="../pictures/sign-in-and-sign-up/sign-in-pages-on-phone-02-phone.png" alt="Sign up an organisation, the step with your details" width="300">
 
-## [Authenticator app code and backup code](../sections/sign-in-and-sign-up/authenticator-and-backup-code.md)
-
-**🟠 Not from Figma: our own design**
-
-**Enter the app code** (computer)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-01-computer.png" alt="Enter the app code">
-
-**Enter the app code** (phone)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-02-phone.png" alt="Enter the app code" width="300">
-
-**Wrong app code** (computer)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-03-computer.png" alt="Wrong app code">
-
-**Wrong app code** (phone)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-04-phone.png" alt="Wrong app code" width="300">
-
-**Enter a backup code** (computer)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-05-computer.png" alt="Enter a backup code">
-
-**Enter a backup code** (phone)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-06-phone.png" alt="Enter a backup code" width="300">
-
-**Wrong backup code** (computer)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-07-computer.png" alt="Wrong backup code">
-
-**Wrong backup code** (phone)
-
-<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-08-phone.png" alt="Wrong backup code" width="300">
-
 ## [Signing out, the hand-off screen and account deleted](../sections/sign-in-and-sign-up/sign-out-and-account-deleted.md)
 
 **🟠 Not from Figma: our own design**
@@ -482,13 +446,13 @@
 
 <img src="../pictures/sign-in-and-sign-up/registration-link-06-phone.png" alt="Opened from the email" width="300">
 
-**Opened, with an authenticator app** (computer)
+**Opened, with an authenticator app (not needed now)** (computer)
 
-<img src="../pictures/sign-in-and-sign-up/registration-link-07-computer.png" alt="Opened, with an authenticator app">
+<img src="../pictures/sign-in-and-sign-up/registration-link-07-computer.png" alt="Opened, with an authenticator app (not needed now)">
 
-**Opened, with an authenticator app** (phone)
+**Opened, with an authenticator app (not needed now)** (phone)
 
-<img src="../pictures/sign-in-and-sign-up/registration-link-08-phone.png" alt="Opened, with an authenticator app" width="300">
+<img src="../pictures/sign-in-and-sign-up/registration-link-08-phone.png" alt="Opened, with an authenticator app (not needed now)" width="300">
 
 **Link no longer works** (computer)
 
@@ -609,3 +573,39 @@
 **The sign-in page with the closed language button, top right** (computer)
 
 <img src="../pictures/sign-in-and-sign-up/language-list-01-computer.png" alt="The sign-in page with the closed language button, top right">
+
+## [Authenticator app code and backup code](../sections/sign-in-and-sign-up/authenticator-and-backup-code.md)
+
+**🟠 Not from Figma: our own design**
+
+**Enter the app code** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-01-computer.png" alt="Enter the app code">
+
+**Enter the app code** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-02-phone.png" alt="Enter the app code" width="300">
+
+**Wrong app code** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-03-computer.png" alt="Wrong app code">
+
+**Wrong app code** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-04-phone.png" alt="Wrong app code" width="300">
+
+**Enter a backup code** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-05-computer.png" alt="Enter a backup code">
+
+**Enter a backup code** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-06-phone.png" alt="Enter a backup code" width="300">
+
+**Wrong backup code** (computer)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-07-computer.png" alt="Wrong backup code">
+
+**Wrong backup code** (phone)
+
+<img src="../pictures/sign-in-and-sign-up/authenticator-and-backup-code-08-phone.png" alt="Wrong backup code" width="300">

@@ -1345,7 +1345,9 @@
   },
   {
    "id": "ICE-01.60.03",
-   "also": [],
+   "also": [
+    "ICE-01.60.38"
+   ],
    "slug": "admin-pages-states",
    "title": "Admin pages you drew: loading, empty, failed, saved and phone",
    "what": "Figma draws these admin pages when all is well: Organisation, one member, edit a member. Their other moments have no frame.",
@@ -1358,7 +1360,8 @@
     "One member: loading, failed, no longer in the organisation, no roles yet, a suspended member",
     "Edit a member: wrong value under a field, saving, saved, failed, leaving without saving",
     "Each page for a person who may only look",
-    "Phone layout of each page"
+    "Phone layout of each page",
+    "One member, changing which zones the person may use: a field for the reason, the same one-line field as in the suspend window. It may stay empty"
    ],
    "rules": [
     "An admin sees staff data, never the text of messages or emails.",
@@ -2245,7 +2248,7 @@
    "launch": true,
    "draw": [
     "Window: why ICE asks, field for the password, \"Cancel\" and the button to go on",
-    "After the password: choose where the code goes (email, or the authenticator app)",
+    "After the password: the window shows where the code goes (email)",
     "Type the code, with \"send again\"",
     "Wrong code, and too soon to send again",
     "Wrong password: the message under the field",
@@ -2275,7 +2278,7 @@
    ],
    "questions": [],
    "pictures": [],
-   "note": "The words for this place are not written yet. The product owner chose this on purpose: the password is asked again.",
+   "note": "The words for this place are not written yet. The product owner chose this on purpose: the password is asked again. The authenticator app is hidden for now, so it is not offered.",
    "also": [
     "ICE-01.09.35"
    ],

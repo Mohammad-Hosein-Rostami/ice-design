@@ -4,11 +4,15 @@
 
 **🟡 Partly from Figma: the states listed here are ours**
 
-**Please redesign** · Built with our own simple design · Needed for launch
+**💬 Answered** · Built with our own simple design · After launch
 
 A person adds an authenticator app (an app on their phone that makes sign-in codes), saves backup codes, and can turn it off again.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Two-step%20sign-in%3A%20set%20up%20and%20turn%20off&part=ICE-01.18.18%20Two-step%20sign-in%3A%20set%20up%20and%20turn%20off)
+
+## What was decided
+
+Decided on 2026-12-25: the authenticator app is switched off and hidden for now. People get their sign-in code by email. Please do not draw this. What we built is kept, and this part stays here as the record.
 
 > Pictures of the QR code and backup codes exist but are left out because they show codes. The two alert emails are planned. The product owner chose this on purpose: it is optional for each person, has our own windows and starts with the current password. Figma draws only the card. For the copy message we use Figma's words.
 

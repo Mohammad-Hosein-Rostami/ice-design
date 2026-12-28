@@ -30,7 +30,7 @@ An ICE operator (a member of ICE's own staff) plans a message for everybody or f
 - ECOSystems are the main areas of ICE, such as Innovation and Nomad.
 - Planned: this page is for planned work. For a real emergency there is another way.
 - English only at launch.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 
 *Not built yet, so there is no picture.*
 

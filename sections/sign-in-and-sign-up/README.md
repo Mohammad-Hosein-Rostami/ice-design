@@ -14,7 +14,6 @@
 | [Verify your email: sending it again](verify-email-send-again.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 8 |
 | [Invitation: you already have an account, or are already a member](invitation-existing-account.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 5 |
 | [The main sign-in and sign-up pages on a phone](sign-in-pages-on-phone.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | yes | 2 |
-| [Authenticator app code and backup code](authenticator-and-backup-code.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 8 |
 | [Signing out, the hand-off screen and account deleted](sign-out-and-account-deleted.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 16 |
 | [Closed account message](closed-account.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Registration link and continuing the setup](registration-link.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 10 |
@@ -25,3 +24,4 @@
 | [Language list on the sign-in pages](language-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later | 1 |
 | [Bring back a closed account yourself](restore-closed-account.md) | 🟠 Not from Figma: planned by us | Please choose | Not built yet | later |  |
 | [Removed staff: the offer to become a Nomad](removed-staff-nomad-offer.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Not built yet | ? |  |
+| [Authenticator app code and backup code](authenticator-and-backup-code.md) | 🟠 Not from Figma: our own design | 💬 Answered | Built with our own simple design | later | 8 |

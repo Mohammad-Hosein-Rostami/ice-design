@@ -39,7 +39,7 @@ A tab on the page of one organisation. An ICE operator (a member of ICE's own st
 - The message has 200 characters at most.
 - At most 10 can be open at once.
 - Planned: people see the change after about 12 seconds.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - In Collaboration one function can be closed alone: Messages, Calls, Calendar, Email, Groups, Data Contacts. Other zones close only as a whole.
 - The admin area cannot be closed.
 - Times are in the operator's own time zone, named beside the fields.

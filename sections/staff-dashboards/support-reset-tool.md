@@ -10,7 +10,7 @@ The ICE operator (a member of ICE's own staff) uses this when a person has lost 
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Staff%3A%20help%20someone%20who%20cannot%20sign%20in&part=ICE-01.106.07.04%20Staff%3A%20help%20someone%20who%20cannot%20sign%20in)
 
-> For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not.
+> For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not. The authenticator app is hidden for now, so everything here about a lost phone and "Reset two-step sign-in" is not needed now. The help for a lost mailbox stays.
 
 ## Screens and states to draw
 

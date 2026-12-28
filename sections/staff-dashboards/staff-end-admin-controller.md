@@ -30,7 +30,7 @@ An Admin Controller is a person who runs an organisation in ICE. When one has le
 - Admin Controllers cannot remove each other. Only a higher account can.
 - Planned: the person stays a member of the organisation.
 - The higher account is an ICE operator (a member of ICE's own staff), or the Authorised Person of the organisation.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - The last Admin Controller can never be removed. An open invitation does not count as one.
 - It also works while the organisation is suspended.
 

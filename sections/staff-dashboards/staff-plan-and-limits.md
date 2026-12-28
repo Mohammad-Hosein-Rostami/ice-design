@@ -53,7 +53,7 @@ A tab on the page of one organisation. It shows the plan and every limit. An ICE
 - Planned: unlimited is shown as a word, not as a number.
 - Planned: one save can change 100 limits at most.
 - Planned: the differences always show before a repair. Each repaired count is one line in the change log.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - "Unlimited" empties the number field and locks it. 0 means none.
 - Sizes are typed in MB or GB.
 - The reason (500 characters at most) and the ticket reference are both required.

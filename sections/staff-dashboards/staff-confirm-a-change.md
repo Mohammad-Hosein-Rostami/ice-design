@@ -14,7 +14,7 @@ Every change that staff make follows the same steps: fill in the form with a tic
 
 ## Screens and states to draw
 
-- Window "Confirm it is you", in two steps: first the password, then the code from the authenticator app
+- Window "Confirm it is you", in two steps: first the password, then the code sent by email
 - The same window, wrong entry: "The password or code is not right"
 - The same window, too many tries: "Too many tries. Try again in [minutes] minutes"
 - Field "Ticket reference", hint "The support request or ticket this belongs to, for example SUP-1024"

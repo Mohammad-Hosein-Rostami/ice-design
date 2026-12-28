@@ -30,7 +30,7 @@ An ICE operator (a member of ICE's own staff) deletes an organisation. It closes
 
 - Only ICE operators can delete an organisation.
 - Planned: all Admin Controllers (the people who run the organisation) are told. The data is erased after 30 days.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - No second person has to agree.
 - Planned: spaces before and after the typed name do not count, capital letters do. Pasting is allowed.
 - Undoing brings back the status from before. A suspended organisation stays suspended.

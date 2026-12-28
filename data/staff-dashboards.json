@@ -49,7 +49,7 @@
    "id": "ICE-01.106",
    "slug": "staff-dashboard-sign-in",
    "title": "Staff dashboard: arriving, and when the role has ended",
-   "what": "A staff member signs in and lands on their own dashboard. If the authenticator app is missing, or the role has ended, a page says so and shows the next step.",
+   "what": "A staff member signs in and lands on their own dashboard. If the role has ended, a page says so and shows the next step.",
    "state": "not-built",
    "origin": "none",
    "need": "approve",
@@ -59,31 +59,26 @@
     "Only if one account may be both staff and customer: \"Where do you want to go?\" with \"Staff dashboard\" and the person's organisations",
     "The role ended while a page was open: \"Your staff role has ended. You can still use ICE as a normal member.\" with \"Go to ICE\"",
     "Signed out: \"Please sign in again\"",
-    "The authenticator app is not set up: \"Set up your authenticator app first. The staff pages open only with it.\", button \"Set up the app\"",
-    "The app is set up, but this sign-in was made without it: \"Your app is ready. Sign in again with it to open the staff pages.\", button \"Sign out and sign in again\"",
-    "ICE could not check the app: the reason, with \"Try again\"",
     "Warning two minutes before a quiet sign-out: the same window as for an Admin Controller"
    ],
    "rules": [
     "Staff go straight to their dashboard. They never see the profile picker or an organisation first.",
     "Planned: a staff account is separate from a customer account, so the \"Where do you want to go?\" page is not needed.",
-    "Planned: the set-up steps are the same windows as in Account Settings, Security. There is no \"later\" button.",
     "Planned: when a role ends, everything on the screen goes away at once.",
     "Nobody can give themselves a staff role.",
     "Planned: staff are warned after 13 quiet minutes and signed out after 15.",
     "After signing in again, the staff page the person wanted opens.",
-    "If the app is turned off while staff pages are open, their content is replaced by the message at once.",
     "The entry \"ICE staff\" stays in the user menu in both states."
    ],
    "figma": [
     {
-     "label": "Nearest frame: account side menu. The set-up windows belong to its Security page",
+     "label": "Nearest frame: account side menu",
      "url": "https://www.figma.com/design/cVd8Bwq6Fj5sTod6pEAU6A/?node-id=6990-256468"
     }
    ],
    "questions": [],
    "pictures": [],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. Decided: the authenticator app is a must for all staff. Waits for the product owner: whether one account may be both staff and customer. The \"Where do you want to go?\" page may not be needed.",
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The authenticator app is hidden for now, so staff sign in with a code by email, like everyone else. Waits for the product owner: whether one account may be both staff and customer. The \"Where do you want to go?\" page may not be needed.",
    "size": "full",
    "also": [
     "ICE-01.106.06"
@@ -174,7 +169,7 @@
    "need": "approve",
    "launch": true,
    "draw": [
-    "Window \"Confirm it is you\", in two steps: first the password, then the code from the authenticator app",
+    "Window \"Confirm it is you\", in two steps: first the password, then the code sent by email",
     "The same window, wrong entry: \"The password or code is not right\"",
     "The same window, too many tries: \"Too many tries. Try again in [minutes] minutes\"",
     "Field \"Ticket reference\", hint \"The support request or ticket this belongs to, for example SUP-1024\"",
@@ -494,7 +489,7 @@
     "Planned: unlimited is shown as a word, not as a number.",
     "Planned: one save can change 100 limits at most.",
     "Planned: the differences always show before a repair. Each repaired count is one line in the change log.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "\"Unlimited\" empties the number field and locks it. 0 means none.",
     "Sizes are typed in MB or GB.",
     "The reason (500 characters at most) and the ticket reference are both required.",
@@ -556,7 +551,7 @@
     "The message has 200 characters at most.",
     "At most 10 can be open at once.",
     "Planned: people see the change after about 12 seconds.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "In Collaboration one function can be closed alone: Messages, Calls, Calendar, Email, Groups, Data Contacts. Other zones close only as a whole.",
     "The admin area cannot be closed.",
     "Times are in the operator's own time zone, named beside the fields.",
@@ -610,7 +605,7 @@
     "Planned: an organisation blocked for an unpaid bill is not opened here. It opens when the bill is paid.",
     "A Nomad is a person with no organisation. Their shared space cannot be suspended.",
     "Planned: the Admin Controllers are told, without the reason and without the staff member's name.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "Planned: the window for bringing it back names the status it returns to.",
     "The keyboard focus never starts on a red button."
    ],
@@ -673,7 +668,7 @@
     "The button works while a place is free.",
     "Planned: the email and the page are today's Admin Controller invitation with another first line.",
     "Planned: when the person says no, operators see it in this tab. They get no email.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "Nobody can take an invitation back.",
     "After a refusal the fields keep what was typed.",
     "The fields are the same as on the page in the organisation's own setup.",
@@ -719,7 +714,7 @@
     "Admin Controllers cannot remove each other. Only a higher account can.",
     "Planned: the person stays a member of the organisation.",
     "The higher account is an ICE operator (a member of ICE's own staff), or the Authorised Person of the organisation.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "The last Admin Controller can never be removed. An open invitation does not count as one.",
     "It also works while the organisation is suspended."
    ],
@@ -757,7 +752,7 @@
    "rules": [
     "Only ICE operators can delete an organisation.",
     "Planned: all Admin Controllers (the people who run the organisation) are told. The data is erased after 30 days.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "No second person has to agree.",
     "Planned: spaces before and after the typed name do not count, capital letters do. Pasting is allowed.",
     "Undoing brings back the status from before. A suspended organisation stays suspended.",
@@ -786,7 +781,7 @@
     "Before a search: \"Search to find a person\"",
     "Results: \"Name\", \"Sign-in email\", \"Organisations\", \"Account\" (Open, Deleted, Locked for now)",
     "No result: \"Nobody matches\"",
-    "One person, facts: \"Name\", \"Sign-in email\", \"Language\", \"Last sign-in\", \"Two-step sign-in: on or off\", \"Account: open\"",
+    "One person, facts: \"Name\", \"Sign-in email\", \"Language\", \"Last sign-in\", \"Account: open\"",
     "One person, list \"Organisations\" with role and status, and list \"Invitations\"",
     "One person, actions: \"Send the invitation again\", \"Send a password-reset email\", \"Unlock sign-in\", \"Help with lost sign-in\"",
     "Loading, and could not load",
@@ -921,7 +916,7 @@
      "device": "phone"
     }
    ],
-   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not.",
+   "note": "For your information: we design this ourselves. No drawing needed; tell us if something looks wrong. The support desk for answering requests is built. The reset tool is not. The authenticator app is hidden for now, so everything here about a lost phone and \"Reset two-step sign-in\" is not needed now. The help for a lost mailbox stays.",
    "size": "full",
    "also": [
     "ICE-01.106.07.08"
@@ -953,7 +948,7 @@
    "figma": [],
    "questions": [],
    "pictures": [],
-   "note": "For your information: these are emails only, in today's layout. No drawing needed; tell us if something looks wrong. The page where an Admin Controller answered, and the page to stop a request, are no longer planned.",
+   "note": "For your information: these are emails only, in today's layout. No drawing needed; tell us if something looks wrong. The page where an Admin Controller answered, and the page to stop a request, are no longer planned. The authenticator app is hidden for now, so everything here about a lost phone and \"Reset two-step sign-in\" is not needed now. The help for a lost mailbox stays.",
    "size": "full",
    "also": [
     "ICE-01.106.07.01",
@@ -1289,7 +1284,7 @@
     "At launch every plan is unlimited, so staff mostly read this page.",
     "After a price change, a customer keeps the old price until the next renewal and hears about it 30 days before.",
     "A published version is never edited. A change is always a new version.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.",
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email.",
     "Every organisation stays on its version until an operator moves it on the organisation's own page.",
     "A new version does not become the default by itself.",
     "Call minutes always \"Only warns\", with no choice.",
@@ -1365,7 +1360,7 @@
     "ECOSystems are the main areas of ICE, such as Innovation and Nomad.",
     "Planned: this page is for planned work. For a real emergency there is another way.",
     "English only at launch.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email."
    ],
    "figma": [],
    "questions": [],
@@ -1441,7 +1436,7 @@
     "Planned: only the last four digits of a card show, never more.",
     "Planned: a discount is its own line on the customer's invoice.",
     "Planned: the tab stays hidden until payments start on 15 February 2027.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email."
    ],
    "figma": [
     {
@@ -1685,7 +1680,7 @@
     "A new zone is not added here.",
     "A zone or function ICE has no name for shows its short code instead of an empty place.",
     "Every change is recorded in the staff log.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email."
    ],
    "figma": [],
    "questions": [],
@@ -1729,7 +1724,7 @@
     "Dates are in the operator's own time zone, and the zone is named.",
     "The support desk has no shortcut to this page.",
     "Every change is recorded in the staff log.",
-    "Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app."
+    "Planned: every change asks for a ticket reference, then for the password and the code sent by email."
    ],
    "figma": [],
    "questions": [],

@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-28**: the authenticator app is hidden for now; everyone gets the sign-in code by email. Please do not draw it. Three parts are closed: "Two-step sign-in: set up and turn off", "Authenticator app code and backup code" and the phone one. The other parts no longer ask for it, or say in their note which lines are not needed. Nothing is deleted: the closed parts stay as the record.
 - **2026-12-24**: our drawings of the account pages on a phone: the list that Account opens, the way back, tables as blocks, and My Memberships. They are three parts now; please approve or change them.
 - **2026-12-24**: six email parts are corrected after a look at your email pages. Your pages already have the search field, the flag on each row, "Select All", the Delete menu for drafts and the first page for connecting a mailbox. The name stays "Flagged", not "Starred"; please confirm it. One new small part: the questions for several mails.
 - **2026-12-24**: we compared more parts with your Figma pages: the toast sheet, the ten newer staff setup pages, and School. Decided: a member list file can be up to 25 MB, as on your page. Where you already drew something, the part says so now, for example the two-line phone toast and the window after a School payment. The question about the error icon is gone: it was our mistake.

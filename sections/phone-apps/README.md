@@ -5,7 +5,6 @@
 | Part | Figma | What we need from you | Today | Launch | Pictures |
 |---|---|---|---|---|---|
 | [Signing in: the first page, and the way to the browser and back](phone-first-page-sign-in.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
-| [Sign-in code from an authenticator app](phone-sign-in-code.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [Links to the terms and the privacy policy](phone-terms-and-privacy-links.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | later |  |
 | [Signing in on a phone: messages when it is refused, and "sign in again"](phone-sign-in-messages.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later |  |
 | [Notice: make your account on a computer](phone-make-account-on-a-computer.md) | 🟠 Not from Figma: planned by us | Please draw | Waits for a decision | later |  |
@@ -45,3 +44,4 @@
 | [Small call window over other apps](phone-small-call-window.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | later |  |
 | [Tablets and iPad](phone-tablets.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | later |  |
 | [Phone on its side, dark colours and other languages](phone-sideways-dark-and-languages.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | later |  |
+| [Sign-in code from an authenticator app](phone-sign-in-code.md) | 🟠 Not from Figma: planned by us | 💬 Answered | Not built yet | later |  |

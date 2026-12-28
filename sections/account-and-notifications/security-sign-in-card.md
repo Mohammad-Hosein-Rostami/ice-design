@@ -10,13 +10,12 @@ A card that tells a person how they sign in: their email and whether it is verif
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Security%3A%20the%20Sign-in%20card&part=ICE-01.18.17%20Security%3A%20the%20Sign-in%20card)
 
-> The pictures may still show the text-message line; leave it out.
+> The pictures may still show the text-message line; leave it out. The authenticator app is hidden for now, so the card never names it.
 
 ## Screens and states to draw
 
 - Codes by email: "Sign-in", "Verified", "Password last changed on [date]", "Sign-in codes", "Email code to [email]"
 - Not verified: "Not verified"
-- Codes from an authenticator app: "Code from your authenticator app"
 - Password never changed: "Password not changed yet"
 - A way that does not work now: "Not available"
 - Codes by text message, for later: "Text message code to [number]"
@@ -25,7 +24,6 @@ A card that tells a person how they sign in: their email and whether it is verif
 ## Rules the design must follow
 
 - The card only informs; nothing is changed here.
-- With an authenticator app on, it says "Code from your authenticator app".
 - The text-message line is hidden at launch.
 - Addresses where codes go are shown partly hidden.
 
@@ -39,9 +37,9 @@ A card that tells a person how they sign in: their email and whether it is verif
 
 <img src="../../pictures/account-and-notifications/security-sign-in-card-01-computer.png" alt="Sign-in card with codes by email">
 
-**Sign-in card with an authenticator app on** (computer)
+**Sign-in card with an authenticator app on (not needed now)** (computer)
 
-<img src="../../pictures/account-and-notifications/security-sign-in-card-02-computer.png" alt="Sign-in card with an authenticator app on">
+<img src="../../pictures/account-and-notifications/security-sign-in-card-02-computer.png" alt="Sign-in card with an authenticator app on (not needed now)">
 
 **Security page on a phone** (phone)
 

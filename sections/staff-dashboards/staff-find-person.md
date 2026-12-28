@@ -18,7 +18,7 @@ Staff look up one person who needs help, by email, name or request number. The p
 - Before a search: "Search to find a person"
 - Results: "Name", "Sign-in email", "Organisations", "Account" (Open, Deleted, Locked for now)
 - No result: "Nobody matches"
-- One person, facts: "Name", "Sign-in email", "Language", "Last sign-in", "Two-step sign-in: on or off", "Account: open"
+- One person, facts: "Name", "Sign-in email", "Language", "Last sign-in", "Account: open"
 - One person, list "Organisations" with role and status, and list "Invitations"
 - One person, actions: "Send the invitation again", "Send a password-reset email", "Unlock sign-in", "Help with lost sign-in"
 - Loading, and could not load

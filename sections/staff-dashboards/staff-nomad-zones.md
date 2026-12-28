@@ -33,7 +33,7 @@ Nomads (people with no organisation) share one space in ICE. On the page of that
 - A new zone is not added here.
 - A zone or function ICE has no name for shows its short code instead of an empty place.
 - Every change is recorded in the staff log.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 
 *Not built yet, so there is no picture.*
 

@@ -42,7 +42,7 @@ A tab on the page of one organisation. An ICE operator (a member of ICE's own st
 - Planned: only the last four digits of a card show, never more.
 - Planned: a discount is its own line on the customer's invoice.
 - Planned: the tab stays hidden until payments start on 15 February 2027.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 
 ## Nearest frames in Figma (not this part itself)
 

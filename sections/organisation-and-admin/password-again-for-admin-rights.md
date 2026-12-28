@@ -10,12 +10,12 @@ In an organisation that is live, an admin names someone to run a zone or a modul
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Password%20again%20before%20giving%20admin%20rights%20or%20changing%20roles&part=ICE-01.09.32%20Password%20again%20before%20giving%20admin%20rights%20or%20changing%20roles)
 
-> The words for this place are not written yet. The product owner chose this on purpose: the password is asked again.
+> The words for this place are not written yet. The product owner chose this on purpose: the password is asked again. The authenticator app is hidden for now, so it is not offered.
 
 ## Screens and states to draw
 
 - Window: why ICE asks, field for the password, "Cancel" and the button to go on
-- After the password: choose where the code goes (email, or the authenticator app)
+- After the password: the window shows where the code goes (email)
 - Type the code, with "send again"
 - Wrong code, and too soon to send again
 - Wrong password: the message under the field

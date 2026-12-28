@@ -55,7 +55,7 @@ An Admin Controller is a person who runs an organisation in ICE. When an organis
 - The button works while a place is free.
 - Planned: the email and the page are today's Admin Controller invitation with another first line.
 - Planned: when the person says no, operators see it in this tab. They get no email.
-- Planned: every change asks for a ticket reference, then for the password and the code from the authenticator app.
+- Planned: every change asks for a ticket reference, then for the password and the code sent by email.
 - Nobody can take an invitation back.
 - After a refusal the fields keep what was typed.
 - The fields are the same as on the page in the organisation's own setup.

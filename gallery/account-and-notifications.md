@@ -310,9 +310,9 @@
 
 <img src="../pictures/account-and-notifications/security-sign-in-card-01-computer.png" alt="Sign-in card with codes by email">
 
-**Sign-in card with an authenticator app on** (computer)
+**Sign-in card with an authenticator app on (not needed now)** (computer)
 
-<img src="../pictures/account-and-notifications/security-sign-in-card-02-computer.png" alt="Sign-in card with an authenticator app on">
+<img src="../pictures/account-and-notifications/security-sign-in-card-02-computer.png" alt="Sign-in card with an authenticator app on (not needed now)">
 
 **Security page on a phone** (phone)
 
@@ -341,42 +341,6 @@
 **On a narrow phone** (phone)
 
 <img src="../pictures/account-and-notifications/password-fields-on-security-05-phone.png" alt="On a narrow phone" width="300">
-
-## [Two-step sign-in: set up and turn off](../sections/account-and-notifications/two-step-sign-in.md)
-
-**🟡 Partly from Figma: the states listed here are ours**
-
-**Two-step sign-in is off** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-01-computer.png" alt="Two-step sign-in is off">
-
-**Two-step sign-in is on** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-02-computer.png" alt="Two-step sign-in is on">
-
-**Turn it off** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-03-computer.png" alt="Turn it off">
-
-**Turn it off: the code was not accepted** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-04-computer.png" alt="Turn it off: the code was not accepted">
-
-**Setting it up starts with the current password.** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-05-computer.png" alt="Setting it up starts with the current password.">
-
-**The code to scan, the setup key (made up) and the six digits.** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-06-computer.png" alt="The code to scan, the setup key (made up) and the six digits.">
-
-**The ten backup codes to save (made up).** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-07-computer.png" alt="The ten backup codes to save (made up).">
-
-**Turning it off with a backup code.** (computer)
-
-<img src="../pictures/account-and-notifications/two-step-sign-in-08-computer.png" alt="Turning it off with a backup code.">
 
 ## [Recent Devices: sign out](../sections/account-and-notifications/recent-devices-actions.md)
 
@@ -749,3 +713,39 @@
 **Connected accounts on a phone.** (phone)
 
 <img src="../pictures/account-and-notifications/connections-linked-accounts-04-phone.png" alt="Connected accounts on a phone." width="300">
+
+## [Two-step sign-in: set up and turn off](../sections/account-and-notifications/two-step-sign-in.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**Two-step sign-in is off** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-01-computer.png" alt="Two-step sign-in is off">
+
+**Two-step sign-in is on** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-02-computer.png" alt="Two-step sign-in is on">
+
+**Turn it off** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-03-computer.png" alt="Turn it off">
+
+**Turn it off: the code was not accepted** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-04-computer.png" alt="Turn it off: the code was not accepted">
+
+**Setting it up starts with the current password.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-05-computer.png" alt="Setting it up starts with the current password.">
+
+**The code to scan, the setup key (made up) and the six digits.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-06-computer.png" alt="The code to scan, the setup key (made up) and the six digits.">
+
+**The ten backup codes to save (made up).** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-07-computer.png" alt="The ten backup codes to save (made up).">
+
+**Turning it off with a backup code.** (computer)
+
+<img src="../pictures/account-and-notifications/two-step-sign-in-08-computer.png" alt="Turning it off with a backup code.">

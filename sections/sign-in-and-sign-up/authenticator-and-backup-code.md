@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: our own design**
 
-**Please redesign** · Built with our own simple design · Needed for launch
+**💬 Answered** · Built with our own simple design · After launch
 
 The second step of sign-in, for people who use an authenticator app. If they lose their phone they use a backup code.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Authenticator%20app%20code%20and%20backup%20code&part=ICE-01.63.26%20Authenticator%20app%20code%20and%20backup%20code)
+
+## What was decided
+
+Decided on 2026-12-25: the authenticator app is switched off and hidden for now. People get their sign-in code by email. Please do not draw this. What we built is kept, and this part stays here as the record.
 
 > “Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person.
 

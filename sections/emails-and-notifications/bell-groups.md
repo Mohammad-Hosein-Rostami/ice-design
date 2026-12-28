@@ -22,7 +22,7 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 - "Group Request Declined": "Your request to join [group] was declined"
 - "Removed from Group": "You were removed from [group]"
 - "New Group Announcement": "New announcement in [group]"
-- "Group Deleted": "A group you were in was deleted"
+- "Group Deleted": "A group you were in was deleted" (planned, because people who were only waiting to join get it too: "A group you were in or waiting to join was deleted")
 - Group closed because its owner deleted their account: Planned: the same "Group Deleted" row, also for people with a waiting invitation or request
 - Group handed over because its owner deleted their account: Planned: "You Now Run a Group": "You are the new owner of [group]"
 - Planned: a group was handed to you: "You are now the owner of [group]"
@@ -55,4 +55,4 @@ Small: short messages and texts. It is also on the [quick check page](../../quic
 <img src="../../pictures/emails-and-notifications/bell-groups-02-computer.png" alt="A group was deleted: the row gives no name.">
 
 ---
-<sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39, ICE-01.57.39</sub>
+<sub>Our list number: ICE-01.57.09, ICE-01.105.28, ICE-01.105.39, ICE-01.57.39, ICE-01.57.41</sub>

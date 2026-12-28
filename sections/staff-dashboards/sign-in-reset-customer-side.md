@@ -10,7 +10,7 @@ When an ICE operator helps someone who lost their phone or their mailbox, the pe
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Lost%20sign-in%3A%20what%20the%20customer%20sees&part=ICE-01.106.07.05%20Lost%20sign-in%3A%20what%20the%20customer%20sees)
 
-> For your information: these are emails only, in today's layout. No drawing needed; tell us if something looks wrong. The page where an Admin Controller answered, and the page to stop a request, are no longer planned.
+> For your information: these are emails only, in today's layout. No drawing needed; tell us if something looks wrong. The page where an Admin Controller answered, and the page to stop a request, are no longer planned. The authenticator app is hidden for now, so everything here about a lost phone and "Reset two-step sign-in" is not needed now. The help for a lost mailbox stays.
 
 ## Screens and states to draw
 

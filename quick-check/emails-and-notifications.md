@@ -192,12 +192,10 @@ Setting up an organisation needs a computer or a tablet, so a person can send th
 
 **🟠 Not from Figma: planned by us**
 
-Three emails that warn a person about their own account: two-step sign-in was turned off, a backup code was used, and someone signed in from a new device.
+An email that warns a person about their own account: someone signed in from a new device.
 
-- Email: two-step sign-in was turned off
-- Email: a backup code was used
 - Email: new sign-in
-- Each on a phone
+- The email on a phone
 - Email: new sign-in, when ICE cannot tell what device it was: "unknown device" in place of the device
 
 *Not built yet, so there is no picture.*
@@ -321,7 +319,7 @@ A Collab Group is a group of ICE users who work together. The bell tells people 
 - "Group Request Declined": "Your request to join [group] was declined"
 - "Removed from Group": "You were removed from [group]"
 - "New Group Announcement": "New announcement in [group]"
-- "Group Deleted": "A group you were in was deleted"
+- "Group Deleted": "A group you were in was deleted" (planned, because people who were only waiting to join get it too: "A group you were in or waiting to join was deleted")
 - Group closed because its owner deleted their account: Planned: the same "Group Deleted" row, also for people with a waiting invitation or request
 - Group handed over because its owner deleted their account: Planned: "You Now Run a Group": "You are the new owner of [group]"
 - Planned: a group was handed to you: "You are now the owner of [group]"

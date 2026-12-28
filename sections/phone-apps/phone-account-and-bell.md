@@ -6,7 +6,7 @@
 
 **Please draw** · Built with our own simple design · After launch
 
-The account pages are settings, security, two-step sign-in and My Memberships. The bell opens the list of notifications. The pages and the list are drawn; these states are not.
+The account pages are settings, security and My Memberships. The bell opens the list of notifications. The pages and the list are drawn; these states are not.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Account%20pages%20and%20the%20bell%20on%20a%20phone%3A%20loading%2C%20empty%2C%20saved%20and%20failed&part=Account%20pages%20and%20the%20bell%20on%20a%20phone%3A%20loading%2C%20empty%2C%20saved%20and%20failed)
 
@@ -17,7 +17,6 @@ The account pages are settings, security, two-step sign-in and My Memberships. T
 - Account pages: loading, and could not load. Android: "Failed to load profile"
 - Saved, iPhone: "Changes have been saved successfully"
 - Could not be saved, and a wrong old password
-- Two-step sign-in is off, iPhone: "Two factor authentication is not enabled yet."
 - Bell: loading, no notifications, and could not load. No words in either app
 - Bell on iPhone: it opens the notification settings today, so the list is still missing there
 
@@ -26,7 +25,7 @@ The account pages are settings, security, two-step sign-in and My Memberships. T
 - The phone apps come after the web launch.
 - "Saved" shows only after the change is saved.
 - The bell opens the list in both apps.
-- On the website, section "Account settings, bell and mini sidebar": see "Account Settings: saved, half saved and city messages", "Two-step sign-in: set up and turn off", "My Memberships: loading, empty and could not load", "Notifications tab: loading and could not load" and "Bell on a phone".
+- On the website, section "Account settings, bell and mini sidebar": see "Account Settings: saved, half saved and city messages", "My Memberships: loading, empty and could not load", "Notifications tab: loading and could not load" and "Bell on a phone".
 
 ## In Figma
 

@@ -33,7 +33,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Verify your email: sending it again](sections/sign-in-and-sign-up/verify-email-send-again.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
 | [Invitation: you already have an account, or are already a member](sections/sign-in-and-sign-up/invitation-existing-account.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
 | [The main sign-in and sign-up pages on a phone](sections/sign-in-and-sign-up/sign-in-pages-on-phone.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Built with our own simple design | 2 |
-| [Authenticator app code and backup code](sections/sign-in-and-sign-up/authenticator-and-backup-code.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
 | [Signing out, the hand-off screen and account deleted](sections/sign-in-and-sign-up/sign-out-and-account-deleted.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 16 |
 | [Registration link and continuing the setup](sections/sign-in-and-sign-up/registration-link.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 10 |
 | ["You’re signed in" page and the Terms and Privacy page](sections/sign-in-and-sign-up/signed-in-and-terms.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 4 |
@@ -51,7 +50,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Reset your password while signed in](sections/account-and-notifications/reset-password-signed-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
 | [Security: the Sign-in card](sections/account-and-notifications/security-sign-in-card.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Security: password fields and their messages](sections/account-and-notifications/password-fields-on-security.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
-| [Two-step sign-in: set up and turn off](sections/account-and-notifications/two-step-sign-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
 | [Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 6 |
 | [Sign-in history](sections/account-and-notifications/sign-in-history.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Help: support requests](sections/account-and-notifications/support-requests.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
@@ -389,7 +387,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | Part | Figma | What we need from you | Today | Pictures |
 |---|---|---|---|---|
 | [Signing in: the first page, and the way to the browser and back](sections/phone-apps/phone-first-page-sign-in.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design |  |
-| [Sign-in code from an authenticator app](sections/phone-apps/phone-sign-in-code.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [My Hub and the menus on a phone: loading, empty and "coming soon"](sections/phone-apps/phone-hub-and-menus.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design |  |
 | [Contacts and cards on a phone: scanning, loading and not saved](sections/phone-apps/phone-cards-and-scanning.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design |  |
 | [Groups and Management Information on a phone: loading, empty and could not load](sections/phone-apps/phone-groups-and-management-info.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design |  |

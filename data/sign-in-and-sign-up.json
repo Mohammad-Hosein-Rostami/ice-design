@@ -364,15 +364,13 @@
    "draw": [
     "The code step with the box, not ticked",
     "The box ticked",
-    "The same box on the authenticator app step",
     "A short line under the box: only on your own device",
     "All of these on a phone"
    ],
    "rules": [
     "The box is never ticked by itself.",
     "The 30 days count from the code, not from the last visit.",
-    "The trust ends early when the password, the email or the phone number for signing in changes, when the authenticator app is turned on or off, when new backup codes are made, and with \"sign out everywhere\".",
-    "The backup code step has no box: a backup code signs the person in but never trusts the device.",
+    "The trust ends early when the password, the email or the phone number for signing in changes and with \"sign out everywhere\".",
     "A normal sign-out keeps the trust.",
     "ICE staff do not get the box: they always type a code.",
     "It must work in a phone browser down to 360 px wide.",
@@ -383,7 +381,7 @@
     "Does the box stand above or under the button?"
    ],
    "pictures": [],
-   "note": "We found no frame for it. The product owner chose 30 days on purpose. Suggested words: \"Trust this device for 30 days\". When the trust ends early is our plan, not confirmed yet.",
+   "note": "We found no frame for it. The product owner chose 30 days on purpose. Suggested words: \"Trust this device for 30 days\". When the trust ends early is our plan, not confirmed yet. The authenticator app is hidden for now, so only the step with the code sent to the person has the box.",
    "size": "small",
    "kind": "detail"
   },
@@ -881,7 +879,7 @@
    "state": "built",
    "origin": "none",
    "need": "redraw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "Enter the app code: \"Enter the 6-digit code from your authenticator app.\", link \"Use a backup code\"",
     "Wrong app code: \"That code is not correct. Check your authenticator app and try again.\"",
@@ -942,7 +940,9 @@
     }
    ],
    "note": "“Too many tries” returns to the sign-in page; its picture is on the page “Error messages”. The product owner chose this on purpose: an authenticator app is optional for each person.",
-   "size": "full"
+   "size": "full",
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-25: the authenticator app is switched off and hidden for now. People get their sign-in code by email. Please do not draw this. What we built is kept, and this part stays here as the record."
   },
   {
    "id": "ICE-01.63.27",
@@ -1130,8 +1130,6 @@
     "Link sent: \"Check your inbox for a link to start Organisation Registration on another device. Check your Spam/Junk folder too.\"",
     "Asked again too soon: \"Please wait [time] before asking for another link.\"",
     "Opened from the email: \"Continue Account Setup\", \"Continue setting up your Organisation on this device.\", button \"Continue Setup\"",
-    "Opened, with an authenticator app; wrong code: \"That code is not correct. Check your authenticator app and try again.\"",
-    "Opened, with a backup code: \"Enter one of the backup codes you saved when you turned on the authenticator app.\", field \"Backup code\", button \"Continue Setup\", links \"Use the authenticator app\", \"Can’t use either? Contact support.\" and \"Back to Login\"",
     "Link no longer works: \"Setup link unavailable\", \"This link expired, was already used, or was replaced. Log in to continue setup or request a new link.\""
    ],
    "rules": [],
@@ -1170,12 +1168,12 @@
     },
     {
      "src": "pictures/sign-in-and-sign-up/registration-link-07-computer.png",
-     "caption": "Opened, with an authenticator app",
+     "caption": "Opened, with an authenticator app (not needed now)",
      "device": "computer"
     },
     {
      "src": "pictures/sign-in-and-sign-up/registration-link-08-phone.png",
-     "caption": "Opened, with an authenticator app",
+     "caption": "Opened, with an authenticator app (not needed now)",
      "device": "phone"
     },
     {
@@ -1189,7 +1187,7 @@
      "device": "phone"
     }
    ],
-   "note": "",
+   "note": "The authenticator app is hidden for now: its two steps after the link are not needed.",
    "size": "full"
   },
   {

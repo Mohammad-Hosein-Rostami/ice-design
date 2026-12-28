@@ -22,7 +22,6 @@
 | [Reset your password while signed in](reset-password-signed-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 5 |
 | [Security: the Sign-in card](security-sign-in-card.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Security: password fields and their messages](password-fields-on-security.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |
-| [Two-step sign-in: set up and turn off](two-step-sign-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 8 |
 | [Recent Devices: sign out](recent-devices-actions.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 6 |
 | [Sign-in history](sign-in-history.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Help: support requests](support-requests.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 8 |
@@ -45,3 +44,4 @@
 | [Connections: messages of email accounts](connections-email-accounts.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later | 2 |
 | [Connections: messages of connected and social accounts](connections-linked-accounts.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later | 4 |
 | [API keys](api-keys.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | later |  |
+| [Two-step sign-in: set up and turn off](two-step-sign-in.md) | 🟡 Partly from Figma: the states listed here are ours | 💬 Answered | Built with our own simple design | later | 8 |

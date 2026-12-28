@@ -2,7 +2,7 @@
 
 [Start](README.md)
 
-214 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
+213 open questions, by section, those for launch first. Answer a section at once: write the number and your answer, such as "2: the first one". An answered question leaves this page.
 
 ## Shared pieces: one look for every small thing
 
@@ -47,18 +47,17 @@
 3. Should a Zone Controller have one card (Zone Control) or two (Zone Control and Staff Member), as an Admin Controller has? Today it is one.<br><sub>[My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md)</sub>
 4. Where does Mute sit: on this tab, in the bell's header next to Mark as read, or both? Today it is a row on this tab.<br><sub>[Notifications tab: the Mute row](sections/account-and-notifications/notifications-mute.md)</sub>
 5. The other cards on this tab are hidden at launch. Keep the tab with this one card, or hide the tab until the others are ready? Hiding it needs another place for this list.<br><sub>[Connections: apps with access](sections/account-and-notifications/apps-with-access.md)</sub>
-6. The card is named "Two-Step Verification" and its texts say "two-factor authentication". Which one name should we use everywhere?<br><sub>[Two-step sign-in: set up and turn off](sections/account-and-notifications/two-step-sign-in.md)</sub>
-7. How should the table look on a phone? Today it scrolls sideways.<br><sub>[Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md)</sub>
-8. How should the table look on a phone? Today it scrolls sideways.<br><sub>[Sign-in history](sections/account-and-notifications/sign-in-history.md)</sub>
-9. Do your designs show files attached to a support request? If yes, draw: add a file, uploading, file not accepted, and file blocked because it has a virus. If no, requests have no files at launch.<br><sub>[Help: support requests](sections/account-and-notifications/support-requests.md)</sub>
-10. With only one ecosystem, should the tabs disappear? We plan to hide them.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
-11. Should a row name the organisation? We plan to show it only for people in several organisations.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
-12. Figma has two versions of the Member menu. Which one is current?<br><sub>[Mini sidebar: a member type you do not have](sections/account-and-notifications/member-type-not-held.md)</sub>
-13. We drew a list of pages that Account opens first, as in the phone app. Is that right?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
-14. Help is one row of that list. Is that the right place?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
-15. Is this block form right for every account table?<br><sub>[Account tables on a phone](sections/account-and-notifications/account-tables-on-phone.md)</sub>
-16. Is a plain list right here, in place of the tree on a wide screen?<br><sub>[My Memberships on a phone](sections/account-and-notifications/memberships-on-phone.md)</sub>
-17. Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute.<br><sub>[Bell: which version is current](sections/account-and-notifications/bell-which-version.md)</sub>
+6. How should the table look on a phone? Today it scrolls sideways.<br><sub>[Recent Devices: sign out](sections/account-and-notifications/recent-devices-actions.md)</sub>
+7. How should the table look on a phone? Today it scrolls sideways.<br><sub>[Sign-in history](sections/account-and-notifications/sign-in-history.md)</sub>
+8. Do your designs show files attached to a support request? If yes, draw: add a file, uploading, file not accepted, and file blocked because it has a virus. If no, requests have no files at launch.<br><sub>[Help: support requests](sections/account-and-notifications/support-requests.md)</sub>
+9. With only one ecosystem, should the tabs disappear? We plan to hide them.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
+10. Should a row name the organisation? We plan to show it only for people in several organisations.<br><sub>[Bell: loading, empty, could not load and more](sections/account-and-notifications/bell-states.md)</sub>
+11. Figma has two versions of the Member menu. Which one is current?<br><sub>[Mini sidebar: a member type you do not have](sections/account-and-notifications/member-type-not-held.md)</sub>
+12. We drew a list of pages that Account opens first, as in the phone app. Is that right?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
+13. Help is one row of that list. Is that the right place?<br><sub>[Account pages and Help on a phone](sections/account-and-notifications/account-and-help-on-phone.md)</sub>
+14. Is this block form right for every account table?<br><sub>[Account tables on a phone](sections/account-and-notifications/account-tables-on-phone.md)</sub>
+15. Is a plain list right here, in place of the tree on a wide screen?<br><sub>[My Memberships on a phone](sections/account-and-notifications/memberships-on-phone.md)</sub>
+16. Is version 1 or version 2 current? Version 1 means no change. Version 2 may be newer, and moves Delete and Mute.<br><sub>[Bell: which version is current](sections/account-and-notifications/bell-which-version.md)</sub>
 
 ## Portal shell, My Hub and Help
 

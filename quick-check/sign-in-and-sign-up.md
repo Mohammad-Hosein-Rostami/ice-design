@@ -364,7 +364,6 @@ On the step where a person types the sign-in code they can tick a box. For 30 da
 
 - The code step with the box, not ticked
 - The box ticked
-- The same box on the authenticator app step
 - A short line under the box: only on your own device
 - All of these on a phone
 
