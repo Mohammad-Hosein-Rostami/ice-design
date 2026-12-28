@@ -709,7 +709,10 @@
    ],
    "rules": [
     "Only the host's side can lock and unlock.",
-    "There is no meeting password."
+    "There is no meeting password.",
+    "Planned: while a meeting is locked, it does not ring people who could not come in.",
+    "Planned: a call that is ringing when the host locks it stops ringing at once and shows as a missed call. If the host unlocks it soon after, it rings again.",
+    "Planned: when the connection of the whole call breaks, the people who were inside come back in without asking."
    ],
    "figma": [
     {
@@ -744,9 +747,14 @@
      "device": "computer"
     }
    ],
-   "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch.",
+   "note": "Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, \"Lock Meeting\" with a password and \"This meeting requires a password\", are switched off; please do not design them. Planned, not confirmed by the product owner: an invited person who has not arrived yet is kept out of a locked meeting; the message they read is in \"Messages: you could not enter the call\". Ships as built; the new design can come after launch.",
    "size": "small",
-   "kind": "detail"
+   "kind": "detail",
+   "also": [
+    "ICE-01.53.65",
+    "ICE-01.53.118",
+    "ICE-01.53.119"
+   ]
   },
   {
    "id": "",
@@ -1719,13 +1727,13 @@
     "\"Call Authentication Failed\"",
     "\"Could Not Enter Call Room\"",
     "\"Unable to join the call. Please try again.\"",
-    "New, text not written: the call is full",
-    "New, text not written: the call is locked",
-    "New, text not written: you are blocked from this call",
-    "New, text not written: sound and video are not available right now",
-    "New, text not written: wait before you ask again, with the seconds (also \"1 second\"), and with no number",
-    "New, text not written: the meeting is not open yet, or its time is over",
-    "New, text not written: the call is over, or not available right now",
+    "The call is full: \"This call is full. Try again when someone has left.\"",
+    "The call is locked: \"This call is locked. Nobody can join or be invited until a host unlocks it.\"",
+    "You are blocked from this call: \"Blocked from this call. Only a host can remove the block.\"",
+    "Sound and video are not available right now: \"Audio and video are not available right now. Try again in a moment.\"",
+    "Wait before you ask again: \"You can ask again in [number] seconds\" (also \"1 second\"), and with no number \"You asked again too soon. Wait a moment, then ask again.\"",
+    "The meeting is not open yet, or its time is over: \"This meeting is not open. You can join from 15 minutes before its start until its end.\"",
+    "The call is over, or not available right now: \"This is not available right now. If you are joining a call, it may be over.\"",
     "New, text not written: you do not take part in this call"
    ],
    "rules": [
@@ -1761,7 +1769,7 @@
      "device": "phone"
     }
    ],
-   "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are not built yet. The texts for calendar items are in the section about calls and calendar.",
+   "note": "No frame found. These older messages go away, so please do not design them: \"Call Already Ended\", \"You are Not a Member of This Call\", \"You are Blocked from This Call\", \"Join Request Rejected\", \"Meeting Password Required\", \"Incorrect Meeting Password\". The new messages are written by us and built, but not in ICE yet; tell us if a sentence should change. They also exist in German and Arabic. The texts for calendar items are in the section about calls and calendar.",
    "size": "small",
    "kind": "message"
   },

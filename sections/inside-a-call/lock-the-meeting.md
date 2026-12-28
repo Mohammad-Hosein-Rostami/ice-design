@@ -10,7 +10,7 @@ The host closes the meeting to new people, from the menu at the top of the peopl
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Lock%20and%20unlock%20a%20meeting&part=ICE-01.22.02.18%20Lock%20and%20unlock%20a%20meeting)
 
-> Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, "Lock Meeting" with a password and "This meeting requires a password", are switched off; please do not design them. An open point for the product owner: should an invited person who has not arrived yet be kept out of a locked meeting? We recommend yes, and then they need their own message. Ships as built; the new design can come after launch.
+> Our choice so far: a host locks the meeting, and there is no meeting password. Two older windows, "Lock Meeting" with a password and "This meeting requires a password", are switched off; please do not design them. Planned, not confirmed by the product owner: an invited person who has not arrived yet is kept out of a locked meeting; the message they read is in "Messages: you could not enter the call". Ships as built; the new design can come after launch.
 
 Small: small details on a page. It is also on the [quick check page](../../quick-check/inside-a-call.md) of this section.
 
@@ -26,6 +26,9 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 
 - Only the host's side can lock and unlock.
 - There is no meeting password.
+- Planned: while a meeting is locked, it does not ring people who could not come in.
+- Planned: a call that is ringing when the host locks it stops ringing at once and shows as a missed call. If the host unlocks it soon after, it rings again.
+- Planned: when the connection of the whole call breaks, the people who were inside come back in without asking.
 
 ## Nearest frames in Figma (not this part itself)
 
@@ -51,4 +54,4 @@ Small: small details on a page. It is also on the [quick check page](../../quick
 <img src="../../pictures/inside-a-call/lock-the-meeting-04-computer.png" alt="The switch 'Lock the meeting' in the call settings, on.">
 
 ---
-<sub>Our list number: ICE-01.22.02.18</sub>
+<sub>Our list number: ICE-01.22.02.18, ICE-01.53.65, ICE-01.53.118, ICE-01.53.119</sub>
