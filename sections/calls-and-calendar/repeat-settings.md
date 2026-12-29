@@ -16,18 +16,13 @@ The fields for a repeating event: how often, in which time zone and until when.
 
 - The fields, empty and filled in: "Repeat Settings", "Time Zone", "Repeat until (optional)"
 - The help lines: "Repeats keep the same local time in this zone, also across daylight saving changes" and "The last day is included. Leave empty to repeat without an end."
-- "Skip or Move One Occurrence", with nothing changed: "No changed occurrences"
-- The list of changed dates: "[date] is skipped", "[date] moves to [new date]", "[date] has its own changes", each with "Undo"
-- Mistakes in a move: "Pick the new date and start time", "The new end must be after the new start"
 - Mistakes in the series: "Unknown time zone. Pick one from the list.", "The end date cannot be before the first meeting", "One of the changed occurrences is not valid"
 
 ## Rules the design must follow
 
 - The meeting keeps its local time when the clocks change.
 - The end date is optional, and the last day is included.
-- A series takes up to 366 changed dates.
 - A title has at most 200 characters, and an event lasts at most 31 days.
-- The time zone and the rhythm cannot change once single dates have their own changes.
 
 ## Nearest frames in Figma (not this part itself)
 
