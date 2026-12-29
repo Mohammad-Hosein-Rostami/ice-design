@@ -214,42 +214,6 @@
 
 <img src="../pictures/portal-and-help/zones-and-modules-04-computer.png" alt="The page when the ecosystem offers no zones yet.">
 
-## [AYA, the ICE helper](../sections/portal-and-help/aya-panel.md)
-
-**🟡 Partly from Figma: the states listed here are ours**
-
-**No matching answer** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-01-computer.png" alt="No matching answer">
-
-**Answer failed** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-02-computer.png" alt="Answer failed">
-
-**Suggested questions failed** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-03-computer.png" alt="Suggested questions failed">
-
-**Thanks after a vote** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-04-computer.png" alt="Thanks after a vote">
-
-**Microphone blocked** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-05-computer.png" alt="Microphone blocked">
-
-**Check your question** (computer)
-
-<img src="../pictures/portal-and-help/aya-panel-06-computer.png" alt="Check your question">
-
-**Conversation, phone** (phone)
-
-<img src="../pictures/portal-and-help/aya-panel-07-phone.png" alt="Conversation, phone" width="300">
-
-**Listening, phone** (phone)
-
-<img src="../pictures/portal-and-help/aya-panel-08-phone.png" alt="Listening, phone" width="300">
-
 ## [Choose a picture, card permissions and card loading](../sections/portal-and-help/avatar-and-card-extras.md)
 
 **🟠 Not from Figma: our own design**
@@ -342,14 +306,6 @@
 
 <img src="../pictures/portal-and-help/quick-links-sidebar-states-02-computer.png" alt="Today: My Sidebar could not be saved">
 
-## [Dark mode](../sections/portal-and-help/dark-mode.md)
-
-**🟠 Not from Figma: planned by us**
-
-**Our first try: some text cannot be read** (computer)
-
-<img src="../pictures/portal-and-help/dark-mode-01-computer.png" alt="Our first try: some text cannot be read">
-
 ## [Integrations page (coming soon)](../sections/portal-and-help/integrations-coming-soon.md)
 
 **🟠 Not from Figma: our own design**
@@ -373,6 +329,50 @@
 **The page on a phone.** (phone)
 
 <img src="../pictures/portal-and-help/ai-network-coming-soon-02-phone.png" alt="The page on a phone." width="300">
+
+## [AYA, the ICE helper](../sections/portal-and-help/aya-panel.md)
+
+**🟡 Partly from Figma: the states listed here are ours**
+
+**No matching answer** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-01-computer.png" alt="No matching answer">
+
+**Answer failed** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-02-computer.png" alt="Answer failed">
+
+**Suggested questions failed** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-03-computer.png" alt="Suggested questions failed">
+
+**Thanks after a vote** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-04-computer.png" alt="Thanks after a vote">
+
+**Microphone blocked** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-05-computer.png" alt="Microphone blocked">
+
+**Check your question** (computer)
+
+<img src="../pictures/portal-and-help/aya-panel-06-computer.png" alt="Check your question">
+
+**Conversation, phone** (phone)
+
+<img src="../pictures/portal-and-help/aya-panel-07-phone.png" alt="Conversation, phone" width="300">
+
+**Listening, phone** (phone)
+
+<img src="../pictures/portal-and-help/aya-panel-08-phone.png" alt="Listening, phone" width="300">
+
+## [Dark mode](../sections/portal-and-help/dark-mode.md)
+
+**🟠 Not from Figma: planned by us**
+
+**Our first try: some text cannot be read** (computer)
+
+<img src="../pictures/portal-and-help/dark-mode-01-computer.png" alt="Our first try: some text cannot be read">
 
 ## [Arabic layout: everything from right to left](../sections/portal-and-help/right-to-left.md)
 

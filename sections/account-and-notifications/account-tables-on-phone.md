@@ -24,7 +24,6 @@ Signed-in devices, sign-in history, support requests and invoices on a narrow sc
 - It works on screens as narrow as 360 pixels.
 - No text or button is cut off, and nothing scrolls sideways.
 - English comes first; Arabic, mirrored, comes later.
-- Dark mode is part of the launch.
 - "Sign out" is always on the screen, on a phone and on a tablet (768 px wide).
 - Planned: one narrow form for every account table, used on screens under 600 px. Wider screens keep today's tables.
 

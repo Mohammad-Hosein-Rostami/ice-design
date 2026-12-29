@@ -90,7 +90,11 @@
     }
    ],
    "note": "Some emails are part of a bigger piece and stay in their own section, but they use this card too: your data is ready (Download my data), both emails about a new sign-in address (Change the email you sign in with), your membership has ended (When a membership ends), and the two warnings before data is deleted (Failed payment and blocked organisation).",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    21
+   ]
   },
   {
    "id": "MSG-NEW-02",
@@ -727,7 +731,11 @@
     }
    ],
    "note": "Which version of the bell is current is asked in the section Account settings, bell and mini sidebar. Bell notices that belong to a bigger piece stay in their own section: membership ended, someone removed your card, calls cancelled because someone left, the answer to an organiser, the finished export of an organisation, and storage is full. The organisation's name on a row is planned, not built, and not confirmed by the product owner.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    22
+   ]
   },
   {
    "id": "MSG-NEW-08",

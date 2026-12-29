@@ -459,7 +459,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: the website works in a phone browser down to 360 pixels at launch. The way we do it, by following the phone app's frames, is our choice so far. We found no website frame at this width, and not every screen has been checked at it. The general rules for small screens are in the section for the portal.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    18
+   ]
   },
   {
    "id": "ICE-01.22.02.05",
@@ -559,7 +563,11 @@
    "questions": [],
    "pictures": [],
    "note": "The product owner chose this on purpose: busy, declined and unavailable each get a clear screen. Figma has only the calling screen. One open point for the product owner: it is also decided that a decline is only a small notice in the call, which leaves the caller where they are. When does the full \"declined\" screen show, and when only the notice? We made these screens, but busy and unavailable cannot appear in every case yet: the part that tells the website the result is still missing. The older text \"can't be called\" is no longer used. A do-not-disturb result and the small notice have their own part.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    10
+   ]
   },
   {
    "id": "ICE-01.22.02.07",
@@ -621,7 +629,11 @@
    "also": [
     "ICE-01.22.02"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    16
+   ]
   },
   {
    "id": "ICE-01.53.02",
@@ -749,6 +761,10 @@
    "size": "full",
    "also": [
     "ICE-01.53.71"
+   ],
+   "first": [
+    2,
+    17
    ]
   },
   {
@@ -1442,9 +1458,7 @@
      "url": "https://www.figma.com/design/jvQC5b3sDup04ln8hxphFt/?node-id=578-94924"
     }
    ],
-   "questions": [
-    "Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?"
-   ],
+   "questions": [],
    "pictures": [
     {
      "src": "pictures/calls-and-calendar/day-view-cards-01-computer.png",
@@ -1453,7 +1467,9 @@
     }
    ],
    "note": "The day view ships as built until you choose. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
-   "size": "full"
+   "size": "full",
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-29: stacked rows, as in your Figma. ICE follows your design; there is nothing new to draw."
   },
   {
    "id": "",
@@ -1782,13 +1798,18 @@
    ],
    "note": "The product owner chose this on purpose: ICE asks this one or all when you open the event, as Google and Outlook do, and \"This occurrence\" is chosen first. Figma has no frame for it. Ships as built; the new design can come after launch. The line \"Changes apply to ... only\" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
    "size": "small",
-   "kind": "question"
+   "kind": "question",
+   "also": [
+    "ICE-01.53.141"
+   ],
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-29: a single date of a repeating event cannot be changed any more. Pressing any date opens the whole series, as in Figma, and the question goes away. Please do not draw this."
   },
   {
    "id": "ICE-01.22.02.32",
    "slug": "repeat-settings",
    "title": "Repeat settings",
-   "what": "The fields for a repeating event: how often, in which time zone and until when. You can also skip or move one date.",
+   "what": "The fields for a repeating event: how often, in which time zone and until when.",
    "state": "built",
    "origin": "none",
    "need": "redraw",
@@ -1797,8 +1818,6 @@
     "The fields, empty and filled in: \"Repeat Settings\", \"Time Zone\", \"Repeat until (optional)\"",
     "The help lines: \"Repeats keep the same local time in this zone, also across daylight saving changes\" and \"The last day is included. Leave empty to repeat without an end.\"",
     "\"Skip or Move One Occurrence\", with nothing changed: \"No changed occurrences\"",
-    "Skip one date: \"Occurrence\", \"Change\" set to \"Skip\", and \"Add\"",
-    "Move one date: \"Change\" set to \"Move\", with \"New date\", \"New start\", \"New end\", and \"Add\"",
     "The list of changed dates: \"[date] is skipped\", \"[date] moves to [new date]\", \"[date] has its own changes\", each with \"Undo\"",
     "Mistakes in a move: \"Pick the new date and start time\", \"The new end must be after the new start\"",
     "Mistakes in the series: \"Unknown time zone. Pick one from the list.\", \"The end date cannot be before the first meeting\", \"One of the changed occurrences is not valid\""
@@ -2017,7 +2036,9 @@
    "size": "full",
    "also": [
     "ICE-01.36.04"
-   ]
+   ],
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-29: people are not added to a single date of a repeating event. ICE follows Figma here. Please do not draw this."
   },
   {
    "id": "ICE-01.40",
@@ -2061,6 +2082,10 @@
    "size": "full",
    "also": [
     "ICE-01.53.108"
+   ],
+   "first": [
+    1,
+    18
    ]
   },
   {
@@ -2171,6 +2196,10 @@
     "ICE-01.53.40.05",
     "ICE-01.53.40.06",
     "ICE-01.53.40.07"
+   ],
+   "first": [
+    1,
+    16
    ]
   },
   {
@@ -2346,7 +2375,11 @@
    "questions": [],
    "pictures": [],
    "note": "The product owner chose this on purpose: someone else's item opens read only, with the owner's name. Figma has no frame for it. The words for the owner's line are not written yet. Answering yes or no has its own part.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    17
+   ]
   },
   {
    "id": "ICE-01.53.27",
@@ -2477,7 +2510,11 @@
     }
    ],
    "note": "Figma has no words for this. These calendar pictures were taken with a stand-in font; the real site uses Poppins.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    19
+   ]
   },
   {
    "id": "ICE-01.53.54",
@@ -2544,7 +2581,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: an all-day item is no clash. The rest is our own plan.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    20
+   ]
   },
   {
    "id": "ICE-01.53.55",

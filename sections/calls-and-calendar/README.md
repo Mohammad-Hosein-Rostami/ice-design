@@ -35,12 +35,10 @@
 | [Calendar filters: note, groups and icons; holidays later](calendar-filter-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 1 |
 | [Calendar: Add New](calendar-add-new.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | yes | 1 |
 | [Search in the calendar](calendar-search.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 1 |
-| [Repeating event: this one or all](edit-one-date-or-all.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Repeat settings](repeat-settings.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 1 |
 | [Delete an event: the plain question, and one date or all](delete-one-date-or-all.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 2 |
 | [Messages after you save or delete a calendar item](in-person-meeting-updated.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 1 |
 | [Notice: calls cancelled because someone left](member-left-notice.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
-| [Repeating event: other people on one date](people-on-one-date.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Repeating event: a new time from today on](change-series-from-today.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Ticking a reminder: it did not work, or it is not yours](reminder-tick-failed.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Answer an invitation: yes or no](answer-an-invitation.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
@@ -54,5 +52,7 @@
 | [Calendar: All-Day row in week and day](all-day-row.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 2 |
 | [Calendar: items over several days in month and list](items-over-several-days.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Guests who join by a link](guests-by-link.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
-| [Day view: cards at their real time, or stacked rows](day-view-cards.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | ? | 1 |
 | [Connect Google, Outlook or Apple calendar](connect-other-calendars.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | later | 2 |
+| [Repeating event: this one or all](edit-one-date-or-all.md) | 🟠 Not from Figma: our own design | 💬 Answered | Built with our own simple design | yes | 4 |
+| [Repeating event: other people on one date](people-on-one-date.md) | 🟠 Not from Figma: planned by us | 💬 Answered | Not built yet | yes | 1 |
+| [Day view: cards at their real time, or stacked rows](day-view-cards.md) | 🟠 Not from Figma: planned by us | 💬 Answered | Waits for a decision | ? | 1 |

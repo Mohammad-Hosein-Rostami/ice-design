@@ -4,13 +4,13 @@
 
 **🟠 Not from Figma: our own design**
 
-**Please redesign** · Built with our own simple design · Needed for launch
+**Please redesign** · Built with our own simple design · After launch
 
 A list of the apps a person has allowed to use their ICE account. They can remove any of them.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Connections%3A%20apps%20with%20access&part=ICE-01.18.15%20Connections%3A%20apps%20with%20access)
 
-> The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card.
+> Decided on 2026-12-29: The Connections page is hidden at launch, so this list comes after launch.
 
 ## Screens and states to draw
 

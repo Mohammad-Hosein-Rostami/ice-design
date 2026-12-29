@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: planned by us**
 
-**Please choose** · Waits for a decision · Launch or later: not decided
+**💬 Answered** · Waits for a decision · Launch or later: not decided
 
 The day view shows the items of one day. We draw each card as tall as the item lasts, and items at the same time side by side. Figma stacks the items in rows that grow with their text.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Day%20view%3A%20cards%20at%20their%20real%20time%2C%20or%20stacked%20rows&part=ICE-01.28.29%20Day%20view%3A%20cards%20at%20their%20real%20time%2C%20or%20stacked%20rows)
+
+## What was decided
+
+Decided on 2026-12-29: stacked rows, as in your Figma. ICE follows your design; there is nothing new to draw.
 
 > The day view ships as built until you choose. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
@@ -23,10 +27,6 @@ The day view shows the items of one day. We draw each card as tall as the item l
 
 - A long meeting should look long.
 - Items at the same time must both be readable.
-
-## Questions for you
-
-- Real time, as built: you see how long things last and where they clash, but cards can cover each other's text. Stacked rows, as in Figma: every text is readable, but length and clashes are harder to see. Which one?
 
 ## Nearest frames in Figma (not this part itself)
 

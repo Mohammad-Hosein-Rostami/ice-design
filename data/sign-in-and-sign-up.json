@@ -10,7 +10,7 @@
    "state": "built",
    "origin": "none",
    "need": "redraw",
-   "launch": null,
+   "launch": false,
    "draw": [
     "Sign-in page opened by an app, blue line: \"An app asked you to sign in with your ICE account.\"",
     "Sign-in needed first: \"Please log in to continue.\"",
@@ -51,7 +51,7 @@
      "device": "phone"
     }
    ],
-   "note": "Lower priority: needed at launch only if the phone apps launch at the same time.",
+   "note": "Decided on 2026-12-29: The phone apps come after launch, so this page does too.",
    "size": "full"
   },
   {
@@ -633,7 +633,11 @@
     }
    ],
    "note": "Two points for the product owner. \"Link already used\" still shows the field and button for a new link today; we suggest leaving them out, because the email is already verified. The last page still says \"check your Spam/Junk\" today, although no email was sent; we suggest leaving that out too.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    10
+   ]
   },
   {
    "id": "",
@@ -714,7 +718,11 @@
     }
    ],
    "note": "Figma draws the countdown. The failed, waiting and unknown-mail-service states are ours. Built today: \"Sending email…\", \"Email has been Resent Successfully\" and \"We could not send the email. Try again.\" show on phones only. On a computer the page loads again and says \"If this email belongs to an account that still needs verifying, we sent a new link.\"",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    11
+   ]
   },
   {
    "id": "",
@@ -769,7 +777,11 @@
     }
    ],
    "note": "Figma draws only the step after this one.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    12
+   ]
   },
   {
    "id": "ICE-01.04.14",
@@ -869,7 +881,11 @@
     }
    ],
    "note": "The pages work on a phone today, but nobody has designed them for it. The pictures show the two sign-up forms.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    9
+   ]
   },
   {
    "id": "ICE-01.63.26",
@@ -1062,7 +1078,11 @@
    "also": [
     "ICE-01.22.03"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    15
+   ]
   },
   {
    "id": "ICE-01.63.28",
@@ -1188,7 +1208,11 @@
     }
    ],
    "note": "The authenticator app is hidden for now: its two steps after the link are not needed.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    13
+   ]
   },
   {
    "id": "ICE-01.63.30",
@@ -1386,13 +1410,17 @@
     }
    ],
    "note": "Please check first whether these are already drawn somewhere in Figma. If they are, just send the link.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    14
+   ]
   },
   {
    "id": "ICE-01.63.04",
    "slug": "restore-closed-account",
    "title": "Bring back a closed account yourself",
-   "what": "An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.",
+   "what": "An idea that was not taken: a person who closed their account brings it back alone, with a Restore link.",
    "state": "not-built",
    "origin": "none",
    "need": "choose",
@@ -1422,7 +1450,9 @@
    "questions": [],
    "pictures": [],
    "note": "Most likely nothing to draw: a newer decision leaves this to ICE.",
-   "size": "full"
+   "size": "full",
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-29: people do not bring an account back themselves: not by email, phone number or authenticator app. They write to support within 30 days, and an ICE operator opens the account again. There is no Restore page to draw."
   },
   {
    "id": "ICE-01.12.07",

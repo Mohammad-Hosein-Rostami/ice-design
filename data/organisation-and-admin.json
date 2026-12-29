@@ -204,7 +204,11 @@
     "ICE-01.83.08",
     "ICE-01.105.58"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    3
+   ]
   },
   {
    "id": "SETUP-NEW-02",
@@ -1215,7 +1219,11 @@
    "also": [
     "ICE-01.60.01.01"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    7
+   ]
   },
   {
    "id": "ICE-01.22.01.05",
@@ -1341,7 +1349,11 @@
    "questions": [],
    "pictures": [],
    "note": "Open for the product owner: the rules per role are our working rules and still wait for a final yes. No picture was found.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    8
+   ]
   },
   {
    "id": "ICE-01.60.03",
@@ -2058,7 +2070,11 @@
    "questions": [],
    "pictures": [],
    "note": "The bell texts are the ones in ICE today; the other texts are not written yet. The look of a bell row and the old chat also have their own parts, in the sections \"Emails and notifications\" and \"Messages and Email\": draw each once. It is not certain that a screen for the last days of the files is wanted.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    9
+   ]
   },
   {
    "id": "ICE-01.22.01.12",
@@ -2155,7 +2171,11 @@
    "questions": [],
    "pictures": [],
    "note": "Removing an admin is not built. What \"Contact us\" opens is the part \"Contact us window\" in the section \"Billing, support and system emails\": draw it once, there. The product owner chose this on purpose: Admin Controllers cannot remove each other. Open for the product owner: which higher account removes an Admin Controller, the Authorised Person or an ICE operator (staff who look after organisations)? It decides who sees the button, so draw Remove last. The operator's own window for this is in the section \"ICE staff dashboard\".",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    4
+   ]
   },
   {
    "id": "ICE-01.60.09",
@@ -2235,7 +2255,11 @@
    "questions": [],
    "pictures": [],
    "note": "We found no frame for this page. The texts are not written yet; please suggest them.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    2
+   ]
   },
   {
    "id": "ICE-01.09.32",
@@ -2282,7 +2306,11 @@
    "also": [
     "ICE-01.09.35"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    5
+   ]
   },
   {
    "id": "ICE-01.22.01.11",
@@ -2394,7 +2422,11 @@
    ],
    "pictures": [],
    "note": "The page has frames. The states here, the reason field and the \"wins and loses\" window have none. A standard role that was renamed gets no \"(custom)\" mark at launch, although the design text has one.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    6
+   ]
   },
   {
    "id": "ICE-01.09.05",

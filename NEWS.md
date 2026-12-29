@@ -1,5 +1,6 @@
 # What is new
 
+- **2026-12-29**: new page [Before launch](BEFORE-LAUNCH.md): the parts launch needs most, in order. Dark mode, AYA, the Connections page and the permission page for the phone apps move to after launch. Five parts are closed, please do not draw them: "Bring back a closed account yourself" (the person writes to support), "Day view" (stacked rows, as in your Figma), "Repeating event: other people on one date", "Repeating event: this one or all", and "Messages: edit and delete after 24 hours". The page with all notifications gets search and filters. The text of a call is kept without a time limit.
 - **2026-12-28**: the messages for "you could not enter the call" now have their sentences, and "Lock and unlock a meeting" says what happens to invited people.
 - **2026-12-28**: the authenticator app is hidden for now; everyone gets the sign-in code by email. Please do not draw it. Three parts are closed: "Two-step sign-in: set up and turn off", "Authenticator app code and backup code" and the phone one. The other parts no longer ask for it, or say in their note which lines are not needed. Nothing is deleted: the closed parts stay as the record.
 - **2026-12-24**: our drawings of the account pages on a phone: the list that Account opens, the way back, tables as blocks, and My Memberships. They are three parts now; please approve or change them.

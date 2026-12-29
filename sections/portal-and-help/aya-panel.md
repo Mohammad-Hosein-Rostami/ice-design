@@ -4,13 +4,13 @@
 
 **🟡 Partly from Figma: the states listed here are ours**
 
-**Please redesign** · Built with our own simple design · Needed for launch
+**Please redesign** · Built with our own simple design · After launch
 
 AYA is the helper robot in the header. A person types or speaks a question and AYA answers from ICE's help articles.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=AYA%2C%20the%20ICE%20helper&part=ICE-01.22.14%20AYA%2C%20the%20ICE%20helper)
 
-> The states Figma draws were built from it. Only the states listed here are ours.
+> Decided on 2026-12-29: AYA is hidden at launch and comes later.
 
 ## Screens and states to draw
 

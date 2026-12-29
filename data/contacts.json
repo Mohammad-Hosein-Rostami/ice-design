@@ -391,7 +391,11 @@
    ],
    "pictures": [],
    "note": "The product owner chose who is listed. We have no frame for this window; if you already drew it, tell us where.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    1
+   ]
   },
   {
    "id": "ICE-01.56.01.01",
@@ -792,7 +796,11 @@
     "ICE-01.52.13.03",
     "ICE-01.52.13.04"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    24
+   ]
   },
   {
    "id": "ICE-01.52.35",
@@ -1595,7 +1603,11 @@
     "ICE-01.58.02.04",
     "ICE-01.58.02.05"
    ],
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    23
+   ]
   },
   {
    "id": "",

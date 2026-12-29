@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: planned by us**
 
-**Please draw** · Not built yet · Needed for launch
+**💬 Answered** · Not built yet · Needed for launch
 
 The owner adds someone to just one date of a repeating event, for example a guest for one week.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Repeating%20event%3A%20other%20people%20on%20one%20date&part=ICE-01.36%20Repeating%20event%3A%20other%20people%20on%20one%20date)
+
+## What was decided
+
+Decided on 2026-12-29: people are not added to a single date of a repeating event. ICE follows Figma here. Please do not draw this.
 
 > The product owner chose this on purpose: people can be added to just one date. Figma has no frame for it. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 

@@ -90,7 +90,11 @@
     }
    ],
    "note": "Figma draws this window for some questions. The other questions use the same look with our own words.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    1
+   ]
   },
   {
    "id": "",
@@ -262,7 +266,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: call toasts sit under the header on a phone, starring an email shows no toast, \"New In Person Meeting has been Set Successfully\" keeps Figma's words, and an edited meeting says \"In-person Meeting Updated\". For the product owner: should short success texts replace the long ones everywhere, also where Figma has the long one? Checked on your toast sheet on 24 December: several success texts are there in other words, for example \"Your Contact Card has now been Sent to 'James Baker'\" where ICE says \"Your Contact Card Sent to '[name]'\". The question about short or long success texts decides which words stay.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    2
+   ]
   },
   {
    "id": "",
@@ -337,7 +345,11 @@
     }
    ],
    "note": "Our choice so far: the general robot and one line wherever Figma has no empty page.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    3
+   ]
   },
   {
    "id": "",
@@ -406,7 +418,11 @@
     }
    ],
    "note": "",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    4
+   ]
   },
   {
    "id": "",
@@ -473,7 +489,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: the \"Save & Next\" button in setup turns while the cards load, with no text.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    7
+   ]
   },
   {
    "id": "ICE-01.99.17",
@@ -542,7 +562,11 @@
     }
    ],
    "note": "Today some small panels in the admin pages use the full-page form; they will get the card form.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    5
+   ]
   },
   {
    "id": "",
@@ -601,7 +625,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: a page a person may not open has its own page.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    6
+   ]
   },
   {
    "id": "",
@@ -883,7 +911,10 @@
     }
    ],
    "note": "The product owner chose this on purpose: every zone a person may use is in the top bar, and one that is not made yet says \"coming soon\".",
-   "size": "full"
+   "size": "full",
+   "also": [
+    "ICE-01.45.01.01"
+   ]
   },
   {
    "id": "",

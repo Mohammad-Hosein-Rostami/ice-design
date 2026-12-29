@@ -136,6 +136,28 @@ def draw_page(sections: list) -> tuple:
     return "\n".join(out), total
 
 
+FIRST = {
+    1: ("1. Not built yet: please draw these first", "We build these next. Your drawing before we start saves the most work, so go from top to bottom."),
+    2: ("2. Built with our own look: everybody sees these on the first day", "They work already. Redesign them, or approve ours."),
+    3: ("3. Pages for ICE's own staff: only look and approve", "Customers never see these. Our plain look is enough for launch, unless something is wrong."),
+}
+
+
+def first_page(sections: list) -> tuple:
+    """The parts to do before launch, in order: a part's "first" is [group, place in the group]."""
+    rows = sorted((p["first"], folder, section["section"], p) for _, folder, section in sections for p in section["parts"] if p.get("first") and not p.get("answer"))
+    out = ["# Before launch: start here", "", "[Start](README.md)", "",
+           f"These {len(rows)} parts come first, in this order. The other parts marked for launch come after them, if there is time. "
+           "We build with our own design meanwhile, so nothing stops if a part is not ready.", "",
+           "**Please leave these for after launch:** the phone apps, dark mode, the authenticator app, ICE Cloud, School, payments, AYA and the Connections page.", ""]
+    for group, (name, hint) in FIRST.items():
+        out += [f"## {name}", "", hint, "", "| | Part | Section | Figma | What we need from you |", "|---|---|---|---|---|"]
+        mine = [r for r in rows if r[0][0] == group]
+        out += [f"| {n} | [{p['title']}](sections/{folder}/{p['slug']}.md) | {name_} | {origin(p)} | {need(p)} |" for n, (_, folder, name_, p) in enumerate(mine, 1)]
+        out.append("")
+    return "\n".join(out), len(rows)
+
+
 def gallery_page(section: dict, folder: str) -> str:
     """Every picture of a section, to scroll through."""
     parts = [p for p in launch_first(section["parts"]) if p.get("pictures")]
@@ -172,8 +194,10 @@ def write_lists(sections: list) -> None:
     (ROOT / "QUESTIONS.md").write_text(questions + "\n")
     drawing, big = draw_page(sections)
     (ROOT / "NEEDS-DESIGN.md").write_text(drawing + "\n")
+    before, first = first_page(sections)
+    (ROOT / "BEFORE-LAUNCH.md").write_text(before)
     pictures = sum(len(p.get("pictures", [])) for _, _, s in sections for p in s["parts"])
-    counts = {"small": small, "asked": asked, "big": big, "pictures": pictures}
+    counts = {"small": small, "asked": asked, "big": big, "first": first, "pictures": pictures}
     for name in ("README.md", "README.fa.md"):
         file = ROOT / name
         file.write_text(re.sub(r"<!-- n:(\w+) -->[^<]*<!-- /n -->", lambda m: f"<!-- n:{m[1]} -->{counts[m[1]]}<!-- /n -->", file.read_text()))

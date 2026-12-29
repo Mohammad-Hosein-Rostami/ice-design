@@ -4,13 +4,13 @@
 
 **🟠 Not from Figma: planned by us**
 
-**Please draw** · Not built yet · Needed for launch
+**Please draw** · Not built yet · After launch
 
 All of ICE in dark colours, and the switch that turns it on.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Dark%20mode&part=ICE-01.21.02%20Dark%20mode)
 
-> The product owner chose this on purpose: dark mode is there at launch with our own colours first.
+> Decided on 2026-12-29: Dark mode comes after launch.
 
 ## Screens and states to draw
 
@@ -24,7 +24,6 @@ All of ICE in dark colours, and the switch that turns it on.
 
 ## Rules the design must follow
 
-- Dark mode is there at launch. We choose the first colours; the designer's exact colours replace them later.
 - Text must stay readable: accessibility level WCAG 2.2 AA.
 - The chosen menu row and the notice boxes need care: they are unreadable in our first try.
 

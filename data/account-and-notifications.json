@@ -882,7 +882,7 @@
    "state": "built",
    "origin": "none",
    "need": "redraw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "List with apps: \"Apps with access to your ICE account\", \"Apps you allowed to use your ICE account\"; each row has the app, what it may do, \"Allowed on [date]\" and \"Last used [date]\"",
     "What an app may do: \"Sign in with your ICE account\", \"Your name and picture\", \"Your email address\", \"Stay signed in\", \"Use ICE for you\"",
@@ -945,7 +945,7 @@
      "device": "phone"
     }
    ],
-   "note": "The product owner chose this on purpose: the list stays, with a red delete button, in our look until you draw it. Figma has no such card.",
+   "note": "Decided on 2026-12-29: The Connections page is hidden at launch, so this list comes after launch.",
    "size": "full"
   },
   {
@@ -1581,7 +1581,8 @@
    "also": [
     "ICE-01.08.01",
     "ICE-01.08.01.02",
-    "ICE-01.08.01.03"
+    "ICE-01.08.01.03",
+    "ICE-01.08.01.04"
    ],
    "slug": "all-notifications-page",
    "title": "All notifications page",
@@ -1600,14 +1601,15 @@
     "Load more",
     "The page on a phone",
     "The whole page with its heading, inside the normal header and side menu",
-    "A new notification arrives while the page is open"
+    "A new notification arrives while the page is open",
+    "Search and filters, and what the page shows when nothing matches"
    ],
    "rules": [
     "It has the same rows as the bell.",
     "It has Mark all as read, Mute and Delete.",
     "It has tabs for the person's own ecosystems (Innovation, School and so on).",
     "It loads 20 notifications at a time.",
-    "There is no search and there are no drop-down filters.",
+    "The page has a search field and filters (decided on 2026-12-29).",
     "It uses the same loading, empty and error looks as the bell.",
     "The choice between All and Unread belongs to this page only. The bell always shows all.",
     "With Unread chosen, a notification that was read leaves the list the next time the list opens.",
@@ -1757,7 +1759,6 @@
     "It works on screens as narrow as 360 pixels.",
     "No text or button is cut off, and nothing scrolls sideways.",
     "English comes first; Arabic, mirrored, comes later.",
-    "Dark mode is part of the launch.",
     "\"Sign out\" is always on the screen, on a phone and on a tablet (768 px wide).",
     "Organisation names take two lines at most. Titles and roles are never cut.",
     "The small credit for the location picture can be pressed easily: at least 24 px high.",
@@ -1848,7 +1849,6 @@
     "It works on screens as narrow as 360 pixels.",
     "No text or button is cut off, and nothing scrolls sideways.",
     "English comes first; Arabic, mirrored, comes later.",
-    "Dark mode is part of the launch.",
     "\"Sign out\" is always on the screen, on a phone and on a tablet (768 px wide).",
     "Planned: one narrow form for every account table, used on screens under 600 px. Wider screens keep today's tables."
    ],
@@ -1915,7 +1915,6 @@
     "It works on screens as narrow as 360 pixels.",
     "No text or button is cut off, and nothing scrolls sideways.",
     "English comes first; Arabic, mirrored, comes later.",
-    "Dark mode is part of the launch.",
     "Organisation names take two lines at most. Titles and roles are never cut.",
     "Planned: this list is used on screens under 900 px. Wider screens keep today's tree.",
     "Planned: the chosen card stays in its place. It does not move to the middle as on a wide screen."
@@ -2328,7 +2327,11 @@
     }
    ],
    "note": "Today some of these cards show an error message.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    26
+   ]
   },
   {
    "id": "ICE-01.07.10.05",

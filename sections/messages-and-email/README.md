@@ -36,7 +36,6 @@
 | ["Deleted user" and "Unknown person"](deleted-user-and-unknown-person.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Messages: preview of a link](link-preview.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
 | [Messages: undo send, the missing states](undo-send.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
-| [Messages: edit and delete after 24 hours](edit-and-delete-after-24-hours.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes |  |
 | [Messages: start from an existing group](new-group-existing-groups.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 4 |
 | [Messages: warnings while making a new group](new-group-warnings.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Messages: leave, delete or hand over a group](leave-delete-and-hand-over-group.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes |  |
@@ -49,3 +48,4 @@
 | [Messages: pinned chats](pinned-chats.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | later |  |
 | [Turn off marketing messages](marketing-opt-out.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Waits for a decision | later |  |
 | [Messages: ticks for sent, delivered and read](message-ticks.md) | 🟠 Not from Figma: planned by us | Please choose | Not built yet | later |  |
+| [Messages: edit and delete after 24 hours](edit-and-delete-after-24-hours.md) | 🟠 Not from Figma: planned by us | 💬 Answered | Not built yet | yes |  |

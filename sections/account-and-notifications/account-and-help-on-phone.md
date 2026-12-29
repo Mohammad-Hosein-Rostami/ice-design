@@ -29,7 +29,6 @@ All account pages and the Help page on a phone screen, in the browser. Figma has
 - It works on screens as narrow as 360 pixels.
 - No text or button is cut off, and nothing scrolls sideways.
 - English comes first; Arabic, mirrored, comes later.
-- Dark mode is part of the launch.
 - "Sign out" is always on the screen, on a phone and on a tablet (768 px wide).
 - Organisation names take two lines at most. Titles and roles are never cut.
 - The small credit for the location picture can be pressed easily: at least 24 px high.

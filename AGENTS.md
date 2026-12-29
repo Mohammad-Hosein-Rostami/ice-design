@@ -8,6 +8,7 @@ This repo is how the ICE build team and the design team share designs. People re
   question for the design team), `quick-check/` (small parts, one page per section), `NEEDS-DESIGN.md` (parts that need
   a real design), `gallery/` (all pictures).
 - `pictures/<section>/`: what each part looks like today.
+- `BEFORE-LAUNCH.md`: the parts to design before launch, in order (field `first`: [group, place]). Made by the build.
 - `NEWS.md`: what changed, newest first.
 - GitHub issues: the design team's answers. An open issue is an answer the build team has not used yet.
 
@@ -32,8 +33,9 @@ partly = Figma has the main screen, the listed states are ours), `need` (redraw,
 
 - One issue may answer a whole quick-check page or all questions of a section: use the page's title as the part, and
   start each line of the notes with the number and the name of the part (numbers change when parts are answered).
-- Good order to work in with your person: `QUESTIONS.md`, then `quick-check/`, then the launch part of
-  `NEEDS-DESIGN.md`. Show them the picture and one part at a time.
+- Good order to work in with your person: `BEFORE-LAUNCH.md` from top to bottom, then `QUESTIONS.md`, then
+  `quick-check/`, then the launch part of `NEEDS-DESIGN.md`. Show them the picture and one part at a time.
+- `git pull` before each session: the list changes when a decision changes. `NEWS.md` says what.
 - Do not change files in `data/`: the build team updates them from your issues.
 
 ## If you work for the build team

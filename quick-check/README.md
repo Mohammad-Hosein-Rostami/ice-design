@@ -11,7 +11,7 @@ Small things only: a text, a confirm window, a loading or empty state. One page 
 | [Portal shell, My Hub and Help](portal-and-help.md) | 1 | 2 | 7 | 4 | **14** |
 | [Organisation setup and Admin Control](organisation-and-admin.md) | 2 | 4 | 5 | 2 | **13** |
 | [ICE Contacts and Data Contacts](contacts.md) | 5 | 13 | 8 | 8 | **34** |
-| [ICE Calls and calendar](calls-and-calendar.md) | 4 | 6 | 4 | 11 | **25** |
+| [ICE Calls and calendar](calls-and-calendar.md) | 3 | 6 | 4 | 11 | **24** |
 | [Inside a call](inside-a-call.md) | 3 | 15 |  | 7 | **25** |
 | [Messages and Email](messages-and-email.md) | 3 | 11 | 4 | 6 | **24** |
 | [Groups, Management Info and Collaboration shell](groups-and-collaboration.md) | 1 | 3 | 4 | 2 | **10** |

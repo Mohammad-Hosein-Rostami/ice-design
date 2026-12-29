@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: planned by us**
 
-**Please choose** · Not built yet · After launch
+**💬 Answered** · Not built yet · After launch
 
-An idea: a person who closed their account signs in within 30 days and brings it back with a Restore link. The decision so far is that the person asks support and ICE brings the account back.
+An idea that was not taken: a person who closed their account brings it back alone, with a Restore link.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Bring%20back%20a%20closed%20account%20yourself&part=ICE-01.63.04%20Bring%20back%20a%20closed%20account%20yourself)
+
+## What was decided
+
+Decided on 2026-12-29: people do not bring an account back themselves: not by email, phone number or authenticator app. They write to support within 30 days, and an ICE operator opens the account again. There is no Restore page to draw.
 
 > Most likely nothing to draw: a newer decision leaves this to ICE.
 

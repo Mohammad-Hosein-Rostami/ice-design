@@ -25,7 +25,7 @@ Captions show what people say as text, in one line at the bottom of the call. A 
 - "Could Not Start Captions", "Captions Not Allowed", "Could Not Change the Caption Language"
 - "Captions Are Not Available in That Language. Using English"
 - Captions and the panel on a phone
-- Notice to everyone in the call: captions are on, and the text of the call is kept for 30 days
+- Notice to everyone in the call: captions are on, and the text of the call is kept
 - The notice with the name of the person who started captions, also for someone who joins later
 - A line in the notice: only the main room has captions, not the breakout rooms
 - The panel "Live transcript" while it loads, and when it could not load

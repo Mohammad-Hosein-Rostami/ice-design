@@ -20,8 +20,8 @@
 | [Bot check and "16 or over" on sign-up](bot-check-and-age.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | yes | 4 |
 | ["You’re signed in" page and the Terms and Privacy page](signed-in-and-terms.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 4 |
 | [Pages for a nominated person](nominated-person.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 10 |
-| [Permission page for the phone apps](phone-app-permission.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | ? | 4 |
+| [Permission page for the phone apps](phone-app-permission.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later | 4 |
 | [Language list on the sign-in pages](language-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later | 1 |
-| [Bring back a closed account yourself](restore-closed-account.md) | 🟠 Not from Figma: planned by us | Please choose | Not built yet | later |  |
 | [Removed staff: the offer to become a Nomad](removed-staff-nomad-offer.md) | 🟡 Partly from Figma: the states listed here are ours | Please choose | Not built yet | ? |  |
 | [Authenticator app code and backup code](authenticator-and-backup-code.md) | 🟠 Not from Figma: our own design | 💬 Answered | Built with our own simple design | later | 8 |
+| [Bring back a closed account yourself](restore-closed-account.md) | 🟠 Not from Figma: planned by us | 💬 Answered | Not built yet | later |  |

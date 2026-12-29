@@ -330,26 +330,6 @@
 
 <img src="../pictures/calls-and-calendar/calendar-search-01-computer.png" alt="The search box above the calendar. No picture of the results exists.">
 
-## [Repeating event: this one or all](../sections/calls-and-calendar/edit-one-date-or-all.md)
-
-**🟠 Not from Figma: our own design**
-
-**The question "Edit repeating event"** (computer)
-
-<img src="../pictures/calls-and-calendar/edit-one-date-or-all-01-computer.png" alt="The question 'Edit repeating event'">
-
-**An in-person meeting, one date only** (computer)
-
-<img src="../pictures/calls-and-calendar/edit-one-date-or-all-02-computer.png" alt="An in-person meeting, one date only">
-
-**The same meeting, all dates** (computer)
-
-<img src="../pictures/calls-and-calendar/edit-one-date-or-all-03-computer.png" alt="The same meeting, all dates">
-
-**After saving: only 31 December has the new title** (computer)
-
-<img src="../pictures/calls-and-calendar/edit-one-date-or-all-04-computer.png" alt="After saving: only 31 December has the new title">
-
 ## [Repeat settings](../sections/calls-and-calendar/repeat-settings.md)
 
 **🟠 Not from Figma: our own design**
@@ -377,14 +357,6 @@
 **"In-person Meeting Updated" at the top of the calendar** (computer)
 
 <img src="../pictures/calls-and-calendar/in-person-meeting-updated-01-computer.png" alt="'In-person Meeting Updated' at the top of the calendar">
-
-## [Repeating event: other people on one date](../sections/calls-and-calendar/people-on-one-date.md)
-
-**🟠 Not from Figma: planned by us**
-
-**The people field "Required Attendance" in the form for a whole series. The form for one date needs it too.** (computer)
-
-<img src="../pictures/calls-and-calendar/people-on-one-date-01-computer.png" alt="The people field 'Required Attendance' in the form for a whole series. The form for one date needs it too.">
 
 ## [Repeating event: a new time from today on](../sections/calls-and-calendar/change-series-from-today.md)
 
@@ -450,14 +422,6 @@
 
 <img src="../pictures/calls-and-calendar/items-over-several-days-01-computer.png" alt="The month view and the list beside it, with one-day items only">
 
-## [Day view: cards at their real time, or stacked rows](../sections/calls-and-calendar/day-view-cards.md)
-
-**🟠 Not from Figma: planned by us**
-
-**The day view as built: items at the same time lie close together and cover some text** (computer)
-
-<img src="../pictures/calls-and-calendar/day-view-cards-01-computer.png" alt="The day view as built: items at the same time lie close together and cover some text">
-
 ## [Connect Google, Outlook or Apple calendar](../sections/calls-and-calendar/connect-other-calendars.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -469,3 +433,39 @@
 **The list of calendars at launch: only "My ICE Calendar"** (computer)
 
 <img src="../pictures/calls-and-calendar/connect-other-calendars-02-computer.png" alt="The list of calendars at launch: only 'My ICE Calendar'">
+
+## [Repeating event: this one or all](../sections/calls-and-calendar/edit-one-date-or-all.md)
+
+**🟠 Not from Figma: our own design**
+
+**The question "Edit repeating event"** (computer)
+
+<img src="../pictures/calls-and-calendar/edit-one-date-or-all-01-computer.png" alt="The question 'Edit repeating event'">
+
+**An in-person meeting, one date only** (computer)
+
+<img src="../pictures/calls-and-calendar/edit-one-date-or-all-02-computer.png" alt="An in-person meeting, one date only">
+
+**The same meeting, all dates** (computer)
+
+<img src="../pictures/calls-and-calendar/edit-one-date-or-all-03-computer.png" alt="The same meeting, all dates">
+
+**After saving: only 31 December has the new title** (computer)
+
+<img src="../pictures/calls-and-calendar/edit-one-date-or-all-04-computer.png" alt="After saving: only 31 December has the new title">
+
+## [Repeating event: other people on one date](../sections/calls-and-calendar/people-on-one-date.md)
+
+**🟠 Not from Figma: planned by us**
+
+**The people field "Required Attendance" in the form for a whole series. The form for one date needs it too.** (computer)
+
+<img src="../pictures/calls-and-calendar/people-on-one-date-01-computer.png" alt="The people field 'Required Attendance' in the form for a whole series. The form for one date needs it too.">
+
+## [Day view: cards at their real time, or stacked rows](../sections/calls-and-calendar/day-view-cards.md)
+
+**🟠 Not from Figma: planned by us**
+
+**The day view as built: items at the same time lie close together and cover some text** (computer)
+
+<img src="../pictures/calls-and-calendar/day-view-cards-01-computer.png" alt="The day view as built: items at the same time lie close together and cover some text">

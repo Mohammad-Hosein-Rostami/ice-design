@@ -24,7 +24,6 @@ The ECOSystem cards stand under each other, and the organisations open right und
 - It works on screens as narrow as 360 pixels.
 - No text or button is cut off, and nothing scrolls sideways.
 - English comes first; Arabic, mirrored, comes later.
-- Dark mode is part of the launch.
 - Organisation names take two lines at most. Titles and roles are never cut.
 - Planned: this list is used on screens under 900 px. Wider screens keep today's tree.
 - Planned: the chosen card stays in its place. It does not move to the middle as on a wide screen.

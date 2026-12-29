@@ -307,7 +307,11 @@
     }
    ],
    "note": "What is built is plain and will be remade. No picture of the home page or of page not found was found. The product owner chose this on purpose: a page a person may not open has a page of its own.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    8
+   ]
   },
   {
    "id": "ICE-01.22.18",
@@ -394,7 +398,8 @@
   {
    "id": "ICE-01.22.09",
    "also": [
-    "ICE-01.63.03"
+    "ICE-01.63.03",
+    "ICE-01.63.40"
    ],
    "slug": "sign-out-and-loading",
    "title": "Signing out and loading screens",
@@ -1018,7 +1023,7 @@
    "state": "built",
    "origin": "partly",
    "need": "redraw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "Suggested questions: loading and failed",
     "Answer loading",
@@ -1123,7 +1128,7 @@
      "device": "phone"
     }
    ],
-   "note": "The states Figma draws were built from it. Only the states listed here are ours.",
+   "note": "Decided on 2026-12-29: AYA is hidden at launch and comes later.",
    "size": "full"
   },
   {
@@ -1592,7 +1597,7 @@
    "state": "not-built",
    "origin": "none",
    "need": "draw",
-   "launch": true,
+   "launch": false,
    "draw": [
     "The set of dark colours",
     "Header, side menu and My Hub in dark",
@@ -1603,7 +1608,6 @@
     "The shared pieces in dark: question window, toast, empty page, loading and field error"
    ],
    "rules": [
-    "Dark mode is there at launch. We choose the first colours; the designer's exact colours replace them later.",
     "Text must stay readable: accessibility level WCAG 2.2 AA.",
     "The chosen menu row and the notice boxes need care: they are unreadable in our first try."
    ],
@@ -1635,7 +1639,7 @@
      "device": "computer"
     }
    ],
-   "note": "The product owner chose this on purpose: dark mode is there at launch with our own colours first.",
+   "note": "Decided on 2026-12-29: Dark mode comes after launch.",
    "size": "full"
   },
   {

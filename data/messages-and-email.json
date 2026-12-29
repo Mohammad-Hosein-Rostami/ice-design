@@ -965,7 +965,11 @@
    "questions": [],
    "pictures": [],
    "note": "The product owner decided that connecting mailboxes ships before launch. Still open for the product owner: whether ICE reads Gmail mails. Please start with Outlook. The texts for the steps you have not drawn are not written yet.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    21
+   ]
   },
   {
    "id": "ICE-01.54.07",
@@ -1896,7 +1900,9 @@
    "questions": [],
    "pictures": [],
    "note": "Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message. The two texts for \"too late\" are ours; please approve or change them.",
-   "size": "full"
+   "size": "full",
+   "answer": "answered",
+   "answer_note": "Decided on 2026-12-29: there is no 24-hour limit on deleting messages, so the menu does not change after a day. Please do not draw this."
   },
   {
    "id": "ICE-01.57.04",
@@ -2057,7 +2063,11 @@
    "questions": [],
    "pictures": [],
    "note": "Already drawn, no new design needed: \"Are You Sure You Want to Leave Group?\", \"Are you sure you want to Delete this Group?\", \"You Left the 'Researchers'\" and \"The 'Researchers' Deleted\". Open for the product owner: what members see after the group is deleted. The rules marked Planned still wait for a final yes from the product owner.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    22
+   ]
   },
   {
    "id": "CHAT-NEW-07",

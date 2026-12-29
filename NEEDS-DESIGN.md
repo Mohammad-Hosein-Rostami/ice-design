@@ -46,7 +46,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Download my data](sections/account-and-notifications/download-my-data.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [My Memberships: several organisations side by side](sections/account-and-notifications/memberships-many-organisations.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
 | [My Memberships: suspended card and Zone Control card](sections/account-and-notifications/memberships-suspended-and-zone.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
-| [Connections: apps with access](sections/account-and-notifications/apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 6 |
 | [Reset your password while signed in](sections/account-and-notifications/reset-password-signed-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 5 |
 | [Security: the Sign-in card](sections/account-and-notifications/security-sign-in-card.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 3 |
 | [Security: password fields and their messages](sections/account-and-notifications/password-fields-on-security.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 5 |
@@ -73,10 +72,8 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Profile picker: your membership ended](sections/portal-and-help/membership-ended-picker.md) | 🟠 Not from Figma: our own design | Please draw | Built with our own simple design | 4 |
 | [Header, zone menu and the menu on small screens](sections/portal-and-help/header-menus-and-narrow-menu.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 8 |
 | [Zones & Modules page](sections/portal-and-help/zones-and-modules.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
-| [AYA, the ICE helper](sections/portal-and-help/aya-panel.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
 | [My Hub welcome page](sections/portal-and-help/my-hub-welcome.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | 3 |
 | [Welcome tours: small boxes that explain a page](sections/portal-and-help/welcome-tours.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
-| [Dark mode](sections/portal-and-help/dark-mode.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Small screens across ICE](sections/portal-and-help/narrow-screens.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 
 ### Organisation setup and Admin Control
@@ -154,7 +151,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Calendar filters: note, groups and icons; holidays later](sections/calls-and-calendar/calendar-filter-list.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 1 |
 | [Calendar: Add New](sections/calls-and-calendar/calendar-add-new.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | 1 |
 | [Repeat settings](sections/calls-and-calendar/repeat-settings.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 1 |
-| [Repeating event: other people on one date](sections/calls-and-calendar/people-on-one-date.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Repeating event: a new time from today on](sections/calls-and-calendar/change-series-from-today.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Answer an invitation: yes or no](sections/calls-and-calendar/answer-an-invitation.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Someone else's calendar item: read only](sections/calls-and-calendar/invited-person-reads-only.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
@@ -217,7 +213,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | [Messages: sending files](sections/messages-and-email/sending-files.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Messages: shared media](sections/messages-and-email/shared-media.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Messages: preview of a link](sections/messages-and-email/link-preview.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
-| [Messages: edit and delete after 24 hours](sections/messages-and-email/edit-and-delete-after-24-hours.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 | [Messages: start from an existing group](sections/messages-and-email/new-group-existing-groups.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
 | [Messages: leave, delete or hand over a group](sections/messages-and-email/leave-delete-and-hand-over-group.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
 | [Groups: topics in a group chat](sections/messages-and-email/group-topics.md) | 🟠 Not from Figma: our own design | Please choose | Built with our own simple design | 4 |
@@ -312,19 +307,21 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | Part | Figma | What we need from you | Today | Pictures |
 |---|---|---|---|---|
 | [Permission page for the phone apps](sections/sign-in-and-sign-up/phone-app-permission.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 4 |
-| [Bring back a closed account yourself](sections/sign-in-and-sign-up/restore-closed-account.md) | 🟠 Not from Figma: planned by us | Please choose | Not built yet |  |
 
 ### Account settings, bell and mini sidebar
 
 | Part | Figma | What we need from you | Today | Pictures |
 |---|---|---|---|---|
 | [Upgrade Plan window](sections/account-and-notifications/upgrade-plan.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 3 |
+| [Connections: apps with access](sections/account-and-notifications/apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | 6 |
 | [API keys](sections/account-and-notifications/api-keys.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet |  |
 
 ### Portal shell, My Hub and Help
 
 | Part | Figma | What we need from you | Today | Pictures |
 |---|---|---|---|---|
+| [AYA, the ICE helper](sections/portal-and-help/aya-panel.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | 8 |
+| [Dark mode](sections/portal-and-help/dark-mode.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 1 |
 | [Arabic layout: everything from right to left](sections/portal-and-help/right-to-left.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | 2 |
 | [Accessibility statement page](sections/portal-and-help/accessibility-statement.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
 
@@ -346,7 +343,6 @@ Whole pages, panels and flows. The small things are in the [quick checks](quick-
 | Part | Figma | What we need from you | Today | Pictures |
 |---|---|---|---|---|
 | [Guests who join by a link](sections/calls-and-calendar/guests-by-link.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet |  |
-| [Day view: cards at their real time, or stacked rows](sections/calls-and-calendar/day-view-cards.md) | 🟠 Not from Figma: planned by us | Please choose | Waits for a decision | 1 |
 | [Connect Google, Outlook or Apple calendar](sections/calls-and-calendar/connect-other-calendars.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | 2 |
 
 ### Groups, Management Info and Collaboration shell

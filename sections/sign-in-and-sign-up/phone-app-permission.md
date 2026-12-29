@@ -4,13 +4,13 @@
 
 **🟠 Not from Figma: our own design**
 
-**Please redesign** · Built with our own simple design · Launch or later: not decided
+**Please redesign** · Built with our own simple design · After launch
 
 When someone signs in to the ICE phone app, this page asks whether the app may use their ICE account.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Permission%20page%20for%20the%20phone%20apps&part=ICE-01.14.11%20Permission%20page%20for%20the%20phone%20apps)
 
-> Lower priority: needed at launch only if the phone apps launch at the same time.
+> Decided on 2026-12-29: The phone apps come after launch, so this page does too.
 
 ## Screens and states to draw
 

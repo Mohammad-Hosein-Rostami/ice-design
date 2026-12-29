@@ -1566,7 +1566,11 @@
    "questions": [],
    "pictures": [],
    "note": "Our choice so far: a host can only ask. A simple stand-in panel exists, but it is not connected yet, so nobody sees it.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    11
+   ]
   },
   {
    "id": "ICE-01.22.02.27",
@@ -1946,6 +1950,10 @@
    "size": "full",
    "also": [
     "ICE-01.53.97"
+   ],
+   "first": [
+    2,
+    20
    ]
   },
   {
@@ -2500,6 +2508,10 @@
    "size": "full",
    "also": [
     "ICE-01.53.70"
+   ],
+   "first": [
+    1,
+    14
    ]
   },
   {
@@ -2537,7 +2549,11 @@
    "questions": [],
    "pictures": [],
    "note": "The product owner chose this on purpose: everyone who was in the call can do this, not only the host. Figma draws the window itself; the states above have no frame. It is not built yet. The call details after the call also open it.",
-   "size": "full"
+   "size": "full",
+   "first": [
+    1,
+    15
+   ]
   },
   {
    "id": "",
@@ -2714,6 +2730,10 @@
    "size": "full",
    "also": [
     "ICE-01.06.01.03.12"
+   ],
+   "first": [
+    1,
+    12
    ]
   },
   {
@@ -2737,7 +2757,7 @@
     "\"Could Not Start Captions\", \"Captions Not Allowed\", \"Could Not Change the Caption Language\"",
     "\"Captions Are Not Available in That Language. Using English\"",
     "Captions and the panel on a phone",
-    "Notice to everyone in the call: captions are on, and the text of the call is kept for 30 days",
+    "Notice to everyone in the call: captions are on, and the text of the call is kept",
     "The notice with the name of the person who started captions, also for someone who joins later",
     "A line in the notice: only the main room has captions, not the breakout rooms",
     "The panel \"Live transcript\" while it loads, and when it could not load",
@@ -2783,6 +2803,10 @@
    "size": "full",
    "also": [
     "ICE-01.06.01.05.10"
+   ],
+   "first": [
+    1,
+    13
    ]
   },
   {
@@ -2854,7 +2878,11 @@
     }
    ],
    "note": "The product owner chose this on purpose: at phone width the website follows the phone design, with share and reactions in More, full-width notices, and captions in one line. No phone frame was found for the screens in the list. Ships as built; the new design can come after launch. Built today: captions are built but switched off. Also today: the link before joining is written \"See all\".",
-   "size": "full"
+   "size": "full",
+   "first": [
+    2,
+    19
+   ]
   },
   {
    "id": "ICE-01.64.01",

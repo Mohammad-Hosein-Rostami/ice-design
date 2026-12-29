@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: our own design**
 
-**Please redesign** · Built with our own simple design · Needed for launch
+**💬 Answered** · Built with our own simple design · Needed for launch
 
 When you open a repeating event to change it, ICE asks if you mean only this date or all of them.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Repeating%20event%3A%20this%20one%20or%20all&part=ICE-01.22.02.31%20Repeating%20event%3A%20this%20one%20or%20all)
+
+## What was decided
+
+Decided on 2026-12-29: a single date of a repeating event cannot be changed any more. Pressing any date opens the whole series, as in Figma, and the question goes away. Please do not draw this.
 
 > The product owner chose this on purpose: ICE asks this one or all when you open the event, as Google and Outlook do, and "This occurrence" is chosen first. Figma has no frame for it. Ships as built; the new design can come after launch. The line "Changes apply to ... only" shows for ICE calls and tasks. The in-person form does not have it yet. These calendar pictures were taken with a stand-in font; the real site uses Poppins.
 
@@ -53,4 +57,4 @@ Small: small windows that ask something. It is also on the [quick check page](..
 <img src="../../pictures/calls-and-calendar/edit-one-date-or-all-04-computer.png" alt="After saving: only 31 December has the new title">
 
 ---
-<sub>Our list number: ICE-01.22.02.31</sub>
+<sub>Our list number: ICE-01.22.02.31, ICE-01.53.141</sub>

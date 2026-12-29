@@ -9,12 +9,13 @@ what we designed ourselves, what we will design next, and everything we want to 
 
 | | What it is | How many |
 |---|---|---|
-| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->213<!-- /n --> |
-| 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->217<!-- /n --> |
-| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->296<!-- /n --> |
+| ⭐ | **[Before launch](BEFORE-LAUNCH.md)**: what launch needs most, in order | <!-- n:first -->55<!-- /n --> |
+| 1 | **[Our questions for you](QUESTIONS.md)**: all of them on one page | <!-- n:asked -->212<!-- /n --> |
+| 2 | **[Quick checks](quick-check/README.md)**: small things, such as a text or a confirm window. Approve them, or change some words | <!-- n:small -->216<!-- /n --> |
+| 3 | **[What needs your design](NEEDS-DESIGN.md)**: whole pages, panels and flows, those for launch first | <!-- n:big -->292<!-- /n --> |
 | 4 | **[Pictures](gallery/README.md)**: what we designed and built, as it looks today | <!-- n:pictures -->1042<!-- /n --> |
 
-Little time? Do 1 and 2: they unblock the most. Leave the phone apps for last: they come after the website.
+Little time? Do ⭐ from top to bottom, and the questions of the parts you open. Leave the phone apps for last: they come after the website.
 
 Every part carries one of these marks:
 
@@ -41,21 +42,21 @@ Every part has its own page with what it does, the screens, the rules, Figma lin
 | Section | Parts | Need you | Needed for launch | With pictures |
 |---|---|---|---|---|
 | [Shared pieces: one look for every small thing](sections/shared-pieces/README.md) | 14 | 14 | 14 | 13 |
-| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 20 | 16 | 18 |
-| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 41 | 40 | 36 | 38 |
-| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 24 | 21 |
+| [Sign-in and sign-up](sections/sign-in-and-sign-up/README.md) | 21 | 19 | 16 | 18 |
+| [Account settings, bell and mini sidebar](sections/account-and-notifications/README.md) | 41 | 40 | 35 | 38 |
+| [Portal shell, My Hub and Help](sections/portal-and-help/README.md) | 28 | 28 | 22 | 21 |
 | [Organisation setup and Admin Control](sections/organisation-and-admin/README.md) | 50 | 50 | 42 | 15 |
 | [ICE Contacts and Data Contacts](sections/contacts/README.md) | 49 | 49 | 47 | 37 |
-| [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 52 | 49 | 36 |
+| [ICE Calls and calendar](sections/calls-and-calendar/README.md) | 52 | 49 | 47 | 36 |
 | [Inside a call](sections/inside-a-call/README.md) | 57 | 57 | 56 | 35 |
-| [Messages and Email](sections/messages-and-email/README.md) | 45 | 45 | 42 | 28 |
+| [Messages and Email](sections/messages-and-email/README.md) | 45 | 44 | 41 | 28 |
 | [Groups, Management Info and Collaboration shell](sections/groups-and-collaboration/README.md) | 25 | 25 | 23 | 22 |
 | [Nomad, School and Time Table](sections/cloud-nomad-school/README.md) | 17 | 17 | 3 | 6 |
 | [Billing, support and system emails](sections/billing-and-support/README.md) | 13 | 13 | 5 | 3 |
 | [Phone apps](sections/phone-apps/README.md) | 41 | 40 | 0 | 1 |
 | [ICE staff dashboard](sections/staff-dashboards/README.md) | 36 | 36 | 31 | 4 |
 | [Emails and notifications](sections/emails-and-notifications/README.md) | 27 | 27 | 19 | 13 |
-| **All** | **516** | **513** | **407** | **290** |
+| **All** | **516** | **508** | **401** | **290** |
 <!-- /table -->
 
 ## Working with your AI

@@ -18,7 +18,6 @@
 | [Notifications tab: the Mute row](notifications-mute.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 2 |
 | [Notifications tab: loading and could not load](notifications-loading-error.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Notifications tab: saved, reset and blocked browser](notifications-saved-and-blocked-browser.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |
-| [Connections: apps with access](apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 6 |
 | [Reset your password while signed in](reset-password-signed-in.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | yes | 5 |
 | [Security: the Sign-in card](security-sign-in-card.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 3 |
 | [Security: password fields and their messages](password-fields-on-security.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | yes | 5 |
@@ -41,6 +40,7 @@
 | [Account cards that are not ready yet](account-cards-not-ready.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 3 |
 | [Change the email you sign in with](change-sign-in-email.md) | 🟠 Not from Figma: planned by us | Please draw | Not built yet | yes | 1 |
 | [Upgrade Plan window](upgrade-plan.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later | 3 |
+| [Connections: apps with access](apps-with-access.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later | 6 |
 | [Connections: messages of email accounts](connections-email-accounts.md) | 🟡 Partly from Figma: the states listed here are ours | Please redesign | Built with our own simple design | later | 2 |
 | [Connections: messages of connected and social accounts](connections-linked-accounts.md) | 🟠 Not from Figma: our own design | Please redesign | Built with our own simple design | later | 4 |
 | [API keys](api-keys.md) | 🟡 Partly from Figma: the states listed here are ours | Please draw | Not built yet | later |  |

@@ -4,11 +4,15 @@
 
 **🟠 Not from Figma: planned by us**
 
-**Please draw** · Not built yet · Needed for launch
+**💬 Answered** · Not built yet · Needed for launch
 
 In an ICE chat, a person can edit a message or delete it for everyone only for 24 hours. After that the message menu gets shorter.
 
 ### [➡️ Answer about this part](https://github.com/Mohammad-Hosein-Rostami/ice-design/issues/new?template=answer.yml&title=Messages%3A%20edit%20and%20delete%20after%2024%20hours&part=ICE-01.55.06.02%20Messages%3A%20edit%20and%20delete%20after%2024%20hours)
+
+## What was decided
+
+Decided on 2026-12-29: there is no 24-hour limit on deleting messages, so the menu does not change after a day. Please do not draw this.
 
 > Open for the product owner: whether the 24 hours also count for a group admin who deletes another person's message. The two texts for "too late" are ours; please approve or change them.
 

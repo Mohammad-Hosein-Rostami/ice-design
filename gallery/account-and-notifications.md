@@ -250,34 +250,6 @@
 
 <img src="../pictures/account-and-notifications/notifications-saved-and-blocked-browser-05-computer.png" alt="The message in a browser that cannot show notifications.">
 
-## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
-
-**🟠 Not from Figma: our own design**
-
-**Connections page** (computer)
-
-<img src="../pictures/account-and-notifications/apps-with-access-01-computer.png" alt="Connections page">
-
-**Connections page on a phone** (phone)
-
-<img src="../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
-
-**Two apps with access; the second one was never used.** (computer)
-
-<img src="../pictures/account-and-notifications/apps-with-access-03-computer.png" alt="Two apps with access; the second one was never used.">
-
-**The question before access is removed.** (computer)
-
-<img src="../pictures/account-and-notifications/apps-with-access-04-computer.png" alt="The question before access is removed.">
-
-**No apps have access.** (computer)
-
-<img src="../pictures/account-and-notifications/apps-with-access-05-computer.png" alt="No apps have access.">
-
-**The list on a phone.** (phone)
-
-<img src="../pictures/account-and-notifications/apps-with-access-06-phone.png" alt="The list on a phone." width="300">
-
 ## [Reset your password while signed in](../sections/account-and-notifications/reset-password-signed-in.md)
 
 **🟡 Partly from Figma: the states listed here are ours**
@@ -681,6 +653,34 @@
 **The message after the plan was changed.** (computer)
 
 <img src="../pictures/account-and-notifications/upgrade-plan-03-computer.png" alt="The message after the plan was changed.">
+
+## [Connections: apps with access](../sections/account-and-notifications/apps-with-access.md)
+
+**🟠 Not from Figma: our own design**
+
+**Connections page** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-01-computer.png" alt="Connections page">
+
+**Connections page on a phone** (phone)
+
+<img src="../pictures/account-and-notifications/apps-with-access-02-phone.png" alt="Connections page on a phone" width="300">
+
+**Two apps with access; the second one was never used.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-03-computer.png" alt="Two apps with access; the second one was never used.">
+
+**The question before access is removed.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-04-computer.png" alt="The question before access is removed.">
+
+**No apps have access.** (computer)
+
+<img src="../pictures/account-and-notifications/apps-with-access-05-computer.png" alt="No apps have access.">
+
+**The list on a phone.** (phone)
+
+<img src="../pictures/account-and-notifications/apps-with-access-06-phone.png" alt="The list on a phone." width="300">
 
 ## [Connections: messages of email accounts](../sections/account-and-notifications/connections-email-accounts.md)
 
